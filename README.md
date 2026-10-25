@@ -2,7 +2,7 @@
 
 [![Animated demo: editing the agent placeholder, rebuilding, and launching Cursor Reversed](docs/media/cursor-reversed-edit-build-preview.gif)](https://github.com/quitcool/cursor-reversed/blob/main/docs/media/cursor-reversed-edit-build-demo.mp4)
 
-*Edit → build → launch. Animated preview at 4× speed.
+*Edit → build → launch. Animated preview at normal speed.
 [Watch the full recording](https://github.com/quitcool/cursor-reversed/blob/main/docs/media/cursor-reversed-edit-build-demo.mp4)
 or [download the MP4](https://github.com/quitcool/cursor-reversed/raw/refs/heads/main/docs/media/cursor-reversed-edit-build-demo.mp4).*
 
