@@ -74,3 +74,12 @@ package manifests, and the documentation. Keep all binary chunks intact.
 
 Read [VULNERABILITY.md](VULNERABILITY.md) for the debugging exposure observed
 during recovery, and [PROVENANCE.md](PROVENANCE.md) for origin and scope.
+
+## Contributing and licensing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, source-editing guidance, and
+pull request checks. Original reconstruction tooling under `tools/` and original
+root documentation are available under the scoped [MIT license](LICENSE).
+Recovered client code, shipped assets, imported metadata, and vendored payloads
+are excluded and remain subject to their owners' terms. The repository has mixed
+licensing; it is not a blanket MIT release of the Cursor client.

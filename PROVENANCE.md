@@ -41,6 +41,11 @@ validation with an appropriate account and service availability.
 
 ## Licensing and distribution
 
+The scoped [LICENSE](LICENSE) grants MIT terms for original reconstruction
+tooling under `tools/` and original root documentation, to the extent of their
+authors' rights. It excludes recovered application code, shipped assets, imported
+payload metadata, vendored dependencies, and generated client output.
+
 Cursor/Anysphere and other owners retain their rights in their shipped code,
 assets, trademarks, binaries, and dependencies. This reconstruction does not
 grant redistribution rights or apply a blanket open-source license to those
