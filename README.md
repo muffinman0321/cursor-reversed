@@ -43,9 +43,9 @@ npm start
 ```
 
 Close the constructed client before rebuilding. `npm run dev` builds and starts
-it. `npm start -- --classic` selects the editor window; `npm start -- --glass`
-selects Agents. Pass an absolute workspace path after `--` to open it.
-The default launch uses the application's native landing-page routing.
+it. The default launch restores the last editor workspace. `npm start -- --classic`
+selects the editor window; `npm start -- --glass` explicitly selects Agents.
+Pass an absolute workspace path after `--` to open it.
 
 The build reads only files within this project. Python and the original Cursor
 installation/recovery folder are unnecessary for ordinary builds.
@@ -58,8 +58,8 @@ npm start -- "C:\path\to\your\workspace"
 
 ## Edit the client
 
-- `config/branding.json`: change `agentPlaceholder` (currently
-  **Reversed by Quitcool**) and rebuild to customize both workbench variants.
+- `config/branding.json`: customize display names, English UI labels, and appearance.
+- `config/launch.json`: choose startup mode and workspace restoration.
 - `src/core/`: main process, workbench, workers, and preload code.
 - `src/extensions/`: bundled extension code.
 - `src/data/`: larger configuration, styles, and other text resources.
@@ -91,13 +91,75 @@ intentional source changes can make that optional baseline check fail.
 Extension integrity data is regenerated during builds while its verification
 policy remains in place.
 
+### Branding options
+
+Text changes in `config/branding.json` require a rebuild:
+
+- `agentPlaceholder`: agent input hint in both workbench variants; its original
+  text is `Plan, Build, / for skills, @ for context`.
+- `appName` and `appLongName`: product display names. Executable names, protocol
+  identity, profiles, icons, and OS installation registrations are not renamed.
+- `agentsWindowTitle`: the Agents window display title.
+- `welcomeTitle`: English welcome title and its personalized fallback.
+- `newAgentLabel` and `newChatLabel`: exact English new-agent/new-chat labels.
+- `openProjectLabel`, `newProjectLabel`, `cloneRepoLabel`, `connectSshLabel`:
+  landing-page action labels.
+- `recentProjectsLabel`, `settingsLabel`, `signInLabel`, `loadingLabel`:
+  landing-page text.
+
+Text options target the corresponding release literals. Localized translations
+and variants with different wording are not globally renamed. HTML label values
+are escaped and inserted as text. Defaults preserve the release wording.
+
+The `appearance` section applies editor/profile settings at the next launch:
+
+- `colorTheme` and `iconTheme`: installed theme names/IDs.
+- `fontFamily`, `fontSize` (6–100), and `fontLigatures` (boolean).
+- `zoomLevel` (−8 to 8).
+- `windowTitle`: an editor title template such as `${rootName} — My Editor`.
+- `titleBarStyle`: `native` or `custom`; `sideBarLocation`: `left` or `right`.
+- `colorCustomizations`: a map of workbench color IDs to hex colors, for example
+  `{ "editor.background": "#111827", "statusBar.background": "#1d4ed8" }`.
+
+`null` means no project override. Removing an applied appearance override
+restores the previous user preference if it has not subsequently been changed
+manually. Unrelated user settings and JSONC comments are preserved. Settings are
+applied by `npm start`; restarting is sufficient for appearance-only changes.
+Some settings apply only to the editor UI, and themes/fonts must be installed.
+
+### Restore the last project
+
+`config/launch.json` defaults to:
+
+```json
+{
+  "windowMode": "classic",
+  "restoreWindows": "one",
+  "startupEditor": "none"
+}
+```
+
+This launches the editor, restores its last saved window/workspace, and avoids
+opening a welcome tab. The launcher no longer forces `--new-window`. Open a
+project and close the app normally once so it can save its session. First launch
+without a saved workspace can still show an empty window.
+
+Use `restoreWindows: "all"` to restore all windows, or `"none"` to start without
+restoring. `windowMode` also accepts `glass` (Agents) and `native` (release routing).
+An explicit `--classic` or `--glass` argument overrides the configured mode.
+Explicit workspace arguments take precedence over session restoration. Startup
+editor choices include `none`, `welcomePage`, `newUntitledFile`,
+`welcomePageInEmptyWorkbench`, and `terminal`.
+
 ## Local state and dependencies
 
 Output is under `dist/`. The launcher creates an isolated `.local/profile/`;
 sign in there if you need account-backed features. Existing account state is not
 included. WSL 1.0.13 and SSH 1.1.16 extension payloads are included. AI services,
 remote hosts, subscriptions, and server-side behavior remain external dependencies.
-Fresh profiles start at the welcome page and disable automatic client updates.
+Fresh profiles use last-window restoration and disable automatic client updates.
+Startup and appearance settings are managed from project configuration when
+using `npm start`, including profiles created by earlier versions of the launcher.
 
 `dist/`, `.local/`, `node_modules/`, caches, and logs are ignored. To transfer the
 buildable project, include `src/`, `assets/`, `vendor/`, `config/`, `tools/`, both

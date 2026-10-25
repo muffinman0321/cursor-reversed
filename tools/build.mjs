@@ -52,7 +52,7 @@ for (const [index, row] of rows.entries()) {
 		} finally { fs.closeSync(fd); }
 		if (size !== row.bytes || digest.digest('hex') !== row.sha256) { throw new Error('Corrupt payload: ' + row.path); }
 	} else { throw new Error('Unknown payload kind: ' + row.kind); }
-	if ((index + 1) % 3000 === 0) { console.log(`Assembled ${index + 1}/${rows.length} files`); }
+	if ((index + 1) % 500 === 0 || index + 1 === rows.length) { console.log(`Assembled ${index + 1}/${rows.length} files`); }
 }
 const app = inside(dist, 'resources/app');
 const integrity = extensionIntegrity(app);

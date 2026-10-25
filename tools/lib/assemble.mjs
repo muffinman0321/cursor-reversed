@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { root, inside } from './paths.mjs';
+import { applyBranding } from './branding.mjs';
 const pattern = /\/\* @cursor-reversed:include "([^"\r\n]+)" \*\//g;
 export function assemble(entry, branding) {
 	let sourceUnits = 0;
@@ -16,10 +17,10 @@ export function assemble(entry, branding) {
 			return expand(path.resolve(path.dirname(filename), reference), [...stack, filename]);
 		});
 	}
-	let code = expand(inside(root, entry));
-	if (typeof branding.agentPlaceholder !== 'string' || branding.agentPlaceholder.length > 256) {
-		throw new Error('config/branding.json agentPlaceholder must be a string of at most 256 characters');
-	}
-	code = code.replaceAll('__CURSOR_REVERSED_AGENT_PLACEHOLDER__', JSON.stringify(branding.agentPlaceholder));
+	const filename = inside(root, entry);
+	let code = expand(filename);
+	const metadata = path.join(path.dirname(filename), 'bundle.json');
+	const target = fs.existsSync(metadata) ? JSON.parse(fs.readFileSync(metadata, 'utf8')).target : '';
+	code = applyBranding(code, target, branding);
 	return { code, sourceUnits };
 }

@@ -4,8 +4,12 @@ import { root, inside } from './lib/paths.mjs';
 import { bundles, project } from './lib/project.mjs';
 import { readJson, hash } from './lib/io.mjs';
 import { assemble } from './lib/assemble.mjs';
+import { validateBranding } from './lib/branding.mjs';
+import { validateLaunch } from './lib/profile.mjs';
 const baseline = process.argv.includes('--baseline');
 const branding = baseline ? { agentPlaceholder: 'Reversed by Quitcool' } : readJson(inside(root, 'config/branding.json'));
+validateBranding(branding);
+validateLaunch(readJson(inside(root, 'config/launch.json')));
 const records = bundles();
 let units = 0, maxBytes = 0;
 for (const bundle of records) {
