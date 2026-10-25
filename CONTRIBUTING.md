@@ -10,10 +10,10 @@ Read [PROVENANCE.md](PROVENANCE.md) and the scoped [LICENSE](LICENSE) first.
 ## Set up a development copy
 
 Requirements: Windows x64, Node.js 24 or newer, npm, Git, and several GB of free
-disk space. Fork the repository on GitHub, then:
+disk space. Clone the repository to get started:
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/cursor-reversed.git
+git clone https://github.com/quitcool/cursor-reversed.git
 cd cursor-reversed
 git switch -c improve-your-feature
 npm ci --ignore-scripts --no-audit --no-fund
@@ -22,6 +22,9 @@ npm run build
 npm run verify
 npm start
 ```
+
+To submit a pull request, fork `quitcool/cursor-reversed` on GitHub and use your
+fork's clone URL instead of the upstream URL above.
 
 Close the constructed client before rebuilding. Builds use this repository's
 inputs; they must not depend on an installed Cursor or another recovery folder.

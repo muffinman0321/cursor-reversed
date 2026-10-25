@@ -33,7 +33,7 @@ license.** See [licensing](#contributing-and-licensing) before reusing materials
 Requirements: Windows x64, Node.js 24+, npm, and several GB of free disk space.
 
 ```powershell
-git clone https://github.com/QuitCool/cursor-reversed.git
+git clone https://github.com/quitcool/cursor-reversed.git
 cd cursor-reversed
 npm ci --ignore-scripts --no-audit --no-fund
 npm run check
@@ -127,7 +127,7 @@ feature parity or compatibility with future service changes.
 
 Useful starting points include source navigation, clearer assembly labels,
 focused tooling regression tests, and reproducible feature-validation reports.
-For larger changes, [open an issue](https://github.com/QuitCool/cursor-reversed/issues)
+For larger changes, [open an issue](https://github.com/quitcool/cursor-reversed/issues)
 to discuss the approach first. Include reproduction steps and sanitized output
 when reporting a problem.
 
