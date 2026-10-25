@@ -3,6 +3,7 @@ src/** -text
 assets/** -text
 vendor/blobs/** -text
 *.bin binary
+*.mp4 binary
 /.gitattributes text eol=lf
 /.gitignore text eol=lf
 /.vscode/** text eol=lf

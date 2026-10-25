@@ -7,7 +7,7 @@ source fragments, and build your own customized Windows client.**
 > sponsored by Anysphere or Cursor. Cursor and related trademarks belong to
 > their respective owners.**
 
-[Getting started](#build-and-run) · [Editing guide](#edit-the-client) ·
+[Demo](#demo-edit-build-and-run) · [Getting started](#build-and-run) · [Editing guide](#edit-the-client) ·
 [Contributing](CONTRIBUTING.md) · [Provenance](PROVENANCE.md) · [License scope](LICENSE)
 
 This project reconstructs the Windows x64 Cursor **3.25.6** client from recovered
@@ -27,6 +27,16 @@ TypeScript repository and server-side implementation have not been recovered.
 The project combines original tooling with recovered third-party materials.
 **Only the original tooling and root documentation are covered by the scoped MIT
 license.** See [licensing](#contributing-and-licensing) before reusing materials.
+
+## Demo: edit, build, and run
+
+**[▶ Watch the customization demo](https://github.com/quitcool/cursor-reversed/blob/main/docs/media/cursor-reversed-edit-build-demo.mp4)**
+
+See the local customization workflow: edit the agent placeholder in
+`config/branding.json`, rebuild the client, and launch it with the updated UI.
+
+[Download the MP4](https://github.com/quitcool/cursor-reversed/raw/refs/heads/main/docs/media/cursor-reversed-edit-build-demo.mp4)
+to watch locally.
 
 ## Build and run
 
