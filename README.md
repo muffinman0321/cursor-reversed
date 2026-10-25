@@ -1,15 +1,40 @@
 # Cursor Reversed
 
-An editable reconstruction of the Windows x64 Cursor **3.25.6** client.
-The project assembles recovered release JavaScript and matching vendored runtime
-dependencies into a runnable client. It is not the authenticated original
-TypeScript repository. See [PROVENANCE.md](PROVENANCE.md).
+**Cursor, reverse-engineered and reconstructed. Explore the client, edit its
+source fragments, and build your own customized Windows client.**
+
+> **Unofficial, independent project. Not affiliated with, endorsed by, or
+> sponsored by Anysphere or Cursor. Cursor and related trademarks belong to
+> their respective owners.**
+
+[Getting started](#build-and-run) · [Editing guide](#edit-the-client) ·
+[Contributing](CONTRIBUTING.md) · [Provenance](PROVENANCE.md) · [License scope](LICENSE)
+
+This project reconstructs the Windows x64 Cursor **3.25.6** client from recovered
+release JavaScript and matching vendored runtime dependencies. Its standalone
+tooling assembles those inputs into a runnable client. The original private
+TypeScript repository and server-side implementation have not been recovered.
+
+## What you can do
+
+- Explore **342 source assemblies** across the workbench, main process, workers,
+  bundled extensions, and larger text resources.
+- Edit **17,655 extracted source units**, each at most **48 KiB**, instead of
+  working directly in giant release bundles.
+- Customize UI branding, rebuild locally, and verify output integrity.
+- Build from repository inputs without an existing Cursor installation.
+
+The project combines original tooling with recovered third-party materials.
+**Only the original tooling and root documentation are covered by the scoped MIT
+license.** See [licensing](#contributing-and-licensing) before reusing materials.
 
 ## Build and run
 
 Requirements: Windows x64, Node.js 24+, npm, and several GB of free disk space.
 
 ```powershell
+git clone https://github.com/QuitCool/cursor-reversed.git
+cd cursor-reversed
 npm ci --ignore-scripts --no-audit --no-fund
 npm run check
 npm run build
@@ -24,6 +49,12 @@ The default launch uses the application's native landing-page routing.
 
 The build reads only files within this project. Python and the original Cursor
 installation/recovery folder are unnecessary for ordinary builds.
+
+The executable is written to `dist/Cursor.exe`. To open a workspace:
+
+```powershell
+npm start -- "C:\path\to\your\workspace"
+```
 
 ## Edit the client
 
@@ -74,6 +105,35 @@ package manifests, and the documentation. Keep all binary chunks intact.
 
 Read [VULNERABILITY.md](VULNERABILITY.md) for the debugging exposure observed
 during recovery, and [PROVENANCE.md](PROVENANCE.md) for origin and scope.
+
+## Project status and limits
+
+The local build, source-edit/rebuild workflow, syntax checks, baseline source
+round trips, and output-integrity verification have been exercised. This is an
+experimental reconstruction of a specific release, not an assurance of complete
+feature parity or compatibility with future service changes.
+
+- The native runtime and binary dependencies are vendored, not built from source.
+- Source units preserve shared lexical scope; they are not recovered original
+  TypeScript modules or independently executable ES modules.
+- AI and account-backed features still depend on external services and applicable
+  subscriptions. This project does not provide free backend access or alter billing.
+- Historical feature checks, deferred SSH testing, and untested computer-use
+  flows are described in [PROVENANCE.md](PROVENANCE.md).
+- Debugging interfaces in the recovery were manually enabled; the observation
+  does not establish default-open debugging ports in the shipped client.
+
+## Help improve the project
+
+Useful starting points include source navigation, clearer assembly labels,
+focused tooling regression tests, and reproducible feature-validation reports.
+For larger changes, [open an issue](https://github.com/QuitCool/cursor-reversed/issues)
+to discuss the approach first. Include reproduction steps and sanitized output
+when reporting a problem.
+
+Follow [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow and pull
+request checks. Keep account data, local profiles, and generated output out of
+contributions.
 
 ## Contributing and licensing
 
