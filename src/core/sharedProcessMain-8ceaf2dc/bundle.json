@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js",
+  "entry": "src/core/sharedProcessMain-8ceaf2dc/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "89c9de2544bbcb40bd93adc90f935db5dbca146089842838af4aac04440aa7e4",
+  "unitCount": 40,
+  "maxUnitBytes": 36786,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/sharedProcessMain-8ceaf2dc/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

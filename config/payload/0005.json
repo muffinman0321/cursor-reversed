@@ -1,0 +1,1296 @@
+[
+  {
+    "path": "resources/app/extensions/ipynb/dist/ipynbMain.node.js",
+    "kind": "source",
+    "entry": "src/extensions/ipynbMain.node-8b55eb7a/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "ea0b1060081d9bf6dc87dec3cb10d9a9053a62077c53c4f936c055d8f9c2d4d5"
+  },
+  {
+    "path": "resources/app/extensions/ipynb/dist/notebookSerializerWorker.js",
+    "kind": "source",
+    "entry": "src/extensions/notebookSerializerWorker-09023e95/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "9c408e62d6d849c8e7c45ba274e249f83e502baa2ec589aca6dc7317b3439264"
+  },
+  {
+    "path": "resources/app/extensions/ipynb/media/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "52e3e24d593881c3b37eca245a549f44319d4536ac319a528d5221321f829a48"
+    ],
+    "sha256": "52e3e24d593881c3b37eca245a549f44319d4536ac319a528d5221321f829a48",
+    "bytes": 29977
+  },
+  {
+    "path": "resources/app/extensions/ipynb/notebook-out/cellAttachmentRenderer.js",
+    "kind": "source",
+    "entry": "src/extensions/cellAttachmentRenderer-11bea19a/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "7a43d3460addc1eca241f26b3ca08ff4e9f9bdceedf321ed2c9eef3a26456439"
+  },
+  {
+    "path": "resources/app/extensions/jake/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/jake/README.md"
+  },
+  {
+    "path": "resources/app/extensions/jake/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/jake/package.json"
+  },
+  {
+    "path": "resources/app/extensions/jake/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/jake/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/jake/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-d2bb3283/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a417a9a2e2f00dc875b87e7b446218f75844d03eef98ea9fc59034fe65faa15e"
+  },
+  {
+    "path": "resources/app/extensions/jake/images/cowboy_hat.png",
+    "kind": "blob",
+    "chunks": [
+      "1475b9cc0d1d895b70cbbb81e47013f2b32bdf74bc9863ed87e80b67d3980f25"
+    ],
+    "sha256": "1475b9cc0d1d895b70cbbb81e47013f2b32bdf74bc9863ed87e80b67d3980f25",
+    "bytes": 42668
+  },
+  {
+    "path": "resources/app/extensions/java/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/java/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/java/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/java/package.json"
+  },
+  {
+    "path": "resources/app/extensions/java/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/java/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/java/snippets/java.code-snippets",
+    "kind": "blob",
+    "chunks": [
+      "5e565f4ae055810f391aa6ca5938333d33a802efa5606127e8fea4189869c346"
+    ],
+    "sha256": "5e565f4ae055810f391aa6ca5938333d33a802efa5606127e8fea4189869c346",
+    "bytes": 191
+  },
+  {
+    "path": "resources/app/extensions/java/syntaxes/java.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/java/syntaxes/java.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/javascript/javascript-language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/javascript/javascript-language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/javascript/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/javascript/package.json"
+  },
+  {
+    "path": "resources/app/extensions/javascript/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/javascript/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/javascript/tags-language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/javascript/tags-language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/javascript/snippets/javascript.code-snippets",
+    "kind": "blob",
+    "chunks": [
+      "f878ce21322c834e8c3bb2bbce6e78bebcbcc9357d6168c6a7b8a7e18a9b3759"
+    ],
+    "sha256": "f878ce21322c834e8c3bb2bbce6e78bebcbcc9357d6168c6a7b8a7e18a9b3759",
+    "bytes": 4119
+  },
+  {
+    "path": "resources/app/extensions/javascript/syntaxes/JavaScript.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/JavaScript.tmLanguage-cd793a5a/index.source",
+    "syntax": "text",
+    "baselineSha256": "0414003017bc00c2be0d7b100d223ce3b1749777066e2d88630ee032e5ef7a1c"
+  },
+  {
+    "path": "resources/app/extensions/javascript/syntaxes/JavaScriptReact.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/JavaScriptReact.tmLanguage-c80830d0/index.source",
+    "syntax": "text",
+    "baselineSha256": "dec463cd53842cd5537e5b7ec1fcda5898d4b6ed17b56fac942ba1cbf3e1b08d"
+  },
+  {
+    "path": "resources/app/extensions/javascript/syntaxes/Regular Expressions (JavaScript).tmLanguage",
+    "kind": "blob",
+    "chunks": [
+      "00108c41e49aa8312f0e94e1da961580d79c92b64eab0d608f9071d1081718ef"
+    ],
+    "sha256": "00108c41e49aa8312f0e94e1da961580d79c92b64eab0d608f9071d1081718ef",
+    "bytes": 5864
+  },
+  {
+    "path": "resources/app/extensions/json/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/json/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/json/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/json/package.json"
+  },
+  {
+    "path": "resources/app/extensions/json/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/json/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/json/syntaxes/JSON.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/json/syntaxes/JSON.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/json/syntaxes/JSONC.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/json/syntaxes/JSONC.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/json/syntaxes/JSONL.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/json/syntaxes/JSONL.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/json/syntaxes/snippets.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/snippets.tmLanguage-d53ad23f/index.source",
+    "syntax": "text",
+    "baselineSha256": "86702a6be211a3826f98d1ced5104395445f2f9b4cb114ce6ca13d9d408b2e29"
+  },
+  {
+    "path": "resources/app/extensions/json-language-features/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/json-language-features/README.md"
+  },
+  {
+    "path": "resources/app/extensions/json-language-features/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/json-language-features/package.json"
+  },
+  {
+    "path": "resources/app/extensions/json-language-features/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/json-language-features/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/json-language-features/client/dist/node/jsonClientMain.js",
+    "kind": "source",
+    "entry": "src/extensions/jsonClientMain-65e72008/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "7a8876ffd45b8d0352e85b523a31d7db94a3c8f8e7ca236e62cac9a755a3cc9e"
+  },
+  {
+    "path": "resources/app/extensions/json-language-features/icons/json.png",
+    "kind": "blob",
+    "chunks": [
+      "72f3075e8e1f12974f37ea044b30d61f31ac6ea58ffdffbc78f060501916fca2"
+    ],
+    "sha256": "72f3075e8e1f12974f37ea044b30d61f31ac6ea58ffdffbc78f060501916fca2",
+    "bytes": 4433
+  },
+  {
+    "path": "resources/app/extensions/json-language-features/server/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/json-language-features/server/package.json"
+  },
+  {
+    "path": "resources/app/extensions/json-language-features/server/dist/node/jsonServerMain.js",
+    "kind": "source",
+    "entry": "src/extensions/jsonServerMain-8cffe102/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "44cbe132201ae0d44ba2abb5fb0be093f3456745bc2e0f89103034cab0831dcc"
+  },
+  {
+    "path": "resources/app/extensions/julia/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/julia/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/julia/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/julia/package.json"
+  },
+  {
+    "path": "resources/app/extensions/julia/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/julia/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/julia/syntaxes/julia.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/julia/syntaxes/julia.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/latex/cpp-bailout-license.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/latex/cpp-bailout-license.txt"
+  },
+  {
+    "path": "resources/app/extensions/latex/latex-cpp-embedded-language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/latex/latex-cpp-embedded-language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/latex/latex-language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/latex/latex-language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/latex/markdown-latex-combined-language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/latex/markdown-latex-combined-language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/latex/markdown-latex-combined-license.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/latex/markdown-latex-combined-license.txt"
+  },
+  {
+    "path": "resources/app/extensions/latex/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/latex/package.json"
+  },
+  {
+    "path": "resources/app/extensions/latex/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/latex/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/latex/syntaxes/Bibtex.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/latex/syntaxes/Bibtex.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/latex/syntaxes/LaTeX.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/LaTeX.tmLanguage-6e7fdcb5/index.source",
+    "syntax": "text",
+    "baselineSha256": "7cc2c2c0c776b484ff4c7bf10733e57513acbb1a6335a405e05f542dd163a073"
+  },
+  {
+    "path": "resources/app/extensions/latex/syntaxes/TeX.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/latex/syntaxes/TeX.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/latex/syntaxes/cpp-grammar-bailout.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/cpp-grammar-bailout.tmLanguage-25164ae1/index.source",
+    "syntax": "text",
+    "baselineSha256": "8ce51ec397203500af97098b768bdbf745382e434fa916d47aeb71af5ea0891b"
+  },
+  {
+    "path": "resources/app/extensions/latex/syntaxes/markdown-latex-combined.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/markdown-latex-combined.tmLanguage-6e4c590f/index.source",
+    "syntax": "text",
+    "baselineSha256": "e9bc4bcd63c48d400ac743102d75511f937d3a766ad80845ff2c6f8ea59c9170"
+  },
+  {
+    "path": "resources/app/extensions/less/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/less/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/less/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/less/package.json"
+  },
+  {
+    "path": "resources/app/extensions/less/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/less/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/less/syntaxes/less.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/less.tmLanguage-c0d393ae/index.source",
+    "syntax": "text",
+    "baselineSha256": "df7d8dbe9e3f9688cbb2272bd2c34be4f16c693c73e8c4e112b983e0b2b80ded"
+  },
+  {
+    "path": "resources/app/extensions/log/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/log/package.json"
+  },
+  {
+    "path": "resources/app/extensions/log/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/log/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/log/syntaxes/log.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/log/syntaxes/log.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/lua/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/lua/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/lua/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/lua/package.json"
+  },
+  {
+    "path": "resources/app/extensions/lua/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/lua/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/lua/syntaxes/lua.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/lua/syntaxes/lua.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/make/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/make/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/make/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/make/package.json"
+  },
+  {
+    "path": "resources/app/extensions/make/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/make/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/make/syntaxes/make.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/make/syntaxes/make.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-basics/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-basics/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-basics/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-basics/package.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-basics/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-basics/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-basics/snippets/markdown.code-snippets",
+    "kind": "blob",
+    "chunks": [
+      "165ff58da7fbac9c9521f48bcf2a50d3766a436856838f80d108b0d3819ded4b"
+    ],
+    "sha256": "165ff58da7fbac9c9521f48bcf2a50d3766a436856838f80d108b0d3819ded4b",
+    "bytes": 2447
+  },
+  {
+    "path": "resources/app/extensions/markdown-basics/syntaxes/markdown.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/markdown.tmLanguage-38954d2d/index.source",
+    "syntax": "text",
+    "baselineSha256": "e1f1a3960a2e7582943cc18245428662f777cac609338d78c53f9ba7c469d5ff"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-language-features/README.md"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "d79e9bc7d5a744f2302e26328d8c1e6dca4cb4d714d3097c69ccb2e04551532c"
+    ],
+    "sha256": "d79e9bc7d5a744f2302e26328d8c1e6dca4cb4d714d3097c69ccb2e04551532c",
+    "bytes": 903
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-language-features/package.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-language-features/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/dist/extension.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-15bd4d68/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "c222ddc6dc9163a4d5c45c10d369041ce3d80d7fc96b5c735bc71463fa9e947d"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/dist/serverWorkerMain.js",
+    "kind": "source",
+    "entry": "src/extensions/serverWorkerMain-4d918cfa/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "f9f537f3c5b7d12f80b1bd9a2478ff55bd79e3fdf7a5bf1d3862aa281ad1b565"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/media/highlight.css",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-language-features/media/highlight.css"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/media/index.js",
+    "kind": "source",
+    "entry": "src/extensions/index-bee170c4/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "0076432550969fcd8f87adfad059026360496893a6089657832355489e826f9c"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/media/markdown.css",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-language-features/media/markdown.css"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/media/pre.js",
+    "kind": "source",
+    "entry": "src/extensions/pre-1e1b2bbd/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "206a7c245d935792c674a9945edd1de7ac460918cf339f30ae5fcff049660a67"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/media/preview-dark.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-language-features/media/preview-dark.svg"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/media/preview-light.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-language-features/media/preview-light.svg"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/notebook-out/index.js",
+    "kind": "source",
+    "entry": "src/extensions/index-c834bfcc/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "2fd0103479cb203b52ed9e98f51add47802f215aa5a043d8fd5caa6c608ce2b4"
+  },
+  {
+    "path": "resources/app/extensions/markdown-language-features/schemas/package.schema.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-language-features/schemas/package.schema.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-math/README.md"
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "d79e9bc7d5a744f2302e26328d8c1e6dca4cb4d714d3097c69ccb2e04551532c"
+    ],
+    "sha256": "d79e9bc7d5a744f2302e26328d8c1e6dca4cb4d714d3097c69ccb2e04551532c",
+    "bytes": 903
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-math/package.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-math/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/dist/extension.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-cf2a2ef3/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e649b3a8c213d5b0d1090f131ffd9c65f07a12c9df38fe1e1de9b211b4465581"
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/katex.js",
+    "kind": "source",
+    "entry": "src/extensions/katex-77ce2c1f/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "2ee29052236322d8a208b63c5ac114a293de648620f1a3ea1fb1ea2832fc1a38"
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/katex.min.css",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-math/notebook-out/katex.min.css"
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_AMS-Regular.woff2",
+    "kind": "blob",
+    "chunks": [
+      "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308"
+    ],
+    "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308",
+    "bytes": 28076
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Caligraphic-Bold.woff2",
+    "kind": "blob",
+    "chunks": [
+      "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c"
+    ],
+    "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c",
+    "bytes": 6912
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Caligraphic-Regular.woff2",
+    "kind": "blob",
+    "chunks": [
+      "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b"
+    ],
+    "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b",
+    "bytes": 6908
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Fraktur-Bold.woff2",
+    "kind": "blob",
+    "chunks": [
+      "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f"
+    ],
+    "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f",
+    "bytes": 11348
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Fraktur-Regular.woff2",
+    "kind": "blob",
+    "chunks": [
+      "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc"
+    ],
+    "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc",
+    "bytes": 11316
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Main-Bold.woff2",
+    "kind": "blob",
+    "chunks": [
+      "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021"
+    ],
+    "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021",
+    "bytes": 25324
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Main-BoldItalic.woff2",
+    "kind": "blob",
+    "chunks": [
+      "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b"
+    ],
+    "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b",
+    "bytes": 16780
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Main-Italic.woff2",
+    "kind": "blob",
+    "chunks": [
+      "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267"
+    ],
+    "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267",
+    "bytes": 16988
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Main-Regular.woff2",
+    "kind": "blob",
+    "chunks": [
+      "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866"
+    ],
+    "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+    "bytes": 26272
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Math-BoldItalic.woff2",
+    "kind": "blob",
+    "chunks": [
+      "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1"
+    ],
+    "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1",
+    "bytes": 16400
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Math-Italic.woff2",
+    "kind": "blob",
+    "chunks": [
+      "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+    ],
+    "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264",
+    "bytes": 16440
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_SansSerif-Bold.woff2",
+    "kind": "blob",
+    "chunks": [
+      "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62"
+    ],
+    "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62",
+    "bytes": 12216
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_SansSerif-Italic.woff2",
+    "kind": "blob",
+    "chunks": [
+      "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a"
+    ],
+    "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a",
+    "bytes": 12028
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_SansSerif-Regular.woff2",
+    "kind": "blob",
+    "chunks": [
+      "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342"
+    ],
+    "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342",
+    "bytes": 10344
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Script-Regular.woff2",
+    "kind": "blob",
+    "chunks": [
+      "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b"
+    ],
+    "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b",
+    "bytes": 9644
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Size1-Regular.woff2",
+    "kind": "blob",
+    "chunks": [
+      "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe"
+    ],
+    "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe",
+    "bytes": 5468
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Size2-Regular.woff2",
+    "kind": "blob",
+    "chunks": [
+      "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd"
+    ],
+    "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd",
+    "bytes": 5208
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Size3-Regular.woff2",
+    "kind": "blob",
+    "chunks": [
+      "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995"
+    ],
+    "sha256": "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995",
+    "bytes": 3624
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Size4-Regular.woff2",
+    "kind": "blob",
+    "chunks": [
+      "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0"
+    ],
+    "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0",
+    "bytes": 4928
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/notebook-out/fonts/KaTeX_Typewriter-Regular.woff2",
+    "kind": "blob",
+    "chunks": [
+      "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b"
+    ],
+    "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b",
+    "bytes": 13568
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/preview-styles/index.css",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-math/preview-styles/index.css"
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/syntaxes/md-math-block.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-math/syntaxes/md-math-block.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/syntaxes/md-math-fence.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-math/syntaxes/md-math-fence.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/syntaxes/md-math-inline.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-math/syntaxes/md-math-inline.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/markdown-math/syntaxes/md-math.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/markdown-math/syntaxes/md-math.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/media-preview/README.md"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "c2e7bd30f97bb98970a8970ed913f4ca2985c288ee5468b661dcbab43a56e990"
+    ],
+    "sha256": "c2e7bd30f97bb98970a8970ed913f4ca2985c288ee5468b661dcbab43a56e990",
+    "bytes": 1889
+  },
+  {
+    "path": "resources/app/extensions/media-preview/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/media-preview/package.json"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/media-preview/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/dist/extension.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-a52fa079/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "9172d815c1e84275b9a87bdf8786f2c6823ea26c41e1fe172197c561432fccd4"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/media/audioPreview.css",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/media-preview/media/audioPreview.css"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/media/audioPreview.js",
+    "kind": "source",
+    "entry": "src/extensions/audioPreview-e37d9fa3/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "3e29482c8ac5e1f04bafc50b724384cd6e58fc9419c2626e3fc00d197c0e21c2"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/media/imagePreview.css",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/media-preview/media/imagePreview.css"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/media/imagePreview.js",
+    "kind": "source",
+    "entry": "src/extensions/imagePreview-cfc5ed59/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "bc479303371e6c80e04befee4cb96f3f8afa79c89eef594393d744c85a5f7ecd"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/media/loading-dark.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/media-preview/media/loading-dark.svg"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/media/loading-hc.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/media-preview/media/loading-hc.svg"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/media/loading.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/media-preview/media/loading.svg"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/media/videoPreview.css",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/media-preview/media/videoPreview.css"
+  },
+  {
+    "path": "resources/app/extensions/media-preview/media/videoPreview.js",
+    "kind": "source",
+    "entry": "src/extensions/videoPreview-fef40038/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "5cad6554687e87583734fc152781b5e568b344a1e33742d558fce4848a162966"
+  },
+  {
+    "path": "resources/app/extensions/merge-conflict/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/merge-conflict/README.md"
+  },
+  {
+    "path": "resources/app/extensions/merge-conflict/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/merge-conflict/package.json"
+  },
+  {
+    "path": "resources/app/extensions/merge-conflict/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/merge-conflict/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/merge-conflict/dist/mergeConflictMain.js",
+    "kind": "source",
+    "entry": "src/extensions/mergeConflictMain-0fc75b13/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "98d0f88dfc6ad4be8cc49881f9152b759078ce6b1fac9fa2868ca8dea72f0572"
+  },
+  {
+    "path": "resources/app/extensions/merge-conflict/media/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "307ac16ff878e9602dbf4e4342a29ada9de1bd4993d0da048b7ff4bb5ecf88a8"
+    ],
+    "sha256": "307ac16ff878e9602dbf4e4342a29ada9de1bd4993d0da048b7ff4bb5ecf88a8",
+    "bytes": 2439
+  },
+  {
+    "path": "resources/app/extensions/microsoft-authentication/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/microsoft-authentication/README.md"
+  },
+  {
+    "path": "resources/app/extensions/microsoft-authentication/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/microsoft-authentication/package.json"
+  },
+  {
+    "path": "resources/app/extensions/microsoft-authentication/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/microsoft-authentication/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/microsoft-authentication/dist/extension.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-735c9c23/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "1ef79f175c9e77c75d06b321c90b35ee2666e0bb37b671a2ae5030723c8262d5"
+  },
+  {
+    "path": "resources/app/extensions/microsoft-authentication/dist/msal-node-runtime.node",
+    "kind": "blob",
+    "chunks": [
+      "b599fe222de81a7ed38c98402d5835829e7b5d8a5a46f7ccd88f3f9157cd4dad"
+    ],
+    "sha256": "b599fe222de81a7ed38c98402d5835829e7b5d8a5a46f7ccd88f3f9157cd4dad",
+    "bytes": 360744
+  },
+  {
+    "path": "resources/app/extensions/microsoft-authentication/dist/msalruntime.dll",
+    "kind": "blob",
+    "chunks": [
+      "378e5bb238f10970025cefd6f926f76d7f74d6c9177a3f047f9f2a47a32785c2"
+    ],
+    "sha256": "378e5bb238f10970025cefd6f926f76d7f74d6c9177a3f047f9f2a47a32785c2",
+    "bytes": 3246376
+  },
+  {
+    "path": "resources/app/extensions/microsoft-authentication/media/auth.css",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/microsoft-authentication/media/auth.css"
+  },
+  {
+    "path": "resources/app/extensions/microsoft-authentication/media/favicon.ico",
+    "kind": "blob",
+    "chunks": [
+      "66d800db2c8350179ba1a2d1ec2ab48b0abfcd4fa9e4a761b67fab2865da9e53"
+    ],
+    "sha256": "66d800db2c8350179ba1a2d1ec2ab48b0abfcd4fa9e4a761b67fab2865da9e53",
+    "bytes": 34494
+  },
+  {
+    "path": "resources/app/extensions/microsoft-authentication/media/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "1440772d8ef78c2f031c13df62e721422ec1ce8c1b82a76c5260ad0056dd58db"
+    ],
+    "sha256": "1440772d8ef78c2f031c13df62e721422ec1ce8c1b82a76c5260ad0056dd58db",
+    "bytes": 3818
+  },
+  {
+    "path": "resources/app/extensions/microsoft-authentication/media/index.html",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/microsoft-authentication/media/index.html"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/LICENSE.txt"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/README.md"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/ThirdPartyNotices.txt",
+    "kind": "source",
+    "entry": "src/data/ThirdPartyNotices-8b75022f/index.source",
+    "syntax": "text",
+    "baselineSha256": "93342f98e130e9c79394c36000457e888f9ccf98993012e3db88163d33070e84"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/package.json",
+    "kind": "source",
+    "entry": "src/data/package-7e42d1b9/index.source",
+    "syntax": "text",
+    "baselineSha256": "d93fafacc71f5a9b407f1feb61b1b1927e6a9bd76089b8b2d4b11488da5aa923"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/logo.png",
+    "kind": "blob",
+    "chunks": [
+      "3bfdbef4cab5b0eaf87d974f6632a8068afca4137dd3a3c2b7bd6adbc3ee879b"
+    ],
+    "sha256": "3bfdbef4cab5b0eaf87d974f6632a8068afca4137dd3a3c2b7bd6adbc3ee879b",
+    "bytes": 8192
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/logo.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/logo.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/configure.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/configure.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/connect.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/connect.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/disconnect.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/disconnect.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/node.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/node.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/open-file.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/open-file.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/page.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/page.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/pause.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/pause.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/restart.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/restart.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/resume.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/resume.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/service-worker.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/service-worker.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/stop-profiling.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/stop-profiling.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/stop.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/stop.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/dark/worker.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/dark/worker.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/configure.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/configure.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/connect.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/connect.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/disconnect.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/disconnect.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/node.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/node.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/open-file.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/open-file.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/page.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/page.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/pause.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/pause.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/restart.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/restart.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/resume.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/resume.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/service-worker.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/service-worker.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/stop.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/stop.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/light/worker.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/resources/light/worker.svg"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/auto-attach.png",
+    "kind": "blob",
+    "chunks": [
+      "606d9edf4de503255ae496b39812287dd308068285180f8e5231989793c9c29c"
+    ],
+    "sha256": "606d9edf4de503255ae496b39812287dd308068285180f8e5231989793c9c29c",
+    "bytes": 27905
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/flame-chart.png",
+    "kind": "blob",
+    "chunks": [
+      "058767b3b1afe805065c6b0871c727ba8addb0034a41d212dd341968913986f7"
+    ],
+    "sha256": "058767b3b1afe805065c6b0871c727ba8addb0034a41d212dd341968913986f7",
+    "bytes": 97952
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/instrumentation-breakpoints.png",
+    "kind": "blob",
+    "chunks": [
+      "840cf9a2e5348739e000a28adb82c25f7437b549c90e56ad1c27dd8957e0b2c8"
+    ],
+    "sha256": "840cf9a2e5348739e000a28adb82c25f7437b549c90e56ad1c27dd8957e0b2c8",
+    "bytes": 6809
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/instrumentation-breakpoints2.png",
+    "kind": "blob",
+    "chunks": [
+      "bfaeb81a2d162fd283cb161efdd5b33d78fc04156a2c5f0fb8aa1c414d6a0354"
+    ],
+    "sha256": "bfaeb81a2d162fd283cb161efdd5b33d78fc04156a2c5f0fb8aa1c414d6a0354",
+    "bytes": 27275
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/link-debugging.gif",
+    "kind": "blob",
+    "chunks": [
+      "fb02b2837ead5d14c37c58559ca729e4c5b98af85826fe977b18c6ddb1d4d6ae"
+    ],
+    "sha256": "fb02b2837ead5d14c37c58559ca729e4c5b98af85826fe977b18c6ddb1d4d6ae",
+    "bytes": 275185
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/logo-with-text.png",
+    "kind": "blob",
+    "chunks": [
+      "02409686fde1ee2f0934ab78deae5f5fba7ee7d3b53de04a73134aa43c13b84c"
+    ],
+    "sha256": "02409686fde1ee2f0934ab78deae5f5fba7ee7d3b53de04a73134aa43c13b84c",
+    "bytes": 25244
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/npm-code-lens.png",
+    "kind": "blob",
+    "chunks": [
+      "bcbb08a72f4ed6bc185f001bfd325a060c834cc60b2f09425cb4fe6251a62c3a"
+    ],
+    "sha256": "bcbb08a72f4ed6bc185f001bfd325a060c834cc60b2f09425cb4fe6251a62c3a",
+    "bytes": 21400
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/repl-improvements.png",
+    "kind": "blob",
+    "chunks": [
+      "ad823fee01839b452df7c3cea6cc814fabbc268be2d8a64d588072302dfea002"
+    ],
+    "sha256": "ad823fee01839b452df7c3cea6cc814fabbc268be2d8a64d588072302dfea002",
+    "bytes": 19940
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/returnvalue.png",
+    "kind": "blob",
+    "chunks": [
+      "c0b5eeee770d7f1065a3a47476fe3d12ac345742645686c48c27a7fdd9a534ff"
+    ],
+    "sha256": "c0b5eeee770d7f1065a3a47476fe3d12ac345742645686c48c27a7fdd9a534ff",
+    "bytes": 221039
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/top-level-await.png",
+    "kind": "blob",
+    "chunks": [
+      "9e6ba6bd8ab35013f9bb5067cf7a28bc400d91a82de56e1b3d7b9f4ea0b6993e"
+    ],
+    "sha256": "9e6ba6bd8ab35013f9bb5067cf7a28bc400d91a82de56e1b3d7b9f4ea0b6993e",
+    "bytes": 35622
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/web-worker.png",
+    "kind": "blob",
+    "chunks": [
+      "e5b7e3535b4da7a3c12579eb82ab35a86d5a1049e6b2f06a8fc394664b34edd5"
+    ],
+    "sha256": "e5b7e3535b4da7a3c12579eb82ab35a86d5a1049e6b2f06a8fc394664b34edd5",
+    "bytes": 22318
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/resources/readme/webview2.png",
+    "kind": "blob",
+    "chunks": [
+      "8f03adc587b51df3c8a480272cf2497b2df5f2b03146ac6a1eda40fdddf400cc"
+    ],
+    "sha256": "8f03adc587b51df3c8a480272cf2497b2df5f2b03146ac6a1eda40fdddf400cc",
+    "bytes": 60735
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/bootloader.js",
+    "kind": "source",
+    "entry": "src/extensions/bootloader-4bc993dd/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e835ceb8e04c9d46f9020b5961f4b7c47e130e85d8294c23965edab780e3a2d1"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/chromehash_bg.wasm",
+    "kind": "blob",
+    "chunks": [
+      "19154d9be73ea313f45f510a319b9401c1991728551102600161da5ee18526ad"
+    ],
+    "sha256": "19154d9be73ea313f45f510a319b9401c1991728551102600161da5ee18526ad",
+    "bytes": 16908
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/diagnosticTool.css",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/src/diagnosticTool.css"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/diagnosticTool.js",
+    "kind": "source",
+    "entry": "src/extensions/diagnosticTool-934f9fc3/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b6f813dd26cddb388d88004db370a42fadd255660a8df5eab73449ae9f30a9f5"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/extension.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-740becd2/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a760ea4f13b323c9d005f85ff70ab919490f5c54e87ef31eccd4d65832c6657f"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/hash.js",
+    "kind": "source",
+    "entry": "src/extensions/hash-17fed000/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "0e19d97950bb054db5f2a5e4193ec7d356ec5df7ddfee68da9458633618074db"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/renameWorker.js",
+    "kind": "source",
+    "entry": "src/extensions/renameWorker-ff84af69/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "3a428c3e33bef12cb0c2623080f981360d2526671972fb4504d163d889f28414"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/w32appcontainertokens-XTRA77NA.node",
+    "kind": "blob",
+    "chunks": [
+      "4ae2b7ea095c9b0feb92034143892cf43ef18ce741613108c83717633f27c5d6"
+    ],
+    "sha256": "4ae2b7ea095c9b0feb92034143892cf43ef18ce741613108c83717633f27c5d6",
+    "bytes": 278824
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/watchdog.js",
+    "kind": "source",
+    "entry": "src/extensions/watchdog-681e22a1/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "c6c76a409dfd54380fdb54be0e9cc806939b760bbc60c32afdfeb182cd986f84"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/targets/node/terminateProcess.sh",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/src/targets/node/terminateProcess.sh"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/ui/basic-wat.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ms-vscode.js-debug/src/ui/basic-wat.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/vendor/acorn-loose.js",
+    "kind": "source",
+    "entry": "src/extensions/acorn-loose-48975a27/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "42914657ac3f181e345ef8a18319649b3bd77706f11e03ad5c31c8514e467b7a"
+  },
+  {
+    "path": "resources/app/extensions/ms-vscode.js-debug/src/vendor/acorn.js",
+    "kind": "source",
+    "entry": "src/extensions/acorn-539af48c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "9da1168d201e89cff7f49d4c125d2fbd7e94687c9b3a9b9a9a47dc140d24adef"
+  }
+]

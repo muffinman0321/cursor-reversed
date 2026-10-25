@@ -1,0 +1,1294 @@
+import {
+	COMPUTER_USE_BATCH_MAX_KEYBOARD_STEPS,
+	COMPUTER_USE_BATCH_MAX_STEPS,
+	COMPUTER_USE_CANVASES,
+	COMPUTER_USE_DRAG_PATH_MAX_POINTS,
+	COMPUTER_USE_DRAG_PATH_MIN_POINTS,
+	COMPUTER_USE_ESCALATIONS,
+	COMPUTER_USE_REFUSAL_CODES,
+	COMPUTER_USE_REFUSAL_ESCALATIONS,
+	COMPUTER_USE_ZOOM_MAX_EDGE_PX,
+	computerUseCanvasForPlatform,
+	type SidecarToolImage,
+	type SidecarToolResult,
+} from "@anysphere/computer-use/protocol";
+import { type Context, createContext } from "@anysphere/context";
+import { WEBP_PASSTHROUGH_DIMENSIONS } from "@anysphere/utils/image-resize";
+import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { beforeEach, describe, expect, it, type Mock, vi } from "vitest";
+import {
+	ComputerUseBackendError,
+	ComputerUseRefusalError,
+	conversationIdKey,
+	type ComputerUseBackend,
+} from "../backends/types";
+import { encodeModelScreenshot } from "./screenshot-codec";
+import {
+	COMPUTER_USE_LOCAL_INSTRUCTIONS,
+	COMPUTER_USE_MCP_TOOLS,
+	changeFraction,
+	clickTarget,
+	computerUseMcpTools,
+	ComputerUseMcpToolset,
+	composeComputerUseInstructions,
+	describeRefusalContract,
+} from "./tools";
+import type * as ToolsModule from "./tools";
+
+// The toolset is specialized for the host platform when the module loads, and
+// these tests exercise the macOS toolset (the only one with app targets).
+vi.hoisted(() => {
+	Object.defineProperty(process, "platform", { value: "darwin" });
+});
+
+vi.mock("./screenshot-codec", () => ({
+	encodeModelScreenshot: vi.fn(async (image: SidecarToolImage) => ({
+		data: `webp:${image.data}`,
+		mimeType: "image/webp",
+	})),
+	encodeZoomImage: vi.fn(async (image: SidecarToolImage) => ({
+		data: `zoom-webp:${image.data}`,
+		mimeType: "image/webp",
+	})),
+}));
+
+const encodeModelScreenshotMock = vi.mocked(encodeModelScreenshot);
+
+// The tool schema advertises the canvas of the sidecar on this machine.
+const CANVAS = computerUseCanvasForPlatform(process.platform);
+
+const SCREENSHOT_RESULT: SidecarToolResult = {
+	message: "Captured primary display.",
+	screenshot: { data: "png-bytes", mimeType: "image/png" },
+	isError: false,
+};
+
+const ACTION_RESULT: SidecarToolResult = {
+	message: "Performed the action.",
+	screenshot: { data: "after-bytes", mimeType: "image/png" },
+	isError: false,
+};
+
+const ZOOM_RESULT: SidecarToolResult = {
+	message: "Zoomed into canvas region (700, 400)-(760, 430) … zoom_id=zoom-3f9a-1.",
+	screenshot: { data: "zoom-bytes", mimeType: "image/png" },
+	isError: false,
+};
+
+// `NonNullable` because optional members (`dispose`, `callCompanion`, `zoom`)
+// carry `undefined` in their type, which `Mock` will not accept. The mapped
+// type stays homomorphic, so those members remain optional here; the companion
+// and zoom entries are then re-required because every mock below provides them.
+type MockSidecar = Omit<
+	{
+		[Method in keyof ComputerUseBackend]: Mock<
+			NonNullable<ComputerUseBackend[Method]>
+		>;
+	},
+	"callCompanion" | "zoom"
+> & {
+	callCompanion: Mock<NonNullable<ComputerUseBackend["callCompanion"]>>;
+	zoom: Mock<NonNullable<ComputerUseBackend["zoom"]>>;
+};
+
+function mockSidecar(): MockSidecar {
+	return {
+		startControl: vi
+			.fn<ComputerUseBackend["startControl"]>()
+			.mockResolvedValue(undefined),
+		releaseControl: vi
+			.fn<ComputerUseBackend["releaseControl"]>()
+			.mockResolvedValue(undefined),
+		screenshot: vi
+			.fn<ComputerUseBackend["screenshot"]>()
+			.mockResolvedValue(SCREENSHOT_RESULT),
+		click: vi
+			.fn<ComputerUseBackend["click"]>()
+			.mockResolvedValue(ACTION_RESULT),
+		scroll: vi
+			.fn<ComputerUseBackend["scroll"]>()
+			.mockResolvedValue(ACTION_RESULT),
+		move: vi
+			.fn<ComputerUseBackend["move"]>()
+			.mockResolvedValue(ACTION_RESULT),
+		drag: vi
+			.fn<ComputerUseBackend["drag"]>()
+			.mockResolvedValue(ACTION_RESULT),
+		typeText: vi
+			.fn<ComputerUseBackend["typeText"]>()
+			.mockResolvedValue(ACTION_RESULT),
+		pressKey: vi
+			.fn<ComputerUseBackend["pressKey"]>()
+			.mockResolvedValue(ACTION_RESULT),
+		checkPermissions: vi
+			.fn<ComputerUseBackend["checkPermissions"]>()
+			.mockResolvedValue({
+				message: "Reported permission state.",
+				isError: false,
+			}),
+		callCompanion: vi
+			.fn<NonNullable<ComputerUseBackend["callCompanion"]>>()
+			.mockResolvedValue({ message: "App action done.", isError: false }),
+		zoom: vi
+			.fn<NonNullable<ComputerUseBackend["zoom"]>>()
+			.mockResolvedValue(ZOOM_RESULT),
+	};
+}
+
+const APP_TARGET = { scope: "app", pid: 42, target_id: "target-42" } as const;
+const APP_TOOL_NAMES = [
+	"computer_apps",
+	"computer_resolve_app",
+	"computer_app_state",
+	"computer_set_value",
+	"computer_app_action",
+];
+
+function toolset(sidecar: ComputerUseBackend): {
+	ctx: Context;
+	callTool: (
+		name: string,
+		args: Record<string, unknown>
+	) => ReturnType<ComputerUseMcpToolset["callTool"]>;
+} {
+	const ctx = createContext();
+	const instance = new ComputerUseMcpToolset(sidecar, { screenshotDirectory: SCREENSHOT_DIR });
+	return {
+		ctx,
+		callTool: (name, args) => instance.callTool(ctx, name, args),
+	};
+}
+
+const SCREENSHOT_DIR = mkdtempSync(join(tmpdir(), "computer-use-screenshots-"));
+
+beforeEach(() => {
+	encodeModelScreenshotMock.mockClear();
+});
+
+const SCREEN_TOOL_NAMES = [
+	"computer_screenshot",
+	"computer_click",
+	"computer_move",
+	"computer_drag",
+	"computer_type",
+	"computer_key",
+	"computer_scroll",
+	"computer_wait",
+	"computer_check_permissions",
+	"computer_start_control",
+	"computer_release_control",
+];
+
+describe("COMPUTER_USE_MCP_TOOLS descriptors", () => {
+	it("exposes the generic toolset plus the app-only tools", () => {
+		expect(COMPUTER_USE_MCP_TOOLS.map(tool => tool.name)).toEqual([
+			...SCREEN_TOOL_NAMES,
+			...APP_TOOL_NAMES,
+		]);
+	});
+
+	// The Windows sidecar has no companion mode, so a Windows model must see
+	// the toolset exactly as it was before app targets existed — plus the zoom
+	// surface, which exists only where the Windows sidecar is. The fixture is
+	// the descriptor array this module produces on win32.
+	it("advertises the Windows toolset, byte for byte", async () => {
+		const realPlatform = process.platform;
+		Object.defineProperty(process, "platform", { value: "win32" });
+		vi.resetModules();
+		try {
+			const windows = await import("./tools");
+			expect(windows.COMPUTER_USE_MCP_TOOLS).toEqual(
+				JSON.parse(
+					readFileSync(
+						join(__dirname, "fixtures", "windows-tools.json"),
+						"utf8"
+					)
+				)
+			);
+		} finally {
+			Object.defineProperty(process, "platform", { value: realPlatform });
+			vi.resetModules();
+		}
+	});
+
+	// A tool without transcript display strings falls back to the generic
+	// "Ran <tool> in <server>" MCP row, so every advertised surface must carry
+	// them: the macOS companion set with the attempt tool, and the Windows set
+	// with the batch tool.
+	it("declares transcript display strings on every advertised tool", async () => {
+		const macTools = computerUseMcpTools({ companionDefault: true, attempt: true });
+		const realPlatform = process.platform;
+		Object.defineProperty(process, "platform", { value: "win32" });
+		vi.resetModules();
+		let windowsTools: readonly { name: string; _meta?: { transcriptDisplay: object } }[];
+		try {
+			const windows = await import("./tools");
+			windowsTools = windows.computerUseMcpTools({ batch: true });
+		} finally {
+			Object.defineProperty(process, "platform", { value: realPlatform });
+			vi.resetModules();
+		}
+		for (const tool of [...macTools, ...windowsTools]) {
+			const display = tool._meta?.transcriptDisplay;
+			expect(display, `${tool.name} declares no transcript display`).toBeDefined();
+			for (const phase of ["loading", "success", "error"] as const) {
+				expect(
+					(display as Record<string, unknown>)[phase],
+					`${tool.name} ${phase}`
+				).toBeTruthy();
+			}
+		}
+	});
+
+	// The agent runtime answers a GetDynamicTools namespace lookup inline only
+	// while the pretty-printed payload — the namespace's instructions plus
+	// every descriptor with its schema — is under `FILE_OUTPUT_THRESHOLD_BYTES`
+	// in packages/agent's get-mcp-tools.ts; past that the model is handed a
+	// file path to read back (13.7 s in one live Windows session; fetching the
+	// schemas one at a time instead cost 48 s in another). The payload is
+	// rebuilt here the way that module builds it: the fields a namespace
+	// lookup returns, text whitespace-collapsed as `sanitizeDescription` does,
+	// tools sorted by name, two-space indentation.
+	const GET_DYNAMIC_TOOLS_INLINE_LIMIT_BYTES = 12_000;
+	// Head room for the runtime's status fields and a few more words. It was
+	// 1 000 before the 2026-09-13 session audit put its Windows app patterns
+	// and small-target rule into the instructions, which ride in the same
+	// payload; that guidance saved minutes per session, the head room did not.
+	// A Statsig win32 body replaces the compiled one and has to fit the same
+	// budget; the lasting fix is the runtime not repeating the instructions
+	// the system prompt already carries.
+	const WIN32_LISTING_MARGIN_BYTES = 500;
+
+	it("fits the GetDynamicTools inline limit with margin on Windows, instructions included", async () => {
+		const realPlatform = process.platform;
+		Object.defineProperty(process, "platform", { value: "win32" });
+		vi.resetModules();
+		try {
+			const windows = await import("./tools");
+			const sanitize = (text: string): string =>
+				text
+					.replace(/[\u0000-\u001F\u007F]/g, " ")
+					.replace(/\s+/g, " ")
+					.trim();
+			const payload = {
+				namespace: windows.COMPUTER_USE_MCP_SERVER_ID,
+				namespaceStatus: "connected",
+				namespaceDescription: sanitize(
+					windows.composeComputerUseInstructions({
+						local: windows.COMPUTER_USE_LOCAL_INSTRUCTIONS,
+						body: windows.COMPUTER_USE_FALLBACK_INSTRUCTIONS,
+					})
+				),
+				tools: [...windows.COMPUTER_USE_MCP_TOOLS]
+					.map(tool => ({
+						tool: tool.name,
+						description: sanitize(tool.description),
+						inputSchema: JSON.parse(tool.parameters) as unknown,
+					}))
+					.sort((a, b) => a.tool.localeCompare(b.tool)),
+			};
+			const bytes = Buffer.byteLength(JSON.stringify(payload, null, 2), "utf8");
+			expect(bytes, `the Windows listing is ${bytes} bytes`).toBeLessThanOrEqual(
+				GET_DYNAMIC_TOOLS_INLINE_LIMIT_BYTES - WIN32_LISTING_MARGIN_BYTES
+			);
+		} finally {
+			Object.defineProperty(process, "platform", { value: realPlatform });
+			vi.resetModules();
+		}
+	});
+
+	it("offers the target on every shared action but not on wait, control, or permissions", () => {
+		const targeted = new Set([
+			"computer_screenshot",
+			"computer_click",
+			"computer_move",
+			"computer_drag",
+			"computer_type",
+			"computer_key",
+			"computer_scroll",
+			"computer_app_state",
+			"computer_set_value",
+			"computer_app_action",
+		]);
+		for (const tool of COMPUTER_USE_MCP_TOOLS) {
+			const schema: { properties: Record<string, unknown> } = JSON.parse(
+				tool.parameters
+			);
+			expect("target" in schema.properties, tool.name).toBe(
+				targeted.has(tool.name)
+			);
+		}
+	});
+
+	it("serializes every parameters field as a JSON Schema object", () => {
+		for (const tool of COMPUTER_USE_MCP_TOOLS) {
+			const schema: unknown = JSON.parse(tool.parameters);
+			expect(schema, tool.name).toMatchObject({ type: "object" });
+			expect(tool.description.length, tool.name).toBeGreaterThan(0);
+		}
+	});
+
+	// Zoom exists only where the Windows sidecar does. Off Windows no
+	// descriptor, parameter, or instruction may so much as mention it.
+	it("keeps zoom out of the macOS surface entirely", () => {
+		for (const tool of COMPUTER_USE_MCP_TOOLS) {
+			expect(tool.name).not.toBe("computer_zoom");
+			expect(tool.description.toLowerCase(), tool.name).not.toContain("zoom");
+			expect(tool.parameters.toLowerCase(), tool.name).not.toContain("zoom");
+		}
+		expect(COMPUTER_USE_LOCAL_INSTRUCTIONS.toLowerCase()).not.toContain("zoom");
+	});
+
+	it("states the coordinate space on every coordinate tool", () => {
+		for (const name of [
+			"computer_screenshot",
+			"computer_click",
+			"computer_move",
+			"computer_drag",
+			"computer_scroll",
+		]) {
+			const tool = COMPUTER_USE_MCP_TOOLS.find(
+				candidate => candidate.name === name
+			);
+			expect(tool?.description, name).toContain(
+				`fixed ${CANVAS.width}×${CANVAS.height}`
+			);
+		}
+		expect(COMPUTER_USE_LOCAL_INSTRUCTIONS).toContain(
+			`${CANVAS.width}×${CANVAS.height}`
+		);
+		expect(COMPUTER_USE_LOCAL_INSTRUCTIONS).toContain("(0, 0)");
+
+		const click = COMPUTER_USE_MCP_TOOLS.find(
+			tool => tool.name === "computer_click"
+		);
+		expect(JSON.parse(click?.parameters ?? "{}")).toMatchObject({
+			properties: {
+				x: { minimum: 0, maximum: CANVAS.width - 1 },
+				y: { minimum: 0, maximum: CANVAS.height - 1 },
+			},
+		});
+	});
+});
+
+describe("composeComputerUseInstructions", () => {
+	it("joins the local text and the body with a blank line", () => {
+		const local = "Local canvas bounds.";
+		const body = "Body from Statsig or the fallback.";
+		expect(composeComputerUseInstructions({ local, body })).toBe(
+			`${local}\n\n${body}`
+		);
+	});
+});
+
+describe("Glass companion default", () => {
+	it("refuses screen-scope type and sends untargeted app type to the sidecar", async () => {
+		const sidecar = mockSidecar();
+		const { callTool } = toolset(sidecar);
+
+		await expect(callTool("computer_type", { text: "hello" })).rejects.toThrow(
+			/Screen-scope typing is refused/
+		);
+		await callTool("computer_type", { target: APP_TARGET, text: "hello" });
+		expect(sidecar.callCompanion).toHaveBeenCalledOnce();
+		const [, name, args] = sidecar.callCompanion.mock.calls[0];
+		expect(name).toBe("computer_use_typing");
+		expect(JSON.parse(JSON.stringify(args))).toEqual({
+			pid: 42,
+			target_id: "target-42",
+			value: "hello",
+		});
+		expect(sidecar.typeText).not.toHaveBeenCalled();
+	});
+
+	it("keeps whole-screen type for remote / private-worker mode", async () => {
+		const sidecar = mockSidecar();
+		const ctx = createContext();
+		const instance = new ComputerUseMcpToolset(sidecar, {
+			companionDefault: false,
+		});
+
+		await instance.callTool(ctx, "computer_type", { text: "hello" });
+		expect(sidecar.typeText).toHaveBeenCalledWith(ctx, "hello");
+		expect(sidecar.callCompanion).not.toHaveBeenCalled();
+	});
+
+	it("advertises remote type and start_control copy when companion is off", () => {
+		const tools = computerUseMcpTools({ companionDefault: false });
+		const type = tools.find(tool => tool.name === "computer_type");
+		const start = tools.find(tool => tool.name === "computer_start_control");
+		expect(type?.description).not.toMatch(/refused/i);
+		expect(start?.description).not.toMatch(/do not call this to type/i);
+		expect(tools.some(tool => tool.name === "computer_apps")).toBe(false);
+	});
+
+	it("advertises companion type refusal when companion is on", () => {
+		const tools = computerUseMcpTools({ companionDefault: true });
+		const type = tools.find(tool => tool.name === "computer_type");
+		const start = tools.find(tool => tool.name === "computer_start_control");
+		expect(type?.description).toMatch(/refused/i);
+		expect(start?.description).toMatch(/do not call this to type/i);
+		expect(tools.some(tool => tool.name === "computer_apps")).toBe(true);
+	});
+
+	it("does not advertise wait as a display screenshot in companion", () => {
+		const companion = computerUseMcpTools({ companionDefault: true }).find(
+			tool => tool.name === "computer_wait"
+		);
+		const remote = computerUseMcpTools({ companionDefault: false }).find(
+			tool => tool.name === "computer_wait"
+		);
+		expect(companion?.description).toMatch(/text only/i);
+		expect(companion?.description).not.toMatch(/fresh screenshot/i);
+		expect(remote?.description).toMatch(/fresh screenshot/i);
+	});
+});
+
+describe("ComputerUseMcpToolset dispatch", () => {
+	interface DispatchCase {
+		tool: string;
+		args: Record<string, unknown>;
+		method: keyof ComputerUseBackend;
+		/** Expected sidecar call arguments after ctx. */
+		expected: unknown[];
+	}
+
+	it.each<DispatchCase>([
+		{
+			tool: "computer_screenshot",
+			args: {},
+			method: "screenshot",
+			expected: [],
+		},
+		{
+			tool: "computer_click",
+			args: { x: 10, y: 20 },
+			method: "click",
+			expected: [{ coordinate: { x: 10, y: 20 }, button: "left", count: 1 }],
+		},
+		{
+			tool: "computer_click",
+			args: { x: 1, y: 2, button: "right", count: 2 },
+			method: "click",
+			expected: [{ coordinate: { x: 1, y: 2 }, button: "right", count: 2 }],
+		},
+		{
+			tool: "computer_move",
+			args: { x: 5, y: 6 },
+			method: "move",
+			expected: [{ x: 5, y: 6 }],
+		},
+		{
+			tool: "computer_drag",
+			args: { from: { x: 1, y: 2 }, to: { x: 3, y: 4 } },
+			method: "drag",
+			expected: [
+				{
+					button: "left",
+					path: [
+						{ x: 1, y: 2 },
+						{ x: 3, y: 4 },
+					],
+				},
+			],
+		},
+		{
+			tool: "computer_key",
+			args: { key: "cmd+shift+s" },
+			method: "pressKey",
+			expected: ["cmd+shift+s"],
+		},
+		{
+			tool: "computer_scroll",
+			args: { x: 7, y: 8 },
+			method: "scroll",
+			expected: [{ coordinate: { x: 7, y: 8 }, direction: "down", amount: 3 }],
+		},
+		{
+			tool: "computer_scroll",
+			args: { x: 7, y: 8, direction: "left", amount: 10 },
+			method: "scroll",
+			expected: [
+				{ coordinate: { x: 7, y: 8 }, direction: "left", amount: 10 },
+			],
+		},
+		{
+			tool: "computer_check_permissions",
+			args: {},
+			method: "checkPermissions",
+			expected: [],
+		},
+		{
+			tool: "computer_start_control",
+			args: {},
+			method: "startControl",
+			expected: [],
+		},
+		{
+			tool: "computer_release_control",
+			args: {},
+			method: "releaseControl",
+			expected: [],
+		},
+	])("maps $tool $args to sidecar $method", async testCase => {
+		const sidecar = mockSidecar();
+		const { ctx, callTool } = toolset(sidecar);
+
+		const result = await callTool(testCase.tool, testCase.args);
+
+		expect(sidecar[testCase.method]).toHaveBeenCalledWith(
+			ctx,
+			...testCase.expected
+		);
+		if (
+			testCase.method === "checkPermissions" ||
+			testCase.method === "startControl" ||
+			testCase.method === "releaseControl"
+		) {
+			expect(result.content).not.toContainEqual(
+				expect.objectContaining({ type: "image" })
+			);
+			expect(encodeModelScreenshotMock).not.toHaveBeenCalled();
+			if (testCase.method === "startControl") {
+				expect(result.content).toEqual([
+					{ type: "text", text: "Remote control is ready." },
+				]);
+			}
+			if (testCase.method === "releaseControl") {
+				expect(result.content).toEqual([
+					{ type: "text", text: "Released remote control." },
+				]);
+			}
+		} else {
+			expect(result.content).toContainEqual({
+				type: "image",
+				data:
+					testCase.method === "screenshot"
+						? "webp:png-bytes"
+						: "webp:after-bytes",
+				mimeType: "image/webp",
+			});
+			expect(encodeModelScreenshotMock).toHaveBeenCalledOnce();
+		}
+	});
+
+	it("returns sidecar text and the screenshot as image content", async () => {
+		const { callTool } = toolset(mockSidecar());
+
+		const result = await callTool("computer_screenshot", {});
+
+		expect(result.content).toEqual([
+			{
+				type: "text",
+				text: expect.stringMatching(/^Captured primary display\.\nScreenshot saved to .+\.webp$/),
+			},
+			{ type: "image", data: "webp:png-bytes", mimeType: "image/webp" },
+		]);
+	});
+
+	it("saves the screenshot it returns and names the file", async () => {
+		const { callTool } = toolset(mockSidecar());
+
+		const result = await callTool("computer_screenshot", {});
+
+		const [lead] = result.content;
+		const file = /\nScreenshot saved to (.+)$/.exec(lead?.type === "text" ? lead.text : "")?.[1] ?? "";
+		expect(file.startsWith(join(SCREENSHOT_DIR, "computer-"))).toBe(true);
+		expect(readFileSync(file)).toEqual(Buffer.from("webp:png-bytes", "base64"));
+	});
+
+	it("keeps the inline screenshot when it cannot be saved", async () => {
+		const notADirectory = join(SCREENSHOT_DIR, "not-a-directory");
+		writeFileSync(notADirectory, "");
+		const instance = new ComputerUseMcpToolset(mockSidecar(), {
+			screenshotDirectory: notADirectory,
+		});
+
+		const result = await instance.callTool(createContext(), "computer_screenshot", {});
+
+		expect(result.content).toEqual([
+			{ type: "text", text: "Captured primary display." },
+			{ type: "image", data: "webp:png-bytes", mimeType: "image/webp" },
+		]);
+	});
+
+	it("treats an explicit screen target like no target", async () => {
+		const sidecar = mockSidecar();
+		const { ctx, callTool } = toolset(sidecar);
+
+		await callTool("computer_click", { target: { scope: "screen" }, x: 1, y: 2 });
+
+		expect(sidecar.click).toHaveBeenCalledWith(ctx, {
+			coordinate: { x: 1, y: 2 },
+			button: "left",
+			count: 1,
+		});
+		expect(sidecar.callCompanion).not.toHaveBeenCalled();
+	});
+
+	// A model cannot learn about zoom_id on macOS, but if one arrives anyway it
+	// must be dropped exactly as an unknown key was before zoom existed —
+	// never forwarded, never a validation error.
+	it("drops a zoom_id off Windows without forwarding or rejecting it", async () => {
+		const sidecar = mockSidecar();
+		const { ctx, callTool } = toolset(sidecar);
+
+		await callTool("computer_click", { x: 1, y: 2, zoom_id: "zoom-3f9a-1" });
+		await callTool("computer_move", { x: 3, y: 4, zoom_id: 7 });
+		await callTool("computer_scroll", { x: 5, y: 6, zoom_id: "" });
+		await callTool("computer_drag", {
+			from: { x: 1, y: 2 },
+			to: { x: 3, y: 4 },
+			zoom_id: "zoom-3f9a-1",
+		});
+
+		expect(sidecar.click).toHaveBeenCalledWith(ctx, {
+			coordinate: { x: 1, y: 2 },
+			button: "left",
+			count: 1,
+		});
+		expect(sidecar.move).toHaveBeenCalledWith(ctx, { x: 3, y: 4 });
+		expect(sidecar.move.mock.calls[0]).toHaveLength(2);
+		expect(sidecar.scroll).toHaveBeenCalledWith(ctx, {
+			coordinate: { x: 5, y: 6 },
+			direction: "down",
+			amount: 3,
+		});
+		expect(sidecar.drag).toHaveBeenCalledWith(ctx, {
+			button: "left",
+			path: [
+				{ x: 1, y: 2 },
+				{ x: 3, y: 4 },
+			],
+		});
+		for (const call of [
+			...sidecar.click.mock.calls,
+			...sidecar.scroll.mock.calls,
+			...sidecar.drag.mock.calls,
+		]) {
+			expect(call[1]).not.toHaveProperty("zoomId");
+		}
+		await expect(callTool("computer_zoom", { x1: 0, y1: 0, x2: 10, y2: 10 })).rejects.toThrow(
+			"Unknown computer-use tool: computer_zoom"
+		);
+		expect(sidecar.zoom).not.toHaveBeenCalled();
+	});
+
+	interface AppDispatchCase {
+		tool: string;
+		args: Record<string, unknown>;
+		/** Expected companion wire tool name and arguments. */
+		expected: [string, Record<string, unknown>];
+	}
+
+	it.each<AppDispatchCase>([
+		{
+			tool: "computer_screenshot",
+			args: { target: APP_TARGET },
+			expected: ["computer_use_screenshot", { pid: 42, target_id: "target-42" }],
+		},
+		{
+			tool: "computer_click",
+			args: { target: APP_TARGET, x: 10, y: 20, coordinate_token: "c-1" },
+			expected: [
+				"computer_use_click",
+				{ pid: 42, target_id: "target-42", x: 10, y: 20, coordinate_token: "c-1" },
+			],
+		},
+		{
+			tool: "computer_click",
+			args: {
+				target: APP_TARGET,
+				x: 1,
+				y: 2,
+				button: "right",
+				count: 2,
+				coordinate_token: "c-1",
+			},
+			expected: [
+				"computer_use_click",
+				{
+					pid: 42,
+					target_id: "target-42",
+					x: 1,
+					y: 2,
+					button: "right",
+					count: 2,
+					coordinate_token: "c-1",
+				},
+			],
+		},
+		{
+			tool: "computer_move",
+			args: { target: APP_TARGET, x: 5, y: 6, coordinate_token: "c-1" },
+			expected: [
+				"computer_use_mouse_move",
+				{ pid: 42, target_id: "target-42", x: 5, y: 6, coordinate_token: "c-1" },
+			],
+		},
+		{
+			tool: "computer_drag",
+			args: {
+				target: APP_TARGET,
+				from: { x: 1, y: 2 },
+				to: { x: 3, y: 4 },
+				coordinate_token: "c-1",
+			},
+			expected: [
+				"computer_use_drag",
+				{
+					pid: 42,
+					target_id: "target-42",
+					path: [
+						{ x: 1, y: 2 },
+						{ x: 3, y: 4 },
+					],
+					coordinate_token: "c-1",
+				},
+			],
+		},
+		{
+			tool: "computer_type",
+			args: { target: APP_TARGET, text: "hello", element_id: 7, snapshot_id: "s-1" },
+			expected: [
+				"computer_use_typing",
+				{
+					pid: 42,
+					target_id: "target-42",
+					value: "hello",
+					element_id: 7,
+					snapshot_id: "s-1",
+				},
+			],
+		},
+		{
+			tool: "computer_type",
+			args: {
+				target: APP_TARGET,
+				text: "hello",
+				element_id: 7,
+				snapshot_id: "s-1",
+			},
+			expected: [
+				"computer_use_typing",
+				{
+					pid: 42,
+					target_id: "target-42",
+					value: "hello",
+					element_id: 7,
+					snapshot_id: "s-1",
+				},
+			],
+		},
+		{
+			tool: "computer_type",
+			args: {
+				target: APP_TARGET,
+				text: "hello",
+				coordinate_token: "c-1",
+			},
+			expected: [
+				"computer_use_typing",
+				{
+					pid: 42,
+					target_id: "target-42",
+					value: "hello",
+					coordinate_token: "c-1",
+				},
+			],
+		},
+		{
+			tool: "computer_key",
+			args: { target: APP_TARGET, key: "Return" },
+			expected: [
+				"computer_use_press_key",
+				{ pid: 42, target_id: "target-42", key: "Return" },
+			],
+		},
+		{
+			tool: "computer_scroll",
+			args: { target: APP_TARGET, x: 7, y: 8, coordinate_token: "c-1" },
+			expected: [
+				"computer_use_scroll",
+				{
+					pid: 42,
+					target_id: "target-42",
+					x: 7,
+					y: 8,
+					direction: "down",
+					coordinate_token: "c-1",
+				},
+			],
+		},
+		{
+			tool: "computer_apps",
+			args: {},
+			expected: ["computer_use_apps_list", {}],
+		},
+		{
+			tool: "computer_resolve_app",
+			args: { app_name: "Calculator" },
+			expected: ["computer_use_select_app", { app_name: "Calculator" }],
+		},
+		{
+			tool: "computer_app_state",
+			args: { target: APP_TARGET },
+			expected: ["computer_use_app_state", { pid: 42, target_id: "target-42" }],
+		},
+		{
+			tool: "computer_app_state",
+			args: { target: APP_TARGET, element_id: 9, snapshot_id: "s-1" },
+			expected: [
+				"computer_use_app_state",
+				{ pid: 42, target_id: "target-42", element_id: 9, snapshot_id: "s-1" },
+			],
+		},
+		{
+			tool: "computer_set_value",
+			args: { target: APP_TARGET, element_id: 3, snapshot_id: "s-1", value: "" },
+			expected: [
+				"computer_use_set_value",
+				{ pid: 42, target_id: "target-42", element_id: 3, snapshot_id: "s-1", value: "" },
+			],
+		},
+		{
+			tool: "computer_app_action",
+			args: { target: APP_TARGET, element_id: 3, snapshot_id: "s-1", action: "press" },
+			expected: [
+				"computer_use_perform_secondary_action",
+				{
+					pid: 42,
+					target_id: "target-42",
+					element_id: 3,
+					snapshot_id: "s-1",
+					action: "press",
+				},
+			],
+		},
+	])("routes app-scoped $tool to the companion sidecar", async testCase => {
+		const sidecar = mockSidecar();
+		const { ctx, callTool } = toolset(sidecar);
+
+		const result = await callTool(testCase.tool, testCase.args);
+
+		expect(sidecar.callCompanion).toHaveBeenCalledOnce();
+		const [, name, args] = sidecar.callCompanion.mock.calls[0];
+		expect(name).toBe(testCase.expected[0]);
+		// The wire drops undefined optionals; the sidecar must not see them either.
+		expect(JSON.parse(JSON.stringify(args))).toEqual(testCase.expected[1]);
+		// App scope never joins screen control or the remote input path.
+		for (const method of [
+			"startControl",
+			"releaseControl",
+			"screenshot",
+			"click",
+			"scroll",
+			"move",
+			"drag",
+			"typeText",
+			"pressKey",
+		] as const) {
+			expect(sidecar[method], method).not.toHaveBeenCalled();
+		}
+		expect(result.content).toEqual([{ type: "text", text: "App action done." }]);
+	});
+
+	it("appends the handles the sidecar keeps only in structured content", async () => {
+		const sidecar = mockSidecar();
+		sidecar.callCompanion
+			.mockResolvedValueOnce({
+				message: "OK tool=computer_use_apps_list message=\"Listed 2 running app(s).\"",
+				isError: false,
+				structuredContent: {
+					tool: "computer_use_apps_list",
+					status: "ok",
+					message: "Listed 2 running app(s).",
+					system: {
+						osVersion: "15",
+						runningAppCount: 2,
+						displays: [],
+						permissions: { accessibilityTrusted: true, screenRecordingGranted: true },
+						apps: [
+							{
+								pid: 42,
+								targetID: "target-42",
+								localizedName: "Calculator",
+								bundleIdentifier: "com.apple.calculator",
+								isActive: true,
+							},
+							{ pid: 43, targetID: "target-43", isActive: false },
+						],
+					},
+				},
+			})
+			.mockResolvedValueOnce({
+				message: "OK tool=computer_use_screenshot message=\"Captured window 7.\"",
+				screenshot: { data: "window-bytes", mimeType: "image/png" },
+				isError: false,
+				structuredContent: {
+					tool: "computer_use_screenshot",
+					status: "ok",
+					message: "Captured window 7.",
+					coordinateToken: "coord-1",
+				},
+			})
+			.mockResolvedValueOnce({
+				message: 'OK tool=computer_use_app_state message="2 elements."\n[1] AXWindow name="Calculator"\n [2] AXButton name="7" (+3 descendants omitted)',
+				isError: false,
+				structuredContent: {
+					tool: "computer_use_app_state",
+					status: "ok",
+					message: "2 elements.",
+					snapshotID: "snap-1",
+				},
+			});
+		const { callTool } = toolset(sidecar);
+
+		const apps = await callTool("computer_apps", {});
+		const screenshot = await callTool("computer_screenshot", { target: APP_TARGET });
+		const state = await callTool("computer_app_state", { target: APP_TARGET });
+
+		expect(apps.content).toEqual([
+			{ type: "text", text: "OK tool=computer_use_apps_list message=\"Listed 2 running app(s).\"" },
+			{
+				type: "text",
+				text: [
+					'APP pid=42 target_id="target-42" active=true app="Calculator" bundle="com.apple.calculator"',
+					'APP pid=43 target_id="target-43" active=false',
+				].join("\n"),
+			},
+		]);
+		expect(screenshot.content).toEqual([
+			{
+				type: "text",
+				text: expect.stringMatching(
+					/^OK tool=computer_use_screenshot message="Captured window 7\."\nScreenshot saved to .+\.webp$/
+				),
+			},
+			{ type: "image", data: "webp:window-bytes", mimeType: "image/webp" },
+			{ type: "text", text: "coordinate_token=coord-1" },
+		]);
+		// The tree text is the sidecar's, byte for byte; only the handle follows.
+		expect(state.content).toEqual([
+			{
+				type: "text",
+				text: 'OK tool=computer_use_app_state message="2 elements."\n[1] AXWindow name="Calculator"\n [2] AXButton name="7" (+3 descendants omitted)',
+			},
+			{ type: "text", text: "snapshot_id=snap-1" },
+		]);
+	});
+
+	it("reuses snapshot_id on a verify screenshot after computer_app_state", async () => {
+		const sidecar = mockSidecar();
+		sidecar.callCompanion = vi
+			.fn<NonNullable<ComputerUseBackend["callCompanion"]>>()
+			.mockResolvedValueOnce({
+				message: 'OK tool=computer_use_app_state message="2 elements."\n[1] AXWindow name="Calculator"\n [2] AXButton name="7"',
+				isError: false,
+				structuredContent: {
+					tool: "computer_use_app_state",
+					status: "ok",
+					message: "2 elements.",
+					snapshotID: "snap-1",
+				},
+			})
+			.mockResolvedValueOnce({
+				message: "OK tool=computer_use_screenshot message=\"Captured window 7. Reused live snapshot (tree unchanged).\"",
+				screenshot: { data: "window-bytes", mimeType: "image/png" },
+				isError: false,
+				structuredContent: {
+					tool: "computer_use_screenshot",
+					status: "ok",
+					message: "Captured window 7. Reused live snapshot (tree unchanged).",
+					coordinateToken: "coord-1",
+					snapshotID: "snap-1",
+				},
+			});
+		const { callTool } = toolset(sidecar);
+
+		await callTool("computer_app_state", { target: APP_TARGET });
+		const screenshot = await callTool("computer_screenshot", { target: APP_TARGET });
+
+		expect(sidecar.callCompanion).toHaveBeenCalledTimes(2);
+		expect(sidecar.callCompanion).toHaveBeenNthCalledWith(
+			2,
+			expect.anything(),
+			"computer_use_screenshot",
+			{ pid: 42, target_id: "target-42" }
+		);
+		expect(screenshot.content).toEqual([
+			{
+				type: "text",
+				text: expect.stringMatching(
+					/^OK tool=computer_use_screenshot message="Captured window 7\. Reused live snapshot \(tree unchanged\)\."\nScreenshot saved to .+\.webp$/
+				),
+			},
+			{ type: "image", data: "webp:window-bytes", mimeType: "image/webp" },
+			{ type: "text", text: "coordinate_token=coord-1\nsnapshot_id=snap-1" },
+		]);
+	});
+
+	it("refuses an app target on a backend without companion mode", async () => {
+		const { callCompanion: _unused, ...screenOnly } = mockSidecar();
+		const { callTool } = toolset(screenOnly);
+
+		await expect(
+			callTool("computer_click", {
+				target: APP_TARGET,
+				x: 1,
+				y: 2,
+				coordinate_token: "c-1",
+			})
+		).rejects.toThrow("App targets need the macOS computer-use helper");
+		expect(screenOnly.click).not.toHaveBeenCalled();
+	});
+
+	// The sidecar rejects these on the wire; failing at validation names the
+	// argument instead of surfacing a sidecar error after a round trip.
+	it.each<{ tool: string; args: Record<string, unknown>; issue: string }>([
+		{
+			tool: "computer_click",
+			args: { target: APP_TARGET, x: 1, y: 2 },
+			issue: "coordinate_token",
+		},
+		{
+			tool: "computer_move",
+			args: { target: APP_TARGET, x: 1, y: 2 },
+			issue: "coordinate_token",
+		},
+		{
+			tool: "computer_drag",
+			args: { target: APP_TARGET, from: { x: 1, y: 2 }, to: { x: 3, y: 4 } },
+			issue: "coordinate_token",
+		},
+		{
+			tool: "computer_scroll",
+			args: { target: APP_TARGET, x: 1, y: 2 },
+			issue: "coordinate_token",
+		},
+		{
+			tool: "computer_type",
+			args: { text: "hello" },
+			issue: "target",
+		},
+		{
+			tool: "computer_type",
+			args: { target: { scope: "screen" }, text: "hello" },
+			issue: "target",
+		},
+		{
+			tool: "computer_type",
+			args: { target: APP_TARGET, text: "hi", element_id: 7 },
+			issue: "snapshot_id",
+		},
+		{
+			tool: "computer_type",
+			args: { target: APP_TARGET, text: "hi", snapshot_id: "s-1" },
+			issue: "element_id",
+		},
+		{
+			tool: "computer_type",
+			args: {
+				target: APP_TARGET,
+				text: "hi",
+				element_id: 7,
+				snapshot_id: "s-1",
+				coordinate_token: "c-1",
+			},
+			issue: "coordinate_token",
+		},
+		{
+			tool: "computer_app_state",
+			args: { target: APP_TARGET, element_id: 7 },
+			issue: "snapshot_id",
+		},
+		{
+			tool: "computer_app_state",
+			args: { target: APP_TARGET, snapshot_id: "s-1" },
+			issue: "element_id",
+		},
+		{
+			tool: "computer_resolve_app",
+			args: {},
+			issue: "arguments",
+		},
+		{
+			tool: "computer_resolve_app",
+			args: { pid: 42, app_name: "Calculator" },
+			issue: "arguments",
+		},
+	])(
+		"rejects $tool $args before it reaches the sidecar",
+		async ({ tool, args, issue }) => {
+			const sidecar = mockSidecar();
+			const { callTool } = toolset(sidecar);
+
+			await expect(callTool(tool, args)).rejects.toThrow(
+				new RegExp(`^Invalid arguments for ${tool}: ${issue}:`)
+			);
+			expect(sidecar.callCompanion).not.toHaveBeenCalled();
+		}
+	);
+
+	it("waits locally in companion and returns no screenshot", async () => {
+		const sidecar = mockSidecar();
+		const waits: number[] = [];
+		const order: string[] = [];
+		sidecar.screenshot.mockImplementation(async () => {
+			order.push("screenshot");
+			return SCREENSHOT_RESULT;
+		});
+		const ctx = createContext();
+		const instance = new ComputerUseMcpToolset(sidecar, {
+			delay: async ms => {
+				waits.push(ms);
+				order.push("delay");
+			},
+			preflight: async () => {
+				order.push("preflight");
+			},
+		});
+
+		const result = await instance.callTool(ctx, "computer_wait", { ms: 500 });
+
+		expect(waits).toEqual([500]);
+		expect(order).toEqual(["delay"]);
+		expect(sidecar.screenshot).not.toHaveBeenCalled();
+		expect(sidecar.callCompanion).not.toHaveBeenCalled();
+		expect(result.content).toEqual([{
+			type: "text",
+			text: "Waited 500ms. Observe with computer_screenshot (app target) or computer_app_state.",
+		}]);
+		expect(encodeModelScreenshotMock).not.toHaveBeenCalled();
+	});
+
+	it("keeps a post-wait primary-display screenshot in remote mode", async () => {
+		const sidecar = mockSidecar();
+		const waits: number[] = [];
+		const order: string[] = [];
+		sidecar.screenshot.mockImplementation(async () => {
+			order.push("screenshot");
+			return SCREENSHOT_RESULT;
+		});
+		const ctx = createContext();
+		const instance = new ComputerUseMcpToolset(sidecar, {
+			companionDefault: false,
+			delay: async ms => {
+				waits.push(ms);
+				order.push("delay");
+			},
+			preflight: async () => {
+				order.push("preflight");
+			},
+		});
+
+		const result = await instance.callTool(ctx, "computer_wait", { ms: 500 });
+
+		expect(waits).toEqual([500]);
+		expect(order).toEqual(["delay", "preflight", "screenshot"]);
+		expect(sidecar.screenshot).toHaveBeenCalledWith(ctx);
+		expect(result.content).toEqual([
+			{ type: "text", text: "Waited 500ms." },
+			{ type: "text", text: "Captured primary display." },
+			{ type: "image", data: "webp:png-bytes", mimeType: "image/webp" },
+		]);
+		expect(encodeModelScreenshotMock).toHaveBeenCalledOnce();
+	});
+
+	it("defaults computer_wait to 1000ms", async () => {
+		const waits: number[] = [];
+		const instance = new ComputerUseMcpToolset(mockSidecar(), {
+			delay: async ms => {
+				waits.push(ms);
+			},
+		});
+
+		await instance.callTool(createContext(), "computer_wait", {});
+
+		expect(waits).toEqual([1000]);
+	});
+
+	it("returns fallback text when the sidecar message is empty", async () => {
+		const sidecar = mockSidecar();
+		sidecar.click.mockResolvedValue({ message: "  ", isError: false });
+		const { callTool } = toolset(sidecar);
+
+		const result = await callTool("computer_click", { x: 0, y: 0 });
+
+		expect(result.content).toEqual([{ type: "text", text: "Clicked." }]);
+	});
+
+	it("rejects an unknown tool name", async () => {
+		const { callTool } = toolset(mockSidecar());
+
+		await expect(callTool("computer_teleport", {})).rejects.toThrow(
+			"Unknown computer-use tool: computer_teleport"
+		);
+	});
+
+	it("rejects invalid arguments without calling the sidecar", async () => {
+		const sidecar = mockSidecar();
+		const { callTool } = toolset(sidecar);
+
+		await expect(callTool("computer_click", { x: 10 })).rejects.toThrow(
+			"Invalid arguments for computer_click"
+		);
+		await expect(callTool("computer_click", { x: -1, y: 5 })).rejects.toThrow(
+			"Invalid arguments for computer_click"
+		);
+		await expect(
+			callTool("computer_click", {
+				x: CANVAS.width,
+				y: CANVAS.height - 1,
+			})
+		).rejects.toThrow("Invalid arguments for computer_click");
+		await expect(
+			callTool("computer_click", {
+				x: CANVAS.width - 1,
+				y: CANVAS.height,
+			})
+		).rejects.toThrow("Invalid arguments for computer_click");
+		// The sidecar rejects empty typing text; the MCP layer must fail the
+		// call locally with a clear argument error instead.
+		await expect(callTool("computer_type", { text: "" })).rejects.toThrow(
+			"Invalid arguments for computer_type"
+		);
+		// The wire contract caps scroll at 20 ticks; a larger advertised
+		// amount would under-scroll silently.
+		await expect(
+			callTool("computer_scroll", { x: 0, y: 0, amount: 21 })
+		).rejects.toThrow("Invalid arguments for computer_scroll");
+		expect(sidecar.click).not.toHaveBeenCalled();
+		expect(sidecar.typeText).not.toHaveBeenCalled();
+		expect(sidecar.scroll).not.toHaveBeenCalled();
+	});
+
+	it("accepts the canvas's bottom-right coordinate", async () => {
+		const sidecar = mockSidecar();
+		const { ctx, callTool } = toolset(sidecar);
+
+		await callTool("computer_click", {
+			x: CANVAS.width - 1,
+			y: CANVAS.height - 1,
+		});
+
+		expect(sidecar.click).toHaveBeenCalledWith(ctx, {
+			coordinate: {
+				x: CANVAS.width - 1,
+				y: CANVAS.height - 1,
+			},
+			button: "left",
+			count: 1,
+		});
+	});
+
+	it("accepts the contract's maximum scroll amount", async () => {
+		const sidecar = mockSidecar();
+		const { ctx, callTool } = toolset(sidecar);
+
+		await callTool("computer_scroll", { x: 0, y: 0, amount: 20 });
+
+		expect(sidecar.scroll).toHaveBeenCalledWith(ctx, {
+			coordinate: { x: 0, y: 0 },

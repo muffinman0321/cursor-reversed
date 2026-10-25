@@ -1,0 +1,7 @@
+import { Observable } from '../Observable.js';
+export function finalize(callback) {
+    return (source) => new Observable((subscriber) => {
+        source.subscribe(subscriber);
+        subscriber.add(callback);
+    });
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/finalize.js.map

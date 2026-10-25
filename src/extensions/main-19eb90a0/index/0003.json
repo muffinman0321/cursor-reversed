@@ -1,0 +1,802 @@
+[
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000310-rI.js",
+    "bytes": 27665,
+    "kind": "shared-scope-code",
+    "original_start": 5524320,
+    "original_end": 5551985,
+    "hint": "rI"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000311-Tx.js",
+    "bytes": 31007,
+    "kind": "shared-scope-code",
+    "original_start": 5551992,
+    "original_end": 5582999,
+    "hint": "Tx"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000312-Mx.js",
+    "bytes": 36741,
+    "kind": "shared-scope-code",
+    "original_start": 5583006,
+    "original_end": 5619745,
+    "hint": "Mx"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000313-CE.js",
+    "bytes": 36822,
+    "kind": "shared-scope-code",
+    "original_start": 5619752,
+    "original_end": 5656574,
+    "hint": "CE"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000314-VariableDeclaration.js",
+    "bytes": 36815,
+    "kind": "shared-scope-code",
+    "original_start": 5656581,
+    "original_end": 5693396,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000315-hC.js",
+    "bytes": 36706,
+    "kind": "shared-scope-code",
+    "original_start": 5693403,
+    "original_end": 5730109,
+    "hint": "hC"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000316-wT.js",
+    "bytes": 36563,
+    "kind": "shared-scope-code",
+    "original_start": 5730116,
+    "original_end": 5766679,
+    "hint": "wT"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000317-VariableDeclaration.js",
+    "bytes": 27259,
+    "kind": "shared-scope-code",
+    "original_start": 5766686,
+    "original_end": 5793945,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000319-Identifier.js",
+    "bytes": 2,
+    "kind": "shared-scope-code",
+    "original_start": 5793958,
+    "original_end": 5793960,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000321-constructor.js",
+    "bytes": 24896,
+    "kind": "shared-scope-code",
+    "original_start": 5793971,
+    "original_end": 5818867,
+    "hint": "constructor"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000322-runStep.js",
+    "bytes": 28257,
+    "kind": "shared-scope-code",
+    "original_start": 5818876,
+    "original_end": 5847133,
+    "hint": "runStep"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000323-runWithSummarizationRetry.js",
+    "bytes": 35750,
+    "kind": "shared-scope-code",
+    "original_start": 5847142,
+    "original_end": 5882892,
+    "hint": "runWithSummarizationRetry"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000324-maybeInjectPreFinalConflictBarrier.js",
+    "bytes": 29924,
+    "kind": "shared-scope-code",
+    "original_start": 5882901,
+    "original_end": 5912825,
+    "hint": "maybeInjectPreFinalConflictBarrier"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000325-runModelOnlyStep.js",
+    "bytes": 12214,
+    "kind": "shared-scope-code",
+    "original_start": 5912834,
+    "original_end": 5925048,
+    "hint": "runModelOnlyStep"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000320-ClassBody.js",
+    "bytes": 362,
+    "kind": "structural-container",
+    "original_start": 5793961,
+    "original_end": 5925056,
+    "hint": "ClassBody"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000318-YA.js",
+    "bytes": 112,
+    "kind": "structural-container",
+    "original_start": 5793952,
+    "original_end": 5925056,
+    "hint": "YA"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000326-VariableDeclaration.js",
+    "bytes": 36797,
+    "kind": "shared-scope-code",
+    "original_start": 5925063,
+    "original_end": 5961840,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000327-VariableDeclaration.js",
+    "bytes": 36241,
+    "kind": "shared-scope-code",
+    "original_start": 5961847,
+    "original_end": 5998064,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000328-MR.js",
+    "bytes": 33108,
+    "kind": "shared-scope-code",
+    "original_start": 5998071,
+    "original_end": 6031179,
+    "hint": "MR"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000329-nB.js",
+    "bytes": 31343,
+    "kind": "shared-scope-code",
+    "original_start": 6031186,
+    "original_end": 6062529,
+    "hint": "nB"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000330-fB.js",
+    "bytes": 36357,
+    "kind": "shared-scope-code",
+    "original_start": 6062536,
+    "original_end": 6098891,
+    "hint": "fB"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000331-sM.js",
+    "bytes": 36186,
+    "kind": "shared-scope-code",
+    "original_start": 6098898,
+    "original_end": 6135082,
+    "hint": "sM"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000332-VariableDeclaration.js",
+    "bytes": 33783,
+    "kind": "shared-scope-code",
+    "original_start": 6135089,
+    "original_end": 6168870,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000333-aq.js",
+    "bytes": 22454,
+    "kind": "shared-scope-code",
+    "original_start": 6168877,
+    "original_end": 6191325,
+    "hint": "aq"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000334-VariableDeclaration.js",
+    "bytes": 47648,
+    "kind": "shared-scope-code",
+    "original_start": 6191332,
+    "original_end": 6238978,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000335-VariableDeclaration.js",
+    "bytes": 12083,
+    "kind": "shared-scope-code",
+    "original_start": 6238985,
+    "original_end": 6251068,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000336-Uq.js",
+    "bytes": 33698,
+    "kind": "shared-scope-code",
+    "original_start": 6251075,
+    "original_end": 6284773,
+    "hint": "Uq"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000337-Vq.js",
+    "bytes": 31166,
+    "kind": "shared-scope-code",
+    "original_start": 6284780,
+    "original_end": 6315942,
+    "hint": "Vq"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000338-bO.js",
+    "bytes": 36611,
+    "kind": "shared-scope-code",
+    "original_start": 6315949,
+    "original_end": 6352530,
+    "hint": "bO"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000339-VariableDeclaration.js",
+    "bytes": 36272,
+    "kind": "shared-scope-code",
+    "original_start": 6352537,
+    "original_end": 6388801,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000340-zD.js",
+    "bytes": 35961,
+    "kind": "shared-scope-code",
+    "original_start": 6388808,
+    "original_end": 6424765,
+    "hint": "zD"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000341-xN.js",
+    "bytes": 35103,
+    "kind": "shared-scope-code",
+    "original_start": 6424772,
+    "original_end": 6459865,
+    "hint": "xN"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000342-VariableDeclaration.js",
+    "bytes": 32188,
+    "kind": "shared-scope-code",
+    "original_start": 6459872,
+    "original_end": 6492060,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000343-rF.js",
+    "bytes": 5447,
+    "kind": "shared-scope-code",
+    "original_start": 6492067,
+    "original_end": 6497496,
+    "hint": "rF"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000344-VariableDeclaration.js",
+    "bytes": 36511,
+    "kind": "shared-scope-code",
+    "original_start": 6497503,
+    "original_end": 6534014,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000345-VariableDeclaration.js",
+    "bytes": 36832,
+    "kind": "shared-scope-code",
+    "original_start": 6534021,
+    "original_end": 6570851,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000346-h-.js",
+    "bytes": 28688,
+    "kind": "shared-scope-code",
+    "original_start": 6570858,
+    "original_end": 6599544,
+    "hint": "h-"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000347-VariableDeclaration.js",
+    "bytes": 35711,
+    "kind": "shared-scope-code",
+    "original_start": 6599551,
+    "original_end": 6635233,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000348-wL.js",
+    "bytes": 36038,
+    "kind": "shared-scope-code",
+    "original_start": 6635240,
+    "original_end": 6671278,
+    "hint": "wL"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000349-VariableDeclaration.js",
+    "bytes": 36781,
+    "kind": "shared-scope-code",
+    "original_start": 6671285,
+    "original_end": 6708060,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000350--j.js",
+    "bytes": 36712,
+    "kind": "shared-scope-code",
+    "original_start": 6708067,
+    "original_end": 6744777,
+    "hint": "-j"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000351-OG.js",
+    "bytes": 34720,
+    "kind": "shared-scope-code",
+    "original_start": 6744784,
+    "original_end": 6779500,
+    "hint": "OG"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000352-VariableDeclaration.js",
+    "bytes": 31246,
+    "kind": "shared-scope-code",
+    "original_start": 6779507,
+    "original_end": 6810753,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000353-VariableDeclaration.js",
+    "bytes": 35039,
+    "kind": "shared-scope-code",
+    "original_start": 6810760,
+    "original_end": 6845795,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000354-VariableDeclaration.js",
+    "bytes": 21427,
+    "kind": "shared-scope-code",
+    "original_start": 6845802,
+    "original_end": 6867229,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000355-VariableDeclaration.js",
+    "bytes": 33064,
+    "kind": "shared-scope-code",
+    "original_start": 6867236,
+    "original_end": 6900300,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000356-VariableDeclaration.js",
+    "bytes": 36805,
+    "kind": "shared-scope-code",
+    "original_start": 6900307,
+    "original_end": 6937108,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000357-lK.js",
+    "bytes": 30629,
+    "kind": "shared-scope-code",
+    "original_start": 6937115,
+    "original_end": 6967738,
+    "hint": "lK"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000358-JK.js",
+    "bytes": 36676,
+    "kind": "shared-scope-code",
+    "original_start": 6967745,
+    "original_end": 7004407,
+    "hint": "JK"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000359-VariableDeclaration.js",
+    "bytes": 17255,
+    "kind": "shared-scope-code",
+    "original_start": 7004414,
+    "original_end": 7021669,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000360-VariableDeclaration.js",
+    "bytes": 42585,
+    "kind": "shared-scope-code",
+    "original_start": 7021676,
+    "original_end": 7064261,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000361-NV.js",
+    "bytes": 34928,
+    "kind": "shared-scope-code",
+    "original_start": 7064268,
+    "original_end": 7099160,
+    "hint": "NV"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000362-VariableDeclaration.js",
+    "bytes": 36280,
+    "kind": "shared-scope-code",
+    "original_start": 7099167,
+    "original_end": 7135447,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000363-VariableDeclaration.js",
+    "bytes": 33116,
+    "kind": "shared-scope-code",
+    "original_start": 7135454,
+    "original_end": 7168570,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000364-VariableDeclaration.js",
+    "bytes": 34003,
+    "kind": "shared-scope-code",
+    "original_start": 7168577,
+    "original_end": 7202574,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000365-VariableDeclaration.js",
+    "bytes": 36796,
+    "kind": "shared-scope-code",
+    "original_start": 7202581,
+    "original_end": 7239375,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000366-SX.js",
+    "bytes": 21848,
+    "kind": "shared-scope-code",
+    "original_start": 7239382,
+    "original_end": 7261230,
+    "hint": "SX"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000367-VariableDeclaration.js",
+    "bytes": 32618,
+    "kind": "shared-scope-code",
+    "original_start": 7261237,
+    "original_end": 7293855,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000368-YX.js",
+    "bytes": 12656,
+    "kind": "shared-scope-code",
+    "original_start": 7293862,
+    "original_end": 7306518,
+    "hint": "YX"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000370-s0.js",
+    "bytes": 24943,
+    "kind": "shared-scope-code",
+    "original_start": 7306531,
+    "original_end": 7331474,
+    "hint": "s0"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000371-i0.js",
+    "bytes": 33944,
+    "kind": "shared-scope-code",
+    "original_start": 7331484,
+    "original_end": 7365418,
+    "hint": "i0"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000369-VariableDeclaration.js",
+    "bytes": 107,
+    "kind": "structural-container",
+    "original_start": 7306525,
+    "original_end": 7365419,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000372-c0.js",
+    "bytes": 36508,
+    "kind": "shared-scope-code",
+    "original_start": 7365426,
+    "original_end": 7401932,
+    "hint": "c0"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000373-W0.js",
+    "bytes": 35686,
+    "kind": "shared-scope-code",
+    "original_start": 7401939,
+    "original_end": 7437625,
+    "hint": "W0"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000254-BlockStatement.js",
+    "bytes": 5550,
+    "kind": "structural-container",
+    "original_start": 4103590,
+    "original_end": 7437631,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000252-95981.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 4103575,
+    "original_end": 7437631,
+    "hint": "95981"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000374-8051.js",
+    "bytes": 7188,
+    "kind": "shared-scope-code",
+    "original_start": 7437637,
+    "original_end": 7444825,
+    "hint": "8051"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000375-83360.js",
+    "bytes": 36926,
+    "kind": "shared-scope-code",
+    "original_start": 7444831,
+    "original_end": 7481757,
+    "hint": "83360"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000377-NumericLiteral.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 7481763,
+    "original_end": 7481776,
+    "hint": "NumericLiteral"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000379-Directive.js",
+    "bytes": 31067,
+    "kind": "shared-scope-code",
+    "original_start": 7481786,
+    "original_end": 7512853,
+    "hint": "Directive"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000380-De.js",
+    "bytes": 31284,
+    "kind": "shared-scope-code",
+    "original_start": 7512860,
+    "original_end": 7544144,
+    "hint": "De"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000381-VariableDeclaration.js",
+    "bytes": 42397,
+    "kind": "shared-scope-code",
+    "original_start": 7544151,
+    "original_end": 7586548,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000382-ExpressionStatement.js",
+    "bytes": 35850,
+    "kind": "shared-scope-code",
+    "original_start": 7586555,
+    "original_end": 7622405,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000383-Fn.js",
+    "bytes": 2292,
+    "kind": "shared-scope-code",
+    "original_start": 7622412,
+    "original_end": 7624704,
+    "hint": "Fn"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000378-BlockStatement.js",
+    "bytes": 308,
+    "kind": "structural-container",
+    "original_start": 7481778,
+    "original_end": 7624710,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000376-12595.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 7481763,
+    "original_end": 7624710,
+    "hint": "12595"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000384-61754.js",
+    "bytes": 29145,
+    "kind": "shared-scope-code",
+    "original_start": 7624716,
+    "original_end": 7653861,
+    "hint": "61754"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000385-37949.js",
+    "bytes": 17294,
+    "kind": "shared-scope-code",
+    "original_start": 7653867,
+    "original_end": 7671161,
+    "hint": "37949"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000387-NumericLiteral.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 7671167,
+    "original_end": 7671180,
+    "hint": "NumericLiteral"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000389-Directive.js",
+    "bytes": 33810,
+    "kind": "shared-scope-code",
+    "original_start": 7671190,
+    "original_end": 7704994,
+    "hint": "Directive"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000390-A.js",
+    "bytes": 26678,
+    "kind": "shared-scope-code",
+    "original_start": 7705001,
+    "original_end": 7731679,
+    "hint": "A"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000391-ke.js",
+    "bytes": 36373,
+    "kind": "shared-scope-code",
+    "original_start": 7731686,
+    "original_end": 7768059,
+    "hint": "ke"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000392-St.js",
+    "bytes": 36520,
+    "kind": "shared-scope-code",
+    "original_start": 7768066,
+    "original_end": 7804586,
+    "hint": "St"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000393-qr.js",
+    "bytes": 33434,
+    "kind": "shared-scope-code",
+    "original_start": 7804593,
+    "original_end": 7838027,
+    "hint": "qr"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000394-Wn.js",
+    "bytes": 29876,
+    "kind": "shared-scope-code",
+    "original_start": 7838034,
+    "original_end": 7867910,
+    "hint": "Wn"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000395-ls.js",
+    "bytes": 36529,
+    "kind": "shared-scope-code",
+    "original_start": 7867917,
+    "original_end": 7904446,
+    "hint": "ls"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000396--s.js",
+    "bytes": 34217,
+    "kind": "shared-scope-code",
+    "original_start": 7904453,
+    "original_end": 7938670,
+    "hint": "-s"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000397-ho.js",
+    "bytes": 13450,
+    "kind": "shared-scope-code",
+    "original_start": 7938677,
+    "original_end": 7952127,
+    "hint": "ho"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000398-_o.js",
+    "bytes": 35433,
+    "kind": "shared-scope-code",
+    "original_start": 7952134,
+    "original_end": 7987567,
+    "hint": "_o"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000388-BlockStatement.js",
+    "bytes": 533,
+    "kind": "structural-container",
+    "original_start": 7671182,
+    "original_end": 7987573,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000386-14123.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 7671167,
+    "original_end": 7987573,
+    "hint": "14123"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000399-64991.js",
+    "bytes": 4146,
+    "kind": "shared-scope-code",
+    "original_start": 7987579,
+    "original_end": 7991725,
+    "hint": "64991"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000401-NumericLiteral.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 7991731,
+    "original_end": 7991744,
+    "hint": "NumericLiteral"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000403-Directive.js",
+    "bytes": 35767,
+    "kind": "shared-scope-code",
+    "original_start": 7991754,
+    "original_end": 8027521,
+    "hint": "Directive"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000404-VariableDeclaration.js",
+    "bytes": 38276,
+    "kind": "shared-scope-code",
+    "original_start": 8027528,
+    "original_end": 8065804,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000405-ExpressionStatement.js",
+    "bytes": 263,
+    "kind": "shared-scope-code",
+    "original_start": 8065811,
+    "original_end": 8066074,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000407-Hr.js",
+    "bytes": 31525,
+    "kind": "shared-scope-code",
+    "original_start": 8066085,
+    "original_end": 8097610,
+    "hint": "Hr"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000408-qs.js",
+    "bytes": 21557,
+    "kind": "shared-scope-code",
+    "original_start": 8097620,
+    "original_end": 8119177,
+    "hint": "qs"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000406-VariableDeclaration.js",
+    "bytes": 105,
+    "kind": "structural-container",
+    "original_start": 8066081,
+    "original_end": 8119178,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/main-19eb90a0/parts/000409-Fs.js",
+    "bytes": 462,
+    "kind": "shared-scope-code",
+    "original_start": 8119185,
+    "original_end": 8119647,
+    "hint": "Fs"
+  }
+]

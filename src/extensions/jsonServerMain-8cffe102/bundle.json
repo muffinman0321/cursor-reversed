@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/json-language-features/server/dist/node/jsonServerMain.js",
+  "entry": "src/extensions/jsonServerMain-8cffe102/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "44cbe132201ae0d44ba2abb5fb0be093f3456745bc2e0f89103034cab0831dcc",
+  "unitCount": 19,
+  "maxUnitBytes": 39250,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/jsonServerMain-8cffe102/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

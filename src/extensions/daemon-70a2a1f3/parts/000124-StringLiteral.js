@@ -1,0 +1,1 @@
+"../../node_modules/.pnpm/iconv-lite@0.7.0/node_modules/iconv-lite/encodings/sbcs-data-generated.js"(exports2, module2

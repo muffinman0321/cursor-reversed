@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-browser-automation/dist/extension.js",
+  "entry": "src/extensions/extension-72615c56/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "cece0539052f43d0fcf64183d230c3dead049aaf2dad642ea9eb78c6ff2bc0d6",
+  "unitCount": 23,
+  "maxUnitBytes": 36304,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/extension-72615c56/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

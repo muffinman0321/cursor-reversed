@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-agent-host/dist/502.js",
+  "entry": "src/extensions/502-af56ef27/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "ccd976946aea486ec33a71b0a5fb2adf4622e6876c9ea6c8cbe57065de95ec14",
+  "unitCount": 1,
+  "maxUnitBytes": 35421,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/502-af56ef27/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

@@ -1,0 +1,1772 @@
+oF = $e.makeMessageType("aiserver.v1.HeadlessAgenticComposerPrompt", () => [{
+      no: 5,
+      name: "base_conversation_message",
+      kind: "message",
+      T: ZI
+    }, {
+      no: 1,
+      name: "text",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 6,
+      name: "rich_text",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "file_selections",
+      kind: "message",
+      T: sF,
+      repeated: !0
+    }, {
+      no: 3,
+      name: "file_attachments",
+      kind: "message",
+      T: tF,
+      repeated: !0
+    }, {
+      no: 4,
+      name: "images",
+      kind: "message",
+      T: cs,
+      repeated: !0
+    }, {
+      no: 7,
+      name: "conversation_history",
+      kind: "message",
+      T: ZI,
+      repeated: !0
+    }, {
+      no: 8,
+      name: "documentation_identifiers",
+      kind: "scalar",
+      T: 9,
+      repeated: !0
+    }, {
+      no: 9,
+      name: "use_web",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }, {
+      no: 10,
+      name: "external_links",
+      kind: "message",
+      T: _s,
+      repeated: !0
+    }, {
+      no: 11,
+      name: "blob_data_per_message",
+      kind: "message",
+      T: th,
+      repeated: !0
+    }]),
+    sF = $e.makeMessageType("aiserver.v1.HeadlessAgenticComposerPrompt.FileSelection", () => [{
+      no: 1,
+      name: "relative_workspace_path",
+      kind: "scalar",
+      T: 9
+    }], {
+      localName: "HeadlessAgenticComposerPrompt_FileSelection"
+    }),
+    tF = $e.makeMessageType("aiserver.v1.HeadlessAgenticComposerPrompt.FileAttachment", () => [{
+      no: 1,
+      name: "name",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "contents",
+      kind: "scalar",
+      T: 9
+    }], {
+      localName: "HeadlessAgenticComposerPrompt_FileAttachment"
+    }),
+    rF = $e.makeMessageType("aiserver.v1.GetBackgroundComposerStatusRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "expected_scope",
+      kind: "message",
+      T: Bt
+    }]),
+    iF = $e.makeMessageType("aiserver.v1.GetBackgroundComposerStatusResponse", () => [{
+      no: 1,
+      name: "status",
+      kind: "enum",
+      T: $e.getEnumType(Kh)
+    }, {
+      no: 2,
+      name: "is_unread",
+      kind: "scalar",
+      T: 8
+    }]),
+    mF = $e.makeMessageType("aiserver.v1.AddAsyncFollowupBackgroundComposerRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "followup",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 4,
+      name: "rich_followup",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "synchronous",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 5,
+      name: "followup_message",
+      kind: "message",
+      T: ZI
+    }, {
+      no: 6,
+      name: "model_details",
+      kind: "message",
+      T: qo,
+      opt: !0
+    }, {
+      no: 15,
+      name: "requested_model",
+      kind: "message",
+      T: Jt,
+      opt: !0
+    }, {
+      no: 7,
+      name: "followup_source",
+      kind: "enum",
+      T: $e.getEnumType(jh),
+      opt: !0
+    }, {
+      no: 8,
+      name: "continue_rebase",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }, {
+      no: 9,
+      name: "plan_followup_type",
+      kind: "enum",
+      T: $e.getEnumType(lM),
+      opt: !0
+    }, {
+      no: 10,
+      name: "followup_conversation_action",
+      kind: "message",
+      T: ov,
+      opt: !0
+    }, {
+      no: 11,
+      name: "followup_id",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 12,
+      name: "time_budget_ms",
+      kind: "scalar",
+      T: 3,
+      opt: !0
+    }, {
+      no: 13,
+      name: "time_budget_seconds",
+      kind: "scalar",
+      T: 3,
+      opt: !0
+    }, {
+      no: 14,
+      name: "followup_system_reminder",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 16,
+      name: "mcp_config_json",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 17,
+      name: "requested_additional_store_ids",
+      kind: "scalar",
+      T: 9,
+      repeated: !0
+    }, {
+      no: 18,
+      name: "run_env_vars",
+      kind: "map",
+      K: 9,
+      V: {
+        kind: "scalar",
+        T: 9
+      }
+    }, {
+      no: 19,
+      name: "store_mounts",
+      kind: "message",
+      T: pA,
+      repeated: !0
+    }, {
+      no: 20,
+      name: "resubmit_from_message_id",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 21,
+      name: "use_experimental_model_opt_out",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }, {
+      no: 22,
+      name: "coalescing_key",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 23,
+      name: "pr_head_sha",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 24,
+      name: "expected_scope",
+      kind: "message",
+      T: Bt
+    }, {
+      no: 25,
+      name: "pr_agent_view",
+      kind: "message",
+      T: Mb
+    }, {
+      no: 26,
+      name: "open_interaction_settlements",
+      kind: "message",
+      T: mV,
+      repeated: !0
+    }]),
+    lF = $e.makeMessageType("aiserver.v1.AddAsyncFollowupBackgroundComposerResponse", () => [{
+      no: 1,
+      name: "run_id",
+      kind: "scalar",
+      T: 9
+    }]),
+    dF = $e.makeMessageType("aiserver.v1.InjectBackgroundComposerContextRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "inject_context_action",
+      kind: "message",
+      T: hv
+    }, {
+      no: 3,
+      name: "source",
+      kind: "enum",
+      T: $e.getEnumType(jh)
+    }, {
+      no: 4,
+      name: "followup_message",
+      kind: "message",
+      T: ZI
+    }, {
+      no: 5,
+      name: "promote_followup_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 6,
+      name: "expected_scope",
+      kind: "message",
+      T: Bt
+    }]),
+    cF = $e.makeMessageType("aiserver.v1.InjectBackgroundComposerContextResponse", () => [{
+      no: 1,
+      name: "outcome",
+      kind: "enum",
+      T: $e.getEnumType(TF)
+    }, {
+      no: 2,
+      name: "queued_run_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "fallback_reason",
+      kind: "scalar",
+      T: 9
+    }]),
+    TF = $e.makeEnum("aiserver.v1.InjectBackgroundComposerContextResponse.Outcome", [{
+      no: 0,
+      name: "OUTCOME_UNSPECIFIED",
+      localName: "UNSPECIFIED"
+    }, {
+      no: 1,
+      name: "OUTCOME_QUEUED",
+      localName: "QUEUED"
+    }, {
+      no: 2,
+      name: "OUTCOME_QUEUED_FOR_NEXT_TURN",
+      localName: "QUEUED_FOR_NEXT_TURN"
+    }, {
+      no: 3,
+      name: "OUTCOME_REJECTED",
+      localName: "REJECTED"
+    }]),
+    _F = $e.makeMessageType("aiserver.v1.SubmitInteractionResponseBackgroundComposerRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "interaction_response",
+      kind: "message",
+      T: mf
+    }, {
+      no: 3,
+      name: "ask_question_tool_call_id",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 4,
+      name: "interaction_id",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    pF = $e.makeMessageType("aiserver.v1.SubmitInteractionResponseBackgroundComposerResponse", () => [{
+      no: 1,
+      name: "resolution_outcome",
+      kind: "enum",
+      T: $e.getEnumType(kF)
+    }]),
+    kF = $e.makeEnum("aiserver.v1.SubmitInteractionResponseBackgroundComposerResponse.ResolutionOutcome", [{
+      no: 0,
+      name: "RESOLUTION_OUTCOME_UNSPECIFIED",
+      localName: "UNSPECIFIED"
+    }, {
+      no: 1,
+      name: "RESOLUTION_OUTCOME_SIGNAL_ENQUEUED",
+      localName: "SIGNAL_ENQUEUED"
+    }, {
+      no: 2,
+      name: "RESOLUTION_OUTCOME_NOT_PAUSED",
+      localName: "NOT_PAUSED"
+    }, {
+      no: 3,
+      name: "RESOLUTION_OUTCOME_QUERY_ID_SIGNAL_ENQUEUED",
+      localName: "QUERY_ID_SIGNAL_ENQUEUED"
+    }, {
+      no: 4,
+      name: "RESOLUTION_OUTCOME_ANSWER_ENQUEUED",
+      localName: "ANSWER_ENQUEUED"
+    }]),
+    uF = $e.makeMessageType("aiserver.v1.ListPendingFollowupsRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "expected_scope",
+      kind: "message",
+      T: Bt
+    }]),
+    gF = $e.makeMessageType("aiserver.v1.PendingFollowup", () => [{
+      no: 1,
+      name: "followup_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "text",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "rich_text",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 4,
+      name: "created_at_ms",
+      kind: "scalar",
+      T: 3
+    }, {
+      no: 5,
+      name: "source",
+      kind: "enum",
+      T: $e.getEnumType(jh)
+    }, {
+      no: 6,
+      name: "cursor_commands",
+      kind: "message",
+      T: Jg,
+      repeated: !0
+    }, {
+      no: 7,
+      name: "cursor_commands_explicitly_set",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 8,
+      name: "past_chats",
+      kind: "message",
+      T: Wg,
+      repeated: !0
+    }, {
+      no: 9,
+      name: "past_chats_explicitly_set",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 10,
+      name: "conversation_action",
+      kind: "message",
+      T: ov,
+      opt: !0
+    }, {
+      no: 11,
+      name: "blob_data",
+      kind: "message",
+      T: sh,
+      repeated: !0
+    }, {
+      no: 12,
+      name: "use_experimental_model_opt_out",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }]),
+    EF = $e.makeMessageType("aiserver.v1.ListPendingFollowupsResponse", () => [{
+      no: 1,
+      name: "pending_followups",
+      kind: "message",
+      T: gF,
+      repeated: !0
+    }]),
+    vF = $e.makeMessageType("aiserver.v1.UpdatePendingFollowupRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "followup_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "updated_message",
+      kind: "message",
+      T: ZI
+    }, {
+      no: 4,
+      name: "expected_scope",
+      kind: "message",
+      T: Bt
+    }]),
+    NF = $e.makeMessageType("aiserver.v1.UpdatePendingFollowupResponse", () => [{
+      no: 1,
+      name: "success",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 2,
+      name: "error_message",
+      kind: "scalar",
+      T: 9
+    }]),
+    fF = $e.makeMessageType("aiserver.v1.DeletePendingFollowupRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "followup_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "expected_scope",
+      kind: "message",
+      T: Bt
+    }]),
+    yF = $e.makeMessageType("aiserver.v1.DeletePendingFollowupResponse", () => [{
+      no: 1,
+      name: "success",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 2,
+      name: "error_message",
+      kind: "scalar",
+      T: 9
+    }]),
+    SF = $e.makeMessageType("aiserver.v1.ReorderPendingFollowupRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "followup_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "target_followup_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 4,
+      name: "insert_after",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 5,
+      name: "expected_scope",
+      kind: "message",
+      T: Bt
+    }]),
+    RF = $e.makeMessageType("aiserver.v1.ReorderPendingFollowupResponse", () => [{
+      no: 1,
+      name: "success",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 2,
+      name: "error_message",
+      kind: "scalar",
+      T: 9
+    }]),
+    IF = $e.makeMessageType("aiserver.v1.SubmitPendingFollowupNowRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "followup_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "expected_scope",
+      kind: "message",
+      T: Bt
+    }]),
+    OF = $e.makeMessageType("aiserver.v1.SubmitPendingFollowupNowResponse", () => [{
+      no: 1,
+      name: "success",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 2,
+      name: "error_message",
+      kind: "scalar",
+      T: 9
+    }]),
+    AF = $e.makeMessageType("aiserver.v1.MarkFollowupEditingRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "followup_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "editing",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }, {
+      no: 4,
+      name: "expected_scope",
+      kind: "message",
+      T: Bt
+    }]),
+    CF = $e.makeMessageType("aiserver.v1.MarkFollowupEditingResponse", () => [{
+      no: 1,
+      name: "success",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 2,
+      name: "error_message",
+      kind: "scalar",
+      T: 9
+    }]),
+    hF = $e.makeMessageType("aiserver.v1.StartSlackStreamingForFollowupRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }]),
+    MF = $e.makeMessageType("aiserver.v1.StartSlackStreamingForFollowupResponse", []),
+    PF = $e.makeMessageType("aiserver.v1.StartGithubStreamingForFollowupRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }]),
+    DF = $e.makeMessageType("aiserver.v1.StartGithubStreamingForFollowupResponse", []),
+    bF = $e.makeMessageType("aiserver.v1.StartLinearStreamingForFollowupRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }]),
+    UF = $e.makeMessageType("aiserver.v1.StartLinearStreamingForFollowupResponse", []),
+    LF = $e.makeMessageType("aiserver.v1.GetBackgroundComposerInfoRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "include_diff",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 3,
+      name: "do_not_throw_if_setup_not_finished",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 4,
+      name: "expected_scope",
+      kind: "message",
+      T: Bt
+    }, {
+      no: 5,
+      name: "descendant_prs_as_refs",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }]),
+    FF = $e.makeMessageType("aiserver.v1.GetBackgroundComposerTimingsRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }]),
+    wF = $e.makeMessageType("aiserver.v1.CloudAgentTimingEvent", () => [{
+      no: 1,
+      name: "timestamp_ms",
+      kind: "scalar",
+      T: 1
+    }, {
+      no: 2,
+      name: "event",
+      kind: "enum",
+      T: $e.getEnumType(dM)
+    }, {
+      no: 3,
+      name: "turn_number",
+      kind: "scalar",
+      T: 13,
+      opt: !0
+    }]),
+    BF = $e.makeMessageType("aiserver.v1.UsedEnvironmentBuildInfo", () => [{
+      no: 1,
+      name: "boot_info",
+      kind: "message",
+      T: $s,
+      opt: !0
+    }]),
+    GF = $e.makeMessageType("aiserver.v1.DetailedBackgroundComposer", () => [{
+      no: 1,
+      name: "composer",
+      kind: "message",
+      T: NU
+    }, {
+      no: 2,
+      name: "starting_commit",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "base_branch",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 4,
+      name: "prompt",
+      kind: "message",
+      T: oF
+    }, {
+      no: 5,
+      name: "status",
+      kind: "enum",
+      T: $e.getEnumType(Kh)
+    }, {
+      no: 6,
+      name: "diff_since_start",
+      kind: "message",
+      T: Oo
+    }, {
+      no: 7,
+      name: "start_error",
+      kind: "message",
+      T: $o
+    }, {
+      no: 8,
+      name: "model_details",
+      kind: "message",
+      T: qo
+    }, {
+      no: 9,
+      name: "unread",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 10,
+      name: "summary",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 11,
+      name: "environment_ports",
+      kind: "message",
+      T: bx,
+      repeated: !0
+    }, {
+      no: 12,
+      name: "auto_create_pr",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }, {
+      no: 13,
+      name: "open_as_cursor_github_app",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }, {
+      no: 14,
+      name: "skip_reviewer_request",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }, {
+      no: 15,
+      name: "local_state_branch",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 16,
+      name: "permanent_error",
+      kind: "message",
+      T: $o,
+      opt: !0
+    }, {
+      no: 18,
+      name: "video_annotations",
+      kind: "message",
+      T: WF,
+      repeated: !0
+    }, {
+      no: 19,
+      name: "auto_branch",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }, {
+      no: 20,
+      name: "prs",
+      kind: "message",
+      T: qF,
+      repeated: !0
+    }, {
+      no: 21,
+      name: "vm_provisioned_skills",
+      kind: "message",
+      T: VF,
+      repeated: !0
+    }, {
+      no: 22,
+      name: "original_conversation_action",
+      kind: "message",
+      T: ov,
+      opt: !0
+    }, {
+      no: 23,
+      name: "repo_config",
+      kind: "message",
+      T: QU,
+      opt: !0
+    }, {
+      no: 24,
+      name: "environment_name",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 25,
+      name: "use_private_worker",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }, {
+      no: 26,
+      name: "labels",
+      kind: "message",
+      T: Sq,
+      repeated: !0
+    }, {
+      no: 27,
+      name: "used_environment_version",
+      kind: "message",
+      T: MB,
+      opt: !0
+    }, {
+      no: 28,
+      name: "requested_model",
+      kind: "message",
+      T: Jt,
+      opt: !0
+    }, {
+      no: 29,
+      name: "cloud_subagent_parent",
+      kind: "message",
+      T: GU,
+      opt: !0
+    }, {
+      no: 30,
+      name: "startup_warnings",
+      kind: "message",
+      T: dV,
+      repeated: !0
+    }, {
+      no: 31,
+      name: "used_environment_build",
+      kind: "message",
+      T: BF,
+      opt: !0
+    }, {
+      no: 34,
+      name: "use_experimental_model_opt_out",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }, {
+      no: 36,
+      name: "canvas_store_roots",
+      kind: "message",
+      T: xF,
+      repeated: !0
+    }, {
+      no: 37,
+      name: "full_details_version",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    xF = $e.makeMessageType("aiserver.v1.CanvasStoreRoot", () => [{
+      no: 1,
+      name: "canvases_root",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "store_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "store_kind",
+      kind: "scalar",
+      T: 9
+    }]),
+    VF = $e.makeMessageType("aiserver.v1.VmProvisionedSkill", () => [{
+      no: 1,
+      name: "skill_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "description",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "environments",
+      kind: "scalar",
+      T: 9,
+      repeated: !0
+    }, {
+      no: 4,
+      name: "disabled_environments",
+      kind: "scalar",
+      T: 9,
+      repeated: !0
+    }, {
+      no: 5,
+      name: "custom_mode",
+      kind: "message",
+      T: Gv,
+      opt: !0
+    }, {
+      no: 6,
+      name: "display_name",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 7,
+      name: "icon",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 8,
+      name: "color",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    qF = $e.makeMessageType("aiserver.v1.BackgroundComposerPr", () => [{
+      no: 1,
+      name: "branch_name",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "base_branch",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "scm_repo_node_id",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 4,
+      name: "pull_number",
+      kind: "scalar",
+      T: 5,
+      opt: !0
+    }, {
+      no: 5,
+      name: "pr_status",
+      kind: "enum",
+      T: $e.getEnumType(eM),
+      opt: !0
+    }, {
+      no: 6,
+      name: "pr_url",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 7,
+      name: "scm_provider",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 8,
+      name: "worker_bc_id",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    YF = $e.makeMessageType("aiserver.v1.VideoTimestamp", () => [{
+      no: 1,
+      name: "minutes",
+      kind: "scalar",
+      T: 5
+    }, {
+      no: 2,
+      name: "seconds",
+      kind: "scalar",
+      T: 1
+    }]),
+    JF = $e.makeMessageType("aiserver.v1.VideoChapter", () => [{
+      no: 1,
+      name: "start_time",
+      kind: "message",
+      T: YF
+    }, {
+      no: 3,
+      name: "label",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 4,
+      name: "should_hide",
+      kind: "scalar",
+      T: 8
+    }]),
+    KF = $e.makeMessageType("aiserver.v1.VideoAnnotation", () => [{
+      no: 1,
+      name: "labeled_chapters",
+      kind: "message",
+      T: JF,
+      repeated: !0
+    }, {
+      no: 2,
+      name: "thumbnail_timestamp",
+      kind: "message",
+      T: YF
+    }, {
+      no: 3,
+      name: "trim_start_seconds",
+      kind: "scalar",
+      T: 1,
+      opt: !0
+    }, {
+      no: 4,
+      name: "trim_end_seconds",
+      kind: "scalar",
+      T: 1,
+      opt: !0
+    }]),
+    WF = $e.makeMessageType("aiserver.v1.VideoAnnotationEntry", () => [{
+      no: 1,
+      name: "artifact_path",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "annotation",
+      kind: "message",
+      T: KF
+    }]),
+    jF = $e.makeMessageType("aiserver.v1.GetBackgroundComposerInfoResponse", () => [{
+      no: 1,
+      name: "composer",
+      kind: "message",
+      T: GF
+    }]),
+    HF = $e.makeMessageType("aiserver.v1.GetBackgroundComposerTimingsResponse", () => [{
+      no: 1,
+      name: "events",
+      kind: "message",
+      T: wF,
+      repeated: !0
+    }]),
+    XF = $e.makeMessageType("aiserver.v1.GetBackgroundComposerRepositoryInfoRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }]),
+    $F = $e.makeMessageType("aiserver.v1.GetBackgroundComposerRepositoryInfoResponse", () => [{
+      no: 1,
+      name: "repository_info",
+      kind: "message",
+      T: rl
+    }, {
+      no: 2,
+      name: "path_encryption_key",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 3,
+      name: "query_only_repo_access",
+      kind: "message",
+      T: sl
+    }]),
+    QF = $e.makeMessageType("aiserver.v1.GetMachineRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "mint_desktop_ticket",
+      kind: "scalar",
+      T: 8
+    }]),
+    zF = $e.makeMessageType("aiserver.v1.PodReference", () => [{
+      no: 1,
+      name: "pod_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "tenant_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "network_token",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 4,
+      name: "cluster",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 5,
+      name: "exec_daemon_auth_token",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 6,
+      name: "pty_auth_token",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    ZF = $e.makeMessageType("aiserver.v1.WorkerReference", () => [{
+      no: 1,
+      name: "worker_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "workspace_root_path",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "desktop",
+      kind: "message",
+      T: aw,
+      opt: !0
+    }, {
+      no: 4,
+      name: "cursor_server",
+      kind: "message",
+      T: ew,
+      opt: !0
+    }]),
+    ew = $e.makeMessageType("aiserver.v1.WorkerCursorServerCapability", () => [{
+      no: 1,
+      name: "available",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 2,
+      name: "unavailable_reason",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    aw = $e.makeMessageType("aiserver.v1.WorkerDesktopCapability", () => [{
+      no: 1,
+      name: "available",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 2,
+      name: "ws_url",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 3,
+      name: "session_id",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 4,
+      name: "session_secret",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 5,
+      name: "protocol",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 6,
+      name: "display_kind",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 7,
+      name: "auth_scheme",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 8,
+      name: "control_allowed",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 9,
+      name: "unavailable_reason",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    nw = $e.makeMessageType("aiserver.v1.MachineReference", () => [{
+      no: 1,
+      name: "pod",
+      kind: "message",
+      T: zF,
+      oneof: "reference"
+    }, {
+      no: 2,
+      name: "worker",
+      kind: "message",
+      T: ZF,
+      oneof: "reference"
+    }]),
+    ow = $e.makeMessageType("aiserver.v1.GetMachineResponse", () => [{
+      no: 1,
+      name: "machine",
+      kind: "message",
+      T: nw
+    }]),
+    sw = $e.makeMessageType("aiserver.v1.ListWorkspaceFilesRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }]),
+    tw = $e.makeMessageType("aiserver.v1.ListWorkspaceFilesResponse", () => [{
+      no: 1,
+      name: "relative_paths",
+      kind: "scalar",
+      T: 9,
+      repeated: !0
+    }]),
+    rw = $e.makeMessageType("aiserver.v1.GetMachineResourceUsageRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "cursor",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "omit_history",
+      kind: "scalar",
+      T: 8
+    }]),
+    iw = $e.makeMessageType("aiserver.v1.BackgroundComposerDesktopLeaseRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "action",
+      kind: "enum",
+      T: $e.getEnumType(cM)
+    }, {
+      no: 3,
+      name: "surface_id",
+      kind: "scalar",
+      T: 9
+    }]),
+    mw = $e.makeMessageType("aiserver.v1.BackgroundComposerDesktopLeaseResponse", () => [{
+      no: 1,
+      name: "held",
+      kind: "scalar",
+      T: 8
+    }]),
+    lw = $e.makeMessageType("aiserver.v1.GetGithubAccessTokenForReposRequest", () => [{
+      no: 1,
+      name: "mandatory_repo_urls",
+      kind: "scalar",
+      T: 9,
+      repeated: !0
+    }, {
+      no: 2,
+      name: "optional_repo_urls",
+      kind: "scalar",
+      T: 9,
+      repeated: !0
+    }, {
+      no: 3,
+      name: "skip_cache",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }]),
+    dw = $e.makeMessageType("aiserver.v1.GetGithubAccessTokenForReposResponse", () => [{
+      no: 1,
+      name: "has_access",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }, {
+      no: 2,
+      name: "error",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 3,
+      name: "repo_url_statuses",
+      kind: "message",
+      T: cw,
+      repeated: !0
+    }, {
+      no: 4,
+      name: "error_type",
+      kind: "enum",
+      T: $e.getEnumType(TM)
+    }, {
+      no: 5,
+      name: "github_redirect_url",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    cw = $e.makeMessageType("aiserver.v1.GetGithubAccessTokenForReposResponse.Status", () => [{
+      no: 1,
+      name: "repo_url",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "has_access",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 3,
+      name: "error",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }], {
+      localName: "GetGithubAccessTokenForReposResponse_Status"
+    }),
+    Tw = $e.makeMessageType("aiserver.v1.MakeGithubRequestRequest", () => [{
+      no: 1,
+      name: "method",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "path",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "body_json",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 4,
+      name: "github_user_token",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 5,
+      name: "caller",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 6,
+      name: "host",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 7,
+      name: "path_template",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 8,
+      name: "accept_header",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    _w = $e.makeMessageType("aiserver.v1.MakeGithubRequestResponse", () => [{
+      no: 1,
+      name: "status",
+      kind: "scalar",
+      T: 5
+    }, {
+      no: 4,
+      name: "status_text",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "headers",
+      kind: "map",
+      K: 9,
+      V: {
+        kind: "scalar",
+        T: 9
+      }
+    }, {
+      no: 3,
+      name: "body",
+      kind: "scalar",
+      T: 9
+    }]),
+    pw = $e.makeMessageType("aiserver.v1.GetBackgroundComposerConversationRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "exchange_only",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }]),
+    kw = $e.makeMessageType("aiserver.v1.GetBackgroundComposerConversationResponse", () => [{
+      no: 1,
+      name: "conversation",
+      kind: "message",
+      T: ZI,
+      repeated: !0
+    }]),
+    uw = $e.makeMessageType("aiserver.v1.GetBackgroundComposerPullRequestRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }]),
+    gw = $e.makeMessageType("aiserver.v1.GetBackgroundComposerPullRequestResponse", () => [{
+      no: 1,
+      name: "pr_url",
+      kind: "scalar",
+      T: 9
+    }]),
+    Ew = $e.makeMessageType("aiserver.v1.CommitBackgroundComposerRequest", () => [{
+      no: 1,
+      name: "bc_id",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "commit_message",
+      kind: "scalar",
+      T: 9
+    }]),
+    vw = $e.makeMessageType("aiserver.v1.CommitBackgroundComposerResponse", () => [{
+      no: 1,
+      name: "commit_hash",
+      kind: "scalar",
+      T: 9
+    }]),
+    Nw = $e.makeMessageType("aiserver.v1.LiveEgressReapplyResult", () => [{
+      no: 1,
+      name: "outcome",
+      kind: "enum",
+      T: $e.getEnumType(fw)
+    }]),
+    fw = $e.makeEnum("aiserver.v1.LiveEgressReapplyResult.Outcome", [{
+      no: 0,
+      name: "OUTCOME_UNSPECIFIED",
+      localName: "UNSPECIFIED"
+    }, {
+      no: 1,
+      name: "OUTCOME_APPLIED",
+      localName: "APPLIED"
+    }, {
+      no: 2,
+      name: "OUTCOME_NOT_APPLICABLE",
+      localName: "NOT_APPLICABLE"
+    }, {
+      no: 3,
+      name: "OUTCOME_STORED_NOT_APPLIED",
+      localName: "STORED_NOT_APPLIED"
+    }, {
+      no: 4,
+      name: "OUTCOME_FAILED",
+      localName: "FAILED"
+    }]),
+    yw = $e.makeMessageType("aiserver.v1.SetPersonalEnvironmentJsonRequest", () => [{
+      no: 1,
+      name: "environment_json",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "repo_url",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "write_source",
+      kind: "enum",
+      T: $e.getEnumType(_M)
+    }, {
+      no: 4,
+      name: "source_bc_id",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 5,
+      name: "environment_name",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 6,
+      name: "repo_config",
+      kind: "message",
+      T: QU,
+      opt: !0
+    }, {
+      no: 7,
+      name: "environment_id",
+      kind: "scalar",
+      T: 3,
+      opt: !0
+    }, {
+      no: 8,
+      name: "environment_public_id",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 9,
+      name: "create_only",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 10,
+      name: "apply_rename",
+      kind: "scalar",
+      T: 8
+    }]),
+    Sw = $e.makeMessageType("aiserver.v1.SetPersonalEnvironmentJsonResponse", () => [{
+      no: 1,
+      name: "environment",
+      kind: "message",
+      T: Vw,
+      opt: !0
+    }, {
+      no: 2,
+      name: "live_egress_reapply",
+      kind: "message",
+      T: Nw,
+      opt: !0
+    }, {
+      no: 3,
+      name: "created",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }]),
+    Rw = $e.makeMessageType("aiserver.v1.GetPersonalEnvironmentJsonRequest", () => [{
+      no: 1,
+      name: "repo_url",
+      kind: "scalar",
+      T: 9
+    }]),
+    Iw = $e.makeMessageType("aiserver.v1.GetPersonalEnvironmentJsonResponse", () => [{
+      no: 1,
+      name: "environment_json",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "repo_url",
+      kind: "scalar",
+      T: 9
+    }]),
+    Ow = $e.makeMessageType("aiserver.v1.GetEnvironmentJsonCandidatesRequest", () => [{
+      no: 1,
+      name: "repo_url",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "ref",
+      kind: "scalar",
+      T: 9
+    }]),
+    Aw = $e.makeMessageType("aiserver.v1.GetEnvironmentJsonCandidatesResponse", () => [{
+      no: 1,
+      name: "repo_environment_json",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 2,
+      name: "personal_environment_json",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 3,
+      name: "team_environment_json",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    Cw = $e.makeMessageType("aiserver.v1.ListPersonalEnvironmentsRequest", () => [{
+      no: 1,
+      name: "limit",
+      kind: "scalar",
+      T: 5,
+      opt: !0
+    }]),
+    hw = $e.makeMessageType("aiserver.v1.PersonalEnvironment", () => [{
+      no: 1,
+      name: "repo_url",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 2,
+      name: "environment_json",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "created_at_ms",
+      kind: "scalar",
+      T: 3
+    }, {
+      no: 4,
+      name: "updated_at_ms",
+      kind: "scalar",
+      T: 3
+    }, {
+      no: 5,
+      name: "id",
+      kind: "scalar",
+      T: 3
+    }, {
+      no: 6,
+      name: "environment_public_id",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    Mw = $e.makeMessageType("aiserver.v1.ListPersonalEnvironmentsResponse", () => [{
+      no: 1,
+      name: "environments",
+      kind: "message",
+      T: hw,
+      repeated: !0
+    }]),
+    Pw = $e.makeMessageType("aiserver.v1.DeletePersonalEnvironmentJsonRequest", () => [{
+      no: 1,
+      name: "id",
+      kind: "scalar",
+      T: 3
+    }, {
+      no: 2,
+      name: "environment_public_id",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }, {
+      no: 3,
+      name: "write_source",
+      kind: "enum",
+      T: $e.getEnumType(_M),
+      opt: !0
+    }]),
+    Dw = $e.makeMessageType("aiserver.v1.DeletePersonalEnvironmentJsonResponse", []),
+    bw = $e.makeMessageType("aiserver.v1.PublishEnvironmentRequest", () => [{
+      no: 1,
+      name: "id",
+      kind: "scalar",
+      T: 3
+    }, {
+      no: 2,
+      name: "environment_type",
+      kind: "enum",
+      T: $e.getEnumType(pM)
+    }]),
+    Uw = $e.makeMessageType("aiserver.v1.PublishEnvironmentResponse", () => [{
+      no: 1,
+      name: "success",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 2,
+      name: "pr_url",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "branch_name",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 4,
+      name: "error",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    Lw = $e.makeMessageType("aiserver.v1.PublishPersonalEnvironmentRequest", () => [{
+      no: 1,
+      name: "id",
+      kind: "scalar",
+      T: 3
+    }]),
+    Fw = $e.makeMessageType("aiserver.v1.PublishPersonalEnvironmentResponse", () => [{
+      no: 1,
+      name: "success",
+      kind: "scalar",
+      T: 8
+    }, {
+      no: 2,
+      name: "pr_url",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 3,
+      name: "branch_name",
+      kind: "scalar",
+      T: 9
+    }, {
+      no: 4,
+      name: "error",
+      kind: "scalar",
+      T: 9,
+      opt: !0
+    }]),
+    ww = $e.makeMessageType("aiserver.v1.ListTeamEnvironmentsRequest", () => [{
+      no: 1,
+      name: "limit",
+      kind: "scalar",
+      T: 5,
+      opt: !0
+    }, {
+      no: 2,
+      name: "existence_only",
+      kind: "scalar",
+      T: 8,
+      opt: !0
+    }])

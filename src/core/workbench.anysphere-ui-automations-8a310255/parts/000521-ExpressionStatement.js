@@ -1,0 +1,3 @@
+Qr(qvr, {
+  default: () => Gvr
+});

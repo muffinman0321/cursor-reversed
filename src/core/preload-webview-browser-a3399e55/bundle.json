@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/vs/workbench/contrib/composer/browser/preload-webview-browser.js",
+  "entry": "src/core/preload-webview-browser-a3399e55/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "cb4d1cf0c58156122e5f2ea6c5f620d0f8226d51458f16f6dacf7a1ed14c78ab",
+  "unitCount": 1,
+  "maxUnitBytes": 17465,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/preload-webview-browser-a3399e55/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

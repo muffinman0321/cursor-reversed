@@ -1,0 +1,14 @@
+{
+  "target": "resources/app/extensions/cursor-retrieval/dist/main.js",
+  "entry": "src/extensions/main-37efbfb8/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "b9f508bcdfd1340160c39db36a3dee9849aa36da17d5d5883a92fc324bc931c6",
+  "unitCount": 163,
+  "maxUnitBytes": 49152,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/main-37efbfb8/index/0000.json",
+    "src/extensions/main-37efbfb8/index/0001.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

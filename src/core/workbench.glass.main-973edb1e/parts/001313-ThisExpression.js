@@ -1,0 +1,1 @@
+this, typeof qoa < "u" ? qoa : typeof self < "u" ? self : typeof window < "u" ? window : {}

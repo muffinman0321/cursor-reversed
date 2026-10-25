@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ms-vscode.js-debug/src/vendor/acorn-loose.js",
+  "entry": "src/extensions/acorn-loose-48975a27/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "42914657ac3f181e345ef8a18319649b3bd77706f11e03ad5c31c8514e467b7a",
+  "unitCount": 1,
+  "maxUnitBytes": 42754,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/acorn-loose-48975a27/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

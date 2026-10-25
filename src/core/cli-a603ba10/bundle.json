@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/cli.js",
+  "entry": "src/core/cli-a603ba10/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "cb48e3ac992a49380bbd948d925a9b3d6a0b6a946e3bef2076dc034e572b329f",
+  "unitCount": 11,
+  "maxUnitBytes": 36840,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/cli-a603ba10/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

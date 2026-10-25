@@ -1,0 +1,1181 @@
+[
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/baggage/constants.js",
+    "kind": "blob",
+    "chunks": [
+      "5ce38e1876a62ab86ebbff95c56acdea054fa501772f26ffa37b1b9dfe3903a7"
+    ],
+    "sha256": "5ce38e1876a62ab86ebbff95c56acdea054fa501772f26ffa37b1b9dfe3903a7",
+    "bytes": 1408
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/baggage/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "82844559caf04dc1d220de99bfd5b6eddfdb037b0643d838fbcce1cb1414e3e7"
+    ],
+    "sha256": "82844559caf04dc1d220de99bfd5b6eddfdb037b0643d838fbcce1cb1414e3e7",
+    "bytes": 3127
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/baggage/propagation/W3CBaggagePropagator.js",
+    "kind": "blob",
+    "chunks": [
+      "5a4bd60ac69bce68b9580557daa783dd0f378aa71bf9852fff2f912fd65f0970"
+    ],
+    "sha256": "5a4bd60ac69bce68b9580557daa783dd0f378aa71bf9852fff2f912fd65f0970",
+    "bytes": 3004
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/common/anchored-clock.js",
+    "kind": "blob",
+    "chunks": [
+      "8dbc9cf11091ff733c509f535281a9534b23004783c79deedac3e782748feda9"
+    ],
+    "sha256": "8dbc9cf11091ff733c509f535281a9534b23004783c79deedac3e782748feda9",
+    "bytes": 2771
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/common/attributes.js",
+    "kind": "blob",
+    "chunks": [
+      "feb09feb339dc8cd391511efd6eb704797ebb021432b90f48c6c4a60a034fa3a"
+    ],
+    "sha256": "feb09feb339dc8cd391511efd6eb704797ebb021432b90f48c6c4a60a034fa3a",
+    "bytes": 2748
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/common/global-error-handler.js",
+    "kind": "blob",
+    "chunks": [
+      "fda7302b85273bf1f75daa7c3333d11e068d1231b1b1dedb6ad42d02387e74a5"
+    ],
+    "sha256": "fda7302b85273bf1f75daa7c3333d11e068d1231b1b1dedb6ad42d02387e74a5",
+    "bytes": 1335
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/common/logging-error-handler.js",
+    "kind": "blob",
+    "chunks": [
+      "40fd236a959393356dccb8de1b8eb92465b860aa6469f86be9749ceb86430db6"
+    ],
+    "sha256": "40fd236a959393356dccb8de1b8eb92465b860aa6469f86be9749ceb86430db6",
+    "bytes": 2029
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/common/time.js",
+    "kind": "blob",
+    "chunks": [
+      "0a40d23da8d313709318b95976c214c3d1ed7ee93a62c948cb12ab1beef161a4"
+    ],
+    "sha256": "0a40d23da8d313709318b95976c214c3d1ed7ee93a62c948cb12ab1beef161a4",
+    "bytes": 4846
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/common/timer-util.js",
+    "kind": "blob",
+    "chunks": [
+      "d28d63c9656373a159ef27781e0f19190e5a42c5374037573fbe96ccadaf01bb"
+    ],
+    "sha256": "d28d63c9656373a159ef27781e0f19190e5a42c5374037573fbe96ccadaf01bb",
+    "bytes": 1089
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/common/types.js",
+    "kind": "blob",
+    "chunks": [
+      "15684a7a7dee0dad1212fa47bba60d3a94e6ec4f64697e9511a37cd346fe9c09"
+    ],
+    "sha256": "15684a7a7dee0dad1212fa47bba60d3a94e6ec4f64697e9511a37cd346fe9c09",
+    "bytes": 825
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/internal/exporter.js",
+    "kind": "blob",
+    "chunks": [
+      "45584a7cab68b5d13220df21a49108913680a51d1b3b8078f858534587322b6b"
+    ],
+    "sha256": "45584a7cab68b5d13220df21a49108913680a51d1b3b8078f858534587322b6b",
+    "bytes": 1370
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/internal/validators.js",
+    "kind": "blob",
+    "chunks": [
+      "61598e859db9ff0a1f8981361f4f9b4b76d3447fe6e5fc65d39db4ac555535a1"
+    ],
+    "sha256": "61598e859db9ff0a1f8981361f4f9b4b76d3447fe6e5fc65d39db4ac555535a1",
+    "bytes": 2002
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/platform/index.js",
+    "kind": "blob",
+    "chunks": [
+      "3c5d90c5756ac8a75187bc8037f726357e25ddc94ea688b9765d8bfb4ae96ba2"
+    ],
+    "sha256": "3c5d90c5756ac8a75187bc8037f726357e25ddc94ea688b9765d8bfb4ae96ba2",
+    "bytes": 957
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/platform/browser/environment.js",
+    "kind": "blob",
+    "chunks": [
+      "baa60efa2d791442819e2e846e72e11e70e571610cc0d2c56c6beef30b15b2e6"
+    ],
+    "sha256": "baa60efa2d791442819e2e846e72e11e70e571610cc0d2c56c6beef30b15b2e6",
+    "bytes": 1083
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/platform/browser/globalThis.js",
+    "kind": "blob",
+    "chunks": [
+      "c85877f36d91dae8f751a7bcbdd28eaaf477151b594e9c1d3aefa6e83258a5d4"
+    ],
+    "sha256": "c85877f36d91dae8f751a7bcbdd28eaaf477151b594e9c1d3aefa6e83258a5d4",
+    "bytes": 1557
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/platform/browser/index.js",
+    "kind": "blob",
+    "chunks": [
+      "7490a045982ee51a511d90645907498b1bc1956aaf9a827c4ed34b3800666669"
+    ],
+    "sha256": "7490a045982ee51a511d90645907498b1bc1956aaf9a827c4ed34b3800666669",
+    "bytes": 1064
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/platform/browser/performance.js",
+    "kind": "blob",
+    "chunks": [
+      "54cc0f3d36b09e509decd834b7487f54693fe713d7d939a62e1eadff4a207f09"
+    ],
+    "sha256": "54cc0f3d36b09e509decd834b7487f54693fe713d7d939a62e1eadff4a207f09",
+    "bytes": 872
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/platform/browser/sdk-info.js",
+    "kind": "blob",
+    "chunks": [
+      "633f8ca52b23997b883104f24eeee7d8f416290f63e19b579b72bdbd22e0a032"
+    ],
+    "sha256": "633f8ca52b23997b883104f24eeee7d8f416290f63e19b579b72bdbd22e0a032",
+    "bytes": 1378
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/platform/node/environment.js",
+    "kind": "blob",
+    "chunks": [
+      "6dea55fed6b1d98dd30de23cd47a3415f60c55a41125bd6d70c1c15c2409a25c"
+    ],
+    "sha256": "6dea55fed6b1d98dd30de23cd47a3415f60c55a41125bd6d70c1c15c2409a25c",
+    "bytes": 3972
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/platform/node/globalThis.js",
+    "kind": "blob",
+    "chunks": [
+      "ce2d0e7693301f1df0331ce309442b7529651363b619617dfc25d6eb8645e682"
+    ],
+    "sha256": "ce2d0e7693301f1df0331ce309442b7529651363b619617dfc25d6eb8645e682",
+    "bytes": 1038
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/platform/node/index.js",
+    "kind": "blob",
+    "chunks": [
+      "f6ffd7916f69fbd50f28b9b639c4538b25df22625f330b78813437e621129fc2"
+    ],
+    "sha256": "f6ffd7916f69fbd50f28b9b639c4538b25df22625f330b78813437e621129fc2",
+    "bytes": 1061
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/platform/node/performance.js",
+    "kind": "blob",
+    "chunks": [
+      "d4e6734996766c5cc443728d13212ace4d949952fa63c7bc9481924c3bb1a198"
+    ],
+    "sha256": "d4e6734996766c5cc443728d13212ace4d949952fa63c7bc9481924c3bb1a198",
+    "bytes": 911
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/platform/node/sdk-info.js",
+    "kind": "blob",
+    "chunks": [
+      "d048fde1fa8181a6e72a4711494bf91f96ee36f177f96b7dee229efd52e73018"
+    ],
+    "sha256": "d048fde1fa8181a6e72a4711494bf91f96ee36f177f96b7dee229efd52e73018",
+    "bytes": 1374
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/propagation/composite.js",
+    "kind": "blob",
+    "chunks": [
+      "c2c11a7319fd628d3aead5334a1a6a98e77204c4bde69ede9e8676eb2e45580a"
+    ],
+    "sha256": "c2c11a7319fd628d3aead5334a1a6a98e77204c4bde69ede9e8676eb2e45580a",
+    "bytes": 3154
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/trace/TraceState.js",
+    "kind": "blob",
+    "chunks": [
+      "0318af341214f432f146f7a2dc9b2d96bea79f3400fe431372be7e2e1bf41ae8"
+    ],
+    "sha256": "0318af341214f432f146f7a2dc9b2d96bea79f3400fe431372be7e2e1bf41ae8",
+    "bytes": 3931
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/trace/W3CTraceContextPropagator.js",
+    "kind": "blob",
+    "chunks": [
+      "b2b4d36a5c494605545459b15f2a7e7fe1b37ed60fc667264e8070f9fbddc9de"
+    ],
+    "sha256": "b2b4d36a5c494605545459b15f2a7e7fe1b37ed60fc667264e8070f9fbddc9de",
+    "bytes": 4540
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/trace/rpc-metadata.js",
+    "kind": "blob",
+    "chunks": [
+      "3c415c279f8eb16fce1936c503b4b84146e8d42ffd6b1af7aa7af82bba482796"
+    ],
+    "sha256": "3c415c279f8eb16fce1936c503b4b84146e8d42ffd6b1af7aa7af82bba482796",
+    "bytes": 1358
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/trace/suppress-tracing.js",
+    "kind": "blob",
+    "chunks": [
+      "0bb6b8381cd7e630de35de31b3680368427c7bc5eaac5e2a949a6672cf59d243"
+    ],
+    "sha256": "0bb6b8381cd7e630de35de31b3680368427c7bc5eaac5e2a949a6672cf59d243",
+    "bytes": 1288
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/utils/callback.js",
+    "kind": "blob",
+    "chunks": [
+      "3156f21a82420c6e4458940e1d72ae0413fa2da728be09dc6575261825b60beb"
+    ],
+    "sha256": "3156f21a82420c6e4458940e1d72ae0413fa2da728be09dc6575261825b60beb",
+    "bytes": 1727
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/utils/configuration.js",
+    "kind": "blob",
+    "chunks": [
+      "b4d1b28b48341582eeb6289b64a9cc602755e71abb489c9df75bd7f9037c9037"
+    ],
+    "sha256": "b4d1b28b48341582eeb6289b64a9cc602755e71abb489c9df75bd7f9037c9037",
+    "bytes": 1823
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/utils/lodash.merge.js",
+    "kind": "blob",
+    "chunks": [
+      "f3334c15e286e89674eabff07de88bd08323014025782471c515156fee7f46e2"
+    ],
+    "sha256": "f3334c15e286e89674eabff07de88bd08323014025782471c515156fee7f46e2",
+    "bytes": 4511
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/utils/merge.js",
+    "kind": "blob",
+    "chunks": [
+      "4f1fbc3d38098cb9538ad4684c12e722d64e0c1f5d5e0e15d40610d9aba2cd50"
+    ],
+    "sha256": "4f1fbc3d38098cb9538ad4684c12e722d64e0c1f5d5e0e15d40610d9aba2cd50",
+    "bytes": 5144
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/utils/promise.js",
+    "kind": "blob",
+    "chunks": [
+      "2ca251e0e9adcc5668f508c1e392e0ca93abc72ee2a62c353345b82f2dab10b4"
+    ],
+    "sha256": "2ca251e0e9adcc5668f508c1e392e0ca93abc72ee2a62c353345b82f2dab10b4",
+    "bytes": 1211
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/utils/timeout.js",
+    "kind": "blob",
+    "chunks": [
+      "b51f18d38b258a4b806f80c7f2c5559bb93626dc7ea5156cd994123d6ebd6ef6"
+    ],
+    "sha256": "b51f18d38b258a4b806f80c7f2c5559bb93626dc7ea5156cd994123d6ebd6ef6",
+    "bytes": 2213
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esm/utils/url.js",
+    "kind": "blob",
+    "chunks": [
+      "9da33bbd740a0caa05d5dfcd5d916bbbe804f4498f73f6786b8b34f0fafabfb7"
+    ],
+    "sha256": "9da33bbd740a0caa05d5dfcd5d916bbbe804f4498f73f6786b8b34f0fafabfb7",
+    "bytes": 1377
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/ExportResult.js",
+    "kind": "blob",
+    "chunks": [
+      "f833effc1136cd2b4a94dbffcd5d2b8522b3944013eb8d786ac1eb0ce87fcdc2"
+    ],
+    "sha256": "f833effc1136cd2b4a94dbffcd5d2b8522b3944013eb8d786ac1eb0ce87fcdc2",
+    "bytes": 1058
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/index.js",
+    "kind": "blob",
+    "chunks": [
+      "6a21eb2f29a95b0f4f222cccf6451a7480ac027937804782a02f9ec7be6bc0e5"
+    ],
+    "sha256": "6a21eb2f29a95b0f4f222cccf6451a7480ac027937804782a02f9ec7be6bc0e5",
+    "bytes": 2544
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/semconv.js",
+    "kind": "blob",
+    "chunks": [
+      "c235f1462a32c7597d884cc6e5221a55a94da836cf8d894afab127be1d6ed01c"
+    ],
+    "sha256": "c235f1462a32c7597d884cc6e5221a55a94da836cf8d894afab127be1d6ed01c",
+    "bytes": 1330
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/version.js",
+    "kind": "blob",
+    "chunks": [
+      "ed6093bf826f5e7b0c44e59c845cd65835efa72029c1da9f6169f81b54d4f97a"
+    ],
+    "sha256": "ed6093bf826f5e7b0c44e59c845cd65835efa72029c1da9f6169f81b54d4f97a",
+    "bytes": 905
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/baggage/constants.js",
+    "kind": "blob",
+    "chunks": [
+      "6c05b69b74c17a81790b6da5c287d6bde72f0c6ef44cc6888e75d27960e09069"
+    ],
+    "sha256": "6c05b69b74c17a81790b6da5c287d6bde72f0c6ef44cc6888e75d27960e09069",
+    "bytes": 1411
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/baggage/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "f867a210c9707a57dce18364e1fcc4c635af931e724269c8f930336be263be5a"
+    ],
+    "sha256": "f867a210c9707a57dce18364e1fcc4c635af931e724269c8f930336be263be5a",
+    "bytes": 3130
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/baggage/propagation/W3CBaggagePropagator.js",
+    "kind": "blob",
+    "chunks": [
+      "fa05b7aa4883116a8184400f19648b5e37804ecfdb113b923d5dce58cfb60676"
+    ],
+    "sha256": "fa05b7aa4883116a8184400f19648b5e37804ecfdb113b923d5dce58cfb60676",
+    "bytes": 3007
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/common/anchored-clock.js",
+    "kind": "blob",
+    "chunks": [
+      "89a36ba9b31361e204fa6de98119cf8c34e7296a98b448536898f0d24293f1db"
+    ],
+    "sha256": "89a36ba9b31361e204fa6de98119cf8c34e7296a98b448536898f0d24293f1db",
+    "bytes": 2774
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/common/attributes.js",
+    "kind": "blob",
+    "chunks": [
+      "633876798c46c8acc0a61843cd418e32cb1d63d49a1449cbaa9f911598be310f"
+    ],
+    "sha256": "633876798c46c8acc0a61843cd418e32cb1d63d49a1449cbaa9f911598be310f",
+    "bytes": 2751
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/common/global-error-handler.js",
+    "kind": "blob",
+    "chunks": [
+      "57c35d5fd15c549fc596f64f2c0722c27a807f27c26266ab5a6b93b8a82cefc5"
+    ],
+    "sha256": "57c35d5fd15c549fc596f64f2c0722c27a807f27c26266ab5a6b93b8a82cefc5",
+    "bytes": 1338
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/common/logging-error-handler.js",
+    "kind": "blob",
+    "chunks": [
+      "773e0eea054bcdb4d332590bdd7e1cf69f017e94c3f8346fd4730b42b85475b1"
+    ],
+    "sha256": "773e0eea054bcdb4d332590bdd7e1cf69f017e94c3f8346fd4730b42b85475b1",
+    "bytes": 2032
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/common/time.js",
+    "kind": "blob",
+    "chunks": [
+      "e89622dab46f3705bee58bd5cbe0d48e0174ff3d7764021319d615ddad3396a7"
+    ],
+    "sha256": "e89622dab46f3705bee58bd5cbe0d48e0174ff3d7764021319d615ddad3396a7",
+    "bytes": 4849
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/common/timer-util.js",
+    "kind": "blob",
+    "chunks": [
+      "b35b4c70b203fd2638121585742973bd2a286246742b46a73d4f55531f1c901b"
+    ],
+    "sha256": "b35b4c70b203fd2638121585742973bd2a286246742b46a73d4f55531f1c901b",
+    "bytes": 1092
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/common/types.js",
+    "kind": "blob",
+    "chunks": [
+      "a17d63718b974324d8066437d6a8af85d8dabb1652d1115a1a081577d122af34"
+    ],
+    "sha256": "a17d63718b974324d8066437d6a8af85d8dabb1652d1115a1a081577d122af34",
+    "bytes": 828
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/internal/exporter.js",
+    "kind": "blob",
+    "chunks": [
+      "a1411ead4542e93e6362b420e8e8113aca21846f39d14d4448849eab3d89dd80"
+    ],
+    "sha256": "a1411ead4542e93e6362b420e8e8113aca21846f39d14d4448849eab3d89dd80",
+    "bytes": 1373
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/internal/validators.js",
+    "kind": "blob",
+    "chunks": [
+      "563c31c218d7e08a1a6aa91197538e94a4ba6d7302293079c5983b31455e0446"
+    ],
+    "sha256": "563c31c218d7e08a1a6aa91197538e94a4ba6d7302293079c5983b31455e0446",
+    "bytes": 2005
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/platform/index.js",
+    "kind": "blob",
+    "chunks": [
+      "e22fbaedeb801f8b19a0fd6bbae6dc72a2d9c8e37a9dd9f0645113e73d0b47e6"
+    ],
+    "sha256": "e22fbaedeb801f8b19a0fd6bbae6dc72a2d9c8e37a9dd9f0645113e73d0b47e6",
+    "bytes": 960
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/platform/browser/environment.js",
+    "kind": "blob",
+    "chunks": [
+      "132d2b1c1d26de9ba0a0f6050d2936c821476112a60c7cc3873104fc4a312805"
+    ],
+    "sha256": "132d2b1c1d26de9ba0a0f6050d2936c821476112a60c7cc3873104fc4a312805",
+    "bytes": 1086
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/platform/browser/globalThis.js",
+    "kind": "blob",
+    "chunks": [
+      "8e8d9e950d42594d4751a0d949e9f10f6b275e9e4cbf83474902b4538744dfcc"
+    ],
+    "sha256": "8e8d9e950d42594d4751a0d949e9f10f6b275e9e4cbf83474902b4538744dfcc",
+    "bytes": 1560
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/platform/browser/index.js",
+    "kind": "blob",
+    "chunks": [
+      "84387a2077fad0a893f2eded6aa97601f09dfac9be11e19166099171af13d186"
+    ],
+    "sha256": "84387a2077fad0a893f2eded6aa97601f09dfac9be11e19166099171af13d186",
+    "bytes": 1067
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/platform/browser/performance.js",
+    "kind": "blob",
+    "chunks": [
+      "e3da034e5d5474f3040792085a01d9b395eada877845d541b2c7b5227efba280"
+    ],
+    "sha256": "e3da034e5d5474f3040792085a01d9b395eada877845d541b2c7b5227efba280",
+    "bytes": 875
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/platform/browser/sdk-info.js",
+    "kind": "blob",
+    "chunks": [
+      "c01756b3ddab1f57030c23ab302d34fc9c8edf3cce65dfd900da246796d89a7c"
+    ],
+    "sha256": "c01756b3ddab1f57030c23ab302d34fc9c8edf3cce65dfd900da246796d89a7c",
+    "bytes": 1381
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/platform/node/environment.js",
+    "kind": "blob",
+    "chunks": [
+      "2d4456af9a2477607e037f1768e1d5f6a58808d2860ba05c8895aabbc8780bad"
+    ],
+    "sha256": "2d4456af9a2477607e037f1768e1d5f6a58808d2860ba05c8895aabbc8780bad",
+    "bytes": 3975
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/platform/node/globalThis.js",
+    "kind": "blob",
+    "chunks": [
+      "777a7602b17696abf0382bfe87c5b8d15bb49383fa8931bb08ba98971bb9f55e"
+    ],
+    "sha256": "777a7602b17696abf0382bfe87c5b8d15bb49383fa8931bb08ba98971bb9f55e",
+    "bytes": 1041
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/platform/node/index.js",
+    "kind": "blob",
+    "chunks": [
+      "8cfae1968fdd19e2dfba78399a05d6e345494779d5d76cb84c2cb7e624b86b79"
+    ],
+    "sha256": "8cfae1968fdd19e2dfba78399a05d6e345494779d5d76cb84c2cb7e624b86b79",
+    "bytes": 1064
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/platform/node/performance.js",
+    "kind": "blob",
+    "chunks": [
+      "e6d6a6e23ce7b6afe6e4aba82c88925906add53f64e864fb68df1b162ab6f367"
+    ],
+    "sha256": "e6d6a6e23ce7b6afe6e4aba82c88925906add53f64e864fb68df1b162ab6f367",
+    "bytes": 914
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/platform/node/sdk-info.js",
+    "kind": "blob",
+    "chunks": [
+      "9367cc6b7759918bc6a41f377b6cb384d90f8cdf00bdfc21a4ddb876ea61c18a"
+    ],
+    "sha256": "9367cc6b7759918bc6a41f377b6cb384d90f8cdf00bdfc21a4ddb876ea61c18a",
+    "bytes": 1377
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/propagation/composite.js",
+    "kind": "blob",
+    "chunks": [
+      "c51e2d087368d52f0c051fba6f236a20d08a22f3cc120f485c817a724f9ed683"
+    ],
+    "sha256": "c51e2d087368d52f0c051fba6f236a20d08a22f3cc120f485c817a724f9ed683",
+    "bytes": 3157
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/trace/TraceState.js",
+    "kind": "blob",
+    "chunks": [
+      "73ef31f620115dd7b0db5cff5eeba41360ac4bcbb140f02ba6552112499e5ff8"
+    ],
+    "sha256": "73ef31f620115dd7b0db5cff5eeba41360ac4bcbb140f02ba6552112499e5ff8",
+    "bytes": 3934
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/trace/W3CTraceContextPropagator.js",
+    "kind": "blob",
+    "chunks": [
+      "2e2a984cd9974c69150e374cfd8d1401339dafe1f4bed9186a42733e6dcce7f8"
+    ],
+    "sha256": "2e2a984cd9974c69150e374cfd8d1401339dafe1f4bed9186a42733e6dcce7f8",
+    "bytes": 4543
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/trace/rpc-metadata.js",
+    "kind": "blob",
+    "chunks": [
+      "e3b50ee2992135c8b69d3d7a760d85d31e4569eee70ea6184ec58fb84d4116aa"
+    ],
+    "sha256": "e3b50ee2992135c8b69d3d7a760d85d31e4569eee70ea6184ec58fb84d4116aa",
+    "bytes": 1361
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/trace/suppress-tracing.js",
+    "kind": "blob",
+    "chunks": [
+      "3ca83c257695025c030cfc7176f2a190fcf7d87453de1e11440bcd01e65f9aa4"
+    ],
+    "sha256": "3ca83c257695025c030cfc7176f2a190fcf7d87453de1e11440bcd01e65f9aa4",
+    "bytes": 1291
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/utils/callback.js",
+    "kind": "blob",
+    "chunks": [
+      "43c7a966364b5d7d6d7e432f2dc3c2a65130edfcd4ecb568da8b2bd5c71b3e65"
+    ],
+    "sha256": "43c7a966364b5d7d6d7e432f2dc3c2a65130edfcd4ecb568da8b2bd5c71b3e65",
+    "bytes": 1730
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/utils/configuration.js",
+    "kind": "blob",
+    "chunks": [
+      "f53744ddcdbd7cabdc52c9080d64fc6677e9fbe906eac60bf7be03447d80c769"
+    ],
+    "sha256": "f53744ddcdbd7cabdc52c9080d64fc6677e9fbe906eac60bf7be03447d80c769",
+    "bytes": 1826
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/utils/lodash.merge.js",
+    "kind": "blob",
+    "chunks": [
+      "e43659fedec62bcfd2a31ee0d2f03eb8e7fa6010dbe8e93ee66e484bf1072f21"
+    ],
+    "sha256": "e43659fedec62bcfd2a31ee0d2f03eb8e7fa6010dbe8e93ee66e484bf1072f21",
+    "bytes": 4514
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/utils/merge.js",
+    "kind": "blob",
+    "chunks": [
+      "7259a5cb7821e41511c9c419e6751d17e54fffbdcebf0c2abbad3761ad0226b9"
+    ],
+    "sha256": "7259a5cb7821e41511c9c419e6751d17e54fffbdcebf0c2abbad3761ad0226b9",
+    "bytes": 5147
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/utils/promise.js",
+    "kind": "blob",
+    "chunks": [
+      "64a08b8106b6ef784a767f9515b0c0c204b62c121cb6b0dc3266b74b70bc70da"
+    ],
+    "sha256": "64a08b8106b6ef784a767f9515b0c0c204b62c121cb6b0dc3266b74b70bc70da",
+    "bytes": 1214
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/utils/timeout.js",
+    "kind": "blob",
+    "chunks": [
+      "6acbe17ace67537c6fb895eb5658b926eead67dfa20c96eb8eb1366837a4b64a"
+    ],
+    "sha256": "6acbe17ace67537c6fb895eb5658b926eead67dfa20c96eb8eb1366837a4b64a",
+    "bytes": 2216
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/esnext/utils/url.js",
+    "kind": "blob",
+    "chunks": [
+      "a716f220555826de6ad823e58bb3c94162d5b51088f4614d28034193a152f995"
+    ],
+    "sha256": "a716f220555826de6ad823e58bb3c94162d5b51088f4614d28034193a152f995",
+    "bytes": 1380
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/ExportResult.js",
+    "kind": "blob",
+    "chunks": [
+      "444f40b02ebaafaaeec9bebb2b4e416dfb5b792f8cc86a5e6faf0ed638219203"
+    ],
+    "sha256": "444f40b02ebaafaaeec9bebb2b4e416dfb5b792f8cc86a5e6faf0ed638219203",
+    "bytes": 1195
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/index.js",
+    "kind": "blob",
+    "chunks": [
+      "645c6af6b8588dc6fb831dcc3fd400722f21decf4f75e53d47ae8bd3484755ce"
+    ],
+    "sha256": "645c6af6b8588dc6fb831dcc3fd400722f21decf4f75e53d47ae8bd3484755ce",
+    "bytes": 9912
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/semconv.js",
+    "kind": "blob",
+    "chunks": [
+      "5db5e7068993eb0b6a24f438ed9f5e0f30bb71a558b7cbdfdc4959695b400045"
+    ],
+    "sha256": "5db5e7068993eb0b6a24f438ed9f5e0f30bb71a558b7cbdfdc4959695b400045",
+    "bytes": 1443
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/version.js",
+    "kind": "blob",
+    "chunks": [
+      "7f8b7967e9fdf7904cb634960aac0f3cdc224537d6e647568dd74401644336e2"
+    ],
+    "sha256": "7f8b7967e9fdf7904cb634960aac0f3cdc224537d6e647568dd74401644336e2",
+    "bytes": 1000
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/baggage/constants.js",
+    "kind": "blob",
+    "chunks": [
+      "27cd452074ec835b736039867a65400ef401d3308c270fd39231d6c4f0b27a01"
+    ],
+    "sha256": "27cd452074ec835b736039867a65400ef401d3308c270fd39231d6c4f0b27a01",
+    "bytes": 1710
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/baggage/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "73ebcacd133b316ee529ea111bc279e663a1bd247b7de8cacba5bd7bc89b4935"
+    ],
+    "sha256": "73ebcacd133b316ee529ea111bc279e663a1bd247b7de8cacba5bd7bc89b4935",
+    "bytes": 3458
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/baggage/propagation/W3CBaggagePropagator.js",
+    "kind": "blob",
+    "chunks": [
+      "014a760e12ae35692b4a9e8868e2a2ed1e4ccf4ee10c15ccb402e56cc9ff55b0"
+    ],
+    "sha256": "014a760e12ae35692b4a9e8868e2a2ed1e4ccf4ee10c15ccb402e56cc9ff55b0",
+    "bytes": 3192
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/common/anchored-clock.js",
+    "kind": "blob",
+    "chunks": [
+      "abc173e9a04d4ed044aabf26596be51c6ad7810b6bf212e9375f020df38cbd7d"
+    ],
+    "sha256": "abc173e9a04d4ed044aabf26596be51c6ad7810b6bf212e9375f020df38cbd7d",
+    "bytes": 2912
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/common/attributes.js",
+    "kind": "blob",
+    "chunks": [
+      "a112122b4788354015389652786e33b8f28768754b61193ef4b54dc80e2fa0b9"
+    ],
+    "sha256": "a112122b4788354015389652786e33b8f28768754b61193ef4b54dc80e2fa0b9",
+    "bytes": 3042
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/common/global-error-handler.js",
+    "kind": "blob",
+    "chunks": [
+      "6dfb79f042ae73511c01eecdcbc82ce0e043dcdd6f1a019551bae029649228db"
+    ],
+    "sha256": "6dfb79f042ae73511c01eecdcbc82ce0e043dcdd6f1a019551bae029649228db",
+    "bytes": 1605
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/common/logging-error-handler.js",
+    "kind": "blob",
+    "chunks": [
+      "132d8b6f5915fcae4c34017d175e3dd52b4875af1271892872268e4cbf164871"
+    ],
+    "sha256": "132d8b6f5915fcae4c34017d175e3dd52b4875af1271892872268e4cbf164871",
+    "bytes": 2196
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/common/time.js",
+    "kind": "blob",
+    "chunks": [
+      "f2cd5cdec3c257d40826fa3b1c92407717b649ae01bad6ab7df6f2b93d3c83d9"
+    ],
+    "sha256": "f2cd5cdec3c257d40826fa3b1c92407717b649ae01bad6ab7df6f2b93d3c83d9",
+    "bytes": 5691
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/common/timer-util.js",
+    "kind": "blob",
+    "chunks": [
+      "65b498041a0619cdbd557d35ae4f5729990263b7fabca3f11a1cff443bcca652"
+    ],
+    "sha256": "65b498041a0619cdbd557d35ae4f5729990263b7fabca3f11a1cff443bcca652",
+    "bytes": 1221
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/common/types.js",
+    "kind": "blob",
+    "chunks": [
+      "fb16f25251615be0f5db8b655560f0dd05b06176b75ae1584e0db4d9a1134584"
+    ],
+    "sha256": "fb16f25251615be0f5db8b655560f0dd05b06176b75ae1584e0db4d9a1134584",
+    "bytes": 891
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/internal/exporter.js",
+    "kind": "blob",
+    "chunks": [
+      "4fcee820c7ce3caa6adf22743c8bc9c9451fe858494846761555b2f32e43fa2f"
+    ],
+    "sha256": "4fcee820c7ce3caa6adf22743c8bc9c9451fe858494846761555b2f32e43fa2f",
+    "bytes": 1532
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/internal/validators.js",
+    "kind": "blob",
+    "chunks": [
+      "11992ee0f779eb732c9dc63942322281f58532c1c3d9ca86908e61ffee158733"
+    ],
+    "sha256": "11992ee0f779eb732c9dc63942322281f58532c1c3d9ca86908e61ffee158733",
+    "bytes": 2193
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/platform/index.js",
+    "kind": "blob",
+    "chunks": [
+      "a40318497324288a01a4a51a616b986e246d8a3f0eaa36930c4f2171b41e4560"
+    ],
+    "sha256": "a40318497324288a01a4a51a616b986e246d8a3f0eaa36930c4f2171b41e4560",
+    "bytes": 1985
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/platform/browser/environment.js",
+    "kind": "blob",
+    "chunks": [
+      "4d068a3bb27250d6293ab8b6e53bdda0c88f803ed25a4826ca019a752f25722b"
+    ],
+    "sha256": "4d068a3bb27250d6293ab8b6e53bdda0c88f803ed25a4826ca019a752f25722b",
+    "bytes": 1443
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/platform/browser/globalThis.js",
+    "kind": "blob",
+    "chunks": [
+      "213e7a048ca9087bdeed50d24a53e60d5fdfbee0c86ee20714ce9ad28025f35a"
+    ],
+    "sha256": "213e7a048ca9087bdeed50d24a53e60d5fdfbee0c86ee20714ce9ad28025f35a",
+    "bytes": 1659
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/platform/browser/index.js",
+    "kind": "blob",
+    "chunks": [
+      "4a7b7d9b55b74b684ff0e995b6eb6202b756ea5c9944c1a657f3ff786bf5c197"
+    ],
+    "sha256": "4a7b7d9b55b74b684ff0e995b6eb6202b756ea5c9944c1a657f3ff786bf5c197",
+    "bytes": 2182
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/platform/browser/performance.js",
+    "kind": "blob",
+    "chunks": [
+      "188eacfa4c9b3e79ab9829aad7cea0a4038279da61e018bb51cd3008b619c816"
+    ],
+    "sha256": "188eacfa4c9b3e79ab9829aad7cea0a4038279da61e018bb51cd3008b619c816",
+    "bytes": 976
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/platform/browser/sdk-info.js",
+    "kind": "blob",
+    "chunks": [
+      "688e6a0b5935c69b63a91715253f7cc27ae752efcb2ed8ef39820d26c6827369"
+    ],
+    "sha256": "688e6a0b5935c69b63a91715253f7cc27ae752efcb2ed8ef39820d26c6827369",
+    "bytes": 1483
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/platform/node/environment.js",
+    "kind": "blob",
+    "chunks": [
+      "9fe7f9d494ce40196856c664f71e331fce480f2f04b27d9d151f1203d45690ea"
+    ],
+    "sha256": "9fe7f9d494ce40196856c664f71e331fce480f2f04b27d9d151f1203d45690ea",
+    "bytes": 4370
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/platform/node/globalThis.js",
+    "kind": "blob",
+    "chunks": [
+      "dea08f5b46c1e7e4a752ca8cf96b4b8c70da52db94b2b7ffad9d70492ec1b5c8"
+    ],
+    "sha256": "dea08f5b46c1e7e4a752ca8cf96b4b8c70da52db94b2b7ffad9d70492ec1b5c8",
+    "bytes": 1140
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/platform/node/index.js",
+    "kind": "blob",
+    "chunks": [
+      "4e024fa7842ebdeebb8fbf507f55b3e452950799d4d3341dc5fcff1ddbf5f442"
+    ],
+    "sha256": "4e024fa7842ebdeebb8fbf507f55b3e452950799d4d3341dc5fcff1ddbf5f442",
+    "bytes": 2179
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/platform/node/performance.js",
+    "kind": "blob",
+    "chunks": [
+      "79293375d8692f9796b59e9e1b374cf93ae515b74d8911accb7f1990591a0937"
+    ],
+    "sha256": "79293375d8692f9796b59e9e1b374cf93ae515b74d8911accb7f1990591a0937",
+    "bytes": 1030
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/platform/node/sdk-info.js",
+    "kind": "blob",
+    "chunks": [
+      "4174cf7fce1b2a91f9c2334e8b113693c3571c139e91fd60a016ec726c9c0858"
+    ],
+    "sha256": "4174cf7fce1b2a91f9c2334e8b113693c3571c139e91fd60a016ec726c9c0858",
+    "bytes": 1478
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/propagation/composite.js",
+    "kind": "blob",
+    "chunks": [
+      "43a69e1ab009555693075793fd301b19d5e58338242b63cc67d68e1347592358"
+    ],
+    "sha256": "43a69e1ab009555693075793fd301b19d5e58338242b63cc67d68e1347592358",
+    "bytes": 3326
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/trace/TraceState.js",
+    "kind": "blob",
+    "chunks": [
+      "4a2a974ecc158b9d9b3f13c46addbb92678cb41d77124f80a8b455691fa6a418"
+    ],
+    "sha256": "4a2a974ecc158b9d9b3f13c46addbb92678cb41d77124f80a8b455691fa6a418",
+    "bytes": 4086
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/trace/W3CTraceContextPropagator.js",
+    "kind": "blob",
+    "chunks": [
+      "74ea782c299e7298995f3deab5c5fc46023b48f5ebfaa0f8d29a532036bb3839"
+    ],
+    "sha256": "74ea782c299e7298995f3deab5c5fc46023b48f5ebfaa0f8d29a532036bb3839",
+    "bytes": 4916
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/trace/rpc-metadata.js",
+    "kind": "blob",
+    "chunks": [
+      "81d4c940c6ad6ad5c3bb2b66ec9f526beb4bd708fb7deae8d2194b5283872d12"
+    ],
+    "sha256": "81d4c940c6ad6ad5c3bb2b66ec9f526beb4bd708fb7deae8d2194b5283872d12",
+    "bytes": 1667
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/trace/suppress-tracing.js",
+    "kind": "blob",
+    "chunks": [
+      "080807abb67c2d07b6ca5f1a72a6afb0e59d6632104aed0d8cdce549a2b3f38f"
+    ],
+    "sha256": "080807abb67c2d07b6ca5f1a72a6afb0e59d6632104aed0d8cdce549a2b3f38f",
+    "bytes": 1578
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/utils/callback.js",
+    "kind": "blob",
+    "chunks": [
+      "1f3795684b98239a070dddfd406cc535e3f723dec7896751b4ca80e4986ce675"
+    ],
+    "sha256": "1f3795684b98239a070dddfd406cc535e3f723dec7896751b4ca80e4986ce675",
+    "bytes": 1883
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/utils/configuration.js",
+    "kind": "blob",
+    "chunks": [
+      "d457479f7b4289de53a0acf359160bf4799bf5bd37f0b86b74771a2c6c6cda36"
+    ],
+    "sha256": "d457479f7b4289de53a0acf359160bf4799bf5bd37f0b86b74771a2c6c6cda36",
+    "bytes": 2033
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/utils/lodash.merge.js",
+    "kind": "blob",
+    "chunks": [
+      "94b18a33670076051af4d749c41594479b0372b59d379dbb2bdb567e810a0d4e"
+    ],
+    "sha256": "94b18a33670076051af4d749c41594479b0372b59d379dbb2bdb567e810a0d4e",
+    "bytes": 4652
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/utils/merge.js",
+    "kind": "blob",
+    "chunks": [
+      "c745f5eaf21f7dbe3501ac2b560e0996efe4dbb7b45637cb813c6afd3f0e15fc"
+    ],
+    "sha256": "c745f5eaf21f7dbe3501ac2b560e0996efe4dbb7b45637cb813c6afd3f0e15fc",
+    "bytes": 5303
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/utils/promise.js",
+    "kind": "blob",
+    "chunks": [
+      "a9ee3e1121d6381aad9a7f70bc41e25c65541cf97b6a83285fffb26ff97278db"
+    ],
+    "sha256": "a9ee3e1121d6381aad9a7f70bc41e25c65541cf97b6a83285fffb26ff97278db",
+    "bytes": 1337
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/utils/timeout.js",
+    "kind": "blob",
+    "chunks": [
+      "64daed2632771e441609ab50a478d32d40138ca4cc803acdd64d9530d61492ff"
+    ],
+    "sha256": "64daed2632771e441609ab50a478d32d40138ca4cc803acdd64d9530d61492ff",
+    "bytes": 2413
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core/build/src/utils/url.js",
+    "kind": "blob",
+    "chunks": [
+      "8a8d642535879742f4583270c0cd08e47d60616fed3675454c7dc2793cdaa30b"
+    ],
+    "sha256": "8a8d642535879742f4583270c0cd08e47d60616fed3675454c7dc2793cdaa30b",
+    "bytes": 1562
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "bytes": 11357
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/package.json",
+    "kind": "blob",
+    "chunks": [
+      "c4ad678437c4ded9af82c36a771505809c6f2add884e3e826ba3cd63979faa81"
+    ],
+    "sha256": "c4ad678437c4ded9af82c36a771505809c6f2add884e3e826ba3cd63979faa81",
+    "bytes": 3310
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/Resource.js",
+    "kind": "blob",
+    "chunks": [
+      "0008d134886327e5d6a9605433233a382139136676f6a78548aa4913226b1d26"
+    ],
+    "sha256": "0008d134886327e5d6a9605433233a382139136676f6a78548aa4913226b1d26",
+    "bytes": 826
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/ResourceImpl.js",
+    "kind": "blob",
+    "chunks": [
+      "596edffa6f15ee55831760387b2b9084fa6e9c6a5b4f5e1eef9d8252b8e5720d"
+    ],
+    "sha256": "596edffa6f15ee55831760387b2b9084fa6e9c6a5b4f5e1eef9d8252b8e5720d",
+    "bytes": 6196
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/config.js",
+    "kind": "blob",
+    "chunks": [
+      "e9222a7075622933043aee82ca4ebd1034820cf4240da088c536698d57a25917"
+    ],
+    "sha256": "e9222a7075622933043aee82ca4ebd1034820cf4240da088c536698d57a25917",
+    "bytes": 824
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/detect-resources.js",
+    "kind": "blob",
+    "chunks": [
+      "f0f2ce939f914ad2a24cb96b17cc6c8f47d13bcc42f4decea84693b587344d0a"
+    ],
+    "sha256": "f0f2ce939f914ad2a24cb96b17cc6c8f47d13bcc42f4decea84693b587344d0a",
+    "bytes": 1641
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/index.js",
+    "kind": "blob",
+    "chunks": [
+      "0e5f9f9647a63f6079b8288f9ecedc2cc71e873c8153de47fd0f777aaf91afaf"
+    ],
+    "sha256": "0e5f9f9647a63f6079b8288f9ecedc2cc71e873c8153de47fd0f777aaf91afaf",
+    "bytes": 1119
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/semconv.js",
+    "kind": "blob",
+    "chunks": [
+      "cff243672cb4d62aa3bd080945485e814e880f1dc20497ba4a490c8da63469c3"
+    ],
+    "sha256": "cff243672cb4d62aa3bd080945485e814e880f1dc20497ba4a490c8da63469c3",
+    "bytes": 16308
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/types.js",
+    "kind": "blob",
+    "chunks": [
+      "c88fa1785f24aa08858d9e68a0abc43ffd5d3ea3914b3f6ac82f5ee629687188"
+    ],
+    "sha256": "c88fa1785f24aa08858d9e68a0abc43ffd5d3ea3914b3f6ac82f5ee629687188",
+    "bytes": 823
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "f9204454a8c81e3fd4a2b1d797b4bf99e35ab62d97efaee3fefca6a3139b6f0f"
+    ],
+    "sha256": "f9204454a8c81e3fd4a2b1d797b4bf99e35ab62d97efaee3fefca6a3139b6f0f",
+    "bytes": 1005
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/version.js",
+    "kind": "blob",
+    "chunks": [
+      "fa85ffccac962e2fe13f05cd156844ec341d40bae1f697caf9a92d0a7ad496b8"
+    ],
+    "sha256": "fa85ffccac962e2fe13f05cd156844ec341d40bae1f697caf9a92d0a7ad496b8",
+    "bytes": 907
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/detectors/EnvDetector.js",
+    "kind": "blob",
+    "chunks": [
+      "3181e7144772b0a1515d9b37c86bed4848e9abfdf8d2b051149c1d75c4b57fbf"
+    ],
+    "sha256": "3181e7144772b0a1515d9b37c86bed4848e9abfdf8d2b051149c1d75c4b57fbf",
+    "bytes": 5478
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/detectors/NoopDetector.js",
+    "kind": "blob",
+    "chunks": [
+      "6d86ca4d2bb2a7ef533483f9d7b122787723ce540dfffe8c0f33f36b4d78a98f"
+    ],
+    "sha256": "6d86ca4d2bb2a7ef533483f9d7b122787723ce540dfffe8c0f33f36b4d78a98f",
+    "bytes": 984
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/detectors/index.js",
+    "kind": "blob",
+    "chunks": [
+      "0899ab0d017716577053191d90b14772ffe7701d5466530f5678488149957245"
+    ],
+    "sha256": "0899ab0d017716577053191d90b14772ffe7701d5466530f5678488149957245",
+    "bytes": 1014
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/detectors/platform/index.js",
+    "kind": "blob",
+    "chunks": [
+      "b632ec7311d993cda573335186ddba39343d8176bd29d528879d9539aa48f430"
+    ],
+    "sha256": "b632ec7311d993cda573335186ddba39343d8176bd29d528879d9539aa48f430",
+    "bytes": 927
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/detectors/platform/browser/HostDetector.js",
+    "kind": "blob",
+    "chunks": [
+      "ada40d16025c0009bcc27226645266c86cf75fed76da0989941721db9f3be220"
+    ],
+    "sha256": "ada40d16025c0009bcc27226645266c86cf75fed76da0989941721db9f3be220",
+    "bytes": 939
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/detectors/platform/browser/OSDetector.js",
+    "kind": "blob",
+    "chunks": [
+      "ccb15d65790cfc619c9eab838044e6b18620e73b40f6948120d544e997a87dd6"
+    ],
+    "sha256": "ccb15d65790cfc619c9eab838044e6b18620e73b40f6948120d544e997a87dd6",
+    "bytes": 935
+  },
+  {
+    "path": "resources/app/node_modules/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources/build/esm/detectors/platform/browser/ProcessDetector.js",
+    "kind": "blob",
+    "chunks": [
+      "8e6a84dfc8089a377af713adce8ccecc15afc67d74bf630b7d8e7d60ba5bd96f"
+    ],
+    "sha256": "8e6a84dfc8089a377af713adce8ccecc15afc67d74bf630b7d8e7d60ba5bd96f",
+    "bytes": 945
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/microsoft-authentication/dist/extension.js",
+  "entry": "src/extensions/extension-735c9c23/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "1ef79f175c9e77c75d06b321c90b35ee2666e0bb37b671a2ae5030723c8262d5",
+  "unitCount": 15,
+  "maxUnitBytes": 36798,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/extension-735c9c23/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

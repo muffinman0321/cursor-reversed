@@ -1,0 +1,29 @@
+import { operate, Observable, from } from '../Observable.js';
+import { noop } from '../util/noop.js';
+export function bufferWhen(closingSelector) {
+    return (source) => new Observable((subscriber) => {
+        let buffer = null;
+        let closingSubscriber = null;
+        const openBuffer = () => {
+            closingSubscriber?.unsubscribe();
+            const b = buffer;
+            buffer = [];
+            b && subscriber.next(b);
+            from(closingSelector()).subscribe((closingSubscriber = operate({
+                destination: subscriber,
+                next: openBuffer,
+                complete: noop,
+            })));
+        };
+        openBuffer();
+        source.subscribe(operate({
+            destination: subscriber,
+            next: (value) => buffer?.push(value),
+            complete: () => {
+                buffer && subscriber.next(buffer);
+                subscriber.complete();
+            },
+            finalize: () => (buffer = closingSubscriber = null),
+        }));
+    });
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/bufferWhen.js.map

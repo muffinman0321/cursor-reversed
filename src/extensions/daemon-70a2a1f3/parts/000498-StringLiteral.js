@@ -1,0 +1,1 @@
+"../../node_modules/.pnpm/image-q@4.0.0/node_modules/image-q/dist/cjs/image-q.cjs"(exports2, module2

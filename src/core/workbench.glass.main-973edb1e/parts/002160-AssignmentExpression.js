@@ -1,0 +1,1 @@
+dgs = Ae([F(0, ob), F(1, Ple), F(2, Ni), F(3, Vr), F(4, kr), F(5, yd), F(6, qh), F(7, qwl)], dgs), Cn(BPn, dgs, 1)

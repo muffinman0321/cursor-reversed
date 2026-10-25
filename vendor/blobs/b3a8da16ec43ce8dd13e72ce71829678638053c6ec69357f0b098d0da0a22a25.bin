@@ -1,0 +1,5 @@
+{
+  "name": "@vscode/vsce-sign",
+  "version": "2.0.0",
+  "description": "Stub package to replace @vscode/vsce-sign, which is a transitive dependency (via node-ovsx-sign -> @vscode/vsce) that is never used in this codebase. Its postinstall script fails on darwin-universal because no native binary is published for that target."
+}

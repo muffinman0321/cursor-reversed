@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/github/dist/extension.js",
+  "entry": "src/extensions/extension-458ebe69/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "14a602af18410f03483fec91a5921a775fbcb31a40ec6651e68f81c5188e9ab4",
+  "unitCount": 21,
+  "maxUnitBytes": 36778,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/extension-458ebe69/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

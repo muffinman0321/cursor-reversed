@@ -1,0 +1,1298 @@
+[
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/index.js",
+    "kind": "blob",
+    "chunks": [
+      "655afeff5179b539455f91f3a75881cf2e98d7fff5b0d850da71f953d47784cc"
+    ],
+    "sha256": "655afeff5179b539455f91f3a75881cf2e98d7fff5b0d850da71f953d47784cc",
+    "bytes": 867
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/browser/index.js",
+    "kind": "blob",
+    "chunks": [
+      "b1ec6d94012c976462b8b933e5c15e4fc85381ad0bab010de6409883fa588e48"
+    ],
+    "sha256": "b1ec6d94012c976462b8b933e5c15e4fc85381ad0bab010de6409883fa588e48",
+    "bytes": 921
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/browser/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "f2e1e0e29e6a554e75f3ae9e2450613a09648712ea9606f0ccf58c2cf505bb00"
+    ],
+    "sha256": "f2e1e0e29e6a554e75f3ae9e2450613a09648712ea9606f0ccf58c2cf505bb00",
+    "bytes": 2206
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/browser/noop-normalize.js",
+    "kind": "blob",
+    "chunks": [
+      "384959c857cc73a3bc64575526aeec4ef98f891360c77ca316c3b2e140bb8eae"
+    ],
+    "sha256": "384959c857cc73a3bc64575526aeec4ef98f891360c77ca316c3b2e140bb8eae",
+    "bytes": 1583
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/node/ModuleNameTrie.js",
+    "kind": "blob",
+    "chunks": [
+      "d452f756b3fc134584bbe97d4e4be7d3cbf86f49c2e38dafa0a383efa7305bc0"
+    ],
+    "sha256": "d452f756b3fc134584bbe97d4e4be7d3cbf86f49c2e38dafa0a383efa7305bc0",
+    "bytes": 5741
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/node/RequireInTheMiddleSingleton.js",
+    "kind": "blob",
+    "chunks": [
+      "743d5cea49d360f81fb44eaca867e46a2e175cb521204aa3fdd4830beeba174f"
+    ],
+    "sha256": "743d5cea49d360f81fb44eaca867e46a2e175cb521204aa3fdd4830beeba174f",
+    "bytes": 5602
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/node/index.js",
+    "kind": "blob",
+    "chunks": [
+      "15d120456c046f3110c4ba60758232c0d68119e2e0143bc6c468d67f63081f94"
+    ],
+    "sha256": "15d120456c046f3110c4ba60758232c0d68119e2e0143bc6c468d67f63081f94",
+    "bytes": 913
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/node/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "b0491980ab86df488870ddb88cf332f5ce7fc408db2cd0348e58324d8cbad4a8"
+    ],
+    "sha256": "b0491980ab86df488870ddb88cf332f5ce7fc408db2cd0348e58324d8cbad4a8",
+    "bytes": 16029
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/node/normalize.js",
+    "kind": "blob",
+    "chunks": [
+      "b5d868c6900a27e727d6d93d4187de1c47425cc17e2dfb9307faa9236fb64ecb"
+    ],
+    "sha256": "b5d868c6900a27e727d6d93d4187de1c47425cc17e2dfb9307faa9236fb64ecb",
+    "bytes": 853
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/autoLoader.js",
+    "kind": "blob",
+    "chunks": [
+      "d51d5242034a53ead86b939f6f32944b70c5be9801e444c55bb654b7625a4b92"
+    ],
+    "sha256": "d51d5242034a53ead86b939f6f32944b70c5be9801e444c55bb654b7625a4b92",
+    "bytes": 1793
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/autoLoaderUtils.js",
+    "kind": "blob",
+    "chunks": [
+      "c614cd8e749834cd01ac19ee6324c2e8335846316009c70e1a63045daa069e96"
+    ],
+    "sha256": "c614cd8e749834cd01ac19ee6324c2e8335846316009c70e1a63045daa069e96",
+    "bytes": 2072
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/index.js",
+    "kind": "blob",
+    "chunks": [
+      "02a8be07a91dbb04dd934228bd091eb5756528d5c1f7cae2caabcfb20877953e"
+    ],
+    "sha256": "02a8be07a91dbb04dd934228bd091eb5756528d5c1f7cae2caabcfb20877953e",
+    "bytes": 1182
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "5ef0b585d7e61c37bdfcf7438085e33af3a593c01cbee2087e51099aa1b3ca98"
+    ],
+    "sha256": "5ef0b585d7e61c37bdfcf7438085e33af3a593c01cbee2087e51099aa1b3ca98",
+    "bytes": 5017
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/instrumentationNodeModuleDefinition.js",
+    "kind": "blob",
+    "chunks": [
+      "6fd2086f8bf4c03cb642217724a41fa293075ecfbfae5979a9a4eae2f850d1af"
+    ],
+    "sha256": "6fd2086f8bf4c03cb642217724a41fa293075ecfbfae5979a9a4eae2f850d1af",
+    "bytes": 1275
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/instrumentationNodeModuleFile.js",
+    "kind": "blob",
+    "chunks": [
+      "be0f16bd230557df8f6e670e15137d40f99eaa8667445be8824abd8cc737e0fc"
+    ],
+    "sha256": "be0f16bd230557df8f6e670e15137d40f99eaa8667445be8824abd8cc737e0fc",
+    "bytes": 1279
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/types.js",
+    "kind": "blob",
+    "chunks": [
+      "b4dffd9b56c67e0de901982bd53ea91e68a8021f3232c1d9b60cf79fdf647d68"
+    ],
+    "sha256": "b4dffd9b56c67e0de901982bd53ea91e68a8021f3232c1d9b60cf79fdf647d68",
+    "bytes": 815
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/types_internal.js",
+    "kind": "blob",
+    "chunks": [
+      "32280b6d51072319d38f4ef84e7be06979a5c3c1b52f6dd67b343f0e31eeaede"
+    ],
+    "sha256": "32280b6d51072319d38f4ef84e7be06979a5c3c1b52f6dd67b343f0e31eeaede",
+    "bytes": 824
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "ca52cc96a7084096a03e55f601c57a49c7b5f0023c5c86b4d41210d5893b3409"
+    ],
+    "sha256": "ca52cc96a7084096a03e55f601c57a49c7b5f0023c5c86b4d41210d5893b3409",
+    "bytes": 2415
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/version.js",
+    "kind": "blob",
+    "chunks": [
+      "a19ff71debe45a3d32bad0f218e3042688f014c88560cc37f1d5e9b9393197e1"
+    ],
+    "sha256": "a19ff71debe45a3d32bad0f218e3042688f014c88560cc37f1d5e9b9393197e1",
+    "bytes": 900
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/platform/index.js",
+    "kind": "blob",
+    "chunks": [
+      "68ff212900efcb75778fbf0ecc41c7ea444facd65b29e4005e8dd6a5c8ac48c6"
+    ],
+    "sha256": "68ff212900efcb75778fbf0ecc41c7ea444facd65b29e4005e8dd6a5c8ac48c6",
+    "bytes": 870
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/platform/browser/index.js",
+    "kind": "blob",
+    "chunks": [
+      "70578e3a98cc16f3102903273bf415a9bc06de69503f8298092ebe9915f5420b"
+    ],
+    "sha256": "70578e3a98cc16f3102903273bf415a9bc06de69503f8298092ebe9915f5420b",
+    "bytes": 924
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/platform/browser/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "e703b269d490fa67d63773706825576248061b3a474f3a850577348fe1224bb6"
+    ],
+    "sha256": "e703b269d490fa67d63773706825576248061b3a474f3a850577348fe1224bb6",
+    "bytes": 1244
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/platform/browser/noop-normalize.js",
+    "kind": "blob",
+    "chunks": [
+      "678ab2b0165547c19acafe13dfb2cca92e1be3b15a4731555e3748de0279bcb0"
+    ],
+    "sha256": "678ab2b0165547c19acafe13dfb2cca92e1be3b15a4731555e3748de0279bcb0",
+    "bytes": 1586
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/platform/node/ModuleNameTrie.js",
+    "kind": "blob",
+    "chunks": [
+      "52626516b86d5aaf9acd633689319c76ecd55d5c7d0d3652a9f7aff1bc3f1e1c"
+    ],
+    "sha256": "52626516b86d5aaf9acd633689319c76ecd55d5c7d0d3652a9f7aff1bc3f1e1c",
+    "bytes": 3123
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/platform/node/RequireInTheMiddleSingleton.js",
+    "kind": "blob",
+    "chunks": [
+      "49dcda7ae0211d75299bd6399d547c8a00f18b0fb0480529587e802b7c97361c"
+    ],
+    "sha256": "49dcda7ae0211d75299bd6399d547c8a00f18b0fb0480529587e802b7c97361c",
+    "bytes": 4314
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/platform/node/index.js",
+    "kind": "blob",
+    "chunks": [
+      "8a4ae5c9e4575ed352937d9d453a47a41ce736e24feac9b64e3ae96984223960"
+    ],
+    "sha256": "8a4ae5c9e4575ed352937d9d453a47a41ce736e24feac9b64e3ae96984223960",
+    "bytes": 916
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/platform/node/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "7b4edb9f015f09ef75e8822eaa696a9e8630328417a41e0daffdf931f4c24f1e"
+    ],
+    "sha256": "7b4edb9f015f09ef75e8822eaa696a9e8630328417a41e0daffdf931f4c24f1e",
+    "bytes": 11631
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esnext/platform/node/normalize.js",
+    "kind": "blob",
+    "chunks": [
+      "2c442e643848391bf4fe32e018ca50af4c6964c35b598ddde6d3525859b05791"
+    ],
+    "sha256": "2c442e643848391bf4fe32e018ca50af4c6964c35b598ddde6d3525859b05791",
+    "bytes": 856
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/autoLoader.js",
+    "kind": "blob",
+    "chunks": [
+      "caf728e6738f9d2ee0ca6106ff8c1b4c6b5255b0b559b415c610aa7c690d8b78"
+    ],
+    "sha256": "caf728e6738f9d2ee0ca6106ff8c1b4c6b5255b0b559b415c610aa7c690d8b78",
+    "bytes": 2002
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/autoLoaderUtils.js",
+    "kind": "blob",
+    "chunks": [
+      "57b69789323b0a1b5d03ec74e4b5ca21779b9587e73acdd5d338cd00a8b0863d"
+    ],
+    "sha256": "57b69789323b0a1b5d03ec74e4b5ca21779b9587e73acdd5d338cd00a8b0863d",
+    "bytes": 2323
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/index.js",
+    "kind": "blob",
+    "chunks": [
+      "c9c18ea6d424c6cfab4076690188f04c28d3209d9165a96ed79a30eb340c56aa"
+    ],
+    "sha256": "c9c18ea6d424c6cfab4076690188f04c28d3209d9165a96ed79a30eb340c56aa",
+    "bytes": 2493
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "6dfb1c8bc92517f11308e8538878456cc2ac04420902750e59ff6345c4b29580"
+    ],
+    "sha256": "6dfb1c8bc92517f11308e8538878456cc2ac04420902750e59ff6345c4b29580",
+    "bytes": 5206
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/instrumentationNodeModuleDefinition.js",
+    "kind": "blob",
+    "chunks": [
+      "0920e559c409dd164e9ba1e75a83361b9fc5d9a1150dcd32dd1c8bb734b0b991"
+    ],
+    "sha256": "0920e559c409dd164e9ba1e75a83361b9fc5d9a1150dcd32dd1c8bb734b0b991",
+    "bytes": 1479
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/instrumentationNodeModuleFile.js",
+    "kind": "blob",
+    "chunks": [
+      "964217f0af8c2c2ea913ccd1a5704a3ed871e21a5085cfa6550a96c75d0e4936"
+    ],
+    "sha256": "964217f0af8c2c2ea913ccd1a5704a3ed871e21a5085cfa6550a96c75d0e4936",
+    "bytes": 1477
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/types.js",
+    "kind": "blob",
+    "chunks": [
+      "58048969d83866a99c8350cfa20b1b32da78ad5206aaf28edcc5b45239f2fa79"
+    ],
+    "sha256": "58048969d83866a99c8350cfa20b1b32da78ad5206aaf28edcc5b45239f2fa79",
+    "bytes": 878
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/types_internal.js",
+    "kind": "blob",
+    "chunks": [
+      "bd4d3927da8a2d6f7f2fada08ec0d616574f271cdb7aedbd5701ccec653e87e0"
+    ],
+    "sha256": "bd4d3927da8a2d6f7f2fada08ec0d616574f271cdb7aedbd5701ccec653e87e0",
+    "bytes": 887
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "fff110c374f7ddd90078250f616b8ad97501bf79a33057716d8321e708b166fe"
+    ],
+    "sha256": "fff110c374f7ddd90078250f616b8ad97501bf79a33057716d8321e708b166fe",
+    "bytes": 2722
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/version.js",
+    "kind": "blob",
+    "chunks": [
+      "abf9cc6943bb1a060954efc507c2732b81a7ea7e651a451a12f754c601a72246"
+    ],
+    "sha256": "abf9cc6943bb1a060954efc507c2732b81a7ea7e651a451a12f754c601a72246",
+    "bytes": 995
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/platform/index.js",
+    "kind": "blob",
+    "chunks": [
+      "64c7b1ce6e43a52f33e5a0c62674c1373674a5bacdbbba299b2e83ad27c9fd76"
+    ],
+    "sha256": "64c7b1ce6e43a52f33e5a0c62674c1373674a5bacdbbba299b2e83ad27c9fd76",
+    "bytes": 1225
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/platform/browser/index.js",
+    "kind": "blob",
+    "chunks": [
+      "a05c75417d490d2ab634f285e3249e9ed0f6152d6e23fba387591aa199c24366"
+    ],
+    "sha256": "a05c75417d490d2ab634f285e3249e9ed0f6152d6e23fba387591aa199c24366",
+    "bytes": 1328
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/platform/browser/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "c0345d9a46a739516c01a3748c2dec760ef620bd6f42ad1bda64db88fecc3387"
+    ],
+    "sha256": "c0345d9a46a739516c01a3748c2dec760ef620bd6f42ad1bda64db88fecc3387",
+    "bytes": 1413
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/platform/browser/noop-normalize.js",
+    "kind": "blob",
+    "chunks": [
+      "85b757245d38dbb8a100dd731659c4d8c3e5ad04cbf960914bd60b0e5e262aae"
+    ],
+    "sha256": "85b757245d38dbb8a100dd731659c4d8c3e5ad04cbf960914bd60b0e5e262aae",
+    "bytes": 1720
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/platform/node/ModuleNameTrie.js",
+    "kind": "blob",
+    "chunks": [
+      "72f915208da4e2effacf463c37c57ae12308d3a7d2a8df32da1ef9fc8347dee3"
+    ],
+    "sha256": "72f915208da4e2effacf463c37c57ae12308d3a7d2a8df32da1ef9fc8347dee3",
+    "bytes": 3305
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/platform/node/RequireInTheMiddleSingleton.js",
+    "kind": "blob",
+    "chunks": [
+      "9f9631fd34cfa3da36c85d8c015e792023cc9a5c0596b9086e25346ee58f0363"
+    ],
+    "sha256": "9f9631fd34cfa3da36c85d8c015e792023cc9a5c0596b9086e25346ee58f0363",
+    "bytes": 4571
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/platform/node/index.js",
+    "kind": "blob",
+    "chunks": [
+      "0c31910081c1f6b7d5a088183dd5cbc3c64f584961e17a0c65f20bebd823cd50"
+    ],
+    "sha256": "0c31910081c1f6b7d5a088183dd5cbc3c64f584961e17a0c65f20bebd823cd50",
+    "bytes": 1310
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/platform/node/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "6b1d8ed189a466f78258026166b6f64df1f2d3c576cb202333097d1e7011e546"
+    ],
+    "sha256": "6b1d8ed189a466f78258026166b6f64df1f2d3c576cb202333097d1e7011e546",
+    "bytes": 11975
+  },
+  {
+    "path": "resources/app/node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/src/platform/node/normalize.js",
+    "kind": "blob",
+    "chunks": [
+      "1515b4ea51b5aa4069dcd9c9431311c0eb0718fb3280a5a52fa019f7b4d7311f"
+    ],
+    "sha256": "1515b4ea51b5aa4069dcd9c9431311c0eb0718fb3280a5a52fa019f7b4d7311f",
+    "bytes": 1068
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "f3df0b92efcd9d8cc0de5a36c151569a12a647d65b851abbb696ef7b13dee10b"
+    ],
+    "sha256": "f3df0b92efcd9d8cc0de5a36c151569a12a647d65b851abbb696ef7b13dee10b",
+    "bytes": 1093
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/package.json",
+    "kind": "blob",
+    "chunks": [
+      "e3a7cfd9c6173411a845f6ca29da645aa8d843f8bfe4c2c6e9902203cd433ca0"
+    ],
+    "sha256": "e3a7cfd9c6173411a845f6ca29da645aa8d843f8bfe4c2c6e9902203cd433ca0",
+    "bytes": 3101
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/client.js",
+    "kind": "blob",
+    "chunks": [
+      "f90564662e5900350734007616ff9bdc7ab0db1754a8bccca08fd8cb05301113"
+    ],
+    "sha256": "f90564662e5900350734007616ff9bdc7ab0db1754a8bccca08fd8cb05301113",
+    "bytes": 3814
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/debug-build.js",
+    "kind": "blob",
+    "chunks": [
+      "1015958aae10fbd5930dcf1687ab4967cd30d41baf526a3327755ad0455525b0"
+    ],
+    "sha256": "1015958aae10fbd5930dcf1687ab4967cd30d41baf526a3327755ad0455525b0",
+    "bytes": 656
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/diagnose-sdk.js",
+    "kind": "blob",
+    "chunks": [
+      "0b62f8c93c8c19ba48c624bd1cb53b876a982fd281a06f2c80d35bebf0f551a2"
+    ],
+    "sha256": "0b62f8c93c8c19ba48c624bd1cb53b876a982fd281a06f2c80d35bebf0f551a2",
+    "bytes": 2006
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/eventbuilder.js",
+    "kind": "blob",
+    "chunks": [
+      "b1e111c8684e03b8c49f1251d391e7cfa174923b614fde172fbdbb374a8332ed"
+    ],
+    "sha256": "b1e111c8684e03b8c49f1251d391e7cfa174923b614fde172fbdbb374a8332ed",
+    "bytes": 12168
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/feedbackAsync.js",
+    "kind": "blob",
+    "chunks": [
+      "468527ab232aa14e7fb1e0bd0c08cdeb4a32babb02136158817f21ac0c6e70ff"
+    ],
+    "sha256": "468527ab232aa14e7fb1e0bd0c08cdeb4a32babb02136158817f21ac0c6e70ff",
+    "bytes": 692
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/feedbackSync.js",
+    "kind": "blob",
+    "chunks": [
+      "b0e731693e2a3761c683d81b2ad1118638ab1aecafb4388d9a254e24eeb65518"
+    ],
+    "sha256": "b0e731693e2a3761c683d81b2ad1118638ab1aecafb4388d9a254e24eeb65518",
+    "bytes": 625
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/helpers.js",
+    "kind": "blob",
+    "chunks": [
+      "7387d32a36af595727823d97fd67ae60fe68faff17f71f0608b3c3f168286781"
+    ],
+    "sha256": "7387d32a36af595727823d97fd67ae60fe68faff17f71f0608b3c3f168286781",
+    "bytes": 5427
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/index.js",
+    "kind": "blob",
+    "chunks": [
+      "5ecf901834c9f01f480cf5e0e1f694ba6b13826ac87b5d8fae35cbf77d23a372"
+    ],
+    "sha256": "5ecf901834c9f01f480cf5e0e1f694ba6b13826ac87b5d8fae35cbf77d23a372",
+    "bytes": 10392
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/report-dialog.js",
+    "kind": "blob",
+    "chunks": [
+      "334a803bd2fe6c12f181c92c6cf5474d3dc9397aeb82d9e896489df1bebe6add"
+    ],
+    "sha256": "334a803bd2fe6c12f181c92c6cf5474d3dc9397aeb82d9e896489df1bebe6add",
+    "bytes": 2036
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/sdk.js",
+    "kind": "blob",
+    "chunks": [
+      "93aafb809db4f674fa23dfc464fd253d30ac6cb628e3d217675aa151b7cf3788"
+    ],
+    "sha256": "93aafb809db4f674fa23dfc464fd253d30ac6cb628e3d217675aa151b7cf3788",
+    "bytes": 4189
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/stack-parsers.js",
+    "kind": "blob",
+    "chunks": [
+      "af03ce72e940094cff04be230a4a6e87cefd1f72a688830d0bbb450bf02c3733"
+    ],
+    "sha256": "af03ce72e940094cff04be230a4a6e87cefd1f72a688830d0bbb450bf02c3733",
+    "bytes": 7520
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/userfeedback.js",
+    "kind": "blob",
+    "chunks": [
+      "2c018205a37fd6d523a9e49c27751a88874f208d806b6d1f94c5c2a315f46bc0"
+    ],
+    "sha256": "2c018205a37fd6d523a9e49c27751a88874f208d806b6d1f94c5c2a315f46bc0",
+    "bytes": 1036
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/breadcrumbs.js",
+    "kind": "blob",
+    "chunks": [
+      "1504edb5b38f2f2fcb4aef3674609be80a4125fa0b82a775208fc17fa3e1bb79"
+    ],
+    "sha256": "1504edb5b38f2f2fcb4aef3674609be80a4125fa0b82a775208fc17fa3e1bb79",
+    "bytes": 9207
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/browserapierrors.js",
+    "kind": "blob",
+    "chunks": [
+      "320e368ecda3e3db29ca770338c330f1c873e4ff0ea18006529d8dddda748648"
+    ],
+    "sha256": "320e368ecda3e3db29ca770338c330f1c873e4ff0ea18006529d8dddda748648",
+    "bytes": 8397
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/browsersession.js",
+    "kind": "blob",
+    "chunks": [
+      "4a405fe66f674b10c609b7df77680f32cfde6bdf9191735e41b2ed7cf9c6057c"
+    ],
+    "sha256": "4a405fe66f674b10c609b7df77680f32cfde6bdf9191735e41b2ed7cf9c6057c",
+    "bytes": 1927
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/contextlines.js",
+    "kind": "blob",
+    "chunks": [
+      "0895177a1ca27a9f5a70a9917a14d2fe5c8b901599fd5f8284096a037dcf9ece"
+    ],
+    "sha256": "0895177a1ca27a9f5a70a9917a14d2fe5c8b901599fd5f8284096a037dcf9ece",
+    "bytes": 2599
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/globalhandlers.js",
+    "kind": "blob",
+    "chunks": [
+      "6d9edd64f4fe49789801e587a842a31182459333bb7901d9f6c3592427849d21"
+    ],
+    "sha256": "6d9edd64f4fe49789801e587a842a31182459333bb7901d9f6c3592427849d21",
+    "bytes": 6265
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/graphqlClient.js",
+    "kind": "blob",
+    "chunks": [
+      "27117361627124a81f1ef34393d3b63309b8973b4cc8d655b7434c9e73ed8911"
+    ],
+    "sha256": "27117361627124a81f1ef34393d3b63309b8973b4cc8d655b7434c9e73ed8911",
+    "bytes": 5663
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/httpclient.js",
+    "kind": "blob",
+    "chunks": [
+      "0fa7100d374d67cb2114e3ca8b751d77231fda8d3915b66eb021e813f472bcdb"
+    ],
+    "sha256": "0fa7100d374d67cb2114e3ca8b751d77231fda8d3915b66eb021e813f472bcdb",
+    "bytes": 9806
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/httpcontext.js",
+    "kind": "blob",
+    "chunks": [
+      "2ed895b38bef0a16bef8c6375d6d3f3fc6c8702e2124c5aad0247c4aa80c70ed"
+    ],
+    "sha256": "2ed895b38bef0a16bef8c6375d6d3f3fc6c8702e2124c5aad0247c4aa80c70ed",
+    "bytes": 1051
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/linkederrors.js",
+    "kind": "blob",
+    "chunks": [
+      "fbbc95d4c5e4fd813ff9c2296624ef8d5e58066712d38bc0eb2758f9cb414b5c"
+    ],
+    "sha256": "fbbc95d4c5e4fd813ff9c2296624ef8d5e58066712d38bc0eb2758f9cb414b5c",
+    "bytes": 1205
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/reportingobserver.js",
+    "kind": "blob",
+    "chunks": [
+      "f99d8cca4508ab11001f4c5f7dc729de41b8e3b9071b60dfaec9c01b8efd75de"
+    ],
+    "sha256": "f99d8cca4508ab11001f4c5f7dc729de41b8e3b9071b60dfaec9c01b8efd75de",
+    "bytes": 2344
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/spotlight.js",
+    "kind": "blob",
+    "chunks": [
+      "40768021a0864df0ec1b6bb8e8b69eba473fbb5ad567fbeb41bdf265b2394a00"
+    ],
+    "sha256": "40768021a0864df0ec1b6bb8e8b69eba473fbb5ad567fbeb41bdf265b2394a00",
+    "bytes": 2809
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/webWorker.js",
+    "kind": "blob",
+    "chunks": [
+      "a5264f1caa6d05b8559ed62a9e9200d40d283fdab901c3569f5b1c319db47037"
+    ],
+    "sha256": "a5264f1caa6d05b8559ed62a9e9200d40d283fdab901c3569f5b1c319db47037",
+    "bytes": 8459
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/featureFlags/growthbook/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "5f492e3def2c66ec861056abfdcbb84632f49b00639275e7b4bdc1c3bc8409d0"
+    ],
+    "sha256": "5f492e3def2c66ec861056abfdcbb84632f49b00639275e7b4bdc1c3bc8409d0",
+    "bytes": 1061
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/featureFlags/launchdarkly/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "5f7b9a02280909cfb23eac411a355aac819ad6660591bc34d7b7a1e028c7df0c"
+    ],
+    "sha256": "5f7b9a02280909cfb23eac411a355aac819ad6660591bc34d7b7a1e028c7df0c",
+    "bytes": 2018
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/featureFlags/openfeature/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "e345eaab5a0b24589266e2c4a24fed7cf6b8eb9a8b12b135dfa7220f4c9c2bce"
+    ],
+    "sha256": "e345eaab5a0b24589266e2c4a24fed7cf6b8eb9a8b12b135dfa7220f4c9c2bce",
+    "bytes": 1298
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/featureFlags/statsig/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "34c64ea885cd05cdfe379a206d0eb352100ded665cfb2690ed50416ecd71f56b"
+    ],
+    "sha256": "34c64ea885cd05cdfe379a206d0eb352100ded665cfb2690ed50416ecd71f56b",
+    "bytes": 1654
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/integrations/featureFlags/unleash/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "389fa8aa5324a6fe2c749ad5825b2988eaf28da447cc7bfa1375f7af238207ee"
+    ],
+    "sha256": "389fa8aa5324a6fe2c749ad5825b2988eaf28da447cc7bfa1375f7af238207ee",
+    "bytes": 2620
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/profiling/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "6a8eb1e6ca7c0672ab41cfd292b45596bd321554d59d0deb4d6f69186108835c"
+    ],
+    "sha256": "6a8eb1e6ca7c0672ab41cfd292b45596bd321554d59d0deb4d6f69186108835c",
+    "bytes": 5916
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/profiling/startProfileForSpan.js",
+    "kind": "blob",
+    "chunks": [
+      "06e214bfbe3224c79049207f30dfb3b06ef7dde2f523973ef43dcf6a84b6f5f8"
+    ],
+    "sha256": "06e214bfbe3224c79049207f30dfb3b06ef7dde2f523973ef43dcf6a84b6f5f8",
+    "bytes": 5780
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/profiling/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "6e7411f73e2babdce1c1aa917cf4a6dff8c9871c9c7dc63691350908c5b45b6d"
+    ],
+    "sha256": "6e7411f73e2babdce1c1aa917cf4a6dff8c9871c9c7dc63691350908c5b45b6d",
+    "bytes": 25188
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/profiling/lifecycleMode/traceLifecycleProfiler.js",
+    "kind": "blob",
+    "chunks": [
+      "ca65eb090e0bef76fb081746a49fef22bd8de23e1645399b95b2e569f380ecd7"
+    ],
+    "sha256": "ca65eb090e0bef76fb081746a49fef22bd8de23e1645399b95b2e569f380ecd7",
+    "bytes": 10317
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/tracing/backgroundtab.js",
+    "kind": "blob",
+    "chunks": [
+      "fa000d3b14238299b9aea5969da0e555d6b9a39ecc086e7b39db33a0f7a0515c"
+    ],
+    "sha256": "fa000d3b14238299b9aea5969da0e555d6b9a39ecc086e7b39db33a0f7a0515c",
+    "bytes": 1739
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/tracing/browserTracingIntegration.js",
+    "kind": "blob",
+    "chunks": [
+      "a811336b570adcab2448ef196acf18c778880986fa7aa62cec998fa6ca5606cf"
+    ],
+    "sha256": "a811336b570adcab2448ef196acf18c778880986fa7aa62cec998fa6ca5606cf",
+    "bytes": 20246
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/tracing/linkedTraces.js",
+    "kind": "blob",
+    "chunks": [
+      "c74d5cb824deaa86e876294ed43581952fcb9c6df5c7cf5dae2864a888dba937"
+    ],
+    "sha256": "c74d5cb824deaa86e876294ed43581952fcb9c6df5c7cf5dae2864a888dba937",
+    "bytes": 8403
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/tracing/reportPageLoaded.js",
+    "kind": "blob",
+    "chunks": [
+      "f4f298e06e957861c3e9702e43b6653014cbe1a03dcb0adb8f292e75253d8b66"
+    ],
+    "sha256": "f4f298e06e957861c3e9702e43b6653014cbe1a03dcb0adb8f292e75253d8b66",
+    "bytes": 907
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/tracing/request.js",
+    "kind": "blob",
+    "chunks": [
+      "71fa3d724d02e92fd866fbf804e702b0a133757484aff1363236c4c7c47c9532"
+    ],
+    "sha256": "71fa3d724d02e92fd866fbf804e702b0a133757484aff1363236c4c7c47c9532",
+    "bytes": 11441
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/tracing/setActiveSpan.js",
+    "kind": "blob",
+    "chunks": [
+      "d908e566284e90c3f60313cd0d74283f53891a51e10e44d0d3db013ee2567002"
+    ],
+    "sha256": "d908e566284e90c3f60313cd0d74283f53891a51e10e44d0d3db013ee2567002",
+    "bytes": 2676
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/tracing/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "e46a796cefbcdbb5e838b7b75ba6c6f2800de076dc7a58a35f5f55fd6a677dbf"
+    ],
+    "sha256": "e46a796cefbcdbb5e838b7b75ba6c6f2800de076dc7a58a35f5f55fd6a677dbf",
+    "bytes": 1638
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/transports/fetch.js",
+    "kind": "blob",
+    "chunks": [
+      "0e712a56ce731396b627c8531f862d34a3537c6eb3a79158aca9c5531f27d0b5"
+    ],
+    "sha256": "0e712a56ce731396b627c8531f862d34a3537c6eb3a79158aca9c5531f27d0b5",
+    "bytes": 2864
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/transports/offline.js",
+    "kind": "blob",
+    "chunks": [
+      "dd005141f4c7420b9c620ea81d614d5a2f2725dd0eba0899cdcf7529f9c80a27"
+    ],
+    "sha256": "dd005141f4c7420b9c620ea81d614d5a2f2725dd0eba0899cdcf7529f9c80a27",
+    "bytes": 4943
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/utils/detectBrowserExtension.js",
+    "kind": "blob",
+    "chunks": [
+      "9e75986f718645cf923fea94b07192396297030023d9e02053318f4400b2b82a"
+    ],
+    "sha256": "9e75986f718645cf923fea94b07192396297030023d9e02053318f4400b2b82a",
+    "bytes": 2163
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/dev/utils/lazyLoadIntegration.js",
+    "kind": "blob",
+    "chunks": [
+      "5f51bdf02fc21a0d961425a3bd4ebc0e198446cbac2c04de2e65df1f63b464de"
+    ],
+    "sha256": "5f51bdf02fc21a0d961425a3bd4ebc0e198446cbac2c04de2e65df1f63b464de",
+    "bytes": 3640
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/client.js",
+    "kind": "blob",
+    "chunks": [
+      "8a0f248bb183ebc88d796264fe4bd3c59609b70113f44f62d7383e565327b0f6"
+    ],
+    "sha256": "8a0f248bb183ebc88d796264fe4bd3c59609b70113f44f62d7383e565327b0f6",
+    "bytes": 3815
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/debug-build.js",
+    "kind": "blob",
+    "chunks": [
+      "b973355f62ea5144c44a9094bfc4937bb70514e89ca95fc1178be9d474dd02bb"
+    ],
+    "sha256": "b973355f62ea5144c44a9094bfc4937bb70514e89ca95fc1178be9d474dd02bb",
+    "bytes": 657
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/diagnose-sdk.js",
+    "kind": "blob",
+    "chunks": [
+      "763673f92ea7d95b6b850fd61981d3ffe9169e2e717745049990c4d7a7797f6c"
+    ],
+    "sha256": "763673f92ea7d95b6b850fd61981d3ffe9169e2e717745049990c4d7a7797f6c",
+    "bytes": 2007
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/eventbuilder.js",
+    "kind": "blob",
+    "chunks": [
+      "aacf630e69c0a189cf228667cd3a07a13172455a890e03b6c894b37225804f28"
+    ],
+    "sha256": "aacf630e69c0a189cf228667cd3a07a13172455a890e03b6c894b37225804f28",
+    "bytes": 12169
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/feedbackAsync.js",
+    "kind": "blob",
+    "chunks": [
+      "848c98d265482249e83ba839678ab69994cbc4929caa87ad901d8acc030ce376"
+    ],
+    "sha256": "848c98d265482249e83ba839678ab69994cbc4929caa87ad901d8acc030ce376",
+    "bytes": 693
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/feedbackSync.js",
+    "kind": "blob",
+    "chunks": [
+      "2049874eb1c261f57a0bfa3b6d4b27268890fe9c346c88b5994cb5de3af77237"
+    ],
+    "sha256": "2049874eb1c261f57a0bfa3b6d4b27268890fe9c346c88b5994cb5de3af77237",
+    "bytes": 626
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/helpers.js",
+    "kind": "blob",
+    "chunks": [
+      "65822f403d9ed659f62ce99038557e5dee830ddf3ee527e01983b78df8965f61"
+    ],
+    "sha256": "65822f403d9ed659f62ce99038557e5dee830ddf3ee527e01983b78df8965f61",
+    "bytes": 5428
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/index.js",
+    "kind": "blob",
+    "chunks": [
+      "b9b1ddae3a63acb45a7459c0f41bf184cdb90428e065aebb3654a6ddd86743ff"
+    ],
+    "sha256": "b9b1ddae3a63acb45a7459c0f41bf184cdb90428e065aebb3654a6ddd86743ff",
+    "bytes": 10393
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/report-dialog.js",
+    "kind": "blob",
+    "chunks": [
+      "f290fbe8daa72929429fb0bab673c83eee5ba3d3de596dfa98b29718660e33eb"
+    ],
+    "sha256": "f290fbe8daa72929429fb0bab673c83eee5ba3d3de596dfa98b29718660e33eb",
+    "bytes": 2037
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/sdk.js",
+    "kind": "blob",
+    "chunks": [
+      "70f5519b2901aed64c2a553fea002838b9f0891ace1f238ec416506eb46209fa"
+    ],
+    "sha256": "70f5519b2901aed64c2a553fea002838b9f0891ace1f238ec416506eb46209fa",
+    "bytes": 3825
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/stack-parsers.js",
+    "kind": "blob",
+    "chunks": [
+      "f63ed58069e9d0ea4d85cdfc9cab0e33d25b786d859654e6d6fadcba0b4164b3"
+    ],
+    "sha256": "f63ed58069e9d0ea4d85cdfc9cab0e33d25b786d859654e6d6fadcba0b4164b3",
+    "bytes": 7521
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/userfeedback.js",
+    "kind": "blob",
+    "chunks": [
+      "b24b97664b957ea5a97f07bd233bc1d99c37817d5b7c43f77184e62a0ef681e5"
+    ],
+    "sha256": "b24b97664b957ea5a97f07bd233bc1d99c37817d5b7c43f77184e62a0ef681e5",
+    "bytes": 1037
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/breadcrumbs.js",
+    "kind": "blob",
+    "chunks": [
+      "d0b5f21d38a8aebce6ba5a3969688c61c3385dd943f560898aa3f33e69c13b18"
+    ],
+    "sha256": "d0b5f21d38a8aebce6ba5a3969688c61c3385dd943f560898aa3f33e69c13b18",
+    "bytes": 9208
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/browserapierrors.js",
+    "kind": "blob",
+    "chunks": [
+      "b7952d1bc6546d9cb8adfd18a721f7c53d2310e3c8c7be7eff6ae72720436feb"
+    ],
+    "sha256": "b7952d1bc6546d9cb8adfd18a721f7c53d2310e3c8c7be7eff6ae72720436feb",
+    "bytes": 8398
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/browsersession.js",
+    "kind": "blob",
+    "chunks": [
+      "f1cf828c7915a2f0d81b2143dfeb771e1341d6e321b30f4c28362a3b5b1efd76"
+    ],
+    "sha256": "f1cf828c7915a2f0d81b2143dfeb771e1341d6e321b30f4c28362a3b5b1efd76",
+    "bytes": 1928
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/contextlines.js",
+    "kind": "blob",
+    "chunks": [
+      "766db1c68731f93b00a0615c4c10c3209d9818e0bc577ec8eb5115ed50975423"
+    ],
+    "sha256": "766db1c68731f93b00a0615c4c10c3209d9818e0bc577ec8eb5115ed50975423",
+    "bytes": 2600
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/globalhandlers.js",
+    "kind": "blob",
+    "chunks": [
+      "e5a2283513d846ab2143170f01e6ccef393c52c92d8d2cd332a05cf763c7ed42"
+    ],
+    "sha256": "e5a2283513d846ab2143170f01e6ccef393c52c92d8d2cd332a05cf763c7ed42",
+    "bytes": 6266
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/graphqlClient.js",
+    "kind": "blob",
+    "chunks": [
+      "1e479c0d0fcf97bd86942c2feb23effaf242e393d3b2673545d83794af551f71"
+    ],
+    "sha256": "1e479c0d0fcf97bd86942c2feb23effaf242e393d3b2673545d83794af551f71",
+    "bytes": 5664
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/httpclient.js",
+    "kind": "blob",
+    "chunks": [
+      "9678648412a4703f72966f3520f865e9ff6352be4dd90c467db85624996138f6"
+    ],
+    "sha256": "9678648412a4703f72966f3520f865e9ff6352be4dd90c467db85624996138f6",
+    "bytes": 9807
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/httpcontext.js",
+    "kind": "blob",
+    "chunks": [
+      "78f32fb18d8eb7be5797fe8c0b26e0cf4f5048cee59d5246329929b8d2c81987"
+    ],
+    "sha256": "78f32fb18d8eb7be5797fe8c0b26e0cf4f5048cee59d5246329929b8d2c81987",
+    "bytes": 1052
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/linkederrors.js",
+    "kind": "blob",
+    "chunks": [
+      "973576b2de97cba70dbec078d6cd00d4275c9b9fbec1db07a4abe3729b87310d"
+    ],
+    "sha256": "973576b2de97cba70dbec078d6cd00d4275c9b9fbec1db07a4abe3729b87310d",
+    "bytes": 1206
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/reportingobserver.js",
+    "kind": "blob",
+    "chunks": [
+      "c450d4dbee75c24caceaaf4f31c199dcefd92ba08cd352cc4d260d8966437812"
+    ],
+    "sha256": "c450d4dbee75c24caceaaf4f31c199dcefd92ba08cd352cc4d260d8966437812",
+    "bytes": 2345
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/spotlight.js",
+    "kind": "blob",
+    "chunks": [
+      "9e0dd02080dd1d7562aec70c2f5ee99e92e46eae5bc00f4d2ddc82831c3ff657"
+    ],
+    "sha256": "9e0dd02080dd1d7562aec70c2f5ee99e92e46eae5bc00f4d2ddc82831c3ff657",
+    "bytes": 2810
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/webWorker.js",
+    "kind": "blob",
+    "chunks": [
+      "e024940f3797ae5f849748a656dc732934983a3dc601721f966752078b9ea077"
+    ],
+    "sha256": "e024940f3797ae5f849748a656dc732934983a3dc601721f966752078b9ea077",
+    "bytes": 8460
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/featureFlags/growthbook/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "c6fea11463606d5d2d33bbd5b3dd17f457b79f195cd1cb9005011d66d012b145"
+    ],
+    "sha256": "c6fea11463606d5d2d33bbd5b3dd17f457b79f195cd1cb9005011d66d012b145",
+    "bytes": 1062
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/featureFlags/launchdarkly/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "fecdd5341a33bbd8ca0a747427f565bdeabcbfa83d8b497d338bbf7eaa960a65"
+    ],
+    "sha256": "fecdd5341a33bbd8ca0a747427f565bdeabcbfa83d8b497d338bbf7eaa960a65",
+    "bytes": 2019
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/featureFlags/openfeature/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "82c2d7af28aa2cc4c5a4e195b50ba7ea6b7210c8d636265c646a8639f839eeb3"
+    ],
+    "sha256": "82c2d7af28aa2cc4c5a4e195b50ba7ea6b7210c8d636265c646a8639f839eeb3",
+    "bytes": 1299
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/featureFlags/statsig/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "625904f71aca0c1cd2e02c36a215568ba055daff0c79ca6428de7120d4b28c7d"
+    ],
+    "sha256": "625904f71aca0c1cd2e02c36a215568ba055daff0c79ca6428de7120d4b28c7d",
+    "bytes": 1655
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/integrations/featureFlags/unleash/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "e2e33fbaea7cdb91e51d27e58ecaf13fda580de9d6383170c1f4ed5e623242ec"
+    ],
+    "sha256": "e2e33fbaea7cdb91e51d27e58ecaf13fda580de9d6383170c1f4ed5e623242ec",
+    "bytes": 2621
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/profiling/integration.js",
+    "kind": "blob",
+    "chunks": [
+      "0cae0ec31f2ade7dab50a61c9300f361c98efda6691695cfc792125323e589fb"
+    ],
+    "sha256": "0cae0ec31f2ade7dab50a61c9300f361c98efda6691695cfc792125323e589fb",
+    "bytes": 5917
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/profiling/startProfileForSpan.js",
+    "kind": "blob",
+    "chunks": [
+      "be5f4bbc445c9353aa500f5582a7a6590997bff1fd12183c0d12485571ec079d"
+    ],
+    "sha256": "be5f4bbc445c9353aa500f5582a7a6590997bff1fd12183c0d12485571ec079d",
+    "bytes": 5781
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/profiling/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "b862853d40a4429ed4a3145a70ad0649fa4cf90339a14e2aae5bb3f21c129615"
+    ],
+    "sha256": "b862853d40a4429ed4a3145a70ad0649fa4cf90339a14e2aae5bb3f21c129615",
+    "bytes": 25189
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/profiling/lifecycleMode/traceLifecycleProfiler.js",
+    "kind": "blob",
+    "chunks": [
+      "c4e68463f7ff4cdef27d85b1d0184f96e2e840443de64c46b348be8d25dbfdef"
+    ],
+    "sha256": "c4e68463f7ff4cdef27d85b1d0184f96e2e840443de64c46b348be8d25dbfdef",
+    "bytes": 10318
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/tracing/backgroundtab.js",
+    "kind": "blob",
+    "chunks": [
+      "aa12407652da03ac4c2259d6d9bb5c8c0739fd0eaa515d044add6722dd525199"
+    ],
+    "sha256": "aa12407652da03ac4c2259d6d9bb5c8c0739fd0eaa515d044add6722dd525199",
+    "bytes": 1740
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/tracing/browserTracingIntegration.js",
+    "kind": "blob",
+    "chunks": [
+      "c25d3173ef9b7f29e945ac3227fc34dcf6ad706a403e28ceeb83bdb5b4283b9f"
+    ],
+    "sha256": "c25d3173ef9b7f29e945ac3227fc34dcf6ad706a403e28ceeb83bdb5b4283b9f",
+    "bytes": 20247
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/tracing/linkedTraces.js",
+    "kind": "blob",
+    "chunks": [
+      "df4605aff307776726bafc34e1da4549e512a601242ec2457836f2e52b60ca0f"
+    ],
+    "sha256": "df4605aff307776726bafc34e1da4549e512a601242ec2457836f2e52b60ca0f",
+    "bytes": 8404
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/tracing/reportPageLoaded.js",
+    "kind": "blob",
+    "chunks": [
+      "5b812ce3ee6703101d9b3a8f8d121a4ff2aa7bfb2966825e30eb4278d92b5096"
+    ],
+    "sha256": "5b812ce3ee6703101d9b3a8f8d121a4ff2aa7bfb2966825e30eb4278d92b5096",
+    "bytes": 908
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/tracing/request.js",
+    "kind": "blob",
+    "chunks": [
+      "3e92149bdf09fbd30504adcaa936a8c5ee0bc68c2495794d07d1499c3a0fbd92"
+    ],
+    "sha256": "3e92149bdf09fbd30504adcaa936a8c5ee0bc68c2495794d07d1499c3a0fbd92",
+    "bytes": 11442
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/tracing/setActiveSpan.js",
+    "kind": "blob",
+    "chunks": [
+      "1b62d93c8f4cb30a86c9870e2a70070831a6927b978a4efdaa1ec4d32a0ad394"
+    ],
+    "sha256": "1b62d93c8f4cb30a86c9870e2a70070831a6927b978a4efdaa1ec4d32a0ad394",
+    "bytes": 2677
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/tracing/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "2f77f79c77d590b39930c13bb0dea5647b3b1a9f8cb9604117fa1855ae0ddddf"
+    ],
+    "sha256": "2f77f79c77d590b39930c13bb0dea5647b3b1a9f8cb9604117fa1855ae0ddddf",
+    "bytes": 1639
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/transports/fetch.js",
+    "kind": "blob",
+    "chunks": [
+      "fa1acab8ea3b45954de47b12d4efdf81ae2b79225505d86cbf9078b91cec2d52"
+    ],
+    "sha256": "fa1acab8ea3b45954de47b12d4efdf81ae2b79225505d86cbf9078b91cec2d52",
+    "bytes": 2865
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/transports/offline.js",
+    "kind": "blob",
+    "chunks": [
+      "44ba8cf5bc2f03877e7765cdcbc5cd224f8f7395eff0ba61262dcb31cfdf7eba"
+    ],
+    "sha256": "44ba8cf5bc2f03877e7765cdcbc5cd224f8f7395eff0ba61262dcb31cfdf7eba",
+    "bytes": 4944
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/utils/detectBrowserExtension.js",
+    "kind": "blob",
+    "chunks": [
+      "f098370d1d15490d61b65a2fc643cbf6f42b579b3c2065c3c2b9f4b8d4a1d09f"
+    ],
+    "sha256": "f098370d1d15490d61b65a2fc643cbf6f42b579b3c2065c3c2b9f4b8d4a1d09f",
+    "bytes": 2164
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/cjs/prod/utils/lazyLoadIntegration.js",
+    "kind": "blob",
+    "chunks": [
+      "d2a269bc7237c3a378d7367b2c37ba8da296426dff9622cd39a34c17c452e201"
+    ],
+    "sha256": "d2a269bc7237c3a378d7367b2c37ba8da296426dff9622cd39a34c17c452e201",
+    "bytes": 3641
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/esm/dev/client.js",
+    "kind": "blob",
+    "chunks": [
+      "043ef899068a5a39f786fc88a160413c8fbbfab6922710a93a889459bd3535aa"
+    ],
+    "sha256": "043ef899068a5a39f786fc88a160413c8fbbfab6922710a93a889459bd3535aa",
+    "bytes": 3739
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/esm/dev/debug-build.js",
+    "kind": "blob",
+    "chunks": [
+      "94381a51688240af905052cea4cdc1e9fe87b78f21fc1c47d837b207b7da0474"
+    ],
+    "sha256": "94381a51688240af905052cea4cdc1e9fe87b78f21fc1c47d837b207b7da0474",
+    "bytes": 571
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/esm/dev/diagnose-sdk.js",
+    "kind": "blob",
+    "chunks": [
+      "18fd1dc99fc1407582d5a17c7457d2142f5866adf7df3a01aa7578f58867dd63"
+    ],
+    "sha256": "18fd1dc99fc1407582d5a17c7457d2142f5866adf7df3a01aa7578f58867dd63",
+    "bytes": 1920
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/esm/dev/eventbuilder.js",
+    "kind": "blob",
+    "chunks": [
+      "4d44e9217a98f3c6db27bde2ef43e32ebbce39288fbaabd3e0b7bd8c777bdfe7"
+    ],
+    "sha256": "4d44e9217a98f3c6db27bde2ef43e32ebbce39288fbaabd3e0b7bd8c777bdfe7",
+    "bytes": 12049
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/esm/dev/feedbackAsync.js",
+    "kind": "blob",
+    "chunks": [
+      "26da0701d2dd7e0e262ec96d9ddf21cb622efd86616374b84969f6e4b9a91a6d"
+    ],
+    "sha256": "26da0701d2dd7e0e262ec96d9ddf21cb622efd86616374b84969f6e4b9a91a6d",
+    "bytes": 558
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/esm/dev/feedbackSync.js",
+    "kind": "blob",
+    "chunks": [
+      "f4ea2bd0ee2e47a0c840e1cbf03c201741bfabdf5e8059fd1886a1798f6fc0fc"
+    ],
+    "sha256": "f4ea2bd0ee2e47a0c840e1cbf03c201741bfabdf5e8059fd1886a1798f6fc0fc",
+    "bytes": 573
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/browser/build/npm/esm/dev/helpers.js",
+    "kind": "blob",
+    "chunks": [
+      "2c87a782f52f39f129b71699b7254388b44c0d9b096fe6d1e87fb97846a24e33"
+    ],
+    "sha256": "2c87a782f52f39f129b71699b7254388b44c0d9b096fe6d1e87fb97846a24e33",
+    "bytes": 5365
+  }
+]

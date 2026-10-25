@@ -1,0 +1,1193 @@
+[
+  {
+    "target": "resources/app/extensions/cursor-local-agent-runtime/dist/canvas-runtime/canvas-runtime-grok.esm.js",
+    "entry": "src/extensions/canvas-runtime-grok.esm-4b4de527/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "7a3bbe541fd901d2e90a9a8522d0432f59da7a1072a30ed435149bb709541640",
+    "unitCount": 119,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/canvas-runtime-grok.esm-4b4de527/index/0000.json",
+      "src/extensions/canvas-runtime-grok.esm-4b4de527/index/0001.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-local-agent-runtime/dist/canvas-runtime/canvas-runtime.esm.js",
+    "entry": "src/extensions/canvas-runtime.esm-8fd60d55/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e58ea61dc407b04568474118f1b29347de62b0de9b627d3e36180817d0ca2cab",
+    "unitCount": 122,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/canvas-runtime.esm-8fd60d55/index/0000.json",
+      "src/extensions/canvas-runtime.esm-8fd60d55/index/0001.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-mcp/eslint.config.cjs",
+    "entry": "src/extensions/eslint.config-8023b2f8/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b22a0695530039ccdb690ce2244b5f17bcdb0d4a67f52999f02caeafee858c57",
+    "unitCount": 1,
+    "maxUnitBytes": 716,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/eslint.config-8023b2f8/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-mcp/dist/main.js",
+    "entry": "src/extensions/main-94876888/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "0f28a2ef29666b580aaf2ad3dd789600408a698d56d90336b3aae3eb05a91b42",
+    "unitCount": 88,
+    "maxUnitBytes": 36795,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-94876888/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-ndjson-ingest/dist/main.js",
+    "entry": "src/extensions/main-cff4b8d8/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "fdcc5d417b890c4ca938c43eae06e25ceabfb9be7db98f7d8c75f3b803ab2c32",
+    "unitCount": 1,
+    "maxUnitBytes": 23148,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-cff4b8d8/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-polyfills-remote/eslint.config.cjs",
+    "entry": "src/extensions/eslint.config-1723dcc8/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b22a0695530039ccdb690ce2244b5f17bcdb0d4a67f52999f02caeafee858c57",
+    "unitCount": 1,
+    "maxUnitBytes": 716,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/eslint.config-1723dcc8/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-polyfills-remote/dist/main.js",
+    "entry": "src/extensions/main-89c01a99/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "9fe36fbdeb8fc217265e8f26d938a117325d7b3e182c681d400a55ff2e40fda0",
+    "unitCount": 16,
+    "maxUnitBytes": 36756,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-89c01a99/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-resolver/extension-browser.webpack.config.js",
+    "entry": "src/extensions/extension-browser.webpack.config-fa732da1/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a813d4c7778ea00bf5b9f054358fd37586d063f961b4779041eaa8f0b2b0bcb6",
+    "unitCount": 1,
+    "maxUnitBytes": 1021,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-browser.webpack.config-fa732da1/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-resolver/rewrite-bufbuild-loader.js",
+    "entry": "src/extensions/rewrite-bufbuild-loader-0951ad34/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "f495ecfd56667b350e1a4c67d9a1f1341b182816988f0238644ef93d79b0e448",
+    "unitCount": 1,
+    "maxUnitBytes": 577,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/rewrite-bufbuild-loader-0951ad34/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-resolver/dist/main.js",
+    "entry": "src/extensions/main-f8a3eda2/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "56ca57e3c3302214a17bb1cbb1ab3efd66d51283f1399c73ec2c621597a2d8bc",
+    "unitCount": 27,
+    "maxUnitBytes": 36848,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-f8a3eda2/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-resolver/dist/browser/main.js",
+    "entry": "src/extensions/main-9c4c9a8d/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "29dcca3e8448ef4b063cf8e61bb23dc7accb1fbff17a4ced0c1ae8218ee1eac9",
+    "unitCount": 260,
+    "maxUnitBytes": 46414,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-9c4c9a8d/index/0000.json",
+      "src/extensions/main-9c4c9a8d/index/0001.json",
+      "src/extensions/main-9c4c9a8d/index/0002.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-resolver-helper/dist/main.js",
+    "entry": "src/extensions/main-7dca7fc7/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "798eda102884507e007b567df22236157daf81b628c57527de0034328c3f7212",
+    "unitCount": 64,
+    "maxUnitBytes": 47631,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-7dca7fc7/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-retrieval/eslint.config.cjs",
+    "entry": "src/extensions/eslint.config-456eac3a/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b22a0695530039ccdb690ce2244b5f17bcdb0d4a67f52999f02caeafee858c57",
+    "unitCount": 1,
+    "maxUnitBytes": 716,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/eslint.config-456eac3a/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-retrieval/dist/main.js",
+    "entry": "src/extensions/main-37efbfb8/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b9f508bcdfd1340160c39db36a3dee9849aa36da17d5d5883a92fc324bc931c6",
+    "unitCount": 163,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-37efbfb8/index/0000.json",
+      "src/extensions/main-37efbfb8/index/0001.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-retrieval/worker/dist/main.js",
+    "entry": "src/extensions/main-20808f96/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "aaab09df6df743335ca6d9f990a0206250f6f68947c37dd4cf077961197d5c60",
+    "unitCount": 25,
+    "maxUnitBytes": 33793,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-20808f96/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-shadow-workspace/dist/extension.js",
+    "entry": "src/extensions/extension-7f5fd304/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "554e30003c612d2b85f23ef62ac9f8a9b181b7907df3c8c7df4a89d2ae43ba1f",
+    "unitCount": 35,
+    "maxUnitBytes": 36861,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-7f5fd304/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-socket/extension.webpack.config.js",
+    "entry": "src/extensions/extension.webpack.config-c0801d9c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "fd40cbc7be72d3eadd47d6490c7940dcd572ead40ad3a5a4e3824085e318d6fc",
+    "unitCount": 1,
+    "maxUnitBytes": 185,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension.webpack.config-c0801d9c/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/cursor-socket/dist/main.js",
+    "entry": "src/extensions/main-3eaca386/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a363cb183245bcaad9d21909025ac886eeeb92969712a43efaa4abe71b141eec",
+    "unitCount": 1,
+    "maxUnitBytes": 12545,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-3eaca386/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/debug-auto-launch/dist/extension.js",
+    "entry": "src/extensions/extension-2b90f7dc/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "93ad125d8855a23cc58421081a8fa0c9640f04dd90ca35a9816d165ba55832fb",
+    "unitCount": 1,
+    "maxUnitBytes": 7206,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-2b90f7dc/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/debug-server-ready/dist/extension.js",
+    "entry": "src/extensions/extension-a62ec0c6/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e06127412d7455d7164c9cecbb83c12567e70075c656f18d407148530a453259",
+    "unitCount": 1,
+    "maxUnitBytes": 8551,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-a62ec0c6/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/emmet/dist/node/emmetNodeMain.js",
+    "entry": "src/extensions/emmetNodeMain-7a9633aa/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "8dfb2d9ba5d936ce433f9fa135a5be661516e8f1b5d5c5a9cbca4cab3d1e11f3",
+    "unitCount": 11,
+    "maxUnitBytes": 42975,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/emmetNodeMain-7a9633aa/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/extension-editing/dist/extensionEditingMain.js",
+    "entry": "src/extensions/extensionEditingMain-3a5b0027/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "526ca334131057f68fdae5cac7e7d2ae36fdf295361c3f30f4cd932626c89e33",
+    "unitCount": 39,
+    "maxUnitBytes": 48535,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extensionEditingMain-3a5b0027/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/git/package.json",
+    "entry": "src/data/package-95f6e3d3/index.source",
+    "syntax": "text",
+    "baselineSha256": "90289f6e4a7eb3c758db9d32fd507fca84da4a6b44aac7d7a630535f3705a0e4",
+    "unitCount": 3,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/package-95f6e3d3/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/git/dist/askpass-main.js",
+    "entry": "src/extensions/askpass-main-4bbede0c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "aad398dec9c60727f7aee97a647d6ce144cf190fa1c2eca7b884dc6f3b2fba83",
+    "unitCount": 1,
+    "maxUnitBytes": 2805,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/askpass-main-4bbede0c/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/git/dist/git-editor-main.js",
+    "entry": "src/extensions/git-editor-main-59e0b18f/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "eb10b55835bf99743b7df117d5427f6987f08e712af460a1639c4425229c4003",
+    "unitCount": 1,
+    "maxUnitBytes": 1902,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/git-editor-main-59e0b18f/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/git/dist/main.js",
+    "entry": "src/extensions/main-a96673aa/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a02ab9c83c3445158dfb48edd6827e6b5370001d11107d678e7ca6c7ffe8b4d6",
+    "unitCount": 34,
+    "maxUnitBytes": 38064,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-a96673aa/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/git-base/dist/extension.js",
+    "entry": "src/extensions/extension-40722907/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e1275d452b459aecd5496e4e03dc60785683642be9683c98441b40d0304ccaaf",
+    "unitCount": 1,
+    "maxUnitBytes": 9262,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-40722907/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/github/dist/extension.js",
+    "entry": "src/extensions/extension-458ebe69/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "14a602af18410f03483fec91a5921a775fbcb31a40ec6651e68f81c5188e9ab4",
+    "unitCount": 21,
+    "maxUnitBytes": 36778,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-458ebe69/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/github-authentication/dist/extension.js",
+    "entry": "src/extensions/extension-6c0b973a/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "3fe80f8407008b6a575913c9c9c8d2565059fae3680aae3cb2ef45e3d216e05a",
+    "unitCount": 1,
+    "maxUnitBytes": 36837,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-6c0b973a/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/go/syntaxes/go.tmLanguage.json",
+    "entry": "src/data/go.tmLanguage-efd55421/index.source",
+    "syntax": "text",
+    "baselineSha256": "0bc37d9c9d4402fa47254b02c2949ae2b06d143b37b8eda147c3960b2215266d",
+    "unitCount": 3,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/go.tmLanguage-efd55421/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/grunt/dist/main.js",
+    "entry": "src/extensions/main-9718b565/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "be51d9a8d0070d380eb74cd8e26bf6d7a13213f0927e5379703da54345f47332",
+    "unitCount": 1,
+    "maxUnitBytes": 8411,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-9718b565/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/gulp/dist/main.js",
+    "entry": "src/extensions/main-f80e0dc9/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "cc7fecd01e7129f3c12398f587fc607d63d5e60350b9447c9f5369b5dd75e49e",
+    "unitCount": 1,
+    "maxUnitBytes": 8368,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-f80e0dc9/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/html/syntaxes/html.tmLanguage.json",
+    "entry": "src/data/html.tmLanguage-1a86b608/index.source",
+    "syntax": "text",
+    "baselineSha256": "a042290a8410d18c90577111b755caa272b296a432a3b66cf6c6770abb74af7a",
+    "unitCount": 3,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/html.tmLanguage-1a86b608/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/html-language-features/client/dist/node/htmlClientMain.js",
+    "entry": "src/extensions/htmlClientMain-fba0e336/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "00bcd715e11a5cfbdf25290c6f0fadc63e580783918f1a565b244f2d38afd5a9",
+    "unitCount": 32,
+    "maxUnitBytes": 47674,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/htmlClientMain-fba0e336/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/html-language-features/server/dist/node/htmlServerMain.js",
+    "entry": "src/extensions/htmlServerMain-98135afc/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "1f1cbaaa6c11028fc4e5ff5ccb2add1502568a21473b60746f7a1ab7a6085428",
+    "unitCount": 148,
+    "maxUnitBytes": 46412,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/htmlServerMain-98135afc/index/0000.json",
+      "src/extensions/htmlServerMain-98135afc/index/0001.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/html-language-features/server/lib/jquery.d.ts",
+    "entry": "src/data/jquery.d-377075ea/index.source",
+    "syntax": "text",
+    "baselineSha256": "a7643a906bd7427edcb32bdabd4e5006ab32ea8becb2f2e24e280cbe04e3805e",
+    "unitCount": 5,
+    "maxUnitBytes": 49116,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/jquery.d-377075ea/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ipynb/dist/ipynbMain.node.js",
+    "entry": "src/extensions/ipynbMain.node-8b55eb7a/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "ea0b1060081d9bf6dc87dec3cb10d9a9053a62077c53c4f936c055d8f9c2d4d5",
+    "unitCount": 26,
+    "maxUnitBytes": 36121,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/ipynbMain.node-8b55eb7a/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ipynb/dist/notebookSerializerWorker.js",
+    "entry": "src/extensions/notebookSerializerWorker-09023e95/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "9c408e62d6d849c8e7c45ba274e249f83e502baa2ec589aca6dc7317b3439264",
+    "unitCount": 1,
+    "maxUnitBytes": 7713,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/notebookSerializerWorker-09023e95/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ipynb/notebook-out/cellAttachmentRenderer.js",
+    "entry": "src/extensions/cellAttachmentRenderer-11bea19a/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "7a43d3460addc1eca241f26b3ca08ff4e9f9bdceedf321ed2c9eef3a26456439",
+    "unitCount": 1,
+    "maxUnitBytes": 887,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/cellAttachmentRenderer-11bea19a/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/jake/dist/main.js",
+    "entry": "src/extensions/main-d2bb3283/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a417a9a2e2f00dc875b87e7b446218f75844d03eef98ea9fc59034fe65faa15e",
+    "unitCount": 1,
+    "maxUnitBytes": 7890,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/main-d2bb3283/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/javascript/syntaxes/JavaScript.tmLanguage.json",
+    "entry": "src/data/JavaScript.tmLanguage-cd793a5a/index.source",
+    "syntax": "text",
+    "baselineSha256": "0414003017bc00c2be0d7b100d223ce3b1749777066e2d88630ee032e5ef7a1c",
+    "unitCount": 5,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/JavaScript.tmLanguage-cd793a5a/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/javascript/syntaxes/JavaScriptReact.tmLanguage.json",
+    "entry": "src/data/JavaScriptReact.tmLanguage-c80830d0/index.source",
+    "syntax": "text",
+    "baselineSha256": "dec463cd53842cd5537e5b7ec1fcda5898d4b6ed17b56fac942ba1cbf3e1b08d",
+    "unitCount": 5,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/JavaScriptReact.tmLanguage-c80830d0/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/json/syntaxes/snippets.tmLanguage.json",
+    "entry": "src/data/snippets.tmLanguage-d53ad23f/index.source",
+    "syntax": "text",
+    "baselineSha256": "86702a6be211a3826f98d1ced5104395445f2f9b4cb114ce6ca13d9d408b2e29",
+    "unitCount": 7,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/snippets.tmLanguage-d53ad23f/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/json-language-features/client/dist/node/jsonClientMain.js",
+    "entry": "src/extensions/jsonClientMain-65e72008/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "7a8876ffd45b8d0352e85b523a31d7db94a3c8f8e7ca236e62cac9a755a3cc9e",
+    "unitCount": 33,
+    "maxUnitBytes": 47674,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/jsonClientMain-65e72008/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/json-language-features/server/dist/node/jsonServerMain.js",
+    "entry": "src/extensions/jsonServerMain-8cffe102/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "44cbe132201ae0d44ba2abb5fb0be093f3456745bc2e0f89103034cab0831dcc",
+    "unitCount": 19,
+    "maxUnitBytes": 39250,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/jsonServerMain-8cffe102/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/latex/syntaxes/LaTeX.tmLanguage.json",
+    "entry": "src/data/LaTeX.tmLanguage-6e7fdcb5/index.source",
+    "syntax": "text",
+    "baselineSha256": "7cc2c2c0c776b484ff4c7bf10733e57513acbb1a6335a405e05f542dd163a073",
+    "unitCount": 3,
+    "maxUnitBytes": 39329,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/LaTeX.tmLanguage-6e7fdcb5/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/latex/syntaxes/cpp-grammar-bailout.tmLanguage.json",
+    "entry": "src/data/cpp-grammar-bailout.tmLanguage-25164ae1/index.source",
+    "syntax": "text",
+    "baselineSha256": "8ce51ec397203500af97098b768bdbf745382e434fa916d47aeb71af5ea0891b",
+    "unitCount": 12,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/cpp-grammar-bailout.tmLanguage-25164ae1/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/latex/syntaxes/markdown-latex-combined.tmLanguage.json",
+    "entry": "src/data/markdown-latex-combined.tmLanguage-6e4c590f/index.source",
+    "syntax": "text",
+    "baselineSha256": "e9bc4bcd63c48d400ac743102d75511f937d3a766ad80845ff2c6f8ea59c9170",
+    "unitCount": 3,
+    "maxUnitBytes": 39321,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/markdown-latex-combined.tmLanguage-6e4c590f/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/less/syntaxes/less.tmLanguage.json",
+    "entry": "src/data/less.tmLanguage-c0d393ae/index.source",
+    "syntax": "text",
+    "baselineSha256": "df7d8dbe9e3f9688cbb2272bd2c34be4f16c693c73e8c4e112b983e0b2b80ded",
+    "unitCount": 4,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/less.tmLanguage-c0d393ae/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/markdown-basics/syntaxes/markdown.tmLanguage.json",
+    "entry": "src/data/markdown.tmLanguage-38954d2d/index.source",
+    "syntax": "text",
+    "baselineSha256": "e1f1a3960a2e7582943cc18245428662f777cac609338d78c53f9ba7c469d5ff",
+    "unitCount": 3,
+    "maxUnitBytes": 39321,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/markdown.tmLanguage-38954d2d/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/markdown-language-features/dist/extension.js",
+    "entry": "src/extensions/extension-15bd4d68/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "c222ddc6dc9163a4d5c45c10d369041ce3d80d7fc96b5c735bc71463fa9e947d",
+    "unitCount": 168,
+    "maxUnitBytes": 48906,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-15bd4d68/index/0000.json",
+      "src/extensions/extension-15bd4d68/index/0001.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/markdown-language-features/dist/serverWorkerMain.js",
+    "entry": "src/extensions/serverWorkerMain-4d918cfa/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "f9f537f3c5b7d12f80b1bd9a2478ff55bd79e3fdf7a5bf1d3862aa281ad1b565",
+    "unitCount": 108,
+    "maxUnitBytes": 47484,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/serverWorkerMain-4d918cfa/index/0000.json",
+      "src/extensions/serverWorkerMain-4d918cfa/index/0001.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/markdown-language-features/media/index.js",
+    "entry": "src/extensions/index-bee170c4/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "0076432550969fcd8f87adfad059026360496893a6089657832355489e826f9c",
+    "unitCount": 1,
+    "maxUnitBytes": 22740,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/index-bee170c4/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/markdown-language-features/media/pre.js",
+    "entry": "src/extensions/pre-1e1b2bbd/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "206a7c245d935792c674a9945edd1de7ac460918cf339f30ae5fcff049660a67",
+    "unitCount": 1,
+    "maxUnitBytes": 2641,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/pre-1e1b2bbd/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/markdown-language-features/notebook-out/index.js",
+    "entry": "src/extensions/index-c834bfcc/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "2fd0103479cb203b52ed9e98f51add47802f215aa5a043d8fd5caa6c608ce2b4",
+    "unitCount": 7,
+    "maxUnitBytes": 48535,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/index-c834bfcc/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/markdown-math/dist/extension.js",
+    "entry": "src/extensions/extension-cf2a2ef3/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e649b3a8c213d5b0d1090f131ffd9c65f07a12c9df38fe1e1de9b211b4465581",
+    "unitCount": 38,
+    "maxUnitBytes": 36857,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-cf2a2ef3/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/markdown-math/notebook-out/katex.js",
+    "entry": "src/extensions/katex-77ce2c1f/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "2ee29052236322d8a208b63c5ac114a293de648620f1a3ea1fb1ea2832fc1a38",
+    "unitCount": 38,
+    "maxUnitBytes": 36857,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/katex-77ce2c1f/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/media-preview/dist/extension.js",
+    "entry": "src/extensions/extension-a52fa079/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "9172d815c1e84275b9a87bdf8786f2c6823ea26c41e1fe172197c561432fccd4",
+    "unitCount": 1,
+    "maxUnitBytes": 35281,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-a52fa079/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/media-preview/media/audioPreview.js",
+    "entry": "src/extensions/audioPreview-e37d9fa3/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "3e29482c8ac5e1f04bafc50b724384cd6e58fc9419c2626e3fc00d197c0e21c2",
+    "unitCount": 1,
+    "maxUnitBytes": 1798,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/audioPreview-e37d9fa3/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/media-preview/media/imagePreview.js",
+    "entry": "src/extensions/imagePreview-cfc5ed59/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "bc479303371e6c80e04befee4cb96f3f8afa79c89eef594393d744c85a5f7ecd",
+    "unitCount": 1,
+    "maxUnitBytes": 9280,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/imagePreview-cfc5ed59/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/media-preview/media/videoPreview.js",
+    "entry": "src/extensions/videoPreview-fef40038/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "5cad6554687e87583734fc152781b5e568b344a1e33742d558fce4848a162966",
+    "unitCount": 1,
+    "maxUnitBytes": 1836,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/videoPreview-fef40038/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/merge-conflict/dist/mergeConflictMain.js",
+    "entry": "src/extensions/mergeConflictMain-0fc75b13/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "98d0f88dfc6ad4be8cc49881f9152b759078ce6b1fac9fa2868ca8dea72f0572",
+    "unitCount": 1,
+    "maxUnitBytes": 27648,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/mergeConflictMain-0fc75b13/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/microsoft-authentication/dist/extension.js",
+    "entry": "src/extensions/extension-735c9c23/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "1ef79f175c9e77c75d06b321c90b35ee2666e0bb37b671a2ae5030723c8262d5",
+    "unitCount": 15,
+    "maxUnitBytes": 36798,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-735c9c23/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug/ThirdPartyNotices.txt",
+    "entry": "src/data/ThirdPartyNotices-8b75022f/index.source",
+    "syntax": "text",
+    "baselineSha256": "93342f98e130e9c79394c36000457e888f9ccf98993012e3db88163d33070e84",
+    "unitCount": 10,
+    "maxUnitBytes": 49136,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/ThirdPartyNotices-8b75022f/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug/package.json",
+    "entry": "src/data/package-7e42d1b9/index.source",
+    "syntax": "text",
+    "baselineSha256": "d93fafacc71f5a9b407f1feb61b1b1927e6a9bd76089b8b2d4b11488da5aa923",
+    "unitCount": 8,
+    "maxUnitBytes": 39337,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/package-7e42d1b9/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug/src/bootloader.js",
+    "entry": "src/extensions/bootloader-4bc993dd/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e835ceb8e04c9d46f9020b5961f4b7c47e130e85d8294c23965edab780e3a2d1",
+    "unitCount": 10,
+    "maxUnitBytes": 36570,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/bootloader-4bc993dd/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug/src/diagnosticTool.js",
+    "entry": "src/extensions/diagnosticTool-934f9fc3/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b6f813dd26cddb388d88004db370a42fadd255660a8df5eab73449ae9f30a9f5",
+    "unitCount": 1,
+    "maxUnitBytes": 40236,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/diagnosticTool-934f9fc3/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug/src/extension.js",
+    "entry": "src/extensions/extension-740becd2/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a760ea4f13b323c9d005f85ff70ab919490f5c54e87ef31eccd4d65832c6657f",
+    "unitCount": 39,
+    "maxUnitBytes": 36863,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-740becd2/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug/src/hash.js",
+    "entry": "src/extensions/hash-17fed000/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "0e19d97950bb054db5f2a5e4193ec7d356ec5df7ddfee68da9458633618074db",
+    "unitCount": 1,
+    "maxUnitBytes": 8941,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/hash-17fed000/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug/src/renameWorker.js",
+    "entry": "src/extensions/renameWorker-ff84af69/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "3a428c3e33bef12cb0c2623080f981360d2526671972fb4504d163d889f28414",
+    "unitCount": 1,
+    "maxUnitBytes": 6176,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/renameWorker-ff84af69/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug/src/watchdog.js",
+    "entry": "src/extensions/watchdog-681e22a1/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "c6c76a409dfd54380fdb54be0e9cc806939b760bbc60c32afdfeb182cd986f84",
+    "unitCount": 15,
+    "maxUnitBytes": 36746,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/watchdog-681e22a1/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug/src/vendor/acorn-loose.js",
+    "entry": "src/extensions/acorn-loose-48975a27/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "42914657ac3f181e345ef8a18319649b3bd77706f11e03ad5c31c8514e467b7a",
+    "unitCount": 1,
+    "maxUnitBytes": 42754,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/acorn-loose-48975a27/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug/src/vendor/acorn.js",
+    "entry": "src/extensions/acorn-539af48c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "9da1168d201e89cff7f49d4c125d2fbd7e94687c9b3a9b9a9a47dc140d24adef",
+    "unitCount": 12,
+    "maxUnitBytes": 36420,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/acorn-539af48c/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug-companion/ThirdPartyNotices.txt",
+    "entry": "src/data/ThirdPartyNotices-3fdd04d4/index.source",
+    "syntax": "text",
+    "baselineSha256": "2272ec0471f00ab3df0dd240cfed436866b1ac6762c28887e9a241d635addbca",
+    "unitCount": 3,
+    "maxUnitBytes": 49147,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/ThirdPartyNotices-3fdd04d4/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug-companion/eslint.config.mjs",
+    "entry": "src/extensions/eslint.config-3ad31cce/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "184306e5ed5ad6163ba5227cef3a99de3a7210ca03ae2a24b0f7f2530fd12064",
+    "unitCount": 1,
+    "maxUnitBytes": 168,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/eslint.config-3ad31cce/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.js-debug-companion/out/extension.js",
+    "entry": "src/extensions/extension-cd929a6c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e5f54bb563fc8d91993ff3ec727c325e11284fbd7778447812f2d7d1fbf5efbf",
+    "unitCount": 5,
+    "maxUnitBytes": 36177,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-cd929a6c/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.vscode-js-profile-table/out/425.heapsnapshotWorker.js",
+    "entry": "src/extensions/425.heapsnapshotWorker-cd7ffb60/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "1fc53740ffac6a5f32c69df24a8190ef1a33d8ee033bb9cb46b6cdf040b1601c",
+    "unitCount": 1,
+    "maxUnitBytes": 14724,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/425.heapsnapshotWorker-cd7ffb60/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.vscode-js-profile-table/out/848.extension.web.js",
+    "entry": "src/extensions/848.extension.web-dd97e29b/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "635bc1b8d55d77f16212b266b08e9d6c1abda0d181eb17a4f71a6ef59e63b1a2",
+    "unitCount": 1,
+    "maxUnitBytes": 14172,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/848.extension.web-dd97e29b/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.vscode-js-profile-table/out/cpu-client.bundle.js",
+    "entry": "src/extensions/cpu-client.bundle-05480ab3/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "851a74dbfec3c67ccd34b5d6941fd4f029bcb89ace6916b3c5faa30488a6929e",
+    "unitCount": 14,
+    "maxUnitBytes": 34633,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/cpu-client.bundle-05480ab3/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.vscode-js-profile-table/out/extension.js",
+    "entry": "src/extensions/extension-efb5e89c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "9bc02c76fd3777450e859062fe642b81d21d590c46ac312858f4dba9428b747d",
+    "unitCount": 1,
+    "maxUnitBytes": 28169,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension-efb5e89c/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.vscode-js-profile-table/out/extension.web.js",
+    "entry": "src/extensions/extension.web-1d519abd/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "7c9952302db43e6cbc260e4e8f3c1e2aa51b1a2b534380534eb9fdaf174fd945",
+    "unitCount": 1,
+    "maxUnitBytes": 46580,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/extension.web-1d519abd/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.vscode-js-profile-table/out/heap-client.bundle.js",
+    "entry": "src/extensions/heap-client.bundle-9b078354/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "fe898d6eb71cd8618527482eedd263ccd0566b77d499aef303eea4a3a723201b",
+    "unitCount": 14,
+    "maxUnitBytes": 34604,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/heap-client.bundle-9b078354/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.vscode-js-profile-table/out/heapsnapshot-client.bundle.js",
+    "entry": "src/extensions/heapsnapshot-client.bundle-78441339/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "61cf9119bdef03c87dd511c1f1463ad5239751bc39533383b58261598c78b00a",
+    "unitCount": 14,
+    "maxUnitBytes": 34515,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/heapsnapshot-client.bundle-78441339/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/ms-vscode.vscode-js-profile-table/out/heapsnapshotWorker.js",
+    "entry": "src/extensions/heapsnapshotWorker-e19da77d/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "77526e064c15eda3cac220d7521ad1c4d589429e7ca634a4b028994514a5bec3",
+    "unitCount": 1,
+    "maxUnitBytes": 5085,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/heapsnapshotWorker-e19da77d/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/notebook-renderers/renderer-out/index.js",
+    "entry": "src/extensions/index-4d1650c6/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "6bd765c629d0fe6f3cbe3d13f8ab757c0446376108883082887516d1e2188485",
+    "unitCount": 1,
+    "maxUnitBytes": 41010,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/index-4d1650c6/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/npm/dist/npmMain.js",
+    "entry": "src/extensions/npmMain-f56fdfdc/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "176fc3a9ee4a2b7c9e3cf6c2f34192b3f7f6cd32dd75f14d6aa6d3ee92518efe",
+    "unitCount": 11,
+    "maxUnitBytes": 43144,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/npmMain-f56fdfdc/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/objective-c/syntaxes/objective-c++.tmLanguage.json",
+    "entry": "src/data/objective-c--.tmLanguage-d066c2c3/index.source",
+    "syntax": "text",
+    "baselineSha256": "784aaffecff9cc83e21e8a867b31bc73f39df8d7e7322cbef6b9b2956342ad29",
+    "unitCount": 5,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/objective-c--.tmLanguage-d066c2c3/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/objective-c/syntaxes/objective-c.tmLanguage.json",
+    "entry": "src/data/objective-c.tmLanguage-11cad1a3/index.source",
+    "syntax": "text",
+    "baselineSha256": "722bc6345135548108132c014dbebdb4a8a8f664cfcac30d172eee28738693f1",
+    "unitCount": 4,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/objective-c.tmLanguage-11cad1a3/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/php/syntaxes/php.tmLanguage.json",
+    "entry": "src/data/php.tmLanguage-89175a62/index.source",
+    "syntax": "text",
+    "baselineSha256": "092c66d22c75f8066e6f4041371e98fb0b53ee899f497915ae3abcf87aa914b0",
+    "unitCount": 4,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/php.tmLanguage-89175a62/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/php-language-features/dist/phpMain.js",
+    "entry": "src/extensions/phpMain-26f7f1cf/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "f97eb5f9000f26a649c0f5786b079b3756eea467e69dae8645e76ee31747ab12",
+    "unitCount": 14,
+    "maxUnitBytes": 36857,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/extensions/phpMain-26f7f1cf/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  },
+  {
+    "target": "resources/app/extensions/python/syntaxes/MagicPython.tmLanguage.json",
+    "entry": "src/data/MagicPython.tmLanguage-fcb1c39b/index.source",
+    "syntax": "text",
+    "baselineSha256": "a8ec27ce79ecb1fda05783d47636efee45413565f62dd15a2ebc41d7f0d716a0",
+    "unitCount": 3,
+    "maxUnitBytes": 49152,
+    "brandingReplacements": 0,
+    "sourceIndexPages": [
+      "src/data/MagicPython.tmLanguage-fcb1c39b/index/0000.json"
+    ],
+    "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+  }
+]

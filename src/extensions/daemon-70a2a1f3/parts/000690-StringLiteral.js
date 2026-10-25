@@ -1,0 +1,1 @@
+"../proto/dist/generated/aiserver/v1/agent_store_pb.js"

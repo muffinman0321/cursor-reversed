@@ -1,0 +1,1 @@
+ncr = re([C(0, Gk), C(1, Cz), C(2, Gn), C(3, Mi), C(4, ei), C(5, ql), C(6, Yh), C(7, pBo)], ncr), un(NYt, ncr, 1)

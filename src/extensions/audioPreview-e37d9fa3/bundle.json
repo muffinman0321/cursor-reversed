@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/media-preview/media/audioPreview.js",
+  "entry": "src/extensions/audioPreview-e37d9fa3/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "3e29482c8ac5e1f04bafc50b724384cd6e58fc9419c2626e3fc00d197c0e21c2",
+  "unitCount": 1,
+  "maxUnitBytes": 1798,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/audioPreview-e37d9fa3/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

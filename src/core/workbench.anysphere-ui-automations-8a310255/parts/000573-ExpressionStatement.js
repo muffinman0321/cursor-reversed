@@ -1,0 +1,3 @@
+Qr(Zvr, {
+  default: () => Xvr
+});

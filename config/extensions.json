@@ -1,0 +1,47 @@
+[
+  {
+    "identifier": {
+      "id": "anysphere.remote-wsl",
+      "uuid": "39a52826-2472-403d-8410-37905302f26a"
+    },
+    "version": "1.0.13",
+    "relativeLocation": "anysphere.remote-wsl-1.0.13",
+    "metadata": {
+      "isApplicationScoped": true,
+      "installedTimestamp": 1788909244494,
+      "source": "gallery",
+      "id": "39a52826-2472-403d-8410-37905302f26a",
+      "publisherId": "c16ea17f-2629-4893-9064-35c0fd9add4c",
+      "publisherDisplayName": "Anysphere",
+      "targetPlatform": "undefined",
+      "updated": false,
+      "private": false,
+      "isPreReleaseVersion": false,
+      "hasPreReleaseVersion": false
+    }
+  },
+  {
+    "identifier": {
+      "id": "anysphere.remote-ssh"
+    },
+    "version": "1.1.16",
+    "relativeLocation": "anysphere.remote-ssh-1.1.16",
+    "metadata": {
+      "isApplicationScoped": true,
+      "isMachineScoped": false,
+      "isBuiltin": false,
+      "installedTimestamp": 1789971732019,
+      "pinned": false,
+      "source": "gallery",
+      "id": "73a45d83-83c7-4b22-bebf-c9130b0ab3f3",
+      "publisherId": "c16ea17f-2629-4893-9064-35c0fd9add4c",
+      "publisherDisplayName": "Anysphere",
+      "targetPlatform": "undefined",
+      "updated": true,
+      "private": false,
+      "isPreReleaseVersion": false,
+      "hasPreReleaseVersion": false,
+      "preRelease": false
+    }
+  }
+]

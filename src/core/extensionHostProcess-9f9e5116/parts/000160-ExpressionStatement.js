@@ -1,0 +1,1465 @@
+T(), T(), T(), T(), T();
+var Ica = t.makeEnum("anyrun.v1.RestartReason", [{
+  no: 0,
+  name: "RESTART_REASON_UNSPECIFIED",
+  localName: "UNSPECIFIED"
+}, {
+  no: 1,
+  name: "RESTART_REASON_PROCESS_EXITED",
+  localName: "PROCESS_EXITED"
+}, {
+  no: 2,
+  name: "RESTART_REASON_HEALTH_CHECK_FAILED",
+  localName: "HEALTH_CHECK_FAILED"
+}]);
+T();
+var Aca = t.makeEnum("anyrun.v1.PrivateWorkerWaitReason", [{
+    no: 0,
+    name: "PRIVATE_WORKER_WAIT_REASON_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "PRIVATE_WORKER_WAIT_REASON_NO_CONNECTED_WORKERS",
+    localName: "NO_CONNECTED_WORKERS"
+  }, {
+    no: 2,
+    name: "PRIVATE_WORKER_WAIT_REASON_LABEL_MISMATCH",
+    localName: "LABEL_MISMATCH"
+  }, {
+    no: 3,
+    name: "PRIVATE_WORKER_WAIT_REASON_OWNER_FILTERED",
+    localName: "OWNER_FILTERED"
+  }, {
+    no: 4,
+    name: "PRIVATE_WORKER_WAIT_REASON_SHARED_ASSIGNMENT_FILTERED",
+    localName: "SHARED_ASSIGNMENT_FILTERED"
+  }, {
+    no: 5,
+    name: "PRIVATE_WORKER_WAIT_REASON_ALL_BUSY",
+    localName: "ALL_BUSY"
+  }]),
+  Vte = t.makeEnum("anyrun.v1.ClonePurpose", [{
+    no: 0,
+    name: "CLONE_PURPOSE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "CLONE_PURPOSE_DOCKER_BUILD",
+    localName: "DOCKER_BUILD"
+  }, {
+    no: 2,
+    name: "CLONE_PURPOSE_WORKSPACE_SETUP",
+    localName: "WORKSPACE_SETUP"
+  }]),
+  Nca = t.makeMessageType("anyrun.v1.PodIdentity", () => [{
+    no: 1,
+    name: "tenant_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "pod_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  ML = t.makeMessageType("anyrun.v1.PodEvent", () => [{
+    no: 49,
+    name: "creation_timestamp",
+    kind: "scalar",
+    T: 4
+  }, {
+    no: 26,
+    name: "error",
+    kind: "message",
+    T: wca,
+    oneof: "payload"
+  }, {
+    no: 1,
+    name: "debug_event",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 43,
+    name: "hydration_started",
+    kind: "message",
+    T: aa,
+    oneof: "payload"
+  }, {
+    no: 44,
+    name: "hydration_progress",
+    kind: "message",
+    T: Uca,
+    oneof: "payload"
+  }, {
+    no: 45,
+    name: "hydration_completed",
+    kind: "message",
+    T: aa,
+    oneof: "payload"
+  }, {
+    no: 51,
+    name: "clone_started_v2",
+    kind: "message",
+    T: Wca,
+    oneof: "payload"
+  }, {
+    no: 52,
+    name: "clone_completed_v2",
+    kind: "message",
+    T: Kca,
+    oneof: "payload"
+  }, {
+    no: 33,
+    name: "checkout_started",
+    kind: "message",
+    T: aa,
+    oneof: "payload"
+  }, {
+    no: 34,
+    name: "checkout_completed",
+    kind: "message",
+    T: aa,
+    oneof: "payload"
+  }, {
+    no: 2,
+    name: "build_started",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 3,
+    name: "build_status_message",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 27,
+    name: "build_step_started",
+    kind: "message",
+    T: Lca,
+    oneof: "payload"
+  }, {
+    no: 28,
+    name: "build_status_line",
+    kind: "message",
+    T: Gca,
+    oneof: "payload"
+  }, {
+    no: 29,
+    name: "internal_build_message",
+    kind: "message",
+    T: xca,
+    oneof: "payload"
+  }, {
+    no: 30,
+    name: "build_exit_code",
+    kind: "scalar",
+    T: 5,
+    oneof: "payload"
+  }, {
+    no: 14,
+    name: "prepare_stdout",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 15,
+    name: "prepare_stderr",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 16,
+    name: "prepare_exit_code",
+    kind: "scalar",
+    T: 3,
+    oneof: "payload"
+  }, {
+    no: 50,
+    name: "install_command",
+    kind: "message",
+    T: Vca,
+    oneof: "payload"
+  }, {
+    no: 17,
+    name: "install_stdout",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 18,
+    name: "install_stderr",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 19,
+    name: "install_exit_code",
+    kind: "scalar",
+    T: 3,
+    oneof: "payload"
+  }, {
+    no: 46,
+    name: "verify_stdout",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 47,
+    name: "verify_stderr",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 48,
+    name: "verify_exit_code",
+    kind: "scalar",
+    T: 3,
+    oneof: "payload"
+  }, {
+    no: 6,
+    name: "start_stdout",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 7,
+    name: "start_stderr",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 8,
+    name: "start_exit_code",
+    kind: "scalar",
+    T: 3,
+    oneof: "payload"
+  }, {
+    no: 20,
+    name: "extension_install_stdout",
+    kind: "message",
+    T: uC,
+    oneof: "payload"
+  }, {
+    no: 21,
+    name: "extension_install_stderr",
+    kind: "message",
+    T: uC,
+    oneof: "payload"
+  }, {
+    no: 22,
+    name: "extension_install_exit_code",
+    kind: "message",
+    T: Wte,
+    oneof: "payload"
+  }, {
+    no: 35,
+    name: "snapshot_started",
+    kind: "message",
+    T: aa,
+    oneof: "payload"
+  }, {
+    no: 36,
+    name: "snapshot_completed",
+    kind: "message",
+    T: aa,
+    oneof: "payload"
+  }, {
+    no: 9,
+    name: "creation_completed",
+    kind: "message",
+    T: aa,
+    oneof: "payload"
+  }, {
+    no: 10,
+    name: "post_start_stdout",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 11,
+    name: "post_start_stderr",
+    kind: "scalar",
+    T: 9,
+    oneof: "payload"
+  }, {
+    no: 12,
+    name: "post_start_exit_code",
+    kind: "scalar",
+    T: 3,
+    oneof: "payload"
+  }, {
+    no: 23,
+    name: "extension_start_stdout",
+    kind: "message",
+    T: uC,
+    oneof: "payload"
+  }, {
+    no: 24,
+    name: "extension_start_stderr",
+    kind: "message",
+    T: uC,
+    oneof: "payload"
+  }, {
+    no: 25,
+    name: "extension_start_exit_code",
+    kind: "message",
+    T: Wte,
+    oneof: "payload"
+  }, {
+    no: 13,
+    name: "startup_completed",
+    kind: "message",
+    T: aa,
+    oneof: "payload"
+  }, {
+    no: 37,
+    name: "image_pull_started",
+    kind: "message",
+    T: Bca,
+    oneof: "payload"
+  }, {
+    no: 38,
+    name: "image_pull_layer_update",
+    kind: "message",
+    T: Fca,
+    oneof: "payload"
+  }, {
+    no: 39,
+    name: "image_pull_status_update",
+    kind: "message",
+    T: qca,
+    oneof: "payload"
+  }, {
+    no: 40,
+    name: "image_pull_completed",
+    kind: "message",
+    T: Hca,
+    oneof: "payload"
+  }, {
+    no: 41,
+    name: "blocked_repo_state",
+    kind: "message",
+    T: Nca,
+    oneof: "payload"
+  }, {
+    no: 42,
+    name: "acquired_repo_state",
+    kind: "message",
+    T: aa,
+    oneof: "payload"
+  }, {
+    no: 53,
+    name: "private_worker_ready",
+    kind: "message",
+    T: aa,
+    oneof: "payload"
+  }, {
+    no: 54,
+    name: "waiting_for_worker",
+    kind: "message",
+    T: Dca,
+    oneof: "payload"
+  }, {
+    no: 55,
+    name: "span_started",
+    kind: "message",
+    T: Pca,
+    oneof: "payload"
+  }, {
+    no: 56,
+    name: "span_ended",
+    kind: "message",
+    T: bca,
+    oneof: "payload"
+  }, {
+    no: 57,
+    name: "lifecycle_process_restarted",
+    kind: "message",
+    T: Mca,
+    oneof: "payload"
+  }, {
+    no: 58,
+    name: "lifecycle_process_exited",
+    kind: "message",
+    T: Oca,
+    oneof: "payload"
+  }]),
+  Mca = t.makeMessageType("anyrun.v1.LifecycleProcessRestarted", () => [{
+    no: 1,
+    name: "attempt",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 2,
+    name: "previous_exit_code",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "reason",
+    kind: "enum",
+    T: t.getEnumType(Ica)
+  }, {
+    no: 4,
+    name: "command_name",
+    kind: "scalar",
+    T: 9
+  }]),
+  Oca = t.makeMessageType("anyrun.v1.LifecycleProcessExited", () => [{
+    no: 1,
+    name: "exit_code",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 2,
+    name: "command_name",
+    kind: "scalar",
+    T: 9
+  }]),
+  Pca = t.makeMessageType("anyrun.v1.SpanStarted", () => [{
+    no: 1,
+    name: "span_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "parent_span_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "href",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  bca = t.makeMessageType("anyrun.v1.SpanEnded", () => [{
+    no: 1,
+    name: "span_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  Dca = t.makeMessageType("anyrun.v1.WaitingForWorkerStatus", () => [{
+    no: 1,
+    name: "retry_count",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 2,
+    name: "max_retries",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "wait_reason",
+    kind: "enum",
+    T: t.getEnumType(Aca)
+  }]),
+  Uca = t.makeMessageType("anyrun.v1.HydrationProgress", () => [{
+    no: 1,
+    name: "transferred",
+    kind: "scalar",
+    T: 4
+  }, {
+    no: 2,
+    name: "total",
+    kind: "scalar",
+    T: 4
+  }]),
+  wca = t.makeMessageType("anyrun.v1.PodErrorEvent", () => [{
+    no: 1,
+    name: "error_message",
+    kind: "scalar",
+    T: 9
+  }]),
+  uC = t.makeMessageType("anyrun.v1.FeatureOutput", () => [{
+    no: 1,
+    name: "feature_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "output",
+    kind: "scalar",
+    T: 9
+  }]),
+  Wte = t.makeMessageType("anyrun.v1.FeatureExitCode", () => [{
+    no: 1,
+    name: "feature_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "exit_code",
+    kind: "scalar",
+    T: 3
+  }]),
+  Lca = t.makeMessageType("anyrun.v1.BuildStepStarted", () => [{
+    no: 1,
+    name: "stream_id",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 2,
+    name: "step",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 3,
+    name: "total_steps",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 4,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }]),
+  Gca = t.makeMessageType("anyrun.v1.BuildStatusLine", () => [{
+    no: 1,
+    name: "stream_id",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 2,
+    name: "timestamp",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "content",
+    kind: "scalar",
+    T: 9
+  }]),
+  xca = t.makeMessageType("anyrun.v1.InternalBuildMessage", () => [{
+    no: 1,
+    name: "stream_id",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 2,
+    name: "content",
+    kind: "scalar",
+    T: 9
+  }]),
+  Bca = t.makeMessageType("anyrun.v1.ImagePullStarted", () => [{
+    no: 1,
+    name: "image_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "pull_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  Fca = t.makeMessageType("anyrun.v1.ImagePullLayerUpdate", () => [{
+    no: 1,
+    name: "image_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "pull_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "layer_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "pulling_fs_layer",
+    kind: "scalar",
+    T: 8,
+    oneof: "status"
+  }, {
+    no: 5,
+    name: "waiting",
+    kind: "scalar",
+    T: 8,
+    oneof: "status"
+  }, {
+    no: 6,
+    name: "verifying_checksum",
+    kind: "scalar",
+    T: 8,
+    oneof: "status"
+  }, {
+    no: 7,
+    name: "download_complete",
+    kind: "scalar",
+    T: 8,
+    oneof: "status"
+  }, {
+    no: 8,
+    name: "pull_complete",
+    kind: "scalar",
+    T: 8,
+    oneof: "status"
+  }, {
+    no: 9,
+    name: "downloading",
+    kind: "message",
+    T: Kte,
+    oneof: "status"
+  }, {
+    no: 10,
+    name: "extracting",
+    kind: "message",
+    T: Kte,
+    oneof: "status"
+  }, {
+    no: 11,
+    name: "other",
+    kind: "scalar",
+    T: 9,
+    oneof: "status"
+  }]),
+  Kte = t.makeMessageType("anyrun.v1.ProgressDetail", () => [{
+    no: 1,
+    name: "current",
+    kind: "scalar",
+    T: 4
+  }, {
+    no: 2,
+    name: "total",
+    kind: "scalar",
+    T: 4
+  }]),
+  qca = t.makeMessageType("anyrun.v1.ImagePullStatusUpdate", () => [{
+    no: 1,
+    name: "image_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "pull_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "status",
+    kind: "scalar",
+    T: 9
+  }]),
+  Hca = t.makeMessageType("anyrun.v1.ImagePullCompleted", () => [{
+    no: 1,
+    name: "image_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "pull_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  Vca = t.makeMessageType("anyrun.v1.InstallCommand", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "user",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "is_system",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 5,
+    name: "failure_tolerant",
+    kind: "scalar",
+    T: 8
+  }]),
+  Wca = t.makeMessageType("anyrun.v1.CloneStarted", () => [{
+    no: 1,
+    name: "purpose",
+    kind: "enum",
+    T: t.getEnumType(Vte)
+  }]),
+  Kca = t.makeMessageType("anyrun.v1.CloneCompleted", () => [{
+    no: 1,
+    name: "purpose",
+    kind: "enum",
+    T: t.getEnumType(Vte)
+  }]),
+  $ca = t.makeEnum("anyrun.v1.WorkspaceGitSetupMode", [{
+    no: 0,
+    name: "WORKSPACE_GIT_SETUP_MODE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "WORKSPACE_GIT_SETUP_MODE_REUSE",
+    localName: "REUSE"
+  }, {
+    no: 2,
+    name: "WORKSPACE_GIT_SETUP_MODE_REUSE_THEN_CHECKOUT",
+    localName: "REUSE_THEN_CHECKOUT"
+  }, {
+    no: 3,
+    name: "WORKSPACE_GIT_SETUP_MODE_NO_REPO",
+    localName: "NO_REPO"
+  }]),
+  zca = t.makeEnum("anyrun.v1.WarmForkMode", [{
+    no: 0,
+    name: "WARM_FORK_MODE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "WARM_FORK_MODE_NONE",
+    localName: "NONE"
+  }, {
+    no: 2,
+    name: "WARM_FORK_MODE_FORKED",
+    localName: "FORKED"
+  }, {
+    no: 3,
+    name: "WARM_FORK_MODE_COLD_FALLBACK",
+    localName: "COLD_FALLBACK"
+  }, {
+    no: 4,
+    name: "WARM_FORK_MODE_LAZY_LOAD",
+    localName: "LAZY_LOAD"
+  }, {
+    no: 5,
+    name: "WARM_FORK_MODE_COLD_FALLBACK_LAZY_LOAD",
+    localName: "COLD_FALLBACK_LAZY_LOAD"
+  }]),
+  Yca = t.makeEnum("anyrun.v1.EnvironmentBuildResolution", [{
+    no: 0,
+    name: "ENVIRONMENT_BUILD_RESOLUTION_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "ENVIRONMENT_BUILD_RESOLUTION_RESOLVED",
+    localName: "RESOLVED"
+  }, {
+    no: 2,
+    name: "ENVIRONMENT_BUILD_RESOLUTION_NO_FINISHED_BUILDS",
+    localName: "NO_FINISHED_BUILDS"
+  }, {
+    no: 3,
+    name: "ENVIRONMENT_BUILD_RESOLUTION_NO_HEALTHY_BUILDS",
+    localName: "NO_HEALTHY_BUILDS"
+  }]),
+  $te = t.makeMessageType("anyrun.v1.EnvironmentBuildBootInfo", () => [{
+    no: 1,
+    name: "build_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 2,
+    name: "snapshot_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "workspace_git_setup_mode",
+    kind: "enum",
+    T: t.getEnumType($ca)
+  }, {
+    no: 4,
+    name: "warm_fork_mode",
+    kind: "enum",
+    T: t.getEnumType(zca)
+  }, {
+    no: 5,
+    name: "fast_forward_default_branch",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 6,
+    name: "resolution",
+    kind: "enum",
+    T: t.getEnumType(Yca)
+  }, {
+    no: 7,
+    name: "default_image_fallback",
+    kind: "scalar",
+    T: 8
+  }]);
+T(), T(), T();
+var jca = t.makeEnum("anyrun.v1.PodCreatingPhase", [{
+    no: 0,
+    name: "POD_CREATING_PHASE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "POD_CREATING_PHASE_CLONE",
+    localName: "CLONE"
+  }, {
+    no: 2,
+    name: "POD_CREATING_PHASE_BUILD",
+    localName: "BUILD"
+  }, {
+    no: 3,
+    name: "POD_CREATING_PHASE_POST_CREATE",
+    localName: "POST_CREATE"
+  }, {
+    no: 4,
+    name: "POD_CREATING_PHASE_UPDATE_CONTENT",
+    localName: "UPDATE_CONTENT"
+  }, {
+    no: 5,
+    name: "POD_CREATING_PHASE_POST_START",
+    localName: "POST_START"
+  }, {
+    no: 6,
+    name: "POD_CREATING_PHASE_QUEUED",
+    localName: "QUEUED"
+  }]),
+  Xca = t.makeEnum("anyrun.v1.ImagePullFailureCategory", [{
+    no: 0,
+    name: "IMAGE_PULL_FAILURE_CATEGORY_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "IMAGE_PULL_FAILURE_CATEGORY_DENIED",
+    localName: "DENIED"
+  }, {
+    no: 2,
+    name: "IMAGE_PULL_FAILURE_CATEGORY_UNAUTHORIZED",
+    localName: "UNAUTHORIZED"
+  }, {
+    no: 3,
+    name: "IMAGE_PULL_FAILURE_CATEGORY_NOT_FOUND",
+    localName: "NOT_FOUND"
+  }, {
+    no: 4,
+    name: "IMAGE_PULL_FAILURE_CATEGORY_RATE_LIMITED",
+    localName: "RATE_LIMITED"
+  }, {
+    no: 5,
+    name: "IMAGE_PULL_FAILURE_CATEGORY_UPSTREAM",
+    localName: "UPSTREAM"
+  }]),
+  zte = t.makeMessageType("anyrun.v1.PodStatus", () => [{
+    no: 1,
+    name: "creating",
+    kind: "message",
+    T: Jca,
+    oneof: "status"
+  }, {
+    no: 2,
+    name: "running",
+    kind: "message",
+    T: Qca,
+    oneof: "status"
+  }, {
+    no: 3,
+    name: "failed",
+    kind: "message",
+    T: Zca,
+    oneof: "status"
+  }, {
+    no: 4,
+    name: "terminated",
+    kind: "message",
+    T: eda,
+    oneof: "status"
+  }]),
+  Jca = t.makeMessageType("anyrun.v1.PodCreatingStatus", () => [{
+    no: 1,
+    name: "phase",
+    kind: "enum",
+    T: t.getEnumType(jca)
+  }]),
+  Qca = t.makeMessageType("anyrun.v1.PodRunningStatus", () => [{
+    no: 1,
+    name: "missed_heartbeat_deadline",
+    kind: "scalar",
+    T: 4,
+    opt: !0
+  }]),
+  Zca = t.makeMessageType("anyrun.v1.PodFailedStatus", () => [{
+    no: 1,
+    name: "reason",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "failure_details",
+    kind: "message",
+    T: nda,
+    opt: !0
+  }]),
+  eda = t.makeMessageType("anyrun.v1.PodTerminatedStatus", () => [{
+    no: 1,
+    name: "reason",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "exit_code",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }]),
+  nda = t.makeMessageType("anyrun.v1.PodFailureDetails", () => [{
+    no: 1,
+    name: "install_command_failure",
+    kind: "message",
+    T: tda,
+    oneof: "details"
+  }, {
+    no: 2,
+    name: "docker_build_failure",
+    kind: "message",
+    T: rda,
+    oneof: "details"
+  }, {
+    no: 5,
+    name: "container_wait_failure",
+    kind: "message",
+    T: ada,
+    oneof: "details"
+  }, {
+    no: 6,
+    name: "image_pull_failure",
+    kind: "message",
+    T: sda,
+    oneof: "details"
+  }]),
+  ada = t.makeMessageType("anyrun.v1.ContainerWaitFailure", () => [{
+    no: 1,
+    name: "exit_code",
+    kind: "scalar",
+    T: 3
+  }, {
+    no: 2,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }]),
+  tda = t.makeMessageType("anyrun.v1.InstallCommandFailure", () => [{
+    no: 1,
+    name: "is_system",
+    kind: "scalar",
+    T: 8
+  }]),
+  rda = t.makeMessageType("anyrun.v1.DockerBuildFailure", () => [{
+    no: 1,
+    name: "exit_code",
+    kind: "scalar",
+    T: 3
+  }]),
+  sda = t.makeMessageType("anyrun.v1.ImagePullFailure", () => [{
+    no: 1,
+    name: "category",
+    kind: "enum",
+    T: t.getEnumType(Xca)
+  }, {
+    no: 2,
+    name: "retryable",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 3,
+    name: "http_status",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 4,
+    name: "repository",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]);
+T();
+var Yte = t.makeEnum("anyrun.v1.SnapshotState", [{
+  no: 0,
+  name: "SNAPSHOT_STATE_UNSPECIFIED",
+  localName: "UNSPECIFIED"
+}, {
+  no: 1,
+  name: "SNAPSHOT_STATE_CREATING",
+  localName: "CREATING"
+}, {
+  no: 2,
+  name: "SNAPSHOT_STATE_READY",
+  localName: "READY"
+}, {
+  no: 3,
+  name: "SNAPSHOT_STATE_FAILED",
+  localName: "FAILED"
+}, {
+  no: 4,
+  name: "SNAPSHOT_STATE_FINALIZING",
+  localName: "FINALIZING"
+}]);
+T();
+var jte = t.makeEnum("aiserver.v1.CloudAgentSourceCategory", [{
+  no: 0,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_UNSPECIFIED",
+  localName: "UNSPECIFIED"
+}, {
+  no: 1,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_DESKTOP",
+  localName: "DESKTOP"
+}, {
+  no: 2,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_WEB",
+  localName: "WEB"
+}, {
+  no: 3,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_MOBILE",
+  localName: "MOBILE"
+}, {
+  no: 4,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_SLACK",
+  localName: "SLACK"
+}, {
+  no: 5,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_LINEAR",
+  localName: "LINEAR"
+}, {
+  no: 6,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_SCM",
+  localName: "SCM"
+}, {
+  no: 7,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_CLI",
+  localName: "CLI"
+}, {
+  no: 8,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_SETUP",
+  localName: "SETUP"
+}, {
+  no: 9,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_SDK",
+  localName: "SDK"
+}, {
+  no: 10,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_AUTOMATIONS",
+  localName: "AUTOMATIONS"
+}, {
+  no: 11,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_API",
+  localName: "API"
+}, {
+  no: 12,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_BUGBOT_AUTOFIX",
+  localName: "BUGBOT_AUTOFIX"
+}, {
+  no: 13,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_QABOT_FRONTEND",
+  localName: "QABOT_FRONTEND"
+}, {
+  no: 14,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_LOCAL",
+  localName: "LOCAL"
+}, {
+  no: 15,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_INTERNAL",
+  localName: "INTERNAL"
+}, {
+  no: 16,
+  name: "CLOUD_AGENT_SOURCE_CATEGORY_SAND",
+  localName: "SAND"
+}]);
+T();
+var Xte = t.makeEnum("aiserver.v1.WaterfallLogLevel", [{
+    no: 0,
+    name: "WATERFALL_LOG_LEVEL_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "WATERFALL_LOG_LEVEL_DEBUG",
+    localName: "DEBUG"
+  }, {
+    no: 2,
+    name: "WATERFALL_LOG_LEVEL_INFO",
+    localName: "INFO"
+  }, {
+    no: 3,
+    name: "WATERFALL_LOG_LEVEL_WARN",
+    localName: "WARN"
+  }, {
+    no: 4,
+    name: "WATERFALL_LOG_LEVEL_ERROR",
+    localName: "ERROR"
+  }]),
+  oda = t.makeEnum("aiserver.v1.WaterfallSpanStatusType", [{
+    no: 0,
+    name: "WATERFALL_SPAN_STATUS_TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "WATERFALL_SPAN_STATUS_TYPE_MESSAGE",
+    localName: "MESSAGE"
+  }, {
+    no: 2,
+    name: "WATERFALL_SPAN_STATUS_TYPE_WARN",
+    localName: "WARN"
+  }, {
+    no: 3,
+    name: "WATERFALL_SPAN_STATUS_TYPE_ERROR",
+    localName: "ERROR"
+  }]),
+  ida = t.makeEnum("aiserver.v1.WaterfallSpanEndStatus", [{
+    no: 0,
+    name: "WATERFALL_SPAN_END_STATUS_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "WATERFALL_SPAN_END_STATUS_SUCCESS",
+    localName: "SUCCESS"
+  }, {
+    no: 2,
+    name: "WATERFALL_SPAN_END_STATUS_FAILURE",
+    localName: "FAILURE"
+  }, {
+    no: 3,
+    name: "WATERFALL_SPAN_END_STATUS_SKIPPED",
+    localName: "SKIPPED"
+  }]),
+  lda = t.makeEnum("aiserver.v1.WaterfallPhaseType", [{
+    no: 0,
+    name: "WATERFALL_PHASE_TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "WATERFALL_PHASE_TYPE_ENVIRONMENT",
+    localName: "ENVIRONMENT"
+  }, {
+    no: 2,
+    name: "WATERFALL_PHASE_TYPE_CREATE_CLOUD_WORKSPACE",
+    localName: "CREATE_CLOUD_WORKSPACE"
+  }, {
+    no: 3,
+    name: "WATERFALL_PHASE_TYPE_PROVISION_SANDBOX",
+    localName: "PROVISION_SANDBOX"
+  }, {
+    no: 4,
+    name: "WATERFALL_PHASE_TYPE_RESTORE_WORKSPACE_FILES",
+    localName: "RESTORE_WORKSPACE_FILES"
+  }, {
+    no: 5,
+    name: "WATERFALL_PHASE_TYPE_DOCKER_BUILD",
+    localName: "DOCKER_BUILD"
+  }, {
+    no: 6,
+    name: "WATERFALL_PHASE_TYPE_SETUP_REPOSITORY",
+    localName: "SETUP_REPOSITORY"
+  }, {
+    no: 7,
+    name: "WATERFALL_PHASE_TYPE_INSTALL_DEPENDENCIES",
+    localName: "INSTALL_DEPENDENCIES"
+  }, {
+    no: 8,
+    name: "WATERFALL_PHASE_TYPE_RUN_WORKSPACE_SETUP",
+    localName: "RUN_WORKSPACE_SETUP"
+  }, {
+    no: 9,
+    name: "WATERFALL_PHASE_TYPE_START_AGENT_SERVICES",
+    localName: "START_AGENT_SERVICES"
+  }, {
+    no: 10,
+    name: "WATERFALL_PHASE_TYPE_INSTALL_EXTENSIONS",
+    localName: "INSTALL_EXTENSIONS"
+  }, {
+    no: 11,
+    name: "WATERFALL_PHASE_TYPE_COMPLETE",
+    localName: "COMPLETE"
+  }, {
+    no: 12,
+    name: "WATERFALL_PHASE_TYPE_ACQUIRE_POD",
+    localName: "ACQUIRE_POD"
+  }, {
+    no: 13,
+    name: "WATERFALL_PHASE_TYPE_HYDRATE",
+    localName: "HYDRATE"
+  }]),
+  Jte = t.makeMessageType("aiserver.v1.WaterfallUpdate", () => [{
+    no: 1,
+    name: "timestamp",
+    kind: "message",
+    T: D
+  }, {
+    no: 2,
+    name: "span_start",
+    kind: "message",
+    T: cda,
+    oneof: "update"
+  }, {
+    no: 3,
+    name: "span_end",
+    kind: "message",
+    T: uda,
+    oneof: "update"
+  }, {
+    no: 4,
+    name: "span_log",
+    kind: "message",
+    T: pda,
+    oneof: "update"
+  }, {
+    no: 5,
+    name: "span_status_update",
+    kind: "message",
+    T: _da,
+    oneof: "update"
+  }, {
+    no: 6,
+    name: "span_update",
+    kind: "message",
+    T: dda,
+    oneof: "update"
+  }, {
+    no: 8,
+    name: "sentinel",
+    kind: "message",
+    T: mda,
+    oneof: "update"
+  }]),
+  mda = t.makeMessageType("aiserver.v1.SetupWaterfallSentinel", []),
+  cda = t.makeMessageType("aiserver.v1.SpanStart", () => [{
+    no: 1,
+    name: "span_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "parent_span_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "phase_type",
+    kind: "enum",
+    T: t.getEnumType(lda)
+  }, {
+    no: 6,
+    name: "fallback_phase_label",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "git_repos_setup",
+    kind: "message",
+    T: kda,
+    oneof: "span_details"
+  }, {
+    no: 4,
+    name: "git_repo_setup",
+    kind: "message",
+    T: vda,
+    oneof: "span_details"
+  }]),
+  dda = t.makeMessageType("aiserver.v1.SpanUpdate", () => [{
+    no: 1,
+    name: "span_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "generic_log",
+    kind: "message",
+    T: hda,
+    oneof: "span_update"
+  }]),
+  uda = t.makeMessageType("aiserver.v1.SpanEnd", () => [{
+    no: 1,
+    name: "span_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "end_status",
+    kind: "enum",
+    T: t.getEnumType(ida)
+  }]),
+  pda = t.makeMessageType("aiserver.v1.SpanLog", () => [{
+    no: 1,
+    name: "span_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "timestamp",
+    kind: "message",
+    T: D
+  }, {
+    no: 3,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "level",
+    kind: "enum",
+    T: t.getEnumType(Xte)
+  }]),
+  _da = t.makeMessageType("aiserver.v1.SpanStatusUpdate", () => [{
+    no: 1,
+    name: "span_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "timestamp",
+    kind: "message",
+    T: D
+  }, {
+    no: 3,
+    name: "status_type",
+    kind: "enum",
+    T: t.getEnumType(oda)
+  }, {
+    no: 4,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "call_to_action",
+    kind: "message",
+    T: Tda,
+    opt: !0
+  }]),
+  Tda = t.makeMessageType("aiserver.v1.CallToAction", () => [{
+    no: 1,
+    name: "open_url",
+    kind: "message",
+    T: gda,
+    oneof: "call_to_action"
+  }]),
+  gda = t.makeMessageType("aiserver.v1.OpenUrlCallToAction", () => [{
+    no: 1,
+    name: "url",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "button_text",
+    kind: "scalar",
+    T: 9
+  }]),
+  kda = t.makeMessageType("aiserver.v1.GitReposSetupSpanDetails", []),
+  vda = t.makeMessageType("aiserver.v1.GitRepoSetupSpanDetails", () => [{
+    no: 1,
+    name: "repo_display_name",
+    kind: "scalar",
+    T: 9
+  }]),
+  hda = t.makeMessageType("aiserver.v1.GenericLogSpanUpdate", () => [{
+    no: 1,
+    name: "timestamp",
+    kind: "message",
+    T: D
+  }, {
+    no: 2,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "level",
+    kind: "enum",
+    T: t.getEnumType(Xte)
+  }]);
+T();
+var fda = t.makeEnum("internapi.v1.BlobType", [{
+    no: 0,
+    name: "BLOB_TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "BLOB_TYPE_IMAGE",
+    localName: "IMAGE"
+  }, {
+    no: 2,
+    name: "BLOB_TYPE_INVOCATION_CONTEXT",
+    localName: "INVOCATION_CONTEXT"
+  }, {
+    no: 3,
+    name: "BLOB_TYPE_EXTRA_CONTEXT",
+    localName: "EXTRA_CONTEXT"
+  }, {
+    no: 4,
+    name: "BLOB_TYPE_GIT_PR_DIFF_SELECTION",
+    localName: "GIT_PR_DIFF_SELECTION"
+  }, {
+    no: 5,
+    name: "BLOB_TYPE_SELECTED_PULL_REQUEST",
+    localName: "SELECTED_PULL_REQUEST"
+  }, {
+    no: 6,
+    name: "BLOB_TYPE_TEXT",
+    localName: "TEXT"
+  }, {
+    no: 7,
+    name: "BLOB_TYPE_RICH_TEXT",
+    localName: "RICH_TEXT"
+  }, {
+    no: 8,
+    name: "BLOB_TYPE_EXTERNAL_LINK_PDF",
+    localName: "EXTERNAL_LINK_PDF"
+  }, {
+    no: 9,
+    name: "BLOB_TYPE_DOCUMENT",
+    localName: "DOCUMENT"
+  }, {
+    no: 10,
+    name: "BLOB_TYPE_VIDEO",
+    localName: "VIDEO"
+  }]),
+  Eda = t.makeMessageType("internapi.v1.ImageBlobData", () => [{
+    no: 1,
+    name: "mime_type",
+    kind: "scalar",
+    T: 9
+  }]),
+  Qte = t.makeMessageType("internapi.v1.BlobData", () => [{
+    no: 1,
+    name: "blob_type",
+    kind: "enum",
+    T: t.getEnumType(fda)
+  }, {
+    no: 2,
+    name: "blob_id",
+    kind: "scalar",
+    T: 12
+  }, {
+    no: 3,
+    name: "index",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "image_data",
+    kind: "message",
+    T: Eda,
+    oneof: "type_specific_data"
+  }]),
+  Rda = t.makeMessageType("internapi.v1.BlobDataPerMessage", () => [{
+    no: 1,
+    name: "blob_data",
+    kind: "message",
+    T: Qte,
+    repeated: !0
+  }]);
+T();

@@ -1,0 +1,1238 @@
+[
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/util.js",
+    "kind": "blob",
+    "chunks": [
+      "83b46765f4b9cfb56301f6cbeec47642cb96874d0c0eccd1cce7e16bfd196dfb"
+    ],
+    "sha256": "83b46765f4b9cfb56301f6cbeec47642cb96874d0c0eccd1cce7e16bfd196dfb",
+    "bytes": 248
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/methods/aggregate.js",
+    "kind": "blob",
+    "chunks": [
+      "1fa5f579fc3c5abe6547711f761e0bb734379197ffb547139b83ddb2888f5dad"
+    ],
+    "sha256": "1fa5f579fc3c5abe6547711f761e0bb734379197ffb547139b83ddb2888f5dad",
+    "bytes": 1252
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/methods/backup.js",
+    "kind": "blob",
+    "chunks": [
+      "259770bc783e2f42a748b057923e1685de5781d6283608a7cb0a1da27d317aba"
+    ],
+    "sha256": "259770bc783e2f42a748b057923e1685de5781d6283608a7cb0a1da27d317aba",
+    "bytes": 1533
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/methods/function.js",
+    "kind": "blob",
+    "chunks": [
+      "1d8640b272205784fa028ef5f6e3df363754108d668c699f1784725e122c2bec"
+    ],
+    "sha256": "1d8640b272205784fa028ef5f6e3df363754108d668c699f1784725e122c2bec",
+    "bytes": 923
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/methods/inspect.js",
+    "kind": "blob",
+    "chunks": [
+      "5212a5bfb7d76e616a128924bf3549dceba850a47fd4927f2ecc0bb05e4499b0"
+    ],
+    "sha256": "5212a5bfb7d76e616a128924bf3549dceba850a47fd4927f2ecc0bb05e4499b0",
+    "bytes": 131
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/methods/pragma.js",
+    "kind": "blob",
+    "chunks": [
+      "0d88a77044f6e029bc0d92f76a0b6ca2f7f3d76ab59b2914a4a54dac7f0cc432"
+    ],
+    "sha256": "0d88a77044f6e029bc0d92f76a0b6ca2f7f3d76ab59b2914a4a54dac7f0cc432",
+    "bytes": 401
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/methods/serialize.js",
+    "kind": "blob",
+    "chunks": [
+      "3fbbc82d2df0eab266137df7f81dad824c5bdf00042c1867fc37830fc4179d78"
+    ],
+    "sha256": "3fbbc82d2df0eab266137df7f81dad824c5bdf00042c1867fc37830fc4179d78",
+    "bytes": 423
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/methods/table.js",
+    "kind": "blob",
+    "chunks": [
+      "8e76147a6a6f2759dfd4f93d47274c4f2f76b40af88b37a4b7c7f87eb311f625"
+    ],
+    "sha256": "8e76147a6a6f2759dfd4f93d47274c4f2f76b40af88b37a4b7c7f87eb311f625",
+    "bytes": 4493
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/methods/transaction.js",
+    "kind": "blob",
+    "chunks": [
+      "ccaf45622c6ab20e0161b08416df5c4408f97662d3afa0b9a35693adf29cde7a"
+    ],
+    "sha256": "ccaf45622c6ab20e0161b08416df5c4408f97662d3afa0b9a35693adf29cde7a",
+    "bytes": 1664
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/methods/wrappers.js",
+    "kind": "blob",
+    "chunks": [
+      "f32dd2bedfbfbf8f7e62885435508846c41d183e1e19c56a10aa43947d626637"
+    ],
+    "sha256": "f32dd2bedfbfbf8f7e62885435508846c41d183e1e19c56a10aa43947d626637",
+    "bytes": 833
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/bindings/bindings.js",
+    "kind": "blob",
+    "chunks": [
+      "0817fca5fc565c6640f360c38634a6bef8c04babbf7fc537a6a49e5952d16fe3"
+    ],
+    "sha256": "0817fca5fc565c6640f360c38634a6bef8c04babbf7fc537a6a49e5952d16fe3",
+    "bytes": 2660
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/bindings/package.json",
+    "kind": "blob",
+    "chunks": [
+      "0a60c412513d7b1050fc96c1918c5b935005a2281e27bfeca20134db5c7cb70b"
+    ],
+    "sha256": "0a60c412513d7b1050fc96c1918c5b935005a2281e27bfeca20134db5c7cb70b",
+    "bytes": 543
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/file-uri-to-path/index.js",
+    "kind": "blob",
+    "chunks": [
+      "b24c09690e8d393306f03a54098247b90407ba680d25664a196955c87f8f372d"
+    ],
+    "sha256": "b24c09690e8d393306f03a54098247b90407ba680d25664a196955c87f8f372d",
+    "bytes": 458
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/file-uri-to-path/package.json",
+    "kind": "blob",
+    "chunks": [
+      "c6d0573fda6e81a16700befca7c619269cbd694a95210649f0ab4119f836a0c2"
+    ],
+    "sha256": "c6d0573fda6e81a16700befca7c619269cbd694a95210649f0ab4119f836a0c2",
+    "bytes": 585
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/node-gyp-build/index.js",
+    "kind": "blob",
+    "chunks": [
+      "e0a97ae6f52b3c2321871897c4f86de0f2ef0f59109cc587b054ff9cd42a3969"
+    ],
+    "sha256": "e0a97ae6f52b3c2321871897c4f86de0f2ef0f59109cc587b054ff9cd42a3969",
+    "bytes": 235
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/node-gyp-build/node-gyp-build.js",
+    "kind": "blob",
+    "chunks": [
+      "b9a78cd7f07dc202a301ba2b1eeb18d9bc3797e3cf8d7ee281164eedd85a049c"
+    ],
+    "sha256": "b9a78cd7f07dc202a301ba2b1eeb18d9bc3797e3cf8d7ee281164eedd85a049c",
+    "bytes": 3769
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/node-gyp-build/package.json",
+    "kind": "blob",
+    "chunks": [
+      "b2783d6b529832703f7ae68451b10611264a7de2662cc08bb2bf3fa527e8c221"
+    ],
+    "sha256": "b2783d6b529832703f7ae68451b10611264a7de2662cc08bb2bf3fa527e8c221",
+    "bytes": 791
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/package.json",
+    "kind": "blob",
+    "chunks": [
+      "ab2ed0b8901ef639fdca4c715b8d5728ab99bd514014ae2f9a15df55ccba3977"
+    ],
+    "sha256": "ab2ed0b8901ef639fdca4c715b8d5728ab99bd514014ae2f9a15df55ccba3977",
+    "bytes": 2340
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/abort.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "0b28da8f239e8d2c85d97c8c64b8991b54d0c46d5cedcca99adc7c059fd2990f"
+    ],
+    "sha256": "0b28da8f239e8d2c85d97c8c64b8991b54d0c46d5cedcca99adc7c059fd2990f",
+    "bytes": 812
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/abort.js",
+    "kind": "blob",
+    "chunks": [
+      "4ec9f787cdddb0be9c069da6d09233b90c951397608c56f679b7d5ffdd20fe05"
+    ],
+    "sha256": "4ec9f787cdddb0be9c069da6d09233b90c951397608c56f679b7d5ffdd20fe05",
+    "bytes": 373
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/common.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "e284ccdcec64398bf56c12e232d100074ba62e9d6fef7b001e799a67aa77863a"
+    ],
+    "sha256": "e284ccdcec64398bf56c12e232d100074ba62e9d6fef7b001e799a67aa77863a",
+    "bytes": 1173
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/common.js",
+    "kind": "blob",
+    "chunks": [
+      "7ca201ecf205a0f93edfe424607407fe10bbb3aab6e6a57073729e84717204a9"
+    ],
+    "sha256": "7ca201ecf205a0f93edfe424607407fe10bbb3aab6e6a57073729e84717204a9",
+    "bytes": 1946
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/errors.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "565d28ff66b982b0710a4b02d30b3bc2708d55bd86448449796d787cb0e55ead"
+    ],
+    "sha256": "565d28ff66b982b0710a4b02d30b3bc2708d55bd86448449796d787cb0e55ead",
+    "bytes": 213
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/errors.js",
+    "kind": "blob",
+    "chunks": [
+      "5d9a6e0adbcf1c7f3b706709481ac9426eaf75d777c825fd75440be2de4d07d6"
+    ],
+    "sha256": "5d9a6e0adbcf1c7f3b706709481ac9426eaf75d777c825fd75440be2de4d07d6",
+    "bytes": 461
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/esm-wrapper.mjs",
+    "kind": "blob",
+    "chunks": [
+      "5f5b0aec462f058675ad684cbc3678c5bfc2169e1c3276ff87eb1e729ca46ecb"
+    ],
+    "sha256": "5f5b0aec462f058675ad684cbc3678c5bfc2169e1c3276ff87eb1e729ca46ecb",
+    "bytes": 438
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/index.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "4ed188b1d7051a0e91d479d3a67bd047cff001b8ac95c91da4dbdc4e364e9ef2"
+    ],
+    "sha256": "4ed188b1d7051a0e91d479d3a67bd047cff001b8ac95c91da4dbdc4e364e9ef2",
+    "bytes": 3620
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/index.js",
+    "kind": "blob",
+    "chunks": [
+      "704e09ad5244b8f64231faa38f65ce37c224e9b0deff041ac0c77e0cb8f1edb2"
+    ],
+    "sha256": "704e09ad5244b8f64231faa38f65ce37c224e9b0deff041ac0c77e0cb8f1edb2",
+    "bytes": 17648
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/main.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "0c9b5e6457e42cf0f32916d032a8b7f539d275c44238b7cfd860bb2b23b7cd5a"
+    ],
+    "sha256": "0c9b5e6457e42cf0f32916d032a8b7f539d275c44238b7cfd860bb2b23b7cd5a",
+    "bytes": 49
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/main.js",
+    "kind": "blob",
+    "chunks": [
+      "316650b2791a74b994541873553156d93df70c432825c904fcfed86d462ccefa"
+    ],
+    "sha256": "316650b2791a74b994541873553156d93df70c432825c904fcfed86d462ccefa",
+    "bytes": 192
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/symbols.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "74810526b57fd0214b27d58de40daa60caf1122c1839c404900481766612064a"
+    ],
+    "sha256": "74810526b57fd0214b27d58de40daa60caf1122c1839c404900481766612064a",
+    "bytes": 321
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/symbols.js",
+    "kind": "blob",
+    "chunks": [
+      "8312c03838e5664b887f9c718da4846ec9ed67000e3eee3039d5d03f17fcab6e"
+    ],
+    "sha256": "8312c03838e5664b887f9c718da4846ec9ed67000e3eee3039d5d03f17fcab6e",
+    "bytes": 510
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/types.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "8e902b158a4030fca35ab0e77e303b6b859d6858c88eec5258a5fabae9b41371"
+    ],
+    "sha256": "8e902b158a4030fca35ab0e77e303b6b859d6858c88eec5258a5fabae9b41371",
+    "bytes": 1441
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/types.js",
+    "kind": "blob",
+    "chunks": [
+      "9e534ced32033e12e508f2d57417671e068efaf4b6b399ffb378d0804453cfed"
+    ],
+    "sha256": "9e534ced32033e12e508f2d57417671e068efaf4b6b399ffb378d0804453cfed",
+    "bytes": 153
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/worker.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    ],
+    "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+    "bytes": 11
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/worker.js",
+    "kind": "blob",
+    "chunks": [
+      "dc5f304c93fc4d755ef54581b3882007f4efad9dea048cbfd5c8d65e7758ce5e"
+    ],
+    "sha256": "dc5f304c93fc4d755ef54581b3882007f4efad9dea048cbfd5c8d65e7758ce5e",
+    "bytes": 3371
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/task_queue/array_queue.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "9d0d4d5b44e62831ce1f83c83068f7f81622ad85f97ec78b56a2c37d3b9d91f8"
+    ],
+    "sha256": "9d0d4d5b44e62831ce1f83c83068f7f81622ad85f97ec78b56a2c37d3b9d91f8",
+    "bytes": 230
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/task_queue/array_queue.js",
+    "kind": "blob",
+    "chunks": [
+      "fb88f0d01f1c0663335ef66524ad8848a7fa50f514de54199d8d339af876d47b"
+    ],
+    "sha256": "fb88f0d01f1c0663335ef66524ad8848a7fa50f514de54199d8d339af876d47b",
+    "bytes": 583
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/task_queue/common.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "3267b84a7d1145bab153882b3b357fa22d8a62fd6270d4ecdafac1137b57b497"
+    ],
+    "sha256": "3267b84a7d1145bab153882b3b357fa22d8a62fd6270d4ecdafac1137b57b497",
+    "bytes": 415
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/task_queue/common.js",
+    "kind": "blob",
+    "chunks": [
+      "f813e5f83b5be6b7ea3cac9fde64c29951120ccebe846a7aedd0e87879fb4ff0"
+    ],
+    "sha256": "f813e5f83b5be6b7ea3cac9fde64c29951120ccebe846a7aedd0e87879fb4ff0",
+    "bytes": 68
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/task_queue/fixed_queue.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "80a49370716347cbf246a073ee9a9940f016d42a85f99949f26cfb05ce861d15"
+    ],
+    "sha256": "80a49370716347cbf246a073ee9a9940f016d42a85f99949f26cfb05ce861d15",
+    "bytes": 667
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/task_queue/fixed_queue.js",
+    "kind": "blob",
+    "chunks": [
+      "089e29039c1ac40d8796940db0ad3085caf56eea9cf83236db5ef3e09575c383"
+    ],
+    "sha256": "089e29039c1ac40d8796940db0ad3085caf56eea9cf83236db5ef3e09575c383",
+    "bytes": 1540
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/task_queue/index.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "1161d58cd3644f0b122b0edc3655af9868e40fc94b89a7ecd02bedf80514ac14"
+    ],
+    "sha256": "1161d58cd3644f0b122b0edc3655af9868e40fc94b89a7ecd02bedf80514ac14",
+    "bytes": 1569
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/task_queue/index.js",
+    "kind": "blob",
+    "chunks": [
+      "4d705a0ad8da7d112f5db9f802df3126cdf895eb37d9083e6b8340eda509541d"
+    ],
+    "sha256": "4d705a0ad8da7d112f5db9f802df3126cdf895eb37d9083e6b8340eda509541d",
+    "bytes": 2050
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/worker_pool/index.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "8431abb363afb0be0d2db5ece7bd7642b19d1938288970d4453a64610db7cd0b"
+    ],
+    "sha256": "8431abb363afb0be0d2db5ece7bd7642b19d1938288970d4453a64610db7cd0b",
+    "bytes": 1614
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/piscina/dist/worker_pool/index.js",
+    "kind": "blob",
+    "chunks": [
+      "d0a18219b7dc911400780f2770190241f9a736305ee4c4a360cf1182c891586e"
+    ],
+    "sha256": "d0a18219b7dc911400780f2770190241f9a736305ee4c4a360cf1182c891586e",
+    "bytes": 3326
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/tree-sitter/index.js",
+    "kind": "blob",
+    "chunks": [
+      "8fdf0acaeb92fdc59b1ad01309f698e0542a6887c27ced54d4f1d7a232228e06"
+    ],
+    "sha256": "8fdf0acaeb92fdc59b1ad01309f698e0542a6887c27ced54d4f1d7a232228e06",
+    "bytes": 15126
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/tree-sitter/package.json",
+    "kind": "blob",
+    "chunks": [
+      "b83c628b564b00ee1fdeae8c6a6193a53d3e243feeee860c5e3a473230375788"
+    ],
+    "sha256": "b83c628b564b00ee1fdeae8c6a6193a53d3e243feeee860c5e3a473230375788",
+    "bytes": 1461
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/tree-sitter/build/Release/tree_sitter_runtime_binding.node",
+    "kind": "blob",
+    "chunks": [
+      "978dec7a2f217585e12ebea5e7bed202212b5226ea5af4e87959c1801dd8d290"
+    ],
+    "sha256": "978dec7a2f217585e12ebea5e7bed202212b5226ea5af4e87959c1801dd8d290",
+    "bytes": 491816
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/tree-sitter-bash/package.json",
+    "kind": "blob",
+    "chunks": [
+      "50dc1660361dceda18be50e3873323352f6670def368d455b3d9ac7435ce08eb"
+    ],
+    "sha256": "50dc1660361dceda18be50e3873323352f6670def368d455b3d9ac7435ce08eb",
+    "bytes": 1246
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/tree-sitter-bash/bindings/node/index.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "5f593f781f7cb12a3dcdcab2f9c063a77b9965f537bb01c5c05958947f5ff8fd"
+    ],
+    "sha256": "5f593f781f7cb12a3dcdcab2f9c063a77b9965f537bb01c5c05958947f5ff8fd",
+    "bytes": 452
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/tree-sitter-bash/bindings/node/index.js",
+    "kind": "blob",
+    "chunks": [
+      "5a3684ddbc095641f4e9944b2bb34f1421ff8bb81195649f8d740656b853ba9a"
+    ],
+    "sha256": "5a3684ddbc095641f4e9944b2bb34f1421ff8bb81195649f8d740656b853ba9a",
+    "bytes": 179
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/tree-sitter-bash/prebuilds/win32-x64/tree-sitter-bash.node",
+    "kind": "blob",
+    "chunks": [
+      "3446050b1b59532ee9eaf70367307d2a1a012d15f3785bb2e0ff20909470a763"
+    ],
+    "sha256": "3446050b1b59532ee9eaf70367307d2a1a012d15f3785bb2e0ff20909470a763",
+    "bytes": 1572136
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/tree-sitter-bash/src/node-types.json",
+    "kind": "blob",
+    "chunks": [
+      "c43682c7c69d79c1e35a41d05518792fafbf46716ca6a7ac9cf89d38b697b7f7"
+    ],
+    "sha256": "c43682c7c69d79c1e35a41d05518792fafbf46716ca6a7ac9cf89d38b697b7f7",
+    "bytes": 24303
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/whichlang-node/index.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "a248746a76ec51884fcab538de927d2fb699379e369134e991085cf81840d43b"
+    ],
+    "sha256": "a248746a76ec51884fcab538de927d2fb699379e369134e991085cf81840d43b",
+    "bytes": 1348
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/whichlang-node/index.js",
+    "kind": "blob",
+    "chunks": [
+      "36c4b361660bae008de268f4ae791fb66dcd45bf4ccdabb9db04ca48b2f514e1"
+    ],
+    "sha256": "36c4b361660bae008de268f4ae791fb66dcd45bf4ccdabb9db04ca48b2f514e1",
+    "bytes": 4861
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/whichlang-node/package.json",
+    "kind": "blob",
+    "chunks": [
+      "fcaa8ef3fea15b8c5fe97d146be1fb2b2d8188634a1baa1030a119d88993f0d0"
+    ],
+    "sha256": "fcaa8ef3fea15b8c5fe97d146be1fb2b2d8188634a1baa1030a119d88993f0d0",
+    "bytes": 2721
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/whichlang-node/whichlang-node.win32-x64-msvc.node",
+    "kind": "blob",
+    "chunks": [
+      "45ada37db0f2ee85b4fb64f692c02db8e31e1031a0694ce5f5d8a991d26fb266"
+    ],
+    "sha256": "45ada37db0f2ee85b4fb64f692c02db8e31e1031a0694ce5f5d8a991d26fb266",
+    "bytes": 621864
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/whichlang-node-win32-x64-msvc/package.json",
+    "kind": "blob",
+    "chunks": [
+      "5d4cf28e16a53e6bb5af1b1934afa72427870a072b849ffda86d35791b8e5101"
+    ],
+    "sha256": "5d4cf28e16a53e6bb5af1b1934afa72427870a072b849ffda86d35791b8e5101",
+    "bytes": 477
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/whichlang-node-win32-x64-msvc/whichlang-node.win32-x64-msvc.node",
+    "kind": "blob",
+    "chunks": [
+      "fbb1cbb6fe35cdc3cadac0c693e1df9feeaefa6cfec8dac10110f758e9819a86"
+    ],
+    "sha256": "fbb1cbb6fe35cdc3cadac0c693e1df9feeaefa6cfec8dac10110f758e9819a86",
+    "bytes": 621864
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/.agentic-owners/policy.yml",
+    "kind": "blob",
+    "chunks": [
+      "db0f174f547f8b611398c140c8c0066b6f82081739c80d180e8b8fba12731d05"
+    ],
+    "sha256": "db0f174f547f8b611398c140c8c0066b6f82081739c80d180e8b8fba12731d05",
+    "bytes": 663
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/102.js",
+    "kind": "source",
+    "entry": "src/extensions/102-35f7310a/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "ae62caef0d60e50054bdfcc6a26f51626c5b5c1e271b3c45fef02334cd78ff4e"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/106.js",
+    "kind": "source",
+    "entry": "src/extensions/106-e9d4731b/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "38b74a391f88989d49315b5247b4e7e1e5fe858a4b292e7c1521fed5f7dab866"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/113.js",
+    "kind": "source",
+    "entry": "src/extensions/113-dde7ca22/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "04f779de7b234b35b415e3460abf9bb5da9d4627d615454b8d9db0bf22f88dc5"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/130.js",
+    "kind": "source",
+    "entry": "src/extensions/130-1542ae8e/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "c135586f1c11b99bb225a1aa788f408d04b5a01f9a58677eb2a89b122f1e29b3"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/155.js",
+    "kind": "source",
+    "entry": "src/extensions/155-5fe3ac24/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "320f4693e5c2b6dc61edf4792cf225bdf2885fdde9d6fc71037b4823cefca6b4"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/165.js",
+    "kind": "source",
+    "entry": "src/extensions/165-0fb022a2/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "48af70f40f2f004d155be5b38bd8b50126d4c2e8d767e066eac1bfcb6ee52264"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/173.js",
+    "kind": "source",
+    "entry": "src/extensions/173-b2050e59/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "2fda98863c46b411d9251110752a65a379b12e2a227285ea35f7b6a38307d61a"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/24.js",
+    "kind": "source",
+    "entry": "src/extensions/24-b62c69e5/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "dd52a43f30db5ab04e929cfbe98f37065dc71d5aec32297248f3ce7bd404f3f0"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/254.js",
+    "kind": "source",
+    "entry": "src/extensions/254-b25dfa29/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "ca821453f589a8326dfb5cee948b1dad18d79afe93c3c986b467763ba44402a1"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/265.js",
+    "kind": "source",
+    "entry": "src/extensions/265-8a717ccb/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "dae2ada961e596dd7a7eeaee1923fd85097f969bb0da0d0caf24043924ea87c4"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/273.js",
+    "kind": "source",
+    "entry": "src/extensions/273-5363a57c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "63a25b4ecbad00f819ed7af168c6451fce966dd12299e07549490f034353692b"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/273.js.LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/273.js.LICENSE.txt"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/324.js",
+    "kind": "source",
+    "entry": "src/extensions/324-029611a8/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e61c234a8185db6cd7f0750e38d94e8e684c5f4287eb1a7cb231d7baff7d3a0c"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/334.js",
+    "kind": "source",
+    "entry": "src/extensions/334-9ba0bbdb/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e962fd4262c14ee07ced20402da0c7228dbadcf9c75770466abe7102f060e9c1"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/349.js",
+    "kind": "source",
+    "entry": "src/extensions/349-165ea964/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b5c9150065b971735bcf02f325d958f7be7b13841506840464d9c1d9956b211b"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/432.js",
+    "kind": "source",
+    "entry": "src/extensions/432-9b69bd46/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "1e1230203ff671594719275148ce33cc899d75adb20b04dba45719bc36f7b077"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/444.js",
+    "kind": "source",
+    "entry": "src/extensions/444-6955dbe4/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "8dfbd66d1481c46fff6936624c32f01d4f2420e0345c3ea2517e19af5525efad"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/46.js",
+    "kind": "source",
+    "entry": "src/extensions/46-49c9adf0/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "77ee1fea9dbc4d753ce3d9ace00b6548d9c65955f515505b4c2767e724ebbda9"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/488.js",
+    "kind": "source",
+    "entry": "src/extensions/488-2c8ecc25/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "25180a0dea7dc20592ae63e086766583100d115a5eb609b06fbfa8bbc6e7bab3"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/502.js",
+    "kind": "source",
+    "entry": "src/extensions/502-af56ef27/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "ccd976946aea486ec33a71b0a5fb2adf4622e6876c9ea6c8cbe57065de95ec14"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/524.js",
+    "kind": "source",
+    "entry": "src/extensions/524-8299556a/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "15098ab48e9d313f490aea5c4e61d4e8de91cb8d0501ac41be3700a99da4782f"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/565.js",
+    "kind": "source",
+    "entry": "src/extensions/565-95d2d162/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "183b95287b3bd0fee82715198f940b0d9a9ebb4276ca9b39e391c16839dcc8e4"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/580.js",
+    "kind": "source",
+    "entry": "src/extensions/580-69ef3d0c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a54e0f7fd565e34d02747adde061b56802fa60359f0e97de95db4dcbd8873165"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/613.js",
+    "kind": "source",
+    "entry": "src/extensions/613-7d9f2b6e/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "55c9c3d60e81d8ac9e73bcde56bb4c72e3d86c7b77af989bdb41697f25d6967b"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/613.js.LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/613.js.LICENSE.txt"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/620.js",
+    "kind": "source",
+    "entry": "src/extensions/620-9daa4234/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "db02ef6de0f41ea866bf4f55639ab20f49193d45b2c76002987b1e7a7ef344e5"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/621.js",
+    "kind": "source",
+    "entry": "src/extensions/621-439420d2/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "55c49bdd4b0577f0ad8658031cc92db84e98404f125f321f5cecb6bd83954c71"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/652.js",
+    "kind": "source",
+    "entry": "src/extensions/652-66585b87/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "f50e642c7993585031cd74f32b61a3d1bed0b66730c89877d1ef83105c21ac6d"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/652.js.LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/652.js.LICENSE.txt"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/657.js",
+    "kind": "source",
+    "entry": "src/extensions/657-78013f39/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "516f239c1840e0d12d8ec2b3cdccd680c80940314ae5bc8f63b3972a7b258523"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/691.js",
+    "kind": "source",
+    "entry": "src/extensions/691-cf6c95c8/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "10e546416420b5b46fe55cbebc1971f8acaa5dc1c5c3c35e60b3d5a07aec538b"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/695.js",
+    "kind": "source",
+    "entry": "src/extensions/695-437228d6/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "7a3772a6bbf7a82b1df4c379b17c71c9fac020dce2a854662d66b1a56f3e2557"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/716.js",
+    "kind": "source",
+    "entry": "src/extensions/716-d63e3774/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "62339d2d4f5e1bf05ab47a9616f6a15b03f9d8c56b9cb625e3cc6d07a25f5681"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/721.js",
+    "kind": "source",
+    "entry": "src/extensions/721-b7952726/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "9fe68e9b826013a8bd792cda8f9e6b30806f549c916a3843ecd8b53f3eafae32"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/746.js",
+    "kind": "source",
+    "entry": "src/extensions/746-16a87795/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "d7e13d6d5462bd2202fecafdf7f8a1b14e717addc1458170dbaeb800a8f1068b"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/77.js",
+    "kind": "source",
+    "entry": "src/extensions/77-4561bd22/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "54a423ea1428433c89c37b45fd51b255c4dc6b4edb159ac00565d0f487a6a9f0"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/807.js",
+    "kind": "source",
+    "entry": "src/extensions/807-28425300/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "15a704ef63976dae98ad7c29a6e32ebb9d6d27597ae0a37ee13f1db0601972db"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/817.js",
+    "kind": "source",
+    "entry": "src/extensions/817-62ba2bfe/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "63d901f0bd1e0c18550cd65ca62403e462ba5b83027665564cdd43aa8c113e16"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/853.js",
+    "kind": "source",
+    "entry": "src/extensions/853-6f6d593d/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a72e885fa123d2c71ba273e6c1439b764dc5b123c0e051ebe1823ca4fa57ea9a"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/859.js",
+    "kind": "source",
+    "entry": "src/extensions/859-cb9222db/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "8f3105c81a428df9dfced3a044c53df063dd5b905202d9411dc702b16dcd4ae6"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/88.js",
+    "kind": "source",
+    "entry": "src/extensions/88-6e1af79e/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "f0281f9956aa93914b9dd20e45078154104b656bf3e03c6e809096670a6f13e5"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/914.js",
+    "kind": "source",
+    "entry": "src/extensions/914-e6d1867b/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "3d94a4564f7b0f3c4ff4bb322d2e1ba64d1fb2083811efde4498f36d41c64519"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/921.js",
+    "kind": "source",
+    "entry": "src/extensions/921-9d7fdded/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "2ab7fbe554448b5f5ca051b925ba3c3c6915a781eaf66527869412c3e16e0e77"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/928.js",
+    "kind": "source",
+    "entry": "src/extensions/928-61b86a47/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "7f9624217a97d2acae3bb844e9bb398c7a8fa0500dbb3bb73a66daaa26256474"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/933.js",
+    "kind": "source",
+    "entry": "src/extensions/933-e8009a86/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "be12e20144fd54b7595d5a0895e60cca7b59f63c865851c013078e58c782c7d6"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/947.js",
+    "kind": "source",
+    "entry": "src/extensions/947-44c4a779/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "ea2903dc7e4ee5ac78fdf4248266b750cecb6c26e87401abb66bb34c1fee05f3"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/diff-patch-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/diff-patch-worker-ad5355f4/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "888ec297b60a42bc133c2121e74c2d98c063dfa81d232131a68fe4f8230c07d3"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/diff-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/diff-worker-f1beb019/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "85c4bf32b89df31297014ee2050b41ea4882920188c432b34cf4844dc325233c"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/mac-webp-runtime.cjs",
+    "kind": "source",
+    "entry": "src/extensions/mac-webp-runtime-2fb6b746/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "8976d804f5dab8824f8f7b2a903d3ce0c5c5ae41420888c7c661cdc327abf07b"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-19eb90a0/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "f8f1ba4e0334907eaebed4b5e8143f5f40875c355800ad0b0e4cedb4978476f9"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/main.js.LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/main.js.LICENSE.txt"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/pdf-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/pdf-worker-e7d722ad/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "148ee947c6830f8bb5e50af89bf41e7460129479c30dd7af5f032f7ef7d9d0e9"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/unified-diff-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/unified-diff-worker-8ffab515/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "ec5b39a00ebc7c8ce17d9fccbbfa79f78d1a542f8e302dbc660044a4b59b534b"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/daemon.cjs",
+    "kind": "source",
+    "entry": "src/extensions/daemon-70a2a1f3/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "43b063e6c275c268698ce162a0be1d22a3ba38e93b78eb858f6c93c33bafe65e"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/daemon.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/daemon.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/daemon.js",
+    "kind": "source",
+    "entry": "src/extensions/daemon-a4181a68/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "ef0d5882b37d94d22e33bd485cc83fced7e10f695ebcc9aaa6e2c5411662d104"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/diff-patch-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/diff-patch-worker-9f051584/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "86c274b6ccb0b9f1edcc944d0f0bdf4a268e573d39cff1edbeff01ce176bb71b"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/diff-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/diff-worker-3044d414/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "910c0814720f4698ab6720f132e1c10eb2c1e5350a302d045f42adc1eeead768"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/pdf-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/pdf-worker-dd87de6c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "f69856a39f06b31bb107665bce70f7b5632455a447831e7c61dc129bcdc6c6ec"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/tree-chunk-napi.win32-x64-msvc.node",
+    "kind": "blob",
+    "chunks": [
+      "5d2f581a36ff1c39fcdcf6ff5d7c8b8b9df17410548bda5df392d2cd467e0e0a",
+      "d9b78434e6d32b0b6378c0a34795666dbc7807a6ac7d53d8bd99c6c0155cbf8f"
+    ],
+    "sha256": "804a3a5f476d8886e1204a8bb3eff012492860295dc6f693cce78d6a8f88b71c",
+    "bytes": 10856232
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/unified-diff-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/unified-diff-worker-5ca2a386/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "7e69560fd4fe9a2734fa34be9b3ae862e5a3f94e3af5a1fc8fca95ee64d98973"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/worker.js",
+    "kind": "source",
+    "entry": "src/extensions/worker-1a79e131/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "0b36c1f0641a5850a287045539029e3db5c4b72e01e18385ecc13e0013d7bcdd"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/node_modules/node-gyp-build/index.js",
+    "kind": "blob",
+    "chunks": [
+      "a7ed0d5ae218a19bdbdf15a590d0893790ddf536313b66a787554693cfaae078"
+    ],
+    "sha256": "a7ed0d5ae218a19bdbdf15a590d0893790ddf536313b66a787554693cfaae078",
+    "bytes": 390
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/node_modules/node-gyp-build/node-gyp-build.js",
+    "kind": "blob",
+    "chunks": [
+      "134f0585f7c665db89f332a379158c6f113274422e42aaf54e0aa9d5ac37f577"
+    ],
+    "sha256": "134f0585f7c665db89f332a379158c6f113274422e42aaf54e0aa9d5ac37f577",
+    "bytes": 6078
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/node_modules/node-gyp-build/package.json",
+    "kind": "blob",
+    "chunks": [
+      "b2783d6b529832703f7ae68451b10611264a7de2662cc08bb2bf3fa527e8c221"
+    ],
+    "sha256": "b2783d6b529832703f7ae68451b10611264a7de2662cc08bb2bf3fa527e8c221",
+    "bytes": 791
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/node_modules/tree-sitter/index.js",
+    "kind": "blob",
+    "chunks": [
+      "426e73a076cfa5775cca8b94bc1526b654a40040b88c20621887b59020a9cf8b"
+    ],
+    "sha256": "426e73a076cfa5775cca8b94bc1526b654a40040b88c20621887b59020a9cf8b",
+    "bytes": 25720
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/node_modules/tree-sitter/package.json",
+    "kind": "blob",
+    "chunks": [
+      "b83c628b564b00ee1fdeae8c6a6193a53d3e243feeee860c5e3a473230375788"
+    ],
+    "sha256": "b83c628b564b00ee1fdeae8c6a6193a53d3e243feeee860c5e3a473230375788",
+    "bytes": 1461
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/node_modules/tree-sitter/build/Release/tree_sitter_runtime_binding.node",
+    "kind": "blob",
+    "chunks": [
+      "d644745f5e442a3add1dcfdc2cd95b5ae3c8b390d15bc5746eb3120e1427b034"
+    ],
+    "sha256": "d644745f5e442a3add1dcfdc2cd95b5ae3c8b390d15bc5746eb3120e1427b034",
+    "bytes": 491816
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/node_modules/tree-sitter-bash/package.json",
+    "kind": "blob",
+    "chunks": [
+      "50dc1660361dceda18be50e3873323352f6670def368d455b3d9ac7435ce08eb"
+    ],
+    "sha256": "50dc1660361dceda18be50e3873323352f6670def368d455b3d9ac7435ce08eb",
+    "bytes": 1246
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/node_modules/tree-sitter-bash/bindings/node/index.js",
+    "kind": "blob",
+    "chunks": [
+      "609bdf22b8fd183025b3c24e8587f6211d50358e8f2e4c526b9217349ed9dbc0"
+    ],
+    "sha256": "609bdf22b8fd183025b3c24e8587f6211d50358e8f2e4c526b9217349ed9dbc0",
+    "bytes": 201
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/node_modules/tree-sitter-bash/build/Release/tree_sitter_bash_binding.node",
+    "kind": "blob",
+    "chunks": [
+      "fe56cf8230203e7a68ee65132ad38116d61409572480621173d83d77299ec7ef"
+    ],
+    "sha256": "fe56cf8230203e7a68ee65132ad38116d61409572480621173d83d77299ec7ef",
+    "bytes": 1571112
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/node_modules/tree-sitter-bash/src/node-types.json",
+    "kind": "blob",
+    "chunks": [
+      "c43682c7c69d79c1e35a41d05518792fafbf46716ca6a7ac9cf89d38b697b7f7"
+    ],
+    "sha256": "c43682c7c69d79c1e35a41d05518792fafbf46716ca6a7ac9cf89d38b697b7f7",
+    "bytes": 24303
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/canvas-sdk-version",
+    "kind": "blob",
+    "chunks": [
+      "3d182b66f7af549436da25d22c11ce795c8019251698fac369bcc85fdb033c7c"
+    ],
+    "sha256": "3d182b66f7af549436da25d22c11ce795c8019251698fac369bcc85fdb033c7c",
+    "bytes": 64
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/@types/react/index.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/@types/react/index.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/@types/react/jsx-runtime.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/@types/react/jsx-runtime.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/@types/react/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/@types/react/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/@types/react/tsconfig.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/@types/react/tsconfig.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/callout-tone-icons.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/callout-tone-icons.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/canvas-tokens.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/canvas-tokens.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/chart-primitives.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/chart-primitives.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/collapsible-section.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/collapsible-section.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/dag-layout.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/dag-layout.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/diff-view.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/diff-view.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/form-primitives.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/form-primitives.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/hooks.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/hooks.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/index.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/index.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/swatch.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/swatch.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/theme.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/theme.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/todo-list.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/todo-list.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/ui-primitives.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/ui-primitives.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/usage-bar.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/cursor/canvas/usage-bar.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/avatar.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/avatar.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/calendar-month.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/calendar-month.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/calendar-stack.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/calendar-stack.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/calendar-week.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/calendar-week.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/calendar.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/calendar.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/charts-series.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/charts-series.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/charts.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/charts.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/compile-env.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/compile-env.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/components.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/components.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/controls.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/controls.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/dag.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/dag.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/diagram-model.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-host/dist/agent-sdk/grok/canvas/diagram-model.d.ts"
+  }
+]

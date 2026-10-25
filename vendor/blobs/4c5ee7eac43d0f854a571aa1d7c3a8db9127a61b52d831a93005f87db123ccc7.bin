@@ -1,0 +1,15 @@
+import { Observable, from } from '../Observable.js';
+import { EMPTY } from './empty.js';
+export function using(resourceFactory, observableFactory) {
+    return new Observable((subscriber) => {
+        const resource = resourceFactory();
+        const result = observableFactory(resource);
+        const source = result ? from(result) : EMPTY;
+        source.subscribe(subscriber);
+        return () => {
+            if (resource) {
+                resource.unsubscribe();
+            }
+        };
+    });
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/observable/using.js.map

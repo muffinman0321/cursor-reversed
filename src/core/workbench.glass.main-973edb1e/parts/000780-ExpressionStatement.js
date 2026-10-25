@@ -1,0 +1,3 @@
+fa(mBh, {
+  default: () => Kmi
+});

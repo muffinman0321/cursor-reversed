@@ -1,0 +1,10 @@
+Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
+
+const core = require('@sentry/core');
+
+/** Adds an origin to an OTEL Span. */
+function addOriginToSpan(span, origin) {
+  span.setAttribute(core.SEMANTIC_ATTRIBUTE_SENTRY_ORIGIN, origin);
+}
+
+exports.addOriginToSpan = addOriginToSpan;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/node-core/build/cjs/utils/addOriginToSpan.js.map

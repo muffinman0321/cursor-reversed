@@ -1,0 +1,1 @@
+for (const t in _nn) Bji.prototype[t] !== void 0 && (Bji.prototype[_nn[t]] = Bji.prototype[t]);

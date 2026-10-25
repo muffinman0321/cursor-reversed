@@ -1,0 +1,768 @@
+[
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000901-ExpressionStatement.js",
+    "bytes": 18619,
+    "kind": "shared-scope-code",
+    "original_start": 11039867,
+    "original_end": 11058486,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000903-i8h.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 11058491,
+    "original_end": 11058501,
+    "hint": "i8h"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000905-Identifier.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 11058505,
+    "original_end": 11058508,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000907-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 11058511,
+    "original_end": 11058512,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000910-StringLiteral.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 11058519,
+    "original_end": 11058529,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000914-CallExpression.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 11058540,
+    "original_end": 11058550,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000916-Identifier.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 11058552,
+    "original_end": 11058555,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000918-MemberExpression.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 11058558,
+    "original_end": 11058571,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000920-MemberExpression.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 11058572,
+    "original_end": 11058582,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000922-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000923-StringLiteral.literal",
+    "bytes": 23366,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000921-StringLiteral.js",
+    "bytes": 122,
+    "kind": "continuation-container"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000919-CallExpression.js",
+    "bytes": 117,
+    "kind": "structural-container",
+    "original_start": 11058572,
+    "original_end": 11131102,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000917-CallExpression.js",
+    "bytes": 118,
+    "kind": "structural-container",
+    "original_start": 11058558,
+    "original_end": 11131103,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000915-AssignmentExpression.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 11058552,
+    "original_end": 11131103,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000924-AssignmentExpression.js",
+    "bytes": 19,
+    "kind": "shared-scope-code",
+    "original_start": 11131105,
+    "original_end": 11131124,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000913-SequenceExpression.js",
+    "bytes": 187,
+    "kind": "structural-container",
+    "original_start": 11058540,
+    "original_end": 11131124,
+    "hint": "SequenceExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000912-ExpressionStatement.js",
+    "bytes": 62,
+    "kind": "structural-container",
+    "original_start": 11058540,
+    "original_end": 11131125,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000911-BlockStatement.js",
+    "bytes": 76,
+    "kind": "structural-container",
+    "original_start": 11058532,
+    "original_end": 11131131,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000909-latex.js.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 11058519,
+    "original_end": 11131131,
+    "hint": "latex.js"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000908-ObjectExpression.js",
+    "bytes": 61,
+    "kind": "structural-container",
+    "original_start": 11058513,
+    "original_end": 11131135,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000906-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 11058511,
+    "original_end": 11131136,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000904-QB1.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 11058505,
+    "original_end": 11131136,
+    "hint": "QB1"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000925-s8h.js",
+    "bytes": 8,
+    "kind": "shared-scope-code",
+    "original_start": 11131140,
+    "original_end": 11131148,
+    "hint": "s8h"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000902-VariableDeclaration.js",
+    "bytes": 151,
+    "kind": "structural-container",
+    "original_start": 11058487,
+    "original_end": 11131149,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000926-ExpressionStatement.js",
+    "bytes": 34,
+    "kind": "shared-scope-code",
+    "original_start": 11131150,
+    "original_end": 11131184,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000928-o8h.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 11131189,
+    "original_end": 11131199,
+    "hint": "o8h"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000930-Identifier.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 11131203,
+    "original_end": 11131206,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000932-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 11131209,
+    "original_end": 11131210,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000935-StringLiteral.js",
+    "bytes": 9,
+    "kind": "shared-scope-code",
+    "original_start": 11131217,
+    "original_end": 11131226,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000939-CallExpression.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 11131237,
+    "original_end": 11131240,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000941-Identifier.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 11131242,
+    "original_end": 11131245,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000943-MemberExpression.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 11131248,
+    "original_end": 11131261,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000945-MemberExpression.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 11131262,
+    "original_end": 11131272,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000948-TemplateElement.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000949-TemplateElement.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000950-TemplateElement.literal",
+    "bytes": 243,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000947-TemplateElement.js",
+    "bytes": 189,
+    "kind": "continuation-container"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000946-TemplateLiteral.js",
+    "bytes": 60,
+    "kind": "structural-container",
+    "original_start": 11131273,
+    "original_end": 11229822,
+    "hint": "TemplateLiteral"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000944-CallExpression.js",
+    "bytes": 119,
+    "kind": "structural-container",
+    "original_start": 11131262,
+    "original_end": 11229823,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000942-CallExpression.js",
+    "bytes": 118,
+    "kind": "structural-container",
+    "original_start": 11131248,
+    "original_end": 11229824,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000940-AssignmentExpression.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 11131242,
+    "original_end": 11229824,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000951-AssignmentExpression.js",
+    "bytes": 11,
+    "kind": "shared-scope-code",
+    "original_start": 11229826,
+    "original_end": 11229837,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000938-SequenceExpression.js",
+    "bytes": 187,
+    "kind": "structural-container",
+    "original_start": 11131237,
+    "original_end": 11229837,
+    "hint": "SequenceExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000937-ExpressionStatement.js",
+    "bytes": 62,
+    "kind": "structural-container",
+    "original_start": 11131237,
+    "original_end": 11229838,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000936-BlockStatement.js",
+    "bytes": 76,
+    "kind": "structural-container",
+    "original_start": 11131229,
+    "original_end": 11229844,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000934-less.js.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 11131217,
+    "original_end": 11229844,
+    "hint": "less.js"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000933-ObjectExpression.js",
+    "bytes": 60,
+    "kind": "structural-container",
+    "original_start": 11131211,
+    "original_end": 11229848,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000931-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 11131209,
+    "original_end": 11229849,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000929-ZB1.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 11131203,
+    "original_end": 11229849,
+    "hint": "ZB1"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000952-l8h.js",
+    "bytes": 22647,
+    "kind": "shared-scope-code",
+    "original_start": 11229853,
+    "original_end": 11252500,
+    "hint": "l8h"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000927-VariableDeclaration.js",
+    "bytes": 151,
+    "kind": "structural-container",
+    "original_start": 11131185,
+    "original_end": 11252501,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000953-ExpressionStatement.js",
+    "bytes": 9268,
+    "kind": "shared-scope-code",
+    "original_start": 11252502,
+    "original_end": 11261770,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000955-f8h.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 11261775,
+    "original_end": 11261785,
+    "hint": "f8h"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000957-Identifier.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 11261789,
+    "original_end": 11261792,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000959-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 11261795,
+    "original_end": 11261796,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000962-StringLiteral.js",
+    "bytes": 8,
+    "kind": "shared-scope-code",
+    "original_start": 11261803,
+    "original_end": 11261811,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000966-CallExpression.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 11261822,
+    "original_end": 11261825,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000968-Identifier.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 11261827,
+    "original_end": 11261830,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000970-MemberExpression.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 11261833,
+    "original_end": 11261846,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000972-MemberExpression.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 11261847,
+    "original_end": 11261857,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000974-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000975-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000976-StringLiteral.literal",
+    "bytes": 37746,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000973-StringLiteral.js",
+    "bytes": 183,
+    "kind": "continuation-container"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000971-CallExpression.js",
+    "bytes": 117,
+    "kind": "structural-container",
+    "original_start": 11261847,
+    "original_end": 11397909,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000969-CallExpression.js",
+    "bytes": 118,
+    "kind": "structural-container",
+    "original_start": 11261833,
+    "original_end": 11397910,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000967-AssignmentExpression.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 11261827,
+    "original_end": 11397910,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000977-AssignmentExpression.js",
+    "bytes": 11,
+    "kind": "shared-scope-code",
+    "original_start": 11397912,
+    "original_end": 11397923,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000965-SequenceExpression.js",
+    "bytes": 187,
+    "kind": "structural-container",
+    "original_start": 11261822,
+    "original_end": 11397923,
+    "hint": "SequenceExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000964-ExpressionStatement.js",
+    "bytes": 62,
+    "kind": "structural-container",
+    "original_start": 11261822,
+    "original_end": 11397924,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000963-BlockStatement.js",
+    "bytes": 76,
+    "kind": "structural-container",
+    "original_start": 11261814,
+    "original_end": 11397930,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000961-mdx.js.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 11261803,
+    "original_end": 11397930,
+    "hint": "mdx.js"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000960-ObjectExpression.js",
+    "bytes": 59,
+    "kind": "structural-container",
+    "original_start": 11261797,
+    "original_end": 11397934,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000958-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 11261795,
+    "original_end": 11397935,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000956-i71.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 11261789,
+    "original_end": 11397935,
+    "hint": "i71"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000978-v8h.js",
+    "bytes": 8,
+    "kind": "shared-scope-code",
+    "original_start": 11397939,
+    "original_end": 11397947,
+    "hint": "v8h"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000954-VariableDeclaration.js",
+    "bytes": 151,
+    "kind": "structural-container",
+    "original_start": 11261771,
+    "original_end": 11397948,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000979-ExpressionStatement.js",
+    "bytes": 35462,
+    "kind": "shared-scope-code",
+    "original_start": 11397949,
+    "original_end": 11433411,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000980-VariableDeclaration.js",
+    "bytes": 22358,
+    "kind": "shared-scope-code",
+    "original_start": 11433412,
+    "original_end": 11455770,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000982-C8h.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 11455775,
+    "original_end": 11455785,
+    "hint": "C8h"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000984-Identifier.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 11455789,
+    "original_end": 11455792,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000986-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 11455795,
+    "original_end": 11455796,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000989-StringLiteral.js",
+    "bytes": 16,
+    "kind": "shared-scope-code",
+    "original_start": 11455803,
+    "original_end": 11455819,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000993-CallExpression.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 11455830,
+    "original_end": 11455833,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000995-Identifier.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 11455835,
+    "original_end": 11455838,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000997-MemberExpression.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 11455841,
+    "original_end": 11455854,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000999-MemberExpression.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 11455855,
+    "original_end": 11455865,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/001002-TemplateElement.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/001003-TemplateElement.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/001004-TemplateElement.literal",
+    "bytes": 7043,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/001001-TemplateElement.js",
+    "bytes": 189,
+    "kind": "continuation-container"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/001000-TemplateLiteral.js",
+    "bytes": 60,
+    "kind": "structural-container",
+    "original_start": 11455866,
+    "original_end": 11561215,
+    "hint": "TemplateLiteral"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000998-CallExpression.js",
+    "bytes": 119,
+    "kind": "structural-container",
+    "original_start": 11455855,
+    "original_end": 11561216,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000996-CallExpression.js",
+    "bytes": 118,
+    "kind": "structural-container",
+    "original_start": 11455841,
+    "original_end": 11561217,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000994-AssignmentExpression.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 11455835,
+    "original_end": 11561217,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/001005-AssignmentExpression.js",
+    "bytes": 11,
+    "kind": "shared-scope-code",
+    "original_start": 11561219,
+    "original_end": 11561230,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000992-SequenceExpression.js",
+    "bytes": 187,
+    "kind": "structural-container",
+    "original_start": 11455830,
+    "original_end": 11561230,
+    "hint": "SequenceExpression"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000991-ExpressionStatement.js",
+    "bytes": 62,
+    "kind": "structural-container",
+    "original_start": 11455830,
+    "original_end": 11561231,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.glass.main-973edb1e/parts/000990-BlockStatement.js",
+    "bytes": 76,
+    "kind": "structural-container",
+    "original_start": 11455822,
+    "original_end": 11561237,
+    "hint": "BlockStatement"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000001-VariableDeclaration.js",
+    "bytes": 19445,
+    "kind": "shared-scope-code",
+    "original_start": 15,
+    "original_end": 19460,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000004-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 19465,
+    "original_end": 19466,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000006-debug_backtrace.js",
+    "bytes": 36735,
+    "kind": "shared-scope-code",
+    "original_start": 19473,
+    "original_end": 56208,
+    "hint": "debug_backtrace"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000007-sodium_crypto_generichash_init.js",
+    "bytes": 36804,
+    "kind": "shared-scope-code",
+    "original_start": 56212,
+    "original_end": 93016,
+    "hint": "sodium_crypto_generichash_init"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000008-collator_get_strength.js",
+    "bytes": 36716,
+    "kind": "shared-scope-code",
+    "original_start": 93020,
+    "original_end": 129736,
+    "hint": "collator_get_strength"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000009-pcntl_sigtimedwait.js",
+    "bytes": 36712,
+    "kind": "shared-scope-code",
+    "original_start": 129740,
+    "original_end": 166452,
+    "hint": "pcntl_sigtimedwait"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000010-ftp_rawlist.js",
+    "bytes": 36835,
+    "kind": "shared-scope-code",
+    "original_start": 166456,
+    "original_end": 203291,
+    "hint": "ftp_rawlist"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000011-array_intersect_uassoc.js",
+    "bytes": 36857,
+    "kind": "shared-scope-code",
+    "original_start": 203295,
+    "original_end": 240152,
+    "hint": "array_intersect_uassoc"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000012-xmlwriter_start_cdata.js",
+    "bytes": 3680,
+    "kind": "shared-scope-code",
+    "original_start": 240156,
+    "original_end": 243836,
+    "hint": "xmlwriter_start_cdata"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000005-ObjectExpression.js",
+    "bytes": 469,
+    "kind": "structural-container",
+    "original_start": 19469,
+    "original_end": 243838,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000003-v.js",
+    "bytes": 115,
+    "kind": "structural-container",
+    "original_start": 19465,
+    "original_end": 243838,
+    "hint": "v"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000002-VariableDeclaration.js",
+    "bytes": 49,
+    "kind": "structural-container",
+    "original_start": 19461,
+    "original_end": 243839,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/parts/000013-VariableDeclaration.js",
+    "bytes": 14514,
+    "kind": "shared-scope-code",
+    "original_start": 243840,
+    "original_end": 258354,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/phpMain-26f7f1cf/index.js",
+    "bytes": 258,
+    "kind": "structural-container",
+    "original_start": 0,
+    "original_end": 258391,
+    "hint": "entry"
+  }
+]

@@ -1,0 +1,1433 @@
+[
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/color/index.mjs",
+    "kind": "blob",
+    "chunks": [
+      "3a81b7a7316873db9e2c4338c9505f5cb8d8b0ccefe0d3b141eec2d78d2db481"
+    ],
+    "sha256": "3a81b7a7316873db9e2c4338c9505f5cb8d8b0ccefe0d3b141eec2d78d2db481",
+    "bytes": 812
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/color/rgba.mjs",
+    "kind": "blob",
+    "chunks": [
+      "518299d094e33fceb4ffb69d0693a8df89ee264220bd4affc14c4f1faa06129c"
+    ],
+    "sha256": "518299d094e33fceb4ffb69d0693a8df89ee264220bd4affc14c4f1faa06129c",
+    "bytes": 802
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/color/utils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e6626fdc304336f7c6bbf46ffb2ff5f21f5716768ae25692e6ffcf8a59c78f58"
+    ],
+    "sha256": "e6626fdc304336f7c6bbf46ffb2ff5f21f5716768ae25692e6ffcf8a59c78f58",
+    "bytes": 992
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/complex/filter.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b5e4e72bc11bb3a1f107c428bbd2a1089ab4a2ac717310e206735ae83af524ea"
+    ],
+    "sha256": "b5e4e72bc11bb3a1f107c428bbd2a1089ab4a2ac717310e206735ae83af524ea",
+    "bytes": 962
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/complex/index.mjs",
+    "kind": "blob",
+    "chunks": [
+      "5331dcaac816351f7df40f6a4d1e37fa299416fb489fea209155dfee3f961108"
+    ],
+    "sha256": "5331dcaac816351f7df40f6a4d1e37fa299416fb489fea209155dfee3f961108",
+    "bytes": 4011
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/complex/mask.mjs",
+    "kind": "blob",
+    "chunks": [
+      "79b2c81bb80846227cca7173db07e500e449beeb1b16e19494ecbd3d59211f34"
+    ],
+    "sha256": "79b2c81bb80846227cca7173db07e500e449beeb1b16e19494ecbd3d59211f34",
+    "bytes": 387
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/maps/defaults.mjs",
+    "kind": "blob",
+    "chunks": [
+      "865025303ade4f82c78e12c51811abfd51fd4a06c5073b585432801f5611a2a7"
+    ],
+    "sha256": "865025303ade4f82c78e12c51811abfd51fd4a06c5073b585432801f5611a2a7",
+    "bytes": 863
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/maps/number.mjs",
+    "kind": "blob",
+    "chunks": [
+      "064c0861d36316a185c4c1247a42504d638a27806584368b1a1ccbc59b8e9fc6"
+    ],
+    "sha256": "064c0861d36316a185c4c1247a42504d638a27806584368b1a1ccbc59b8e9fc6",
+    "bytes": 1620
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/maps/transform.mjs",
+    "kind": "blob",
+    "chunks": [
+      "62da7a70476868863522debe529a14a78e296f38db675f59777d6be6bdc7c1d1"
+    ],
+    "sha256": "62da7a70476868863522debe529a14a78e296f38db675f59777d6be6bdc7c1d1",
+    "bytes": 966
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/numbers/index.mjs",
+    "kind": "blob",
+    "chunks": [
+      "926c3f44dad03fc95aba81115692bc57ad4fbbca262c5de9a0d719230c4b34d0"
+    ],
+    "sha256": "926c3f44dad03fc95aba81115692bc57ad4fbbca262c5de9a0d719230c4b34d0",
+    "bytes": 338
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/numbers/units.mjs",
+    "kind": "blob",
+    "chunks": [
+      "5044a48bc3a87a4259aa78ef9760eccb5bff9221a882073c77aff0451b3369ee"
+    ],
+    "sha256": "5044a48bc3a87a4259aa78ef9760eccb5bff9221a882073c77aff0451b3369ee",
+    "bytes": 722
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/utils/animatable-none.mjs",
+    "kind": "blob",
+    "chunks": [
+      "5dc1efc3216a80091e7cceefb1751e407460a1865b81549c6f4d6e4b6f88ee86"
+    ],
+    "sha256": "5dc1efc3216a80091e7cceefb1751e407460a1865b81549c6f4d6e4b6f88ee86",
+    "bytes": 747
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/utils/color-regex.mjs",
+    "kind": "blob",
+    "chunks": [
+      "db6f446011f6ed959bfbd441d179067b22abdb24a876b509fa564c6e0f417820"
+    ],
+    "sha256": "db6f446011f6ed959bfbd441d179067b22abdb24a876b509fa564c6e0f417820",
+    "bytes": 202
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/utils/find.mjs",
+    "kind": "blob",
+    "chunks": [
+      "f25f93ad404830727c62705bceb645ea488560dff0f6db2a09931ba6088372f0"
+    ],
+    "sha256": "f25f93ad404830727c62705bceb645ea488560dff0f6db2a09931ba6088372f0",
+    "bytes": 473
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/utils/float-regex.mjs",
+    "kind": "blob",
+    "chunks": [
+      "de761218f9443f418480e6c9882d4962f742cf32eb85219b1f720b532d0194a1"
+    ],
+    "sha256": "de761218f9443f418480e6c9882d4962f742cf32eb85219b1f720b532d0194a1",
+    "bytes": 115
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/utils/get-as-type.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ceed763fc276e1d65af6ca5bc80894e9cc5a7878f3b3cb6b194e3a875d4e706c"
+    ],
+    "sha256": "ceed763fc276e1d65af6ca5bc80894e9cc5a7878f3b3cb6b194e3a875d4e706c",
+    "bytes": 291
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/utils/is-nullish.mjs",
+    "kind": "blob",
+    "chunks": [
+      "15bdf9e9816553ad26815353e2e6f11fd002059a86d080f3856c11909bf90a4d"
+    ],
+    "sha256": "15bdf9e9816553ad26815353e2e6f11fd002059a86d080f3856c11909bf90a4d",
+    "bytes": 111
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/utils/sanitize.mjs",
+    "kind": "blob",
+    "chunks": [
+      "92c2dd8f5e2a851498148d50954b12b07c3b16958f3730249901d9a3b891e344"
+    ],
+    "sha256": "92c2dd8f5e2a851498148d50954b12b07c3b16958f3730249901d9a3b891e344",
+    "bytes": 204
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/types/utils/single-color-regex.mjs",
+    "kind": "blob",
+    "chunks": [
+      "38bb8d8049d01bc0044da5abcf35294e4ab26223891e076e3290c599b393bd68"
+    ],
+    "sha256": "38bb8d8049d01bc0044da5abcf35294e4ab26223891e076e3290c599b393bd68",
+    "bytes": 222
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/utils/is-motion-value.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ff2e6b6caa8f37b82a0f973a1442c9a0375c975c43d50f658e126f8b68c06cfa"
+    ],
+    "sha256": "ff2e6b6caa8f37b82a0f973a1442c9a0375c975c43d50f658e126f8b68c06cfa",
+    "bytes": 142
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/utils/resolve-motion-value.mjs",
+    "kind": "blob",
+    "chunks": [
+      "c941c3c664e42a281339857d9267402efb36fec8566c81dd0fef93ae77291b1e"
+    ],
+    "sha256": "c941c3c664e42a281339857d9267402efb36fec8566c81dd0fef93ae77291b1e",
+    "bytes": 346
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/will-change/add-will-change.mjs",
+    "kind": "blob",
+    "chunks": [
+      "a6aa0f0f98264e9abd444cc98bae2744dca7ab80df585eeaa20e0368a2f7fde4"
+    ],
+    "sha256": "a6aa0f0f98264e9abd444cc98bae2744dca7ab80df585eeaa20e0368a2f7fde4",
+    "bytes": 763
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/value/will-change/is.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b4b0c868763aeebdbf3d69f571d1369fd34693c274b8b3372e7f795d0f4be44c"
+    ],
+    "sha256": "b4b0c868763aeebdbf3d69f571d1369fd34693c274b8b3372e7f795d0f4be44c",
+    "bytes": 231
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/view/index.mjs",
+    "kind": "blob",
+    "chunks": [
+      "dd75f5005cc51a26a6e6f919f720737d2f7747b9353cf7813230404fef9cc5d6"
+    ],
+    "sha256": "dd75f5005cc51a26a6e6f919f720737d2f7747b9353cf7813230404fef9cc5d6",
+    "bytes": 7476
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/view/queue.mjs",
+    "kind": "blob",
+    "chunks": [
+      "73f4ad8de01f5982a6a6a37a01fc90065a0bbe9713ce23d392a9f3c383305ffe"
+    ],
+    "sha256": "73f4ad8de01f5982a6a6a37a01fc90065a0bbe9713ce23d392a9f3c383305ffe",
+    "bytes": 2058
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/view/start.mjs",
+    "kind": "blob",
+    "chunks": [
+      "fb157b99019fa8da4377094125bcfc7d1392cf3e9174a8167f30007b65d0f449"
+    ],
+    "sha256": "fb157b99019fa8da4377094125bcfc7d1392cf3e9174a8167f30007b65d0f449",
+    "bytes": 35748
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/view/utils/assign-names.mjs",
+    "kind": "blob",
+    "chunks": [
+      "efe866ddc07561714892e2b9443e2d1261a9a225a78b80106436b0706d75bcf4"
+    ],
+    "sha256": "efe866ddc07561714892e2b9443e2d1261a9a225a78b80106436b0706d75bcf4",
+    "bytes": 6461
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/view/utils/choose-layer-type.mjs",
+    "kind": "blob",
+    "chunks": [
+      "436426def79bb6f34097658965306f766a5baf1d188473aded099bf50b52bc1f"
+    ],
+    "sha256": "436426def79bb6f34097658965306f766a5baf1d188473aded099bf50b52bc1f",
+    "bytes": 266
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/view/utils/css.mjs",
+    "kind": "blob",
+    "chunks": [
+      "0d39746881115a493ae9f266d00c259fe2bb8844070d8541e1dc590a214beecd"
+    ],
+    "sha256": "0d39746881115a493ae9f266d00c259fe2bb8844070d8541e1dc590a214beecd",
+    "bytes": 921
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/view/utils/get-layer-info.mjs",
+    "kind": "blob",
+    "chunks": [
+      "bb962fc51359ffd17dddd2438d8506ecd5278e334ac049aded10191e79b8812a"
+    ],
+    "sha256": "bb962fc51359ffd17dddd2438d8506ecd5278e334ac049aded10191e79b8812a",
+    "bytes": 410
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/view/utils/get-view-animations.mjs",
+    "kind": "blob",
+    "chunks": [
+      "f2627b394bc37595f8f05665d16293169846e0d265f1b42ae2582c57c53b4811"
+    ],
+    "sha256": "f2627b394bc37595f8f05665d16293169846e0d265f1b42ae2582c57c53b4811",
+    "bytes": 373
+  },
+  {
+    "path": "resources/app/node_modules/motion-dom/dist/es/view/utils/has-target.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b4d1adeb606761e3b2eff209bd621bbb1d33ffe94919eb87fa4bbf0fa3bd3440"
+    ],
+    "sha256": "b4d1adeb606761e3b2eff209bd621bbb1d33ffe94919eb87fa4bbf0fa3bd3440",
+    "bytes": 182
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/package.json",
+    "kind": "blob",
+    "chunks": [
+      "5ca73f94536ed2f8c5361391923bdd791cc8aba861815f394a0b9f67ce930ef2"
+    ],
+    "sha256": "5ca73f94536ed2f8c5361391923bdd791cc8aba861815f394a0b9f67ce930ef2",
+    "bytes": 939
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/motion-utils.dev.js",
+    "kind": "blob",
+    "chunks": [
+      "6b371751154cb14ce50bc80ea62dc9066267f9fe35332c0fa221eb3de8975ec2"
+    ],
+    "sha256": "6b371751154cb14ce50bc80ea62dc9066267f9fe35332c0fa221eb3de8975ec2",
+    "bytes": 12398
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/motion-utils.js",
+    "kind": "blob",
+    "chunks": [
+      "221d0dd7484ee990518eeb0fa29ce075e33629c153bce8ce8a7812d58d6b9c51"
+    ],
+    "sha256": "221d0dd7484ee990518eeb0fa29ce075e33629c153bce8ce8a7812d58d6b9c51",
+    "bytes": 3421
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/cjs/index.js",
+    "kind": "blob",
+    "chunks": [
+      "8c9826a3ef921f6a90c12697141cb489632f157e1ef66cee6bc5166a723c7201"
+    ],
+    "sha256": "8c9826a3ef921f6a90c12697141cb489632f157e1ef66cee6bc5166a723c7201",
+    "bytes": 11015
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/array.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b8e46b51dfade7e911818118b26faa653781ce0cdce51cbed93c0dcfc179466d"
+    ],
+    "sha256": "b8e46b51dfade7e911818118b26faa653781ce0cdce51cbed93c0dcfc179466d",
+    "bytes": 691
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/clamp.mjs",
+    "kind": "blob",
+    "chunks": [
+      "7f0c85319f1b66beadcde93626b0228b0e6ad5ba48c0dbb4d08819626acc2342"
+    ],
+    "sha256": "7f0c85319f1b66beadcde93626b0228b0e6ad5ba48c0dbb4d08819626acc2342",
+    "bytes": 178
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/errors.mjs",
+    "kind": "blob",
+    "chunks": [
+      "54d6dc39f9f92ef4756308c4970396c363817136b987e8652692d9477526e427"
+    ],
+    "sha256": "54d6dc39f9f92ef4756308c4970396c363817136b987e8652692d9477526e427",
+    "bytes": 615
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/format-error-message.mjs",
+    "kind": "blob",
+    "chunks": [
+      "396b3f290c7174bc62b12c2ddc0d3ffc2783050163350eb8855da4538d2877e6"
+    ],
+    "sha256": "396b3f290c7174bc62b12c2ddc0d3ffc2783050163350eb8855da4538d2877e6",
+    "bytes": 296
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/global-config.mjs",
+    "kind": "blob",
+    "chunks": [
+      "692ecbabc8f05f1e4ad9f293cc038897259c3f848f814ba1b6978ed7cd0b1818"
+    ],
+    "sha256": "692ecbabc8f05f1e4ad9f293cc038897259c3f848f814ba1b6978ed7cd0b1818",
+    "bytes": 106
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/index.mjs",
+    "kind": "blob",
+    "chunks": [
+      "2e2eca0d2e800c9be8b9eebf336c0c43d5ef2fcb4568aedf1f7037598350ebe7"
+    ],
+    "sha256": "2e2eca0d2e800c9be8b9eebf336c0c43d5ef2fcb4568aedf1f7037598350ebe7",
+    "bytes": 1641
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/is-numerical-string.mjs",
+    "kind": "blob",
+    "chunks": [
+      "94735e5d1bac927fab7be9d402ae5feb59ca3d9f5f94b8504ea20c045623825c"
+    ],
+    "sha256": "94735e5d1bac927fab7be9d402ae5feb59ca3d9f5f94b8504ea20c045623825c",
+    "bytes": 259
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/is-object.mjs",
+    "kind": "blob",
+    "chunks": [
+      "1d30213cdc21c712f5102253d382262ab87a729a8ca0a19a68d4bf62a4d49748"
+    ],
+    "sha256": "1d30213cdc21c712f5102253d382262ab87a729a8ca0a19a68d4bf62a4d49748",
+    "bytes": 134
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/is-zero-value-string.mjs",
+    "kind": "blob",
+    "chunks": [
+      "a0802f3bcf9de355b50f6f81f1bbee09035f8b55c7e239236ec4e519b499e9e7"
+    ],
+    "sha256": "a0802f3bcf9de355b50f6f81f1bbee09035f8b55c7e239236ec4e519b499e9e7",
+    "bytes": 209
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/memo.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b1940075d12e5403991754e91ded906916188d89cc215f4183a0b904d14b8fbe"
+    ],
+    "sha256": "b1940075d12e5403991754e91ded906916188d89cc215f4183a0b904d14b8fbe",
+    "bytes": 237
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/noop.mjs",
+    "kind": "blob",
+    "chunks": [
+      "7ef7e6828f0409cd50b2c35fe85e552a26eb127453a8d25de9bb99ec537e92d3"
+    ],
+    "sha256": "7ef7e6828f0409cd50b2c35fe85e552a26eb127453a8d25de9bb99ec537e92d3",
+    "bytes": 104
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/pipe.mjs",
+    "kind": "blob",
+    "chunks": [
+      "34d5e668d14783bbbac40caaae3ca06dc0eebe1918704193476534baa929e0b8"
+    ],
+    "sha256": "34d5e668d14783bbbac40caaae3ca06dc0eebe1918704193476534baa929e0b8",
+    "bytes": 283
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/progress.mjs",
+    "kind": "blob",
+    "chunks": [
+      "a51f40604dd34f42e5bdd01792ef98c86c3bd754414984a7fe7a96ca74d7973c"
+    ],
+    "sha256": "a51f40604dd34f42e5bdd01792ef98c86c3bd754414984a7fe7a96ca74d7973c",
+    "bytes": 409
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/subscription-manager.mjs",
+    "kind": "blob",
+    "chunks": [
+      "463917e7f9ec5fc58495bf20eb697d8e1912b84a5deae55f0e374c534228b4a8"
+    ],
+    "sha256": "463917e7f9ec5fc58495bf20eb697d8e1912b84a5deae55f0e374c534228b4a8",
+    "bytes": 1244
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/time-conversion.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b27f742eb3c75def7f869fe2e9b2c57689ef87e865d9e18e8a6869e2a923511b"
+    ],
+    "sha256": "b27f742eb3c75def7f869fe2e9b2c57689ef87e865d9e18e8a6869e2a923511b",
+    "bytes": 423
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/velocity-per-second.mjs",
+    "kind": "blob",
+    "chunks": [
+      "0d6e1515c7d0099ec322da1b24d6e7217421651ba90511114032842a52eca964"
+    ],
+    "sha256": "0d6e1515c7d0099ec322da1b24d6e7217421651ba90511114032842a52eca964",
+    "bytes": 265
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/warn-once.mjs",
+    "kind": "blob",
+    "chunks": [
+      "817317ac699b98eae6bdfd2b03069d9d7fdcecaffb7a38e10168f3e8ecd31680"
+    ],
+    "sha256": "817317ac699b98eae6bdfd2b03069d9d7fdcecaffb7a38e10168f3e8ecd31680",
+    "bytes": 422
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/wrap.mjs",
+    "kind": "blob",
+    "chunks": [
+      "651562688c3862d99e7d93018336c0c36489123223caddc7c0e003a26ca3391a"
+    ],
+    "sha256": "651562688c3862d99e7d93018336c0c36489123223caddc7c0e003a26ca3391a",
+    "bytes": 190
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/anticipate.mjs",
+    "kind": "blob",
+    "chunks": [
+      "987cc29735fedfea7e96f0be5d50e66896ad6fbf5e1bfa945919705333714ac2"
+    ],
+    "sha256": "987cc29735fedfea7e96f0be5d50e66896ad6fbf5e1bfa945919705333714ac2",
+    "bytes": 238
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/back.mjs",
+    "kind": "blob",
+    "chunks": [
+      "af7b371729be140ef2fb2655d4ae35aaa624afd4cdf0b385fb3aca45c25f973e"
+    ],
+    "sha256": "af7b371729be140ef2fb2655d4ae35aaa624afd4cdf0b385fb3aca45c25f973e",
+    "bytes": 411
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/circ.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b6451186ea4d73e411fbbebeb9d5449a362ba7eda9e6524b74e3a69677fcd160"
+    ],
+    "sha256": "b6451186ea4d73e411fbbebeb9d5449a362ba7eda9e6524b74e3a69677fcd160",
+    "bytes": 316
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/cubic-bezier.mjs",
+    "kind": "blob",
+    "chunks": [
+      "7755fb0c2c41249d6196c6eec5b526b2368e06eb1a812cbd8644e4b4c7cf16cf"
+    ],
+    "sha256": "7755fb0c2c41249d6196c6eec5b526b2368e06eb1a812cbd8644e4b4c7cf16cf",
+    "bytes": 2031
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/ease.mjs",
+    "kind": "blob",
+    "chunks": [
+      "aaaa2741b78315e65c19675dcc26d03a1c1810c4dc147ad57c575866641a6beb"
+    ],
+    "sha256": "aaaa2741b78315e65c19675dcc26d03a1c1810c4dc147ad57c575866641a6beb",
+    "bytes": 303
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/steps.mjs",
+    "kind": "blob",
+    "chunks": [
+      "02e270ab30867c03e0ad2a174ee71a69aab41c528fa62196d84e58286b2ff898"
+    ],
+    "sha256": "02e270ab30867c03e0ad2a174ee71a69aab41c528fa62196d84e58286b2ff898",
+    "bytes": 524
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/modifiers/mirror.mjs",
+    "kind": "blob",
+    "chunks": [
+      "58ccc90ea26a25b64d105062b066aa82a199ccc399eb8868dbf4ae3ce5bf550b"
+    ],
+    "sha256": "58ccc90ea26a25b64d105062b066aa82a199ccc399eb8868dbf4ae3ce5bf550b",
+    "bytes": 340
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/modifiers/reverse.mjs",
+    "kind": "blob",
+    "chunks": [
+      "21a2d36eb82d59ab3b21e50cb53d6d0c91ef1c4c69ec321832bdcae5c5221866"
+    ],
+    "sha256": "21a2d36eb82d59ab3b21e50cb53d6d0c91ef1c4c69ec321832bdcae5c5221866",
+    "bytes": 261
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/utils/get-easing-for-segment.mjs",
+    "kind": "blob",
+    "chunks": [
+      "4ad88bab14f34626d690094026b7f2f63feffad8feb585b3972335eadc574f7a"
+    ],
+    "sha256": "4ad88bab14f34626d690094026b7f2f63feffad8feb585b3972335eadc574f7a",
+    "bytes": 328
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/utils/is-bezier-definition.mjs",
+    "kind": "blob",
+    "chunks": [
+      "90317982dd7f7615cbb0ae71da6428faee89c043bcf90dabb28b60a24728d7ac"
+    ],
+    "sha256": "90317982dd7f7615cbb0ae71da6428faee89c043bcf90dabb28b60a24728d7ac",
+    "bytes": 202
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/utils/is-easing-array.mjs",
+    "kind": "blob",
+    "chunks": [
+      "945fffcabd1d5173cc95a4f620d81401367b30bf98efc8e18fa83a22e1074118"
+    ],
+    "sha256": "945fffcabd1d5173cc95a4f620d81401367b30bf98efc8e18fa83a22e1074118",
+    "bytes": 197
+  },
+  {
+    "path": "resources/app/node_modules/motion-utils/dist/es/easing/utils/map.mjs",
+    "kind": "blob",
+    "chunks": [
+      "baf18674a879a69b20f0837dd042812b829926119e14444c15fca841b018fdac"
+    ],
+    "sha256": "baf18674a879a69b20f0837dd042812b829926119e14444c15fca841b018fdac",
+    "bytes": 1400
+  },
+  {
+    "path": "resources/app/node_modules/ms/index.js",
+    "kind": "blob",
+    "chunks": [
+      "e5f0b6a946a9b2b356a28557728410717df54ea2f599edb619f9839df6b7b0e9"
+    ],
+    "sha256": "e5f0b6a946a9b2b356a28557728410717df54ea2f599edb619f9839df6b7b0e9",
+    "bytes": 3024
+  },
+  {
+    "path": "resources/app/node_modules/ms/package.json",
+    "kind": "blob",
+    "chunks": [
+      "1a6b4d9739790c0b94ab96c8cc0507e281c164c311ff4fbf5e57fb8d26290b40"
+    ],
+    "sha256": "1a6b4d9739790c0b94ab96c8cc0507e281c164c311ff4fbf5e57fb8d26290b40",
+    "bytes": 732
+  },
+  {
+    "path": "resources/app/node_modules/mute-stream/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+    ],
+    "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b",
+    "bytes": 765
+  },
+  {
+    "path": "resources/app/node_modules/mute-stream/mute.js",
+    "kind": "blob",
+    "chunks": [
+      "f447768bde64d74fceeebff7954f7d1901c8aa3c730e685b5840b76fc39d52fb"
+    ],
+    "sha256": "f447768bde64d74fceeebff7954f7d1901c8aa3c730e685b5840b76fc39d52fb",
+    "bytes": 3536
+  },
+  {
+    "path": "resources/app/node_modules/mute-stream/package.json",
+    "kind": "blob",
+    "chunks": [
+      "4c4d2c14095e90cd68c7d77f76695ac33004b4bccf903c0d1e2591168d74c13e"
+    ],
+    "sha256": "4c4d2c14095e90cd68c7d77f76695ac33004b4bccf903c0d1e2591168d74c13e",
+    "bytes": 556
+  },
+  {
+    "path": "resources/app/node_modules/napi-build-utils/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "9c6a91d2847bd9bfd493c1ca87b9c3f96302cfd069667e6dd4a6278e69a33a31"
+    ],
+    "sha256": "9c6a91d2847bd9bfd493c1ca87b9c3f96302cfd069667e6dd4a6278e69a33a31",
+    "bytes": 1069
+  },
+  {
+    "path": "resources/app/node_modules/napi-build-utils/index.js",
+    "kind": "blob",
+    "chunks": [
+      "83d1f00fe91178a56fd66c130199a44dea3ffd36bd31bf358d53f8ac1fb40fb9"
+    ],
+    "sha256": "83d1f00fe91178a56fd66c130199a44dea3ffd36bd31bf358d53f8ac1fb40fb9",
+    "bytes": 7334
+  },
+  {
+    "path": "resources/app/node_modules/napi-build-utils/package.json",
+    "kind": "blob",
+    "chunks": [
+      "001ba5640df99785e76b7d407ae35a24c490f145737cf3f194408fb17dfec411"
+    ],
+    "sha256": "001ba5640df99785e76b7d407ae35a24c490f145737cf3f194408fb17dfec411",
+    "bytes": 1042
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "d0a546783990dd55d922770dbf0eb540ff64028a6704a8f893408f0d168d66d0"
+    ],
+    "sha256": "d0a546783990dd55d922770dbf0eb540ff64028a6704a8f893408f0d168d66d0",
+    "bytes": 1070
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/index.js",
+    "kind": "blob",
+    "chunks": [
+      "3655a556f41f58661df14658ffea4291967b3cc14852c53ac43e2661a0d2c91f"
+    ],
+    "sha256": "3655a556f41f58661df14658ffea4291967b3cc14852c53ac43e2661a0d2c91f",
+    "bytes": 735
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/package.json",
+    "kind": "blob",
+    "chunks": [
+      "c9b7476d853bbee64e38f25b2ce1482213a505cc4be603e988eefa02ad31462e"
+    ],
+    "sha256": "c9b7476d853bbee64e38f25b2ce1482213a505cc4be603e988eefa02ad31462e",
+    "bytes": 640
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/build/Release/iselevated.node",
+    "kind": "blob",
+    "chunks": [
+      "7b33f31ff04dbde4f8f80b27961e3ec444fd13d178052c503561ae60d9034220"
+    ],
+    "sha256": "7b33f31ff04dbde4f8f80b27961e3ec444fd13d178052c503561ae60d9034220",
+    "bytes": 124712
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/node_modules/detect-libc/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    ],
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "bytes": 11357
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/node_modules/detect-libc/package.json",
+    "kind": "blob",
+    "chunks": [
+      "bb418f4fa450f8a418f8fc46c33727edef55aefd54c43ec6a9421a65ca8d9827"
+    ],
+    "sha256": "bb418f4fa450f8a418f8fc46c33727edef55aefd54c43ec6a9421a65ca8d9827",
+    "bytes": 787
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/node_modules/detect-libc/bin/detect-libc.js",
+    "kind": "blob",
+    "chunks": [
+      "99a4f0b6ebe4b213e904a3563973da0b98caba8b7f2877fbbe5084aeadeeb307"
+    ],
+    "sha256": "99a4f0b6ebe4b213e904a3563973da0b98caba8b7f2877fbbe5084aeadeeb307",
+    "bytes": 371
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/node_modules/detect-libc/lib/detect-libc.js",
+    "kind": "blob",
+    "chunks": [
+      "f3d658268111d4ddbc38b1c4cc67bd49ff0418cd7b0110e0ba42b530cdf80dd6"
+    ],
+    "sha256": "f3d658268111d4ddbc38b1c4cc67bd49ff0418cd7b0110e0ba42b530cdf80dd6",
+    "bytes": 2182
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/node_modules/node-gyp-build/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "7b3638496004b2daed183a91c4ba45d3ef6331db6c9d0eb1dd882a505630c172"
+    ],
+    "sha256": "7b3638496004b2daed183a91c4ba45d3ef6331db6c9d0eb1dd882a505630c172",
+    "bytes": 1079
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/node_modules/node-gyp-build/bin.js",
+    "kind": "blob",
+    "chunks": [
+      "dc022adc093b9b79e1a0ef4b6bc3e6a52e3d627102113dad4afacbbe81f13a26"
+    ],
+    "sha256": "dc022adc093b9b79e1a0ef4b6bc3e6a52e3d627102113dad4afacbbe81f13a26",
+    "bytes": 2094
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/node_modules/node-gyp-build/build-test.js",
+    "kind": "blob",
+    "chunks": [
+      "34c19ff8b6675d6d27c63a7df44d77a442805eeea8756d1c89e0264f4a3028f6"
+    ],
+    "sha256": "34c19ff8b6675d6d27c63a7df44d77a442805eeea8756d1c89e0264f4a3028f6",
+    "bytes": 398
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/node_modules/node-gyp-build/index.js",
+    "kind": "blob",
+    "chunks": [
+      "a7ed0d5ae218a19bdbdf15a590d0893790ddf536313b66a787554693cfaae078"
+    ],
+    "sha256": "a7ed0d5ae218a19bdbdf15a590d0893790ddf536313b66a787554693cfaae078",
+    "bytes": 390
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/node_modules/node-gyp-build/node-gyp-build.js",
+    "kind": "blob",
+    "chunks": [
+      "134f0585f7c665db89f332a379158c6f113274422e42aaf54e0aa9d5ac37f577"
+    ],
+    "sha256": "134f0585f7c665db89f332a379158c6f113274422e42aaf54e0aa9d5ac37f577",
+    "bytes": 6078
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/node_modules/node-gyp-build/optional.js",
+    "kind": "blob",
+    "chunks": [
+      "e0b3a3a04166e6ecf1020cb31c0c4a54432c16d6d88714bd4de2214cf67dec81"
+    ],
+    "sha256": "e0b3a3a04166e6ecf1020cb31c0c4a54432c16d6d88714bd4de2214cf67dec81",
+    "bytes": 143
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/node_modules/node-gyp-build/package.json",
+    "kind": "blob",
+    "chunks": [
+      "9e8def3fbf123e28aa1ca4b6aa557fba4e66eecf6e86d170b61ec1c7ed51305d"
+    ],
+    "sha256": "9e8def3fbf123e28aa1ca4b6aa557fba4e66eecf6e86d170b61ec1c7ed51305d",
+    "bytes": 1004
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/tst/elevated.js",
+    "kind": "blob",
+    "chunks": [
+      "920d6d0bf5f297d20f1e14aad24e87933dc5622655412dc2f1d46ecbab112a38"
+    ],
+    "sha256": "920d6d0bf5f297d20f1e14aad24e87933dc5622655412dc2f1d46ecbab112a38",
+    "bytes": 100
+  },
+  {
+    "path": "resources/app/node_modules/native-is-elevated/tst/normal.js",
+    "kind": "blob",
+    "chunks": [
+      "0e4b8ca66d2bb3dd55dae0212967a6e47db1fab63f07f826871fbb4642891cf7"
+    ],
+    "sha256": "0e4b8ca66d2bb3dd55dae0212967a6e47db1fab63f07f826871fbb4642891cf7",
+    "bytes": 101
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/License.txt",
+    "kind": "blob",
+    "chunks": [
+      "31bec773a6a3d56327cdc6149027250e6730014ba46a0ad432e8e11914baae52"
+    ],
+    "sha256": "31bec773a6a3d56327cdc6149027250e6730014ba46a0ad432e8e11914baae52",
+    "bytes": 1094
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/PoliCheckExclusions.xml",
+    "kind": "blob",
+    "chunks": [
+      "7f42c163d03659b5c8b2a7a571c35759520e9db090215e893328c2a0be8a6478"
+    ],
+    "sha256": "7f42c163d03659b5c8b2a7a571c35759520e9db090215e893328c2a0be8a6478",
+    "bytes": 733
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/ThirdPartyNotices.txt",
+    "kind": "blob",
+    "chunks": [
+      "fd50d26182cc2badb20bfe6a7a4f3b522efe440ea7b67aeacd51e762bc5fd71b"
+    ],
+    "sha256": "fd50d26182cc2badb20bfe6a7a4f3b522efe440ea7b67aeacd51e762bc5fd71b",
+    "bytes": 2514
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/index.js",
+    "kind": "blob",
+    "chunks": [
+      "4e5aaf2b1661850fb01e90a72720c99ff8976c9c9304ee7cd84755ac43ed9299"
+    ],
+    "sha256": "4e5aaf2b1661850fb01e90a72720c99ff8976c9c9304ee7cd84755ac43ed9299",
+    "bytes": 1896
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/package.json",
+    "kind": "blob",
+    "chunks": [
+      "bee751b38ff1035305c82449f92d309ee5315bea42091ab3bf54f5223253bed1"
+    ],
+    "sha256": "bee751b38ff1035305c82449f92d309ee5315bea42091ab3bf54f5223253bed1",
+    "bytes": 517
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/build/Release/keymapping.node",
+    "kind": "blob",
+    "chunks": [
+      "94b25bc2d95cf4390d70789f5f73eab5c7381ba7a76fbcb8b1cf5f40808b49e3"
+    ],
+    "sha256": "94b25bc2d95cf4390d70789f5f73eab5c7381ba7a76fbcb8b1cf5f40808b49e3",
+    "bytes": 184104
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/node_modules/detect-libc/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    ],
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "bytes": 11357
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/node_modules/detect-libc/package.json",
+    "kind": "blob",
+    "chunks": [
+      "bb418f4fa450f8a418f8fc46c33727edef55aefd54c43ec6a9421a65ca8d9827"
+    ],
+    "sha256": "bb418f4fa450f8a418f8fc46c33727edef55aefd54c43ec6a9421a65ca8d9827",
+    "bytes": 787
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/node_modules/detect-libc/bin/detect-libc.js",
+    "kind": "blob",
+    "chunks": [
+      "99a4f0b6ebe4b213e904a3563973da0b98caba8b7f2877fbbe5084aeadeeb307"
+    ],
+    "sha256": "99a4f0b6ebe4b213e904a3563973da0b98caba8b7f2877fbbe5084aeadeeb307",
+    "bytes": 371
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/node_modules/detect-libc/lib/detect-libc.js",
+    "kind": "blob",
+    "chunks": [
+      "f3d658268111d4ddbc38b1c4cc67bd49ff0418cd7b0110e0ba42b530cdf80dd6"
+    ],
+    "sha256": "f3d658268111d4ddbc38b1c4cc67bd49ff0418cd7b0110e0ba42b530cdf80dd6",
+    "bytes": 2182
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/node_modules/node-gyp-build/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "7b3638496004b2daed183a91c4ba45d3ef6331db6c9d0eb1dd882a505630c172"
+    ],
+    "sha256": "7b3638496004b2daed183a91c4ba45d3ef6331db6c9d0eb1dd882a505630c172",
+    "bytes": 1079
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/node_modules/node-gyp-build/bin.js",
+    "kind": "blob",
+    "chunks": [
+      "dc022adc093b9b79e1a0ef4b6bc3e6a52e3d627102113dad4afacbbe81f13a26"
+    ],
+    "sha256": "dc022adc093b9b79e1a0ef4b6bc3e6a52e3d627102113dad4afacbbe81f13a26",
+    "bytes": 2094
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/node_modules/node-gyp-build/build-test.js",
+    "kind": "blob",
+    "chunks": [
+      "34c19ff8b6675d6d27c63a7df44d77a442805eeea8756d1c89e0264f4a3028f6"
+    ],
+    "sha256": "34c19ff8b6675d6d27c63a7df44d77a442805eeea8756d1c89e0264f4a3028f6",
+    "bytes": 398
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/node_modules/node-gyp-build/index.js",
+    "kind": "blob",
+    "chunks": [
+      "a7ed0d5ae218a19bdbdf15a590d0893790ddf536313b66a787554693cfaae078"
+    ],
+    "sha256": "a7ed0d5ae218a19bdbdf15a590d0893790ddf536313b66a787554693cfaae078",
+    "bytes": 390
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/node_modules/node-gyp-build/node-gyp-build.js",
+    "kind": "blob",
+    "chunks": [
+      "134f0585f7c665db89f332a379158c6f113274422e42aaf54e0aa9d5ac37f577"
+    ],
+    "sha256": "134f0585f7c665db89f332a379158c6f113274422e42aaf54e0aa9d5ac37f577",
+    "bytes": 6078
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/node_modules/node-gyp-build/optional.js",
+    "kind": "blob",
+    "chunks": [
+      "e0b3a3a04166e6ecf1020cb31c0c4a54432c16d6d88714bd4de2214cf67dec81"
+    ],
+    "sha256": "e0b3a3a04166e6ecf1020cb31c0c4a54432c16d6d88714bd4de2214cf67dec81",
+    "bytes": 143
+  },
+  {
+    "path": "resources/app/node_modules/native-keymap/node_modules/node-gyp-build/package.json",
+    "kind": "blob",
+    "chunks": [
+      "9e8def3fbf123e28aa1ca4b6aa557fba4e66eecf6e86d170b61ec1c7ed51305d"
+    ],
+    "sha256": "9e8def3fbf123e28aa1ca4b6aa557fba4e66eecf6e86d170b61ec1c7ed51305d",
+    "bytes": 1004
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "27ebda9d51f0a56b7e281ccd8230a27236dcb51c05f64b07869ecf6e965d68b0"
+    ],
+    "sha256": "27ebda9d51f0a56b7e281ccd8230a27236dcb51c05f64b07869ecf6e965d68b0",
+    "bytes": 1162
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/index.js",
+    "kind": "blob",
+    "chunks": [
+      "c12b80ea0f36a963a35ea53b3b21aabf71cabc0485b366f20432557d499773e4"
+    ],
+    "sha256": "c12b80ea0f36a963a35ea53b3b21aabf71cabc0485b366f20432557d499773e4",
+    "bytes": 783
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/package.json",
+    "kind": "blob",
+    "chunks": [
+      "aafa01032e50cf4b168bc964fb59d4afb5fc59cd3c0db063ae715b56494d5f11"
+    ],
+    "sha256": "aafa01032e50cf4b168bc964fb59d4afb5fc59cd3c0db063ae715b56494d5f11",
+    "bytes": 587
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/build/Release/watchdog.node",
+    "kind": "blob",
+    "chunks": [
+      "5b7363f6781ac29982ff228acf35cdefeb97084df739ee301f1e4a1b022f5145"
+    ],
+    "sha256": "5b7363f6781ac29982ff228acf35cdefeb97084df739ee301f1e4a1b022f5145",
+    "bytes": 126248
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/node_modules/detect-libc/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    ],
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "bytes": 11357
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/node_modules/detect-libc/package.json",
+    "kind": "blob",
+    "chunks": [
+      "bb418f4fa450f8a418f8fc46c33727edef55aefd54c43ec6a9421a65ca8d9827"
+    ],
+    "sha256": "bb418f4fa450f8a418f8fc46c33727edef55aefd54c43ec6a9421a65ca8d9827",
+    "bytes": 787
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/node_modules/detect-libc/bin/detect-libc.js",
+    "kind": "blob",
+    "chunks": [
+      "99a4f0b6ebe4b213e904a3563973da0b98caba8b7f2877fbbe5084aeadeeb307"
+    ],
+    "sha256": "99a4f0b6ebe4b213e904a3563973da0b98caba8b7f2877fbbe5084aeadeeb307",
+    "bytes": 371
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/node_modules/detect-libc/lib/detect-libc.js",
+    "kind": "blob",
+    "chunks": [
+      "f3d658268111d4ddbc38b1c4cc67bd49ff0418cd7b0110e0ba42b530cdf80dd6"
+    ],
+    "sha256": "f3d658268111d4ddbc38b1c4cc67bd49ff0418cd7b0110e0ba42b530cdf80dd6",
+    "bytes": 2182
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/node_modules/node-gyp-build/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "7b3638496004b2daed183a91c4ba45d3ef6331db6c9d0eb1dd882a505630c172"
+    ],
+    "sha256": "7b3638496004b2daed183a91c4ba45d3ef6331db6c9d0eb1dd882a505630c172",
+    "bytes": 1079
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/node_modules/node-gyp-build/bin.js",
+    "kind": "blob",
+    "chunks": [
+      "dc022adc093b9b79e1a0ef4b6bc3e6a52e3d627102113dad4afacbbe81f13a26"
+    ],
+    "sha256": "dc022adc093b9b79e1a0ef4b6bc3e6a52e3d627102113dad4afacbbe81f13a26",
+    "bytes": 2094
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/node_modules/node-gyp-build/build-test.js",
+    "kind": "blob",
+    "chunks": [
+      "34c19ff8b6675d6d27c63a7df44d77a442805eeea8756d1c89e0264f4a3028f6"
+    ],
+    "sha256": "34c19ff8b6675d6d27c63a7df44d77a442805eeea8756d1c89e0264f4a3028f6",
+    "bytes": 398
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/node_modules/node-gyp-build/index.js",
+    "kind": "blob",
+    "chunks": [
+      "a7ed0d5ae218a19bdbdf15a590d0893790ddf536313b66a787554693cfaae078"
+    ],
+    "sha256": "a7ed0d5ae218a19bdbdf15a590d0893790ddf536313b66a787554693cfaae078",
+    "bytes": 390
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/node_modules/node-gyp-build/node-gyp-build.js",
+    "kind": "blob",
+    "chunks": [
+      "134f0585f7c665db89f332a379158c6f113274422e42aaf54e0aa9d5ac37f577"
+    ],
+    "sha256": "134f0585f7c665db89f332a379158c6f113274422e42aaf54e0aa9d5ac37f577",
+    "bytes": 6078
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/node_modules/node-gyp-build/optional.js",
+    "kind": "blob",
+    "chunks": [
+      "e0b3a3a04166e6ecf1020cb31c0c4a54432c16d6d88714bd4de2214cf67dec81"
+    ],
+    "sha256": "e0b3a3a04166e6ecf1020cb31c0c4a54432c16d6d88714bd4de2214cf67dec81",
+    "bytes": 143
+  },
+  {
+    "path": "resources/app/node_modules/native-watchdog/node_modules/node-gyp-build/package.json",
+    "kind": "blob",
+    "chunks": [
+      "9e8def3fbf123e28aa1ca4b6aa557fba4e66eecf6e86d170b61ec1c7ed51305d"
+    ],
+    "sha256": "9e8def3fbf123e28aa1ca4b6aa557fba4e66eecf6e86d170b61ec1c7ed51305d",
+    "bytes": 1004
+  },
+  {
+    "path": "resources/app/node_modules/negotiator/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "553d4d20029a24e315b428a1a54a9e109eaa340f2e958a4f50a92362c2c4070b"
+    ],
+    "sha256": "553d4d20029a24e315b428a1a54a9e109eaa340f2e958a4f50a92362c2c4070b",
+    "bytes": 1177
+  },
+  {
+    "path": "resources/app/node_modules/negotiator/index.js",
+    "kind": "blob",
+    "chunks": [
+      "55a4073302ef1e581a74027daa054d53ab8a1b8a0c42551e0b50699a6c0de254"
+    ],
+    "sha256": "55a4073302ef1e581a74027daa054d53ab8a1b8a0c42551e0b50699a6c0de254",
+    "bytes": 2516
+  },
+  {
+    "path": "resources/app/node_modules/negotiator/package.json",
+    "kind": "blob",
+    "chunks": [
+      "a33b5a293825b22957629dafe778ea4164e577499418cd907d937b874f27675a"
+    ],
+    "sha256": "a33b5a293825b22957629dafe778ea4164e577499418cd907d937b874f27675a",
+    "bytes": 1080
+  },
+  {
+    "path": "resources/app/node_modules/negotiator/lib/charset.js",
+    "kind": "blob",
+    "chunks": [
+      "e6522a2df58f21a6cdf8d146f7e85b9a49bcaf68b813dec15068a8e84fc582c3"
+    ],
+    "sha256": "e6522a2df58f21a6cdf8d146f7e85b9a49bcaf68b813dec15068a8e84fc582c3",
+    "bytes": 3081
+  },
+  {
+    "path": "resources/app/node_modules/negotiator/lib/encoding.js",
+    "kind": "blob",
+    "chunks": [
+      "b1a7d9ac13dd4441361504233bcbb2ddd2ff0545910c3d42edfb5444b5d92437"
+    ],
+    "sha256": "b1a7d9ac13dd4441361504233bcbb2ddd2ff0545910c3d42edfb5444b5d92437",
+    "bytes": 4155
+  },
+  {
+    "path": "resources/app/node_modules/negotiator/lib/language.js",
+    "kind": "blob",
+    "chunks": [
+      "4aebb44da06094f2d56f0b20b4fbdd542cda00a4c9295e10bbe55203701c9024"
+    ],
+    "sha256": "4aebb44da06094f2d56f0b20b4fbdd542cda00a4c9295e10bbe55203701c9024",
+    "bytes": 3409
+  },
+  {
+    "path": "resources/app/node_modules/negotiator/lib/mediaType.js",
+    "kind": "blob",
+    "chunks": [
+      "4ed7ff46904e6d4ccd292c7de5abab119ae39e90ccfe687dfdc243bbb595d580"
+    ],
+    "sha256": "4ed7ff46904e6d4ccd292c7de5abab119ae39e90ccfe687dfdc243bbb595d580",
+    "bytes": 5343
+  },
+  {
+    "path": "resources/app/node_modules/node-abi/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "9a508cd4122f2dc1cc39f8ab0b6950efbc49fb087a581c7177a4b8c9d5d0d6a1"
+    ],
+    "sha256": "9a508cd4122f2dc1cc39f8ab0b6950efbc49fb087a581c7177a4b8c9d5d0d6a1",
+    "bytes": 1069
+  },
+  {
+    "path": "resources/app/node_modules/node-abi/abi_registry.json",
+    "kind": "blob",
+    "chunks": [
+      "c006ba6be8f6f9e6a4238f2e63f0e83d025f9ba1e2e4311e2b24a6c1e02ade8d"
+    ],
+    "sha256": "c006ba6be8f6f9e6a4238f2e63f0e83d025f9ba1e2e4311e2b24a6c1e02ade8d",
+    "bytes": 4626
+  },
+  {
+    "path": "resources/app/node_modules/node-abi/index.js",
+    "kind": "blob",
+    "chunks": [
+      "e2039f88b4ebda3d74f595f3b633d8c1422493a2656ee5b40dd6f243552b2b4a"
+    ],
+    "sha256": "e2039f88b4ebda3d74f595f3b633d8c1422493a2656ee5b40dd6f243552b2b4a",
+    "bytes": 6488
+  },
+  {
+    "path": "resources/app/node_modules/node-abi/package.json",
+    "kind": "blob",
+    "chunks": [
+      "1275fa619fb17228c68d8114a76f478c45b5fa5ee41b89017bcfbdf4cce9f3f3"
+    ],
+    "sha256": "1275fa619fb17228c68d8114a76f478c45b5fa5ee41b89017bcfbdf4cce9f3f3",
+    "bytes": 934
+  },
+  {
+    "path": "resources/app/node_modules/node-fetch/browser.js",
+    "kind": "blob",
+    "chunks": [
+      "2f59898f0efeaf430d2277e2519819e8e4fd365cb27f9d88d275cf43e1b1344f"
+    ],
+    "sha256": "2f59898f0efeaf430d2277e2519819e8e4fd365cb27f9d88d275cf43e1b1344f",
+    "bytes": 781
+  },
+  {
+    "path": "resources/app/node_modules/node-fetch/package.json",
+    "kind": "blob",
+    "chunks": [
+      "000a0b3b037d4e3e211e7b7ca559a5a62a39b96ca2c6bcdaed3aba0a545eedba"
+    ],
+    "sha256": "000a0b3b037d4e3e211e7b7ca559a5a62a39b96ca2c6bcdaed3aba0a545eedba",
+    "bytes": 2668
+  },
+  {
+    "path": "resources/app/node_modules/node-fetch/lib/index.es.js",
+    "kind": "blob",
+    "chunks": [
+      "f786ccb522a08d5296a808bd0aef4bcfb8d9c9b4347e874fbbf6a64c6c1f8b97"
+    ],
+    "sha256": "f786ccb522a08d5296a808bd0aef4bcfb8d9c9b4347e874fbbf6a64c6c1f8b97",
+    "bytes": 45346
+  },
+  {
+    "path": "resources/app/node_modules/node-fetch/lib/index.js",
+    "kind": "blob",
+    "chunks": [
+      "79541f01338e70f4ff6f8a1d12f5c2914d4c6ab2ba96b7ddf48d2add01c13813"
+    ],
+    "sha256": "79541f01338e70f4ff6f8a1d12f5c2914d4c6ab2ba96b7ddf48d2add01c13813",
+    "bytes": 45775
+  },
+  {
+    "path": "resources/app/node_modules/node-fetch/lib/index.mjs",
+    "kind": "blob",
+    "chunks": [
+      "751ad19bb1be0a02e9d453eedd4a034e68b433bfbf4789c1645ab058882d11f6"
+    ],
+    "sha256": "751ad19bb1be0a02e9d453eedd4a034e68b433bfbf4789c1645ab058882d11f6",
+    "bytes": 45272
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303"
+    ],
+    "sha256": "0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303",
+    "bytes": 14198
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/package.json",
+    "kind": "blob",
+    "chunks": [
+      "d44c361195565df6cb4cc7a8427ec533de565fdd65023851373a81ba5997f9ea"
+    ],
+    "sha256": "d44c361195565df6cb4cc7a8427ec533de565fdd65023851373a81ba5997f9ea",
+    "bytes": 2059
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/index.js",
+    "kind": "blob",
+    "chunks": [
+      "49b69e09a94c16222c25884619d2eb6707b8bc0ab2ab7cea9251ab349f59d1d2"
+    ],
+    "sha256": "49b69e09a94c16222c25884619d2eb6707b8bc0ab2ab7cea9251ab349f59d1d2",
+    "bytes": 3862
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/node-ovsx-sign",
+    "kind": "blob",
+    "chunks": [
+      "fd5b1c60ed3c6232c6ce181fa5b728c578e063116329e05d0b6bca20f30a1fbd"
+    ],
+    "sha256": "fd5b1c60ed3c6232c6ce181fa5b728c578e063116329e05d0b6bca20f30a1fbd",
+    "bytes": 63
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/commands.js",
+    "kind": "blob",
+    "chunks": [
+      "bd7751b0d2afac5f0913184acc34e9c66d467573edf68fedcd85a527d3b51586"
+    ],
+    "sha256": "bd7751b0d2afac5f0913184acc34e9c66d467573edf68fedcd85a527d3b51586",
+    "bytes": 7419
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/commands.test.js",
+    "kind": "blob",
+    "chunks": [
+      "648380e62da83e4cd9cc026ec5a8a331874ef79438af34b3f2bca2acd0b2d458"
+    ],
+    "sha256": "648380e62da83e4cd9cc026ec5a8a331874ef79438af34b3f2bca2acd0b2d458",
+    "bytes": 2624
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/constants.js",
+    "kind": "blob",
+    "chunks": [
+      "d7947b3105602f55193fd47feb5cfe3711cef363a9860755530a920d43dfa9e5"
+    ],
+    "sha256": "d7947b3105602f55193fd47feb5cfe3711cef363a9860755530a920d43dfa9e5",
+    "bytes": 726
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/download.js",
+    "kind": "blob",
+    "chunks": [
+      "49694c9602b368354beb5393b8a6d1524c6bd5f364c5d0d1a145ffeceb2818b2"
+    ],
+    "sha256": "49694c9602b368354beb5393b8a6d1524c6bd5f364c5d0d1a145ffeceb2818b2",
+    "bytes": 2365
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/endpoints.js",
+    "kind": "blob",
+    "chunks": [
+      "1a5e508c2f5853659a8796d5d8286e03df31711675573ced2872b12e65bbb642"
+    ],
+    "sha256": "1a5e508c2f5853659a8796d5d8286e03df31711675573ced2872b12e65bbb642",
+    "bytes": 517
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/errors.js",
+    "kind": "blob",
+    "chunks": [
+      "641b1f909609ca0747a361ae2b1c452dfaf16ebbe71f02464f3236875d9311aa"
+    ],
+    "sha256": "641b1f909609ca0747a361ae2b1c452dfaf16ebbe71f02464f3236875d9311aa",
+    "bytes": 578
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/extension-metadata.js",
+    "kind": "blob",
+    "chunks": [
+      "a38915817a27dd463d64742d2752a9590daa488ce098f4d5a77f24501db4426d"
+    ],
+    "sha256": "a38915817a27dd463d64742d2752a9590daa488ce098f4d5a77f24501db4426d",
+    "bytes": 587
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/extension-metadata.test.js",
+    "kind": "blob",
+    "chunks": [
+      "661e92522ff53a087e4eaca994bf1530073e72009f9c085e72ccb49ddf326f72"
+    ],
+    "sha256": "661e92522ff53a087e4eaca994bf1530073e72009f9c085e72ccb49ddf326f72",
+    "bytes": 1045
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/keys.js",
+    "kind": "blob",
+    "chunks": [
+      "c1a91f0c51e1070ee5107fa629c5179dfb931493eaf538d6b571a4cff26337f4"
+    ],
+    "sha256": "c1a91f0c51e1070ee5107fa629c5179dfb931493eaf538d6b571a4cff26337f4",
+    "bytes": 3596
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/ovsx-e2e.test.js",
+    "kind": "blob",
+    "chunks": [
+      "02ff42400559c830690da64b4f8544145814dfbdf7c7810375ce352284986fa8"
+    ],
+    "sha256": "02ff42400559c830690da64b4f8544145814dfbdf7c7810375ce352284986fa8",
+    "bytes": 2542
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/sign.js",
+    "kind": "blob",
+    "chunks": [
+      "45eb09aec936b3c8023f61344959130bfc593dbcbac9116f607c9c14504a6cbe"
+    ],
+    "sha256": "45eb09aec936b3c8023f61344959130bfc593dbcbac9116f607c9c14504a6cbe",
+    "bytes": 1452
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/signature-manifest.js",
+    "kind": "blob",
+    "chunks": [
+      "8f3037aaf593e69154296158d2af822f9c0c0c7f6e9122ed0b138cb696d896ff"
+    ],
+    "sha256": "8f3037aaf593e69154296158d2af822f9c0c0c7f6e9122ed0b138cb696d896ff",
+    "bytes": 4632
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/signature-manifest.test.js",
+    "kind": "blob",
+    "chunks": [
+      "e278a03bec2feac9adca2a18a7f62f89e99c42c85b9f76624a0d052060ce6224"
+    ],
+    "sha256": "e278a03bec2feac9adca2a18a7f62f89e99c42c85b9f76624a0d052060ce6224",
+    "bytes": 4314
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/verify.js",
+    "kind": "blob",
+    "chunks": [
+      "047f09fe3962dbba398180a822a8a1a6a0d6252a3c039b8f5fe1b4d95d6ebd18"
+    ],
+    "sha256": "047f09fe3962dbba398180a822a8a1a6a0d6252a3c039b8f5fe1b4d95d6ebd18",
+    "bytes": 1504
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/lib/utils/zip.js",
+    "kind": "blob",
+    "chunks": [
+      "f7ba0dd292aa84dfac1a526cf3fe268b8e773b25c3c55f1bfe72f252808521d0"
+    ],
+    "sha256": "f7ba0dd292aa84dfac1a526cf3fe268b8e773b25c3c55f1bfe72f252808521d0",
+    "bytes": 4918
+  },
+  {
+    "path": "resources/app/node_modules/node-ovsx-sign/node_modules/commander/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "04512a63dce4d2d506ad612dc0bd7681ccf6e3655f7b6eaef7dfac8323d1ec0b"
+    ],
+    "sha256": "04512a63dce4d2d506ad612dc0bd7681ccf6e3655f7b6eaef7dfac8323d1ec0b",
+    "bytes": 1098
+  }
+]

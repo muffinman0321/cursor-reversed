@@ -1,0 +1,9 @@
+const eventLoopBlockedIntegration = require('./event-loop-blocked-integration.js');
+const nodeNative = require('@sentry/node-native');
+
+
+
+exports.eventLoopBlockIntegration = eventLoopBlockedIntegration.eventLoopBlockIntegration;
+exports.disableBlockDetectionForCallback = nodeNative.disableBlockDetectionForCallback;
+exports.pauseEventLoopBlockDetection = nodeNative.pauseEventLoopBlockDetection;
+exports.restartEventLoopBlockDetection = nodeNative.restartEventLoopBlockDetection;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/electron/native/index.js.map

@@ -1,0 +1,7 @@
+Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
+
+// This is a magic string replaced by rollup
+
+const SDK_VERSION = "10.25.0" ;
+
+exports.SDK_VERSION = SDK_VERSION;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/core/build/cjs/utils/version.js.map

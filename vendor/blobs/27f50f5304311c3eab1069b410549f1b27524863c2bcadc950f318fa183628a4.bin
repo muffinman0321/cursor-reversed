@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policyDefinitionResources revision="1.0" schemaVersion="1.0">
+	<displayName />
+	<description />
+	<resources>
+		<stringTable>
+			<string id="Application">Cursor</string>
+			<string id="Supported_1_67">Cursor &gt;= 1.67</string>
+			<string id="Supported_1_96">Cursor &gt;= 1.96</string>
+			<string id="Supported_1_99">Cursor &gt;= 1.99</string>
+			<string id="Category_cursorAuthConfigurationTitle">Cursor Auth</string>
+			<string id="Category_securityConfigurationTitle">Security</string>
+			<string id="Category_agentHostConfigurationTitle">Agent Host</string>
+			<string id="Category_updateConfigurationTitle">Update</string>
+			<string id="Category_cursorGeneralConfigurationTitle">General</string>
+			<string id="Category_extensionsConfigurationTitle">Extensions</string>
+			<string id="AllowedTeamId">AllowedTeamId</string>
+			<string id="AllowedTeamId_cursor_allowedTeamId">Specify the required team id that a user must belong to in order to use Cursor. If set and the signed-in user is not part of the team, Cursor will automatically sign the user out.</string>
+			<string id="SignInEnforcement">SignInEnforcement</string>
+			<string id="SignInEnforcement_cursor_signInEnforcement">When enabled via device management (MDM), Cursor's backend refuses to issue or refresh sign-in sessions for accounts that match none of the configured allowed organizations, teams, emails, or email domains.</string>
+			<string id="AllowedOrganizationIds">AllowedOrganizationIds</string>
+			<string id="AllowedOrganizationIds_cursor_allowedOrganizationIds">Comma-separated list of Cursor organization ids whose members are allowed to sign in on this device (set via device management).</string>
+			<string id="AllowedTeamIds">AllowedTeamIds</string>
+			<string id="AllowedTeamIds_cursor_allowedTeamIds">Comma-separated list of Cursor team ids whose members are allowed to sign in on this device (set via device management). Supersedes the singular AllowedTeamId policy; both are honored.</string>
+			<string id="AllowedLoginEmails">AllowedLoginEmails</string>
+			<string id="AllowedLoginEmails_cursor_allowedLoginEmails">Comma-separated list of exact account emails allowed to sign in on this device (set via device management). Compared case-insensitively.</string>
+			<string id="AllowedLoginDomains">AllowedLoginDomains</string>
+			<string id="AllowedLoginDomains_cursor_allowedLoginDomains">Comma-separated list of email domains (e.g. example.com) whose accounts are allowed to sign in on this device (set via device management). Exact domain match only; subdomains are not implicitly included.</string>
+			<string id="XaiIdentityEnabled">XaiIdentityEnabled</string>
+			<string id="XaiIdentityEnabled_cursor_xaiIdentity_enabled">When enabled via device management (MDM), Cursor signs in through SpaceX's Grok tenant (grok.spacex.com) instead of a Cursor account, and verifies the tenant's tokens on this device.</string>
+			<string id="WorkspaceTrustEnabled">WorkspaceTrustEnabled</string>
+			<string id="WorkspaceTrustEnabled_workspace_trust_description">Controls whether or not Workspace Trust is enabled within VS Code.</string>
+			<string id="AgentHostUpdateMode">AgentHostUpdateMode</string>
+			<string id="AgentHostUpdateMode_agentHostUpdateMode">Controls whether the agent that runs local agent turns can be updated between Cursor releases. Updates are downloaded from a Cursor service and applied at the next agent turn.</string>
+			<string id="AgentHostUpdateMode_agentHostUpdateMode_default">Follow 'update.mode': updated unless Cursor updates are turned off.</string>
+			<string id="AgentHostUpdateMode_agentHostUpdateMode_on">Update even when Cursor updates are turned off.</string>
+			<string id="AgentHostUpdateMode_agentHostUpdateMode_none">Never update; keep the agent packed into this Cursor release.</string>
+			<string id="UpdateMode">UpdateMode</string>
+			<string id="UpdateMode_updateMode">Configure whether you receive automatic updates. Requires a restart after change. The updates are fetched from a Microsoft online service.</string>
+			<string id="UpdateMode_none">Disable updates.</string>
+			<string id="UpdateMode_manual">Disable automatic background update checks. Updates will be available if you manually check for updates.</string>
+			<string id="UpdateMode_start">Check for updates only on startup. Disable automatic background update checks.</string>
+			<string id="UpdateMode_default">Enable automatic update checks. Code will check for updates automatically and periodically.</string>
+			<string id="UpdateMode_silentlyApplyOnQuit">Enable automatic update checks and install updates automatically without prompting. Updates will be applied automatically when available.</string>
+			<string id="AgentRemoteWorkspaceAuthorities">AgentRemoteWorkspaceAuthorities</string>
+			<string id="AgentRemoteWorkspaceAuthorities_agent_remoteWorkspaceAuthorities_policyDescription">Require Agent to run in a remote workspace, optionally restricted to comma-separated remote authority patterns. An empty value allows every remote authority.</string>
+			<string id="NetworkDisableHttp2">NetworkDisableHttp2</string>
+			<string id="NetworkDisableHttp2_http2_disable_description">Disable HTTP/2 for all requests, and use HTTP/1.1 instead. This increases resource utilization and latency, but is useful behind a corporate proxy that blocks HTTP/2.</string>
+			<string id="IndexRepositoriesForInstantGrep">IndexRepositoriesForInstantGrep</string>
+			<string id="IndexRepositoriesForInstantGrep_instantGrep_indexRepositories_policyDescription">Controls whether Cursor indexes repositories locally for Instant Grep. Disable this policy to prevent repository indexing on managed devices.</string>
+			<string id="ExtensionGalleryServiceUrl">ExtensionGalleryServiceUrl</string>
+			<string id="ExtensionGalleryServiceUrl_extensions_gallery_serviceUrl">Configure the Marketplace service URL to connect to</string>
+			<string id="AllowedExtensions">AllowedExtensions</string>
+			<string id="AllowedExtensions_extensions_allowed_policy">Specify a list of extensions that are allowed to use. This helps maintain a secure and consistent development environment by restricting the use of unauthorized extensions. More information: https://code.visualstudio.com/docs/setup/enterprise#_configure-allowed-extensions</string>
+		</stringTable>
+		<presentationTable>
+			<presentation id="AllowedTeamId"><textBox refId="AllowedTeamId"><label>AllowedTeamId:</label></textBox></presentation>
+			<presentation id="SignInEnforcement"><checkBox refId="SignInEnforcement">SignInEnforcement</checkBox></presentation>
+			<presentation id="AllowedOrganizationIds"><textBox refId="AllowedOrganizationIds"><label>AllowedOrganizationIds:</label></textBox></presentation>
+			<presentation id="AllowedTeamIds"><textBox refId="AllowedTeamIds"><label>AllowedTeamIds:</label></textBox></presentation>
+			<presentation id="AllowedLoginEmails"><textBox refId="AllowedLoginEmails"><label>AllowedLoginEmails:</label></textBox></presentation>
+			<presentation id="AllowedLoginDomains"><textBox refId="AllowedLoginDomains"><label>AllowedLoginDomains:</label></textBox></presentation>
+			<presentation id="XaiIdentityEnabled"><checkBox refId="XaiIdentityEnabled">XaiIdentityEnabled</checkBox></presentation>
+			<presentation id="WorkspaceTrustEnabled"><checkBox refId="WorkspaceTrustEnabled">WorkspaceTrustEnabled</checkBox></presentation>
+			<presentation id="AgentHostUpdateMode"><dropdownList refId="AgentHostUpdateMode" /></presentation>
+			<presentation id="UpdateMode"><dropdownList refId="UpdateMode" /></presentation>
+			<presentation id="AgentRemoteWorkspaceAuthorities"><textBox refId="AgentRemoteWorkspaceAuthorities"><label>AgentRemoteWorkspaceAuthorities:</label></textBox></presentation>
+			<presentation id="NetworkDisableHttp2"><checkBox refId="NetworkDisableHttp2">NetworkDisableHttp2</checkBox></presentation>
+			<presentation id="IndexRepositoriesForInstantGrep"><checkBox refId="IndexRepositoriesForInstantGrep">IndexRepositoriesForInstantGrep</checkBox></presentation>
+			<presentation id="ExtensionGalleryServiceUrl"><textBox refId="ExtensionGalleryServiceUrl"><label>ExtensionGalleryServiceUrl:</label></textBox></presentation>
+			<presentation id="AllowedExtensions"><multiTextBox refId="AllowedExtensions" /></presentation>
+		</presentationTable>
+	</resources>
+</policyDefinitionResources>

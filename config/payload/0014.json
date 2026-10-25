@@ -1,0 +1,1370 @@
+[
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/protocol/Authorize.mjs",
+    "kind": "blob",
+    "chunks": [
+      "cecaf0a6fc14b30c13cdeb5a01133d647ed66a214d89d6f54d6e194e75dc98c0"
+    ],
+    "sha256": "cecaf0a6fc14b30c13cdeb5a01133d647ed66a214d89d6f54d6e194e75dc98c0",
+    "bytes": 15938
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/redirect_bridge/index.mjs",
+    "kind": "blob",
+    "chunks": [
+      "3e286b74bb0f010e65e4511c5ab0610d61757aa57f01dd9e3f4eff18b8ae5bdc"
+    ],
+    "sha256": "3e286b74bb0f010e65e4511c5ab0610d61757aa57f01dd9e3f4eff18b8ae5bdc",
+    "bytes": 6016
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/request/RequestHelpers.mjs",
+    "kind": "blob",
+    "chunks": [
+      "81ff834d73392e8e7d25fdf1dbff3a684b33a2423855b3a3fce91c8e8d089d2c"
+    ],
+    "sha256": "81ff834d73392e8e7d25fdf1dbff3a684b33a2423855b3a3fce91c8e8d089d2c",
+    "bytes": 3359
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/response/ResponseHandler.mjs",
+    "kind": "blob",
+    "chunks": [
+      "1a0c5bfa7e9afa82768f1a8abfa40b43a5d671dd49319d04a1a3d365c6bb70d6"
+    ],
+    "sha256": "1a0c5bfa7e9afa82768f1a8abfa40b43a5d671dd49319d04a1a3d365c6bb70d6",
+    "bytes": 1949
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/telemetry/BrowserPerformanceClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "64f14e36df7d6db4f198f19d85a08875878966a14efe7ed7aba18634dbc98ad5"
+    ],
+    "sha256": "64f14e36df7d6db4f198f19d85a08875878966a14efe7ed7aba18634dbc98ad5",
+    "bytes": 5767
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/telemetry/BrowserPerformanceEvents.mjs",
+    "kind": "blob",
+    "chunks": [
+      "5e93eb5a3d0a8296e2dc626215f437990f114637da2c13f1d7195f8b31b8e00b"
+    ],
+    "sha256": "5e93eb5a3d0a8296e2dc626215f437990f114637da2c13f1d7195f8b31b8e00b",
+    "bytes": 7484
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/telemetry/BrowserPerformanceMeasurement.mjs",
+    "kind": "blob",
+    "chunks": [
+      "8c41f6790f41fc3e558a05d4a3d08e590d0fc939c1f923bbc3cba82f3c05784d"
+    ],
+    "sha256": "8c41f6790f41fc3e558a05d4a3d08e590d0fc939c1f923bbc3cba82f3c05784d",
+    "bytes": 4095
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/telemetry/BrowserRootPerformanceEvents.mjs",
+    "kind": "blob",
+    "chunks": [
+      "74c828806826c041df2f29f999f5ac69b177bf1fd5725aeeef0d925e217ebbbb"
+    ],
+    "sha256": "74c828806826c041df2f29f999f5ac69b177bf1fd5725aeeef0d925e217ebbbb",
+    "bytes": 2216
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/utils/BrowserConstants.mjs",
+    "kind": "blob",
+    "chunks": [
+      "3aa723564741efe77e974ef8ecc89d4ace321043f367d2a1028acc91c707e389"
+    ],
+    "sha256": "3aa723564741efe77e974ef8ecc89d4ace321043f367d2a1028acc91c707e389",
+    "bytes": 7058
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/utils/BrowserProtocolUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "dc8bd04bdeea7bb18f82e8694e86d3f962ace6d217bc5e20ae0a03bf6be0c80d"
+    ],
+    "sha256": "dc8bd04bdeea7bb18f82e8694e86d3f962ace6d217bc5e20ae0a03bf6be0c80d",
+    "bytes": 852
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/utils/BrowserUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "1ced6e85bd92402f2ec1b02ad9dd5cd359c01a16183c7d3ee4b738c5b5c73074"
+    ],
+    "sha256": "1ced6e85bd92402f2ec1b02ad9dd5cd359c01a16183c7d3ee4b738c5b5c73074",
+    "bytes": 14594
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/utils/Helpers.mjs",
+    "kind": "blob",
+    "chunks": [
+      "d3f26e798e9a594b6b03ac85259beeb1d0a08a7920d7475f6ee224dfaefbacb4"
+    ],
+    "sha256": "d3f26e798e9a594b6b03ac85259beeb1d0a08a7920d7475f6ee224dfaefbacb4",
+    "bytes": 597
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/dist/utils/MsalFrameStatsUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "a8c5f595133f4a80c409afc45b62c656abff4c3bf4f687f16bce2257da5d1e00"
+    ],
+    "sha256": "a8c5f595133f4a80c409afc45b62c656abff4c3bf4f687f16bce2257da5d1e00",
+    "bytes": 1380
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/lib/log-strings-mapping.json",
+    "kind": "blob",
+    "chunks": [
+      "2096006485640005c308f8c305a8837db44324dc446625099c56c6b9448c1ed2"
+    ],
+    "sha256": "2096006485640005c308f8c305a8837db44324dc446625099c56c6b9448c1ed2",
+    "bytes": 38599
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/lib/msal-browser.cjs",
+    "kind": "blob",
+    "chunks": [
+      "996aa132e8a67bbbd3ce6c1d21077a6f2def16c9e1734b15de858c33c1efdda1"
+    ],
+    "sha256": "996aa132e8a67bbbd3ce6c1d21077a6f2def16c9e1734b15de858c33c1efdda1",
+    "bytes": 811576
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/lib/msal-browser.js",
+    "kind": "blob",
+    "chunks": [
+      "d8e77d7868cf1a9e91386d8b1c77da38b931aa9dca952289dc6d91f6db2de672"
+    ],
+    "sha256": "d8e77d7868cf1a9e91386d8b1c77da38b931aa9dca952289dc6d91f6db2de672",
+    "bytes": 887991
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/lib/msal-browser.min.js",
+    "kind": "blob",
+    "chunks": [
+      "f52e32605f7f25fac08d8e8b987ba7f801bed3a44a1ea23d4c210560c9aeea30"
+    ],
+    "sha256": "f52e32605f7f25fac08d8e8b987ba7f801bed3a44a1ea23d4c210560c9aeea30",
+    "bytes": 254466
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/lib/package.json",
+    "kind": "blob",
+    "chunks": [
+      "fa6944a20ca5e6fbaf98fd202eb8c7004d5b4ab786e36b9ed02ee31dbe196c9f"
+    ],
+    "sha256": "fa6944a20ca5e6fbaf98fd202eb8c7004d5b4ab786e36b9ed02ee31dbe196c9f",
+    "bytes": 19
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/lib/custom-auth-path/log-strings-mapping.json",
+    "kind": "blob",
+    "chunks": [
+      "2001139eb68d4d1b55a3cfe9f6e57d888b92b3a4cc0a3b1b6c1933f9abc11ef9"
+    ],
+    "sha256": "2001139eb68d4d1b55a3cfe9f6e57d888b92b3a4cc0a3b1b6c1933f9abc11ef9",
+    "bytes": 54964
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/lib/custom-auth-path/msal-custom-auth.cjs",
+    "kind": "blob",
+    "chunks": [
+      "d190557b6c6f7a68be9e1739af29c7a1d4df5b9e7045a47e69238bd1e0a8ec8a"
+    ],
+    "sha256": "d190557b6c6f7a68be9e1739af29c7a1d4df5b9e7045a47e69238bd1e0a8ec8a",
+    "bytes": 946746
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/lib/custom-auth-path/msal-custom-auth.js",
+    "kind": "blob",
+    "chunks": [
+      "5d5791172613a1892eef0f43d4959a2f04f77c9181daa18340832c0fa8d739d9"
+    ],
+    "sha256": "5d5791172613a1892eef0f43d4959a2f04f77c9181daa18340832c0fa8d739d9",
+    "bytes": 1057312
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/lib/redirect-bridge/msal-redirect-bridge.cjs",
+    "kind": "blob",
+    "chunks": [
+      "ee9942fe68b687f8ff4e8e23270953c7b9fa676194ecc87af69da34284a85dc0"
+    ],
+    "sha256": "ee9942fe68b687f8ff4e8e23270953c7b9fa676194ecc87af69da34284a85dc0",
+    "bytes": 25754
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/lib/redirect-bridge/msal-redirect-bridge.js",
+    "kind": "blob",
+    "chunks": [
+      "d330e06e0dce73dc2843b41e871431eeac050525c79d9860ccf85fc70a4179ee"
+    ],
+    "sha256": "d330e06e0dce73dc2843b41e871431eeac050525c79d9860ccf85fc70a4179ee",
+    "bytes": 29063
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/lib/redirect-bridge/msal-redirect-bridge.min.js",
+    "kind": "blob",
+    "chunks": [
+      "cef5fa9068ee8fc0ef42694b1974f2b6c8971e99c39acc6186b8f727a13d518d"
+    ],
+    "sha256": "cef5fa9068ee8fc0ef42694b1974f2b6c8971e99c39acc6186b8f727a13d518d",
+    "bytes": 6460
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/types/index.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "97e1818573679b5d3d697406abd3e5f1e9cd00da1f2783ab236912180462f5be"
+    ],
+    "sha256": "97e1818573679b5d3d697406abd3e5f1e9cd00da1f2783ab236912180462f5be",
+    "bytes": 28
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/types/custom_auth/index.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "97e1818573679b5d3d697406abd3e5f1e9cd00da1f2783ab236912180462f5be"
+    ],
+    "sha256": "97e1818573679b5d3d697406abd3e5f1e9cd00da1f2783ab236912180462f5be",
+    "bytes": 28
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-browser/types/redirect_bridge/index.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "97e1818573679b5d3d697406abd3e5f1e9cd00da1f2783ab236912180462f5be"
+    ],
+    "sha256": "97e1818573679b5d3d697406abd3e5f1e9cd00da1f2783ab236912180462f5be",
+    "bytes": 28
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c544adf8f0d43453d9fdf6c11da19605d12d89806a7870653169b8cc97f5bb53"
+    ],
+    "sha256": "c544adf8f0d43453d9fdf6c11da19605d12d89806a7870653169b8cc97f5bb53",
+    "bytes": 1094
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/package.json",
+    "kind": "blob",
+    "chunks": [
+      "3c8deac360a3a1e62590326065fa2e5b2fbb6c5fb23c4798f2cdac9e0ae6479e"
+    ],
+    "sha256": "3c8deac360a3a1e62590326065fa2e5b2fbb6c5fb23c4798f2cdac9e0ae6479e",
+    "bytes": 3817
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/browser/package.json",
+    "kind": "blob",
+    "chunks": [
+      "5580b62d7cfe291b7dfbf11235fc5fddecde2efeafa5fea9f5235bafb13660f4"
+    ],
+    "sha256": "5580b62d7cfe291b7dfbf11235fc5fddecde2efeafa5fea9f5235bafb13660f4",
+    "bytes": 123
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/index-node.mjs",
+    "kind": "blob",
+    "chunks": [
+      "802506b9de33986c6bb01ffa8c3e07212b85fd7e35a89489d37bde4d1843fb96"
+    ],
+    "sha256": "802506b9de33986c6bb01ffa8c3e07212b85fd7e35a89489d37bde4d1843fb96",
+    "bytes": 4750
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/index.mjs",
+    "kind": "blob",
+    "chunks": [
+      "c1f160cac9726c6866ca3ffa44e00307b27582abd09ac3a3e992c47c1d76ac6d"
+    ],
+    "sha256": "c1f160cac9726c6866ca3ffa44e00307b27582abd09ac3a3e992c47c1d76ac6d",
+    "bytes": 5162
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/packageMetadata.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b86a3f7778ff51d131e74db05c8fa1fa4ea51e9d2a8164bcbeb2e25c89f9b51c"
+    ],
+    "sha256": "b86a3f7778ff51d131e74db05c8fa1fa4ea51e9d2a8164bcbeb2e25c89f9b51c",
+    "bytes": 229
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/account/AccountInfo.mjs",
+    "kind": "blob",
+    "chunks": [
+      "1b304fb83a38f88705e8a609dfd35a948c74321eb715a5333b0a17d47608f5d2"
+    ],
+    "sha256": "1b304fb83a38f88705e8a609dfd35a948c74321eb715a5333b0a17d47608f5d2",
+    "bytes": 3870
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/account/AuthToken.mjs",
+    "kind": "blob",
+    "chunks": [
+      "a3c4bfedd45bfdfc743695e48839e2930c334202c5691ec4b6fe6d5a5bc8126c"
+    ],
+    "sha256": "a3c4bfedd45bfdfc743695e48839e2930c334202c5691ec4b6fe6d5a5bc8126c",
+    "bytes": 2917
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/account/CcsCredential.mjs",
+    "kind": "blob",
+    "chunks": [
+      "6205d5584935d0eb4c9b535473da396c85b5b1c9f293d2685e37368030259949"
+    ],
+    "sha256": "6205d5584935d0eb4c9b535473da396c85b5b1c9f293d2685e37368030259949",
+    "bytes": 330
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/account/ClientInfo.mjs",
+    "kind": "blob",
+    "chunks": [
+      "08d39e501f81a1f83249d66eddde4dd2ce5597c3279c2aa1fbb4064a8bb13e51"
+    ],
+    "sha256": "08d39e501f81a1f83249d66eddde4dd2ce5597c3279c2aa1fbb4064a8bb13e51",
+    "bytes": 1470
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/account/TokenClaims.mjs",
+    "kind": "blob",
+    "chunks": [
+      "9f56cde716f72f7605f1c73eaf27e2a3e2765c58dfb9998e1fa56f32582b15f7"
+    ],
+    "sha256": "9f56cde716f72f7605f1c73eaf27e2a3e2765c58dfb9998e1fa56f32582b15f7",
+    "bytes": 960
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/authority/Authority.mjs",
+    "kind": "blob",
+    "chunks": [
+      "25e7d482d6b273d5201937d0d0f5f39c322d4758ec4764e511c312fbdf5a71c5"
+    ],
+    "sha256": "25e7d482d6b273d5201937d0d0f5f39c322d4758ec4764e511c312fbdf5a71c5",
+    "bytes": 41174
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/authority/AuthorityFactory.mjs",
+    "kind": "blob",
+    "chunks": [
+      "a957e20803dcd7ace9e7089443fd7beb42f1cd63768560a8f9359cf66741a326"
+    ],
+    "sha256": "a957e20803dcd7ace9e7089443fd7beb42f1cd63768560a8f9359cf66741a326",
+    "bytes": 1839
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/authority/AuthorityMetadata.mjs",
+    "kind": "blob",
+    "chunks": [
+      "6ac582be76c10dcd330b90abe6b50ca8cf2f7d623fb74cad1fc5289d041b8b27"
+    ],
+    "sha256": "6ac582be76c10dcd330b90abe6b50ca8cf2f7d623fb74cad1fc5289d041b8b27",
+    "bytes": 6863
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/authority/AuthorityOptions.mjs",
+    "kind": "blob",
+    "chunks": [
+      "8ce3bbaae7e0a92e7b238648bd4986264c893221726628341897e4c07df2ae2d"
+    ],
+    "sha256": "8ce3bbaae7e0a92e7b238648bd4986264c893221726628341897e4c07df2ae2d",
+    "bytes": 813
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/authority/AuthorityType.mjs",
+    "kind": "blob",
+    "chunks": [
+      "7f7177f722fc29a6e8dd8440c3d49db663766d9adfb8eaa64be1107a7e8d8663"
+    ],
+    "sha256": "7f7177f722fc29a6e8dd8440c3d49db663766d9adfb8eaa64be1107a7e8d8663",
+    "bytes": 372
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/authority/CloudInstanceDiscoveryErrorResponse.mjs",
+    "kind": "blob",
+    "chunks": [
+      "d1c3eee38bb44af37d8e5084366d6c9a9ab0adc9e1f2ad3d0945665824c76b5c"
+    ],
+    "sha256": "d1c3eee38bb44af37d8e5084366d6c9a9ab0adc9e1f2ad3d0945665824c76b5c",
+    "bytes": 449
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/authority/CloudInstanceDiscoveryResponse.mjs",
+    "kind": "blob",
+    "chunks": [
+      "9d992648561f6acfc53f578c3c67cc8a206c801d6ddbece4c05b621279b307b0"
+    ],
+    "sha256": "9d992648561f6acfc53f578c3c67cc8a206c801d6ddbece4c05b621279b307b0",
+    "bytes": 445
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/authority/OpenIdConfigResponse.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e8733694bfa90d87db7eaf3b25b6275d66d6d40f9d30323fca5182fa7c6b4b67"
+    ],
+    "sha256": "e8733694bfa90d87db7eaf3b25b6275d66d6d40f9d30323fca5182fa7c6b4b67",
+    "bytes": 512
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/authority/ProtocolMode.mjs",
+    "kind": "blob",
+    "chunks": [
+      "f3bd27345156b0aee3dee63069297286eeb3300308e4f96e2467d42c493b9f99"
+    ],
+    "sha256": "f3bd27345156b0aee3dee63069297286eeb3300308e4f96e2467d42c493b9f99",
+    "bytes": 771
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/authority/RegionDiscovery.mjs",
+    "kind": "blob",
+    "chunks": [
+      "eeea0417a2165a3d1c971dd97aceb8e05b3f06cc29d271ddad723e05e9e36a2b"
+    ],
+    "sha256": "eeea0417a2165a3d1c971dd97aceb8e05b3f06cc29d271ddad723e05e9e36a2b",
+    "bytes": 5240
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/cache/CacheManager.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b91ece138820908c5f5745b5759111ef3a63e839224b8280ba2f9ec541590581"
+    ],
+    "sha256": "b91ece138820908c5f5745b5759111ef3a63e839224b8280ba2f9ec541590581",
+    "bytes": 46601
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/cache/persistence/TokenCacheContext.mjs",
+    "kind": "blob",
+    "chunks": [
+      "17c41cc4e009b33b4efe6fb293660d9ff689d8fa5793bf4a68ecd57da02a5a99"
+    ],
+    "sha256": "17c41cc4e009b33b4efe6fb293660d9ff689d8fa5793bf4a68ecd57da02a5a99",
+    "bytes": 796
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/cache/utils/AccountEntityUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "71c7abeb46e7b56fee7c3f024407bd96ad499291feb1cc2bca1d7a4aea30da93"
+    ],
+    "sha256": "71c7abeb46e7b56fee7c3f024407bd96ad499291feb1cc2bca1d7a4aea30da93",
+    "bytes": 8497
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/cache/utils/CacheHelpers.mjs",
+    "kind": "blob",
+    "chunks": [
+      "12a788b2d67576131f02cc04447eb4bb12e0e46a78c4b47244495a920e72c55d"
+    ],
+    "sha256": "12a788b2d67576131f02cc04447eb4bb12e0e46a78c4b47244495a920e72c55d",
+    "bytes": 9651
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/client/AuthorizationCodeClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "d7aa94fd4009a149bc888a114a4948f4c83b079625b7d2fac14a8958c0197260"
+    ],
+    "sha256": "d7aa94fd4009a149bc888a114a4948f4c83b079625b7d2fac14a8958c0197260",
+    "bytes": 15805
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/client/RefreshTokenClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "93a0afb2045d14269327613a9564aa34d970decaac81e471d2a7499fd1de818e"
+    ],
+    "sha256": "93a0afb2045d14269327613a9564aa34d970decaac81e471d2a7499fd1de818e",
+    "bytes": 15298
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/client/SilentFlowClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "855c248adae5a72ea1a64092bae886bf019bb6ab7eb83b0170dd6d8642186145"
+    ],
+    "sha256": "855c248adae5a72ea1a64092bae886bf019bb6ab7eb83b0170dd6d8642186145",
+    "bytes": 6967
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/config/ClientConfiguration.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ec5f9a0c7fdba62ea8e90f1a36204e7bfcf457b7630383b922757fcf2fe7f9c7"
+    ],
+    "sha256": "ec5f9a0c7fdba62ea8e90f1a36204e7bfcf457b7630383b922757fcf2fe7f9c7",
+    "bytes": 4360
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/constants/AADServerParamKeys.mjs",
+    "kind": "blob",
+    "chunks": [
+      "164616257f8be4edb832cc616b09cedcc0ffa9bab79f912da001f9a0757c47f8"
+    ],
+    "sha256": "164616257f8be4edb832cc616b09cedcc0ffa9bab79f912da001f9a0757c47f8",
+    "bytes": 3357
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/crypto/ICrypto.mjs",
+    "kind": "blob",
+    "chunks": [
+      "1a3eabc84220a29532d3a2d07dd4e318a0f87fcb9a0d7587746816f248632f05"
+    ],
+    "sha256": "1a3eabc84220a29532d3a2d07dd4e318a0f87fcb9a0d7587746816f248632f05",
+    "bytes": 1404
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/crypto/JoseHeader.mjs",
+    "kind": "blob",
+    "chunks": [
+      "12a48982a01990e4eb0a51bf2cf7bcffd105fa77e1b4ab20146d2243dcba1b2c"
+    ],
+    "sha256": "12a48982a01990e4eb0a51bf2cf7bcffd105fa77e1b4ab20146d2243dcba1b2c",
+    "bytes": 1704
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/crypto/PopTokenGenerator.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ff5021b5594607004235adb1094bf8f99fd50610d232498036a5afd8061eb489"
+    ],
+    "sha256": "ff5021b5594607004235adb1094bf8f99fd50610d232498036a5afd8061eb489",
+    "bytes": 3210
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/AuthError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "72506ef7f94f612cc2fcb41e52ee0af288f4eddd4ba504ebb634011b364d32b8"
+    ],
+    "sha256": "72506ef7f94f612cc2fcb41e52ee0af288f4eddd4ba504ebb634011b364d32b8",
+    "bytes": 1211
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/AuthErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e53eff324422a9f7ca46861868dc0f016de063c0c9ee7c5d94f28eca4ab75afb"
+    ],
+    "sha256": "e53eff324422a9f7ca46861868dc0f016de063c0c9ee7c5d94f28eca4ab75afb",
+    "bytes": 451
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/CacheError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "243afeb8c89c3b913ad8b51871315a56710061e06378725f108527d3a68fcfe5"
+    ],
+    "sha256": "243afeb8c89c3b913ad8b51871315a56710061e06378725f108527d3a68fcfe5",
+    "bytes": 1402
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/CacheErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "cce55dfc035c45d8b1e3274af84914bc5c47473d3ae244da23c236e0e3079158"
+    ],
+    "sha256": "cce55dfc035c45d8b1e3274af84914bc5c47473d3ae244da23c236e0e3079158",
+    "bytes": 363
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/ClientAuthError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "2f06d5d4e0fb3934630859eae1d5bed6aae2019b22ab60ae421f3ee8440b721e"
+    ],
+    "sha256": "2f06d5d4e0fb3934630859eae1d5bed6aae2019b22ab60ae421f3ee8440b721e",
+    "bytes": 889
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/ClientAuthErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "f418f18c4f162536ece68230dfd4366811fbcdd0952ec186ba82bfd94eac4ea5"
+    ],
+    "sha256": "f418f18c4f162536ece68230dfd4366811fbcdd0952ec186ba82bfd94eac4ea5",
+    "bytes": 3285
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/ClientConfigurationError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ad35df6216e1eb94fae29dcfc19fd97128e2d43d8facd89c699f6ea27455a43b"
+    ],
+    "sha256": "ad35df6216e1eb94fae29dcfc19fd97128e2d43d8facd89c699f6ea27455a43b",
+    "bytes": 778
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/ClientConfigurationErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b238710a1ec4491eb50ebae907257ababb79a065dca71b37efb073140c549aeb"
+    ],
+    "sha256": "b238710a1ec4491eb50ebae907257ababb79a065dca71b37efb073140c549aeb",
+    "bytes": 1966
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/InteractionRequiredAuthError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "fc8e79553558d567b6682dfd7465d9005fa2cae36d02010166382c573a258713"
+    ],
+    "sha256": "fc8e79553558d567b6682dfd7465d9005fa2cae36d02010166382c573a258713",
+    "bytes": 3002
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/InteractionRequiredAuthErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "d91ddb5fd55ae740af39406e238839a73771c86ac91d62ede9e30e75d49af3cc"
+    ],
+    "sha256": "d91ddb5fd55ae740af39406e238839a73771c86ac91d62ede9e30e75d49af3cc",
+    "bytes": 1827
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/JoseHeaderError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "70151d7b5ebea183ee8ca11ed80fc88c36a5564a015a0ceecbd85e12fe01429d"
+    ],
+    "sha256": "70151d7b5ebea183ee8ca11ed80fc88c36a5564a015a0ceecbd85e12fe01429d",
+    "bytes": 765
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/JoseHeaderErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "25a7b96a703bd20480362ce7e31c50909276a9797d2fac01cbbeab4f2049eca6"
+    ],
+    "sha256": "25a7b96a703bd20480362ce7e31c50909276a9797d2fac01cbbeab4f2049eca6",
+    "bytes": 353
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/NetworkError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "cb1b33694281a40fe7ce7bd31cb58f26c05bf10e84c58f5fdb494b209a642879"
+    ],
+    "sha256": "cb1b33694281a40fe7ce7bd31cb58f26c05bf10e84c58f5fdb494b209a642879",
+    "bytes": 1347
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/PlatformBrokerError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "9ca1e82cf984ff4905495fcff1249544274304cf657a3a50e42d552331c60e61"
+    ],
+    "sha256": "9ca1e82cf984ff4905495fcff1249544274304cf657a3a50e42d552331c60e61",
+    "bytes": 1786
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/error/ServerError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e3d3def462e015e269bb6fd8f23d6760379426da7315f1d3518da7972e586ba7"
+    ],
+    "sha256": "e3d3def462e015e269bb6fd8f23d6760379426da7315f1d3518da7972e586ba7",
+    "bytes": 710
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/logger/Logger.mjs",
+    "kind": "blob",
+    "chunks": [
+      "d5b971eb7e277429167e63c029b577d294c48cc9ae802e039d91d1abe2201a40"
+    ],
+    "sha256": "d5b971eb7e277429167e63c029b577d294c48cc9ae802e039d91d1abe2201a40",
+    "bytes": 8851
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/network/INetworkModule.mjs",
+    "kind": "blob",
+    "chunks": [
+      "5f62a40450059de92d7037b074951e356cc6728a4e05656afe0f05a66cb9e12f"
+    ],
+    "sha256": "5f62a40450059de92d7037b074951e356cc6728a4e05656afe0f05a66cb9e12f",
+    "bytes": 663
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/network/RequestThumbprint.mjs",
+    "kind": "blob",
+    "chunks": [
+      "c3988325e05e46c02dc08da217b1d94d352f72a7e52d37863d17b133d3526a2c"
+    ],
+    "sha256": "c3988325e05e46c02dc08da217b1d94d352f72a7e52d37863d17b133d3526a2c",
+    "bytes": 862
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/network/ThrottlingUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "4ec1a463f853fdfec5baf36eea636502f9266f0938229548387c166ab1e92c30"
+    ],
+    "sha256": "4ec1a463f853fdfec5baf36eea636502f9266f0938229548387c166ab1e92c30",
+    "bytes": 3812
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/protocol/Authorize.mjs",
+    "kind": "blob",
+    "chunks": [
+      "1fec6757c2ee5a9338180f1f6ccaa5ff56ae6b8b1e600e19ba9c1de61da5cf88"
+    ],
+    "sha256": "1fec6757c2ee5a9338180f1f6ccaa5ff56ae6b8b1e600e19ba9c1de61da5cf88",
+    "bytes": 11859
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/protocol/Token.mjs",
+    "kind": "blob",
+    "chunks": [
+      "d1b3590c3c19f3995c26a606f386eda53d93c3c20706fa1b2c958b319a1de5cc"
+    ],
+    "sha256": "d1b3590c3c19f3995c26a606f386eda53d93c3c20706fa1b2c958b319a1de5cc",
+    "bytes": 5934
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/request/AuthenticationHeaderParser.mjs",
+    "kind": "blob",
+    "chunks": [
+      "6a4beaf45ada407a4ef3f0077ffa433e3fa60e28745204811e20fc8a0d0f0bee"
+    ],
+    "sha256": "6a4beaf45ada407a4ef3f0077ffa433e3fa60e28745204811e20fc8a0d0f0bee",
+    "bytes": 2796
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/request/BaseAuthRequest.mjs",
+    "kind": "blob",
+    "chunks": [
+      "92b6910dbd2bff68d0a88891b296498d4493648567749fa3c0fca0f13f405ebe"
+    ],
+    "sha256": "92b6910dbd2bff68d0a88891b296498d4493648567749fa3c0fca0f13f405ebe",
+    "bytes": 1409
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/request/RequestParameterBuilder.mjs",
+    "kind": "blob",
+    "chunks": [
+      "747154424246206f018e33560f9d84fef3622bf4f2d444c78ee25bcde0ae0d72"
+    ],
+    "sha256": "747154424246206f018e33560f9d84fef3622bf4f2d444c78ee25bcde0ae0d72",
+    "bytes": 14584
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/request/ScopeSet.mjs",
+    "kind": "blob",
+    "chunks": [
+      "c5af7e0ccef78374101923ac9c68efa1b37feb1e42da1d7c2887633fa56a0b22"
+    ],
+    "sha256": "c5af7e0ccef78374101923ac9c68efa1b37feb1e42da1d7c2887633fa56a0b22",
+    "bytes": 7138
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/response/ResponseHandler.mjs",
+    "kind": "blob",
+    "chunks": [
+      "41583a0da539ca525167827d54a2bcb543717dfb0440cf3fc103c3b90e76ed77"
+    ],
+    "sha256": "41583a0da539ca525167827d54a2bcb543717dfb0440cf3fc103c3b90e76ed77",
+    "bytes": 20764
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/telemetry/performance/PerformanceClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "5e594b0bb874ce2cdcc30fa51fe370d61b88015b7c77561a055d7a5c0113e13e"
+    ],
+    "sha256": "5e594b0bb874ce2cdcc30fa51fe370d61b88015b7c77561a055d7a5c0113e13e",
+    "bytes": 21311
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/telemetry/performance/PerformanceEvent.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e57a900d205e315666f04a2f09f1096f9ab6badbe7b54e0100df3eb78f556997"
+    ],
+    "sha256": "e57a900d205e315666f04a2f09f1096f9ab6badbe7b54e0100df3eb78f556997",
+    "bytes": 1378
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/telemetry/performance/PerformanceEvents.mjs",
+    "kind": "blob",
+    "chunks": [
+      "377da4f3e7a6e48ba8a4b9a3aa82c122c6ce9e8b3dd0eae4465681c4bc46bc1e"
+    ],
+    "sha256": "377da4f3e7a6e48ba8a4b9a3aa82c122c6ce9e8b3dd0eae4465681c4bc46bc1e",
+    "bytes": 4055
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/telemetry/performance/StubPerformanceClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ee535c4e464f4efe4a2f4bfbf280a5f0209024367b54f4898bb481acbccbb34c"
+    ],
+    "sha256": "ee535c4e464f4efe4a2f4bfbf280a5f0209024367b54f4898bb481acbccbb34c",
+    "bytes": 1457
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/telemetry/server/ServerTelemetryManager.mjs",
+    "kind": "blob",
+    "chunks": [
+      "17c756c8b8858cc024531839f804eb9f6e298343dcc62c8dfef07538bf7b2e95"
+    ],
+    "sha256": "17c756c8b8858cc024531839f804eb9f6e298343dcc62c8dfef07538bf7b2e95",
+    "bytes": 10847
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/url/UrlString.mjs",
+    "kind": "blob",
+    "chunks": [
+      "eaf80d847a3af6e3038ca9ac263ea282d57e9d27a9b8072c0969eab7f30b7028"
+    ],
+    "sha256": "eaf80d847a3af6e3038ca9ac263ea282d57e9d27a9b8072c0969eab7f30b7028",
+    "bytes": 6000
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/utils/ClientAssertionUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "920a4b0b6f8b0e209155a8c02eb23d66f5d2b8c71f12e4498205bf8d29b4944d"
+    ],
+    "sha256": "920a4b0b6f8b0e209155a8c02eb23d66f5d2b8c71f12e4498205bf8d29b4944d",
+    "bytes": 591
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/utils/Constants.mjs",
+    "kind": "blob",
+    "chunks": [
+      "df10ef6e4b459e18279e8804d0d466eaad93b05ec851a702257acb43a0faad92"
+    ],
+    "sha256": "df10ef6e4b459e18279e8804d0d466eaad93b05ec851a702257acb43a0faad92",
+    "bytes": 11649
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/utils/FunctionWrappers.mjs",
+    "kind": "blob",
+    "chunks": [
+      "07660b034201a8ba7992e4ca2365b7b7c0f3871c45bb6c6448827b52dded6467"
+    ],
+    "sha256": "07660b034201a8ba7992e4ca2365b7b7c0f3871c45bb6c6448827b52dded6467",
+    "bytes": 3457
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/utils/ProtocolUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "5a1072980b2cdbc4937abffdfdda364f3f109fd03f19486d748469fd245b22f4"
+    ],
+    "sha256": "5a1072980b2cdbc4937abffdfdda364f3f109fd03f19486d748469fd245b22f4",
+    "bytes": 2468
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/utils/StringUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e475c8ffcb91b1f5e56ddfd65179b13497eb8ceef5515aaec4eaa3400da94aa7"
+    ],
+    "sha256": "e475c8ffcb91b1f5e56ddfd65179b13497eb8ceef5515aaec4eaa3400da94aa7",
+    "bytes": 2122
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/utils/TimeUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "740c1edbb5499afd8224d877445149a2f653b6a616a7750163d27aefa65f27e7"
+    ],
+    "sha256": "740c1edbb5499afd8224d877445149a2f653b6a616a7750163d27aefa65f27e7",
+    "bytes": 2441
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist/utils/UrlUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "fd3a8d4000b6478c9e4b46f6ad40b4bd035328f04393c5a7e0a721e6f3b908c9"
+    ],
+    "sha256": "fd3a8d4000b6478c9e4b46f6ad40b4bd035328f04393c5a7e0a721e6f3b908c9",
+    "bytes": 4062
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/index-browser.mjs",
+    "kind": "blob",
+    "chunks": [
+      "3cb9e68f928f43cb4c0767960ddfdfa8f936f8183c2a1805d2a9c852111a6cab"
+    ],
+    "sha256": "3cb9e68f928f43cb4c0767960ddfdfa8f936f8183c2a1805d2a9c852111a6cab",
+    "bytes": 4887
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/index.mjs",
+    "kind": "blob",
+    "chunks": [
+      "c1f160cac9726c6866ca3ffa44e00307b27582abd09ac3a3e992c47c1d76ac6d"
+    ],
+    "sha256": "c1f160cac9726c6866ca3ffa44e00307b27582abd09ac3a3e992c47c1d76ac6d",
+    "bytes": 5162
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/log-strings-mapping.json",
+    "kind": "blob",
+    "chunks": [
+      "5931aaa63f3037313b2003f4650fa64b02395b0efd0bbfd9ec40d994979cd116"
+    ],
+    "sha256": "5931aaa63f3037313b2003f4650fa64b02395b0efd0bbfd9ec40d994979cd116",
+    "bytes": 13761
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/packageMetadata.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b86a3f7778ff51d131e74db05c8fa1fa4ea51e9d2a8164bcbeb2e25c89f9b51c"
+    ],
+    "sha256": "b86a3f7778ff51d131e74db05c8fa1fa4ea51e9d2a8164bcbeb2e25c89f9b51c",
+    "bytes": 229
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/account/AccountInfo.mjs",
+    "kind": "blob",
+    "chunks": [
+      "1b304fb83a38f88705e8a609dfd35a948c74321eb715a5333b0a17d47608f5d2"
+    ],
+    "sha256": "1b304fb83a38f88705e8a609dfd35a948c74321eb715a5333b0a17d47608f5d2",
+    "bytes": 3870
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/account/AuthToken.mjs",
+    "kind": "blob",
+    "chunks": [
+      "a3c4bfedd45bfdfc743695e48839e2930c334202c5691ec4b6fe6d5a5bc8126c"
+    ],
+    "sha256": "a3c4bfedd45bfdfc743695e48839e2930c334202c5691ec4b6fe6d5a5bc8126c",
+    "bytes": 2917
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/account/CcsCredential.mjs",
+    "kind": "blob",
+    "chunks": [
+      "6205d5584935d0eb4c9b535473da396c85b5b1c9f293d2685e37368030259949"
+    ],
+    "sha256": "6205d5584935d0eb4c9b535473da396c85b5b1c9f293d2685e37368030259949",
+    "bytes": 330
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/account/ClientInfo.mjs",
+    "kind": "blob",
+    "chunks": [
+      "08d39e501f81a1f83249d66eddde4dd2ce5597c3279c2aa1fbb4064a8bb13e51"
+    ],
+    "sha256": "08d39e501f81a1f83249d66eddde4dd2ce5597c3279c2aa1fbb4064a8bb13e51",
+    "bytes": 1470
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/account/TokenClaims.mjs",
+    "kind": "blob",
+    "chunks": [
+      "9f56cde716f72f7605f1c73eaf27e2a3e2765c58dfb9998e1fa56f32582b15f7"
+    ],
+    "sha256": "9f56cde716f72f7605f1c73eaf27e2a3e2765c58dfb9998e1fa56f32582b15f7",
+    "bytes": 960
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/authority/Authority.mjs",
+    "kind": "blob",
+    "chunks": [
+      "a3b469a41abc7aad7e5632c2a8d5dfde5727b2f3fbfd7466a4cf7986502953cb"
+    ],
+    "sha256": "a3b469a41abc7aad7e5632c2a8d5dfde5727b2f3fbfd7466a4cf7986502953cb",
+    "bytes": 37954
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/authority/AuthorityFactory.mjs",
+    "kind": "blob",
+    "chunks": [
+      "a957e20803dcd7ace9e7089443fd7beb42f1cd63768560a8f9359cf66741a326"
+    ],
+    "sha256": "a957e20803dcd7ace9e7089443fd7beb42f1cd63768560a8f9359cf66741a326",
+    "bytes": 1839
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/authority/AuthorityMetadata.mjs",
+    "kind": "blob",
+    "chunks": [
+      "1e455be558a977dc351b2cad04c7fab05e9fabe13a50694426ee3ef677f46977"
+    ],
+    "sha256": "1e455be558a977dc351b2cad04c7fab05e9fabe13a50694426ee3ef677f46977",
+    "bytes": 6523
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/authority/AuthorityOptions.mjs",
+    "kind": "blob",
+    "chunks": [
+      "8ce3bbaae7e0a92e7b238648bd4986264c893221726628341897e4c07df2ae2d"
+    ],
+    "sha256": "8ce3bbaae7e0a92e7b238648bd4986264c893221726628341897e4c07df2ae2d",
+    "bytes": 813
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/authority/AuthorityType.mjs",
+    "kind": "blob",
+    "chunks": [
+      "7f7177f722fc29a6e8dd8440c3d49db663766d9adfb8eaa64be1107a7e8d8663"
+    ],
+    "sha256": "7f7177f722fc29a6e8dd8440c3d49db663766d9adfb8eaa64be1107a7e8d8663",
+    "bytes": 372
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/authority/CloudInstanceDiscoveryErrorResponse.mjs",
+    "kind": "blob",
+    "chunks": [
+      "d1c3eee38bb44af37d8e5084366d6c9a9ab0adc9e1f2ad3d0945665824c76b5c"
+    ],
+    "sha256": "d1c3eee38bb44af37d8e5084366d6c9a9ab0adc9e1f2ad3d0945665824c76b5c",
+    "bytes": 449
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/authority/CloudInstanceDiscoveryResponse.mjs",
+    "kind": "blob",
+    "chunks": [
+      "9d992648561f6acfc53f578c3c67cc8a206c801d6ddbece4c05b621279b307b0"
+    ],
+    "sha256": "9d992648561f6acfc53f578c3c67cc8a206c801d6ddbece4c05b621279b307b0",
+    "bytes": 445
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/authority/OpenIdConfigResponse.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e8733694bfa90d87db7eaf3b25b6275d66d6d40f9d30323fca5182fa7c6b4b67"
+    ],
+    "sha256": "e8733694bfa90d87db7eaf3b25b6275d66d6d40f9d30323fca5182fa7c6b4b67",
+    "bytes": 512
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/authority/ProtocolMode.mjs",
+    "kind": "blob",
+    "chunks": [
+      "f3bd27345156b0aee3dee63069297286eeb3300308e4f96e2467d42c493b9f99"
+    ],
+    "sha256": "f3bd27345156b0aee3dee63069297286eeb3300308e4f96e2467d42c493b9f99",
+    "bytes": 771
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/authority/RegionDiscovery.mjs",
+    "kind": "blob",
+    "chunks": [
+      "eeea0417a2165a3d1c971dd97aceb8e05b3f06cc29d271ddad723e05e9e36a2b"
+    ],
+    "sha256": "eeea0417a2165a3d1c971dd97aceb8e05b3f06cc29d271ddad723e05e9e36a2b",
+    "bytes": 5240
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/cache/CacheManager.mjs",
+    "kind": "blob",
+    "chunks": [
+      "7df3dcfcf19bb7cb72cb6ae00571e6c308af28010d27d1960f5e61467d49deb4"
+    ],
+    "sha256": "7df3dcfcf19bb7cb72cb6ae00571e6c308af28010d27d1960f5e61467d49deb4",
+    "bytes": 45779
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/cache/persistence/TokenCacheContext.mjs",
+    "kind": "blob",
+    "chunks": [
+      "17c41cc4e009b33b4efe6fb293660d9ff689d8fa5793bf4a68ecd57da02a5a99"
+    ],
+    "sha256": "17c41cc4e009b33b4efe6fb293660d9ff689d8fa5793bf4a68ecd57da02a5a99",
+    "bytes": 796
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/cache/utils/AccountEntityUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "933f8126ea0054759f3244327669c5892ea52f586b09972ec4f072a7381427e1"
+    ],
+    "sha256": "933f8126ea0054759f3244327669c5892ea52f586b09972ec4f072a7381427e1",
+    "bytes": 8477
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/cache/utils/CacheHelpers.mjs",
+    "kind": "blob",
+    "chunks": [
+      "12a788b2d67576131f02cc04447eb4bb12e0e46a78c4b47244495a920e72c55d"
+    ],
+    "sha256": "12a788b2d67576131f02cc04447eb4bb12e0e46a78c4b47244495a920e72c55d",
+    "bytes": 9651
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/client/AuthorizationCodeClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "2cac33b6a2a5b11fea1557226b63558090638f4dc1e67788fd5f538d2f264f84"
+    ],
+    "sha256": "2cac33b6a2a5b11fea1557226b63558090638f4dc1e67788fd5f538d2f264f84",
+    "bytes": 15669
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/client/RefreshTokenClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "29de3eb36ef30acf62157bc8ca8cf947696532138c98a91f3a617374e1e8b655"
+    ],
+    "sha256": "29de3eb36ef30acf62157bc8ca8cf947696532138c98a91f3a617374e1e8b655",
+    "bytes": 15188
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/client/SilentFlowClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "44859991c621f89569f83e9639ee01a2c9f98b074ed6d8828ee54aba7c681b11"
+    ],
+    "sha256": "44859991c621f89569f83e9639ee01a2c9f98b074ed6d8828ee54aba7c681b11",
+    "bytes": 6908
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/config/ClientConfiguration.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ec5f9a0c7fdba62ea8e90f1a36204e7bfcf457b7630383b922757fcf2fe7f9c7"
+    ],
+    "sha256": "ec5f9a0c7fdba62ea8e90f1a36204e7bfcf457b7630383b922757fcf2fe7f9c7",
+    "bytes": 4360
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/constants/AADServerParamKeys.mjs",
+    "kind": "blob",
+    "chunks": [
+      "164616257f8be4edb832cc616b09cedcc0ffa9bab79f912da001f9a0757c47f8"
+    ],
+    "sha256": "164616257f8be4edb832cc616b09cedcc0ffa9bab79f912da001f9a0757c47f8",
+    "bytes": 3357
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/crypto/ICrypto.mjs",
+    "kind": "blob",
+    "chunks": [
+      "1a3eabc84220a29532d3a2d07dd4e318a0f87fcb9a0d7587746816f248632f05"
+    ],
+    "sha256": "1a3eabc84220a29532d3a2d07dd4e318a0f87fcb9a0d7587746816f248632f05",
+    "bytes": 1404
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/crypto/JoseHeader.mjs",
+    "kind": "blob",
+    "chunks": [
+      "12a48982a01990e4eb0a51bf2cf7bcffd105fa77e1b4ab20146d2243dcba1b2c"
+    ],
+    "sha256": "12a48982a01990e4eb0a51bf2cf7bcffd105fa77e1b4ab20146d2243dcba1b2c",
+    "bytes": 1704
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/crypto/PopTokenGenerator.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ff5021b5594607004235adb1094bf8f99fd50610d232498036a5afd8061eb489"
+    ],
+    "sha256": "ff5021b5594607004235adb1094bf8f99fd50610d232498036a5afd8061eb489",
+    "bytes": 3210
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/AuthError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "72506ef7f94f612cc2fcb41e52ee0af288f4eddd4ba504ebb634011b364d32b8"
+    ],
+    "sha256": "72506ef7f94f612cc2fcb41e52ee0af288f4eddd4ba504ebb634011b364d32b8",
+    "bytes": 1211
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/AuthErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e53eff324422a9f7ca46861868dc0f016de063c0c9ee7c5d94f28eca4ab75afb"
+    ],
+    "sha256": "e53eff324422a9f7ca46861868dc0f016de063c0c9ee7c5d94f28eca4ab75afb",
+    "bytes": 451
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/CacheError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "243afeb8c89c3b913ad8b51871315a56710061e06378725f108527d3a68fcfe5"
+    ],
+    "sha256": "243afeb8c89c3b913ad8b51871315a56710061e06378725f108527d3a68fcfe5",
+    "bytes": 1402
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/CacheErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "cce55dfc035c45d8b1e3274af84914bc5c47473d3ae244da23c236e0e3079158"
+    ],
+    "sha256": "cce55dfc035c45d8b1e3274af84914bc5c47473d3ae244da23c236e0e3079158",
+    "bytes": 363
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/ClientAuthError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "2f06d5d4e0fb3934630859eae1d5bed6aae2019b22ab60ae421f3ee8440b721e"
+    ],
+    "sha256": "2f06d5d4e0fb3934630859eae1d5bed6aae2019b22ab60ae421f3ee8440b721e",
+    "bytes": 889
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/ClientAuthErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "f418f18c4f162536ece68230dfd4366811fbcdd0952ec186ba82bfd94eac4ea5"
+    ],
+    "sha256": "f418f18c4f162536ece68230dfd4366811fbcdd0952ec186ba82bfd94eac4ea5",
+    "bytes": 3285
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/ClientConfigurationError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ad35df6216e1eb94fae29dcfc19fd97128e2d43d8facd89c699f6ea27455a43b"
+    ],
+    "sha256": "ad35df6216e1eb94fae29dcfc19fd97128e2d43d8facd89c699f6ea27455a43b",
+    "bytes": 778
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/ClientConfigurationErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b238710a1ec4491eb50ebae907257ababb79a065dca71b37efb073140c549aeb"
+    ],
+    "sha256": "b238710a1ec4491eb50ebae907257ababb79a065dca71b37efb073140c549aeb",
+    "bytes": 1966
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/InteractionRequiredAuthError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "fc8e79553558d567b6682dfd7465d9005fa2cae36d02010166382c573a258713"
+    ],
+    "sha256": "fc8e79553558d567b6682dfd7465d9005fa2cae36d02010166382c573a258713",
+    "bytes": 3002
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/InteractionRequiredAuthErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "d91ddb5fd55ae740af39406e238839a73771c86ac91d62ede9e30e75d49af3cc"
+    ],
+    "sha256": "d91ddb5fd55ae740af39406e238839a73771c86ac91d62ede9e30e75d49af3cc",
+    "bytes": 1827
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/JoseHeaderError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "70151d7b5ebea183ee8ca11ed80fc88c36a5564a015a0ceecbd85e12fe01429d"
+    ],
+    "sha256": "70151d7b5ebea183ee8ca11ed80fc88c36a5564a015a0ceecbd85e12fe01429d",
+    "bytes": 765
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/JoseHeaderErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "25a7b96a703bd20480362ce7e31c50909276a9797d2fac01cbbeab4f2049eca6"
+    ],
+    "sha256": "25a7b96a703bd20480362ce7e31c50909276a9797d2fac01cbbeab4f2049eca6",
+    "bytes": 353
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/NetworkError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "cb1b33694281a40fe7ce7bd31cb58f26c05bf10e84c58f5fdb494b209a642879"
+    ],
+    "sha256": "cb1b33694281a40fe7ce7bd31cb58f26c05bf10e84c58f5fdb494b209a642879",
+    "bytes": 1347
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/PlatformBrokerError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "9ca1e82cf984ff4905495fcff1249544274304cf657a3a50e42d552331c60e61"
+    ],
+    "sha256": "9ca1e82cf984ff4905495fcff1249544274304cf657a3a50e42d552331c60e61",
+    "bytes": 1786
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/error/ServerError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e3d3def462e015e269bb6fd8f23d6760379426da7315f1d3518da7972e586ba7"
+    ],
+    "sha256": "e3d3def462e015e269bb6fd8f23d6760379426da7315f1d3518da7972e586ba7",
+    "bytes": 710
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/logger/Logger.mjs",
+    "kind": "blob",
+    "chunks": [
+      "d5b971eb7e277429167e63c029b577d294c48cc9ae802e039d91d1abe2201a40"
+    ],
+    "sha256": "d5b971eb7e277429167e63c029b577d294c48cc9ae802e039d91d1abe2201a40",
+    "bytes": 8851
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/network/INetworkModule.mjs",
+    "kind": "blob",
+    "chunks": [
+      "5f62a40450059de92d7037b074951e356cc6728a4e05656afe0f05a66cb9e12f"
+    ],
+    "sha256": "5f62a40450059de92d7037b074951e356cc6728a4e05656afe0f05a66cb9e12f",
+    "bytes": 663
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/network/RequestThumbprint.mjs",
+    "kind": "blob",
+    "chunks": [
+      "c3988325e05e46c02dc08da217b1d94d352f72a7e52d37863d17b133d3526a2c"
+    ],
+    "sha256": "c3988325e05e46c02dc08da217b1d94d352f72a7e52d37863d17b133d3526a2c",
+    "bytes": 862
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/network/ThrottlingUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "4ec1a463f853fdfec5baf36eea636502f9266f0938229548387c166ab1e92c30"
+    ],
+    "sha256": "4ec1a463f853fdfec5baf36eea636502f9266f0938229548387c166ab1e92c30",
+    "bytes": 3812
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/protocol/Authorize.mjs",
+    "kind": "blob",
+    "chunks": [
+      "d27cef24c0c66c2938926a2b79fb232cae7d1a49a728fc678fee99484529189c"
+    ],
+    "sha256": "d27cef24c0c66c2938926a2b79fb232cae7d1a49a728fc678fee99484529189c",
+    "bytes": 11069
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/protocol/Token.mjs",
+    "kind": "blob",
+    "chunks": [
+      "68d02088ef2bbf3f9aa1890f50a4af8e77fd20fad70e89ef4823229cdb6c4d06"
+    ],
+    "sha256": "68d02088ef2bbf3f9aa1890f50a4af8e77fd20fad70e89ef4823229cdb6c4d06",
+    "bytes": 5886
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/request/AuthenticationHeaderParser.mjs",
+    "kind": "blob",
+    "chunks": [
+      "6a4beaf45ada407a4ef3f0077ffa433e3fa60e28745204811e20fc8a0d0f0bee"
+    ],
+    "sha256": "6a4beaf45ada407a4ef3f0077ffa433e3fa60e28745204811e20fc8a0d0f0bee",
+    "bytes": 2796
+  }
+]

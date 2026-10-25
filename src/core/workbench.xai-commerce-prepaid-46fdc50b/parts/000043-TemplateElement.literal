@@ -1,0 +1,1072 @@
+  --x-fg-alpha-00: rgba(255, 255, 255, 0);
+  --x-fg-alpha-01: rgba(255, 255, 255, 0.01);
+  --x-fg-alpha-02: rgba(255, 255, 255, 0.02);
+  --x-fg-alpha-03: rgba(255, 255, 255, 0.03);
+  --x-fg-alpha-04: rgba(255, 255, 255, 0.04);
+  --x-fg-alpha-05: rgba(255, 255, 255, 0.05);
+  --x-fg-alpha-06: rgba(255, 255, 255, 0.06);
+  --x-fg-alpha-07: rgba(255, 255, 255, 0.07);
+  --x-fg-alpha-08: rgba(255, 255, 255, 0.08);
+  --x-fg-alpha-09: rgba(255, 255, 255, 0.09);
+  --x-fg-alpha-10: rgba(255, 255, 255, 0.1);
+  --x-fg-alpha-15: rgba(255, 255, 255, 0.15);
+  --x-fg-alpha-20: rgba(255, 255, 255, 0.2);
+  --x-fg-alpha-30: rgba(255, 255, 255, 0.3);
+  --x-fg-alpha-40: rgba(255, 255, 255, 0.4);
+  --x-fg-alpha-50: rgba(255, 255, 255, 0.5);
+  --x-fg-alpha-60: rgba(255, 255, 255, 0.6);
+  --x-fg-alpha-70: rgba(255, 255, 255, 0.7);
+  --x-fg-alpha-80: rgba(255, 255, 255, 0.8);
+  --x-fg-alpha-85: rgba(255, 255, 255, 0.85);
+  --x-fg-alpha-90: rgba(255, 255, 255, 0.9);
+  --x-fg-alpha-95: rgba(255, 255, 255, 0.95);
+  --x-fg-alpha-100: rgba(255, 255, 255, 1);
+  --x-bg-alpha-00: rgba(0, 0, 0, 0);
+  --x-bg-alpha-01: rgba(0, 0, 0, 0.01);
+  --x-bg-alpha-02: rgba(0, 0, 0, 0.02);
+  --x-bg-alpha-03: rgba(0, 0, 0, 0.03);
+  --x-bg-alpha-04: rgba(0, 0, 0, 0.04);
+  --x-bg-alpha-05: rgba(0, 0, 0, 0.05);
+  --x-bg-alpha-06: rgba(0, 0, 0, 0.06);
+  --x-bg-alpha-07: rgba(0, 0, 0, 0.07);
+  --x-bg-alpha-08: rgba(0, 0, 0, 0.08);
+  --x-bg-alpha-09: rgba(0, 0, 0, 0.09);
+  --x-bg-alpha-10: rgba(0, 0, 0, 0.1);
+  --x-bg-alpha-15: rgba(0, 0, 0, 0.15);
+  --x-bg-alpha-20: rgba(0, 0, 0, 0.2);
+  --x-bg-alpha-30: rgba(0, 0, 0, 0.3);
+  --x-bg-alpha-40: rgba(0, 0, 0, 0.4);
+  --x-bg-alpha-50: rgba(0, 0, 0, 0.5);
+  --x-bg-alpha-60: rgba(0, 0, 0, 0.6);
+  --x-bg-alpha-70: rgba(0, 0, 0, 0.7);
+  --x-bg-alpha-80: rgba(0, 0, 0, 0.8);
+  --x-bg-alpha-85: rgba(0, 0, 0, 0.85);
+  --x-bg-alpha-90: rgba(0, 0, 0, 0.9);
+  --x-bg-alpha-95: rgba(0, 0, 0, 0.95);
+  --x-bg-alpha-100: rgba(0, 0, 0, 1);
+}
+.x-commerce .x-commerce:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce {
+  color: var(--x-fg-primary);
+}
+.x-commerce .x-commerce-brand-mark:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-brand-mark {
+  color: inherit;
+}
+@keyframes x-commerce-rise {
+  from {
+    opacity: 0;
+    translate: 0 10px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes x-commerce-pop {
+  0% {
+    opacity: 0;
+    scale: 0.5;
+  }
+  70% {
+    scale: 1.08;
+  }
+  100% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes x-commerce-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes x-commerce-pulse {
+  50% {
+    opacity: 0.5;
+  }
+}
+@keyframes x-commerce-price-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes x-commerce-price-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes x-commerce-modal-in {
+  from {
+    opacity: 0;
+    scale: 0.96;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+.x-commerce .x-commerce-rise:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-rise {
+  animation: x-commerce-rise 0.35s ease-out backwards;
+}
+.x-commerce .x-commerce-stagger > *:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-stagger > * {
+  animation: x-commerce-rise 0.35s ease-out backwards;
+}
+.x-commerce .x-commerce-stagger > *:nth-child(2):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-stagger > *:nth-child(2) {
+  animation-delay: 70ms;
+}
+.x-commerce .x-commerce-stagger > *:nth-child(3):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-stagger > *:nth-child(3) {
+  animation-delay: 140ms;
+}
+.x-commerce .x-commerce-stagger > *:nth-child(4):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-stagger > *:nth-child(4) {
+  animation-delay: 210ms;
+}
+.x-commerce .x-commerce-stagger > *:nth-child(n + 5):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-stagger > *:nth-child(n + 5) {
+  animation-delay: 280ms;
+}
+@keyframes x-commerce-word-rise {
+  from {
+    opacity: 0;
+    transform: translateY(45%) rotateX(-40deg);
+  }
+}
+.x-commerce .x-commerce-word-rise:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-word-rise {
+  display: block;
+  perspective: 1200px;
+}
+.x-commerce .x-commerce-word-rise > *:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-word-rise > * {
+  display: inline-block;
+  backface-visibility: hidden;
+}
+@keyframes x-commerce-divider-label-rise {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
+}
+@keyframes x-commerce-divider-rule-draw {
+  from {
+    opacity: 0;
+    scale: 0 1;
+  }
+}
+.x-commerce .x-commerce-divider-reveal > :first-child:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-divider-reveal > :first-child {
+  transform-origin: right;
+}
+.x-commerce .x-commerce-divider-reveal > :last-child:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-divider-reveal > :last-child {
+  transform-origin: left;
+}
+.x-commerce .x-commerce-divider-reveal:dir(rtl) > :first-child:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-divider-reveal:dir(rtl) > :first-child {
+  transform-origin: left;
+}
+.x-commerce .x-commerce-divider-reveal:dir(rtl) > :last-child:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-divider-reveal:dir(rtl) > :last-child {
+  transform-origin: right;
+}
+@keyframes x-commerce-card-rise {
+  from {
+    opacity: 0;
+    translate: 0 24px;
+    scale: 0.97;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .x-commerce .x-commerce-word-rise > *:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-word-rise > * {
+    animation: x-commerce-word-rise 0.65s cubic-bezier(0.23, 1, 0.32, 1) 100ms backwards;
+  }
+  .x-commerce .x-commerce-word-rise > *:nth-child(2):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-word-rise > *:nth-child(2) {
+    animation-delay: 155ms;
+  }
+  .x-commerce .x-commerce-word-rise > *:nth-child(3):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-word-rise > *:nth-child(3) {
+    animation-delay: 210ms;
+  }
+  .x-commerce .x-commerce-word-rise > *:nth-child(4):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-word-rise > *:nth-child(4) {
+    animation-delay: 265ms;
+  }
+  .x-commerce .x-commerce-word-rise > *:nth-child(5):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-word-rise > *:nth-child(5) {
+    animation-delay: 320ms;
+  }
+  .x-commerce .x-commerce-word-rise > *:nth-child(6):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-word-rise > *:nth-child(6) {
+    animation-delay: 375ms;
+  }
+  .x-commerce .x-commerce-word-rise > *:nth-child(7):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-word-rise > *:nth-child(7) {
+    animation-delay: 430ms;
+  }
+  .x-commerce .x-commerce-word-rise > *:nth-child(n + 8):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-word-rise > *:nth-child(n + 8) {
+    animation-delay: 485ms;
+  }
+  .x-commerce .x-commerce-divider-reveal > *:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-divider-reveal > * {
+    animation: x-commerce-divider-rule-draw 0.7s cubic-bezier(0.23, 1, 0.32, 1) 450ms backwards;
+  }
+  .x-commerce .x-commerce-divider-reveal > :not(:first-child, :last-child):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-divider-reveal > :not(:first-child, :last-child) {
+    animation-name: x-commerce-divider-label-rise;
+    animation-duration: 0.6s;
+  }
+  .x-commerce .x-commerce-card-stagger > *:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-card-stagger > * {
+    animation: x-commerce-card-rise 0.6s cubic-bezier(0.23, 1, 0.32, 1) 380ms backwards;
+  }
+  .x-commerce .x-commerce-card-stagger > *:nth-child(2):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-card-stagger > *:nth-child(2) {
+    animation-delay: 470ms;
+  }
+  .x-commerce .x-commerce-card-stagger > *:nth-child(n + 3):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-card-stagger > *:nth-child(n + 3) {
+    animation-delay: 560ms;
+  }
+  .x-commerce .x-commerce-step-forward:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-forward, .x-commerce .x-commerce-step-back:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-back {
+    animation: x-commerce-fade-in var(--x-commerce-motion-duration) var(--x-commerce-motion-ease) backwards;
+  }
+}
+.x-commerce .x-commerce-fade-in:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-fade-in {
+  animation: x-commerce-fade-in 0.2s ease-out both;
+}
+.x-commerce .x-commerce-pop:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-pop {
+  animation: x-commerce-pop 0.4s ease-out both;
+}
+.x-commerce .x-commerce-modal-in:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-modal-in {
+  animation: x-commerce-modal-in 0.25s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes x-commerce-tray-in {
+  from {
+    translate: 0 100%;
+  }
+}
+.x-commerce .x-commerce-tray-in:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-tray-in {
+  animation: x-commerce-tray-in 0.5s cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .x-commerce .x-commerce-rise:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-rise, .x-commerce .x-commerce-stagger > *:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-stagger > *, .x-commerce .x-commerce-step-forward:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-forward, .x-commerce .x-commerce-step-back:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-back, .x-commerce .x-commerce-fade-in:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-fade-in, .x-commerce .x-commerce-modal-in:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-modal-in, .x-commerce .x-commerce-tray-in:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-tray-in, .x-commerce .x-commerce-pop:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-pop {
+    animation-duration: 0.01ms;
+    animation-delay: 0ms;
+  }
+}
+.x-commerce .x-commerce-modal .x-commerce-rise:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-modal .x-commerce-rise, .x-commerce .x-commerce-modal .x-commerce-stagger:not(.x-commerce-plan-picker) > *:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-modal .x-commerce-stagger:not(.x-commerce-plan-picker) > *, .x-commerce .x-commerce-modal .x-commerce-fade-in:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-modal .x-commerce-fade-in, .x-commerce .x-commerce-modal .x-commerce-pop:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-modal .x-commerce-pop, .x-commerce [data-x-commerce-returning] .x-commerce-stagger > *:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce[data-x-commerce-returning] .x-commerce-stagger > * {
+  animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .x-commerce .x-commerce-modal:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-modal, .x-commerce .x-commerce-modal *:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-modal * {
+    transition: none;
+  }
+}
+.cursor-commerce {
+  --x-commerce-motion-duration: 270ms;
+  --x-commerce-motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --x-commerce-step-out: 100ms;
+  --x-commerce-step-in: calc(
+    var(--x-commerce-motion-duration) - var(--x-commerce-step-out)
+  );
+  --x-commerce-column-delay: calc(var(--x-commerce-motion-duration) - 40ms);
+  --x-commerce-column-in: 220ms;
+  --x-commerce-column-stagger: 45ms;
+  --x-commerce-plan-card-max: 324px;
+  --x-commerce-plan-row-card: 362px;
+}
+.x-commerce .x-commerce-step-surface:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface {
+  view-transition-name: x-commerce-step-surface;
+  view-transition-class: x-commerce-step;
+}
+.x-commerce .x-commerce-step-content:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-content {
+  view-transition-name: x-commerce-step-content;
+  view-transition-class: x-commerce-step;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-summary-tint:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-summary-tint {
+  view-transition-name: x-commerce-summary-tint;
+  view-transition-class: x-commerce-step;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-plan-transit .x-commerce-plan-head:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-plan-transit .x-commerce-plan-head, .x-commerce .x-commerce-step-surface .x-commerce-summary .x-commerce-plan-head:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-summary .x-commerce-plan-head {
+  view-transition-name: x-commerce-plan-head;
+  view-transition-class: x-commerce-step;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-payment-column > :nth-child(1):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-payment-column > :nth-child(1) {
+  view-transition-name: x-commerce-payment-row-1;
+  view-transition-class: x-commerce-payment-row;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-payment-column > :nth-child(2):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-payment-column > :nth-child(2) {
+  view-transition-name: x-commerce-payment-row-2;
+  view-transition-class: x-commerce-payment-row;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-payment-column > :nth-child(3):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-payment-column > :nth-child(3) {
+  view-transition-name: x-commerce-payment-row-3;
+  view-transition-class: x-commerce-payment-row;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-payment-column > :nth-child(4):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-payment-column > :nth-child(4) {
+  view-transition-name: x-commerce-payment-row-4;
+  view-transition-class: x-commerce-payment-row;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-payment-column > :nth-child(5):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-payment-column > :nth-child(5) {
+  view-transition-name: x-commerce-payment-row-5;
+  view-transition-class: x-commerce-payment-row;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-payment-column > :nth-child(6):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-payment-column > :nth-child(6) {
+  view-transition-name: x-commerce-payment-row-6;
+  view-transition-class: x-commerce-payment-row;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-payment-column > :nth-child(7):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-payment-column > :nth-child(7) {
+  view-transition-name: x-commerce-payment-row-7;
+  view-transition-class: x-commerce-payment-row;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-payment-column > :nth-child(8):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-payment-column > :nth-child(8) {
+  view-transition-name: x-commerce-payment-row-8;
+  view-transition-class: x-commerce-payment-row;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-summary-actions:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-summary-actions {
+  view-transition-name: x-commerce-summary-actions;
+  view-transition-class: x-commerce-payment-row;
+}
+.x-commerce .x-commerce-step-surface .x-commerce-preparing:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-preparing {
+  min-height: var(--x-commerce-surface-cap);
+  @media (width >= 512px) {
+    min-height: min(var(--x-commerce-surface-cap), 700px);
+  }
+}
+.x-commerce .x-commerce-step-surface .x-commerce-step-content:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-step-content, .x-commerce .x-commerce-step-surface .x-commerce-summary-tint:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-summary-tint, .x-commerce .x-commerce-step-surface .x-commerce-plan-head:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-plan-head, .x-commerce .x-commerce-step-surface .x-commerce-summary-actions:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-summary-actions, .x-commerce .x-commerce-step-surface .x-commerce-payment-column > *:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface .x-commerce-payment-column > * {
+  view-transition-group: x-commerce-step-surface;
+}
+.cursor-commerce::view-transition {
+  --x-commerce-step-radius: calc(24px * var(--x-radius-m));
+  @media (width < 512px) {
+    --x-commerce-step-radius: 0px;
+  }
+}
+.cursor-commerce::view-transition-group-children(x-commerce-step-surface) {
+  overflow: clip;
+  border-radius: var(--x-commerce-step-radius);
+}
+.x-commerce .x-commerce.x-commerce-step-surface:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce.x-commerce-step-surface {
+  transition-property: opacity, translate, scale, transform;
+}
+.x-commerce .x-commerce-step-surface :has(.x-commerce-step-title):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-step-surface :has(.x-commerce-step-title) {
+  transition: none;
+}
+.cursor-commerce::view-transition-group(.x-commerce-step) {
+  animation-delay: var(--x-commerce-step-out);
+  animation-duration: var(--x-commerce-step-in);
+  animation-timing-function: var(--x-commerce-motion-ease);
+  animation-fill-mode: both;
+}
+.cursor-commerce::view-transition-group(x-commerce-step-surface) {
+  z-index: 1;
+  border-radius: var(--x-commerce-step-radius);
+  box-shadow: 0 0 0 1px var(--x-border-normal), var(--x-shadow-lg);
+}
+.cursor-commerce::view-transition-group(x-commerce-summary-tint) {
+  z-index: 2;
+}
+.cursor-commerce::view-transition-group(x-commerce-step-content) {
+  z-index: 3;
+}
+.cursor-commerce::view-transition-group(x-commerce-plan-head), .cursor-commerce::view-transition-group(.x-commerce-payment-row) {
+  z-index: 4;
+}
+.cursor-commerce::view-transition-group(.x-commerce-payment-row) {
+  animation-delay: var(--x-commerce-step-out);
+  animation-duration: var(--x-commerce-step-in);
+  animation-timing-function: var(--x-commerce-motion-ease);
+  animation-fill-mode: both;
+}
+.cursor-commerce::view-transition-old(.x-commerce-payment-row) {
+  animation: x-commerce-step-fade-out var(--x-commerce-step-out) cubic-bezier(0.4, 0, 1, 1) both;
+}
+.cursor-commerce::view-transition-new(.x-commerce-payment-row) {
+  animation: x-commerce-column-enter var(--x-commerce-column-in) var(--x-commerce-motion-ease) var(--x-commerce-column-delay) both;
+}
+.cursor-commerce::view-transition-new(x-commerce-payment-row-1) {
+  animation-delay: calc( var(--x-commerce-column-delay) + 0 * var(--x-commerce-column-stagger) );
+}
+.cursor-commerce::view-transition-new(x-commerce-payment-row-2) {
+  animation-delay: calc( var(--x-commerce-column-delay) + 1 * var(--x-commerce-column-stagger) );
+}
+.cursor-commerce::view-transition-new(x-commerce-payment-row-3) {
+  animation-delay: calc( var(--x-commerce-column-delay) + 2 * var(--x-commerce-column-stagger) );
+}
+.cursor-commerce::view-transition-new(x-commerce-payment-row-4) {
+  animation-delay: calc( var(--x-commerce-column-delay) + 3 * var(--x-commerce-column-stagger) );
+}
+.cursor-commerce::view-transition-new(x-commerce-payment-row-5) {
+  animation-delay: calc( var(--x-commerce-column-delay) + 4 * var(--x-commerce-column-stagger) );
+}
+.cursor-commerce::view-transition-new(x-commerce-payment-row-6) {
+  animation-delay: calc( var(--x-commerce-column-delay) + 5 * var(--x-commerce-column-stagger) );
+}
+.cursor-commerce::view-transition-new(x-commerce-payment-row-7) {
+  animation-delay: calc( var(--x-commerce-column-delay) + 6 * var(--x-commerce-column-stagger) );
+}
+.cursor-commerce::view-transition-new(x-commerce-payment-row-8) {
+  animation-delay: calc( var(--x-commerce-column-delay) + 7 * var(--x-commerce-column-stagger) );
+}
+@keyframes x-commerce-column-enter {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+}
+.cursor-commerce::view-transition-old(x-commerce-plan-head), .cursor-commerce::view-transition-new(x-commerce-plan-head) {
+  inset: 0 auto auto 0;
+  width: auto;
+  height: auto;
+}
+.cursor-commerce::view-transition-old(x-commerce-step-surface) {
+  display: none;
+}
+.cursor-commerce::view-transition-new(x-commerce-step-surface) {
+  animation: none;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cursor-commerce::view-transition-image-pair(x-commerce-step-surface) {
+  overflow: clip;
+  border-radius: var(--x-commerce-step-radius);
+}
+.cursor-commerce::view-transition-old(x-commerce-step-content), .cursor-commerce::view-transition-new(x-commerce-step-content) {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: none;
+}
+.cursor-commerce::view-transition-image-pair(x-commerce-step-content) {
+  overflow: clip;
+  border-radius: var(--x-commerce-step-radius);
+}
+.cursor-commerce::view-transition-old(x-commerce-step-content) {
+  animation: x-commerce-step-leave var(--x-commerce-step-out) cubic-bezier(0.4, 0, 1, 1) both;
+}
+.cursor-commerce::view-transition-new(x-commerce-step-content) {
+  animation: x-commerce-fade-in var(--x-commerce-step-in) cubic-bezier(0.6, 0, 1, 1) var(--x-commerce-step-out) both, x-commerce-step-grow var(--x-commerce-step-in) var(--x-commerce-motion-ease) var(--x-commerce-step-out) both;
+}
+.cursor-commerce::view-transition-old(x-commerce-summary-tint), .cursor-commerce::view-transition-new(x-commerce-summary-tint) {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.cursor-commerce::view-transition-old(x-commerce-summary-tint) {
+  animation: x-commerce-step-fade-out var(--x-commerce-step-out) cubic-bezier(0.4, 0, 1, 1) both;
+}
+.cursor-commerce::view-transition-new(x-commerce-summary-tint) {
+  animation: x-commerce-fade-in var(--x-commerce-step-in) cubic-bezier(0.6, 0, 1, 1) var(--x-commerce-step-out) both;
+}
+@keyframes x-commerce-step-leave {
+  to {
+    opacity: 0;
+    scale: 0.96;
+  }
+}
+@keyframes x-commerce-step-grow {
+  from {
+    scale: 0.96;
+  }
+}
+@keyframes x-commerce-step-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+.x-commerce .x-commerce-credits-surface:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-credits-surface {
+  view-transition-name: x-commerce-credits-surface;
+  view-transition-class: x-commerce-credits-step;
+}
+.cursor-commerce::view-transition-group(.x-commerce-credits-step), .cursor-commerce::view-transition-old(.x-commerce-credits-step), .cursor-commerce::view-transition-new(.x-commerce-credits-step) {
+  animation-duration: var(--x-commerce-motion-duration);
+  animation-timing-function: var(--x-commerce-motion-ease);
+}
+.cursor-commerce::view-transition-old(x-commerce-credits-surface), .cursor-commerce::view-transition-new(x-commerce-credits-surface) {
+  overflow: clip;
+  border-radius: var(--x-commerce-credits-radius);
+  inline-size: auto;
+  block-size: auto;
+}
+.cursor-commerce::view-transition {
+  --x-commerce-credits-radius: calc(24px * var(--x-radius-m));
+  @media (width < 512px) {
+    --x-commerce-credits-radius: calc(32px * var(--x-radius-m));
+  }
+}
+.cursor-commerce::view-transition-image-pair(x-commerce-credits-surface) {
+  overflow: clip;
+  border-radius: var(--x-commerce-credits-radius);
+}
+.cursor-commerce::view-transition-group(x-commerce-credits-surface) {
+  border-radius: var(--x-commerce-credits-radius);
+  background-color: var(--x-bg-modal);
+  box-shadow: var(--x-shadow-lg);
+}
+.x-commerce .x-commerce-credits-footer:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-credits-footer {
+  view-transition-name: x-commerce-credits-footer;
+  view-transition-class: x-commerce-credits-step;
+}
+.x-commerce .x-commerce-credits-footer .x-commerce-credits-primary:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-credits-footer .x-commerce-credits-primary {
+  view-transition-name: x-commerce-credits-primary;
+  view-transition-class: x-commerce-credits-step;
+}
+.cursor-commerce::view-transition-old(x-commerce-credits-footer), .cursor-commerce::view-transition-new(x-commerce-credits-footer) {
+  inline-size: auto;
+  block-size: auto;
+}
+.cursor-commerce::view-transition-image-pair(x-commerce-credits-footer) {
+  overflow: clip;
+}
+.cursor-commerce::view-transition-old(x-commerce-credits-primary), .cursor-commerce::view-transition-new(x-commerce-credits-primary) {
+  inset: 0;
+  inline-size: auto;
+  block-size: auto;
+  margin: auto;
+}
+.cursor-commerce::view-transition-image-pair(x-commerce-credits-primary) {
+  overflow: clip;
+  border-radius: 9999px;
+}
+.cursor-commerce::view-transition-old(x-commerce-credits-primary.x-commerce-credits-step), .cursor-commerce::view-transition-new(x-commerce-credits-primary.x-commerce-credits-step) {
+  animation-duration: calc(var(--x-commerce-motion-duration) / 2);
+}
+.x-commerce .x-commerce-stacked-scrim:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-stacked-scrim {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms var(--x-commerce-motion-ease);
+}
+.x-commerce .x-commerce-stacked-scrim[data-open]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-stacked-scrim[data-open] {
+  opacity: 1;
+  pointer-events: auto;
+}
+.x-commerce [role='dialog']:has(~ .x-commerce-stacked-scrim):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce[role='dialog']:has(~ .x-commerce-stacked-scrim) {
+  transition-timing-function: var(--x-commerce-motion-ease);
+}
+.x-commerce [role='dialog']:has(~ .x-commerce-stacked-scrim[data-open]):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce[role='dialog']:has(~ .x-commerce-stacked-scrim[data-open]) {
+  transform: scale(0.95);
+}
+@media (prefers-reduced-motion: reduce) {
+  .x-commerce .x-commerce-stacked-scrim:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-stacked-scrim, .x-commerce [role='dialog']:has(~ .x-commerce-stacked-scrim):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce[role='dialog']:has(~ .x-commerce-stacked-scrim) {
+    transition-duration: 0.01ms;
+  }
+}
+@container (width < 200px) {
+  .x-commerce .x-commerce-plan-offer:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-plan-offer {
+    flex-basis: 100%;
+    min-height: 24px;
+  }
+}
+@media (width >= 730px) {
+  .x-commerce .x-commerce-modal:has(.x-commerce-plan-picker > li:only-child) .x-commerce-step-content:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-modal:has(.x-commerce-plan-picker > li:only-child) .x-commerce-step-content {
+    flex: none;
+  }
+  .x-commerce .x-commerce-modal:has(.x-commerce-plan-picker > li:only-child) .x-commerce-grid-step-header:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-modal:has(.x-commerce-plan-picker > li:only-child) .x-commerce-grid-step-header {
+    position: static;
+  }
+  .x-commerce .x-commerce-modal:has(.x-commerce-plan-picker > li:only-child) .x-commerce-grid-step-header:not(:where(.not-x-commerce,.not-x-commerce *))::before, .x-commerce.x-commerce-modal:has(.x-commerce-plan-picker > li:only-child) .x-commerce-grid-step-header::before {
+    display: none;
+  }
+  .x-commerce .x-commerce-modal:has(.x-commerce-plan-picker > li:only-child) .x-commerce-surface-fade:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-modal:has(.x-commerce-plan-picker > li:only-child) .x-commerce-surface-fade {
+    display: block;
+  }
+}
+@container grid (width >= 586px) {
+  .x-commerce .x-commerce-plan-picker > li:not(:only-child) [data-fits-row]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-plan-picker > li:not(:only-child) [data-fits-row] {
+    contain: size;
+  }
+}
+@container single (width >= 586px) {
+  .x-commerce .x-commerce-plan-single [data-fits-row]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-plan-single [data-fits-row] {
+    contain: size;
+    overflow-y: auto;
+  }
+}
+.x-commerce .x-commerce-price:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-price {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.375rem;
+}
+.x-commerce .x-commerce-price s:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-price s {
+  color: var(--x-neutral-400);
+  font-weight: 400;
+}
+.cursor-commerce[data-theme='dark'] .x-commerce-price s {
+  color: var(--x-neutral-600);
+}
+.x-commerce .x-commerce-totals [data-billing-summary]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-totals [data-billing-summary] {
+  margin: 0 0 0.5rem;
+  color: var(--x-fg-secondary);
+  font-size: 0.875rem;
+}
+.x-commerce .x-commerce-totals [data-billing-summary='offer']:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-totals [data-billing-summary='offer'] {
+  margin: 0.75rem 0 0.125rem;
+  color: var(--x-fg-primary);
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+.x-commerce .x-commerce-totals [data-billing-summary='standing']:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-totals [data-billing-summary='standing'] {
+  margin: 0 0 0.875rem;
+  color: var(--x-fg-primary);
+}
+.x-commerce .x-commerce-totals [data-billing-summary='tax']:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-totals [data-billing-summary='tax'] {
+  margin: 0.5rem 0 0;
+}
+.x-commerce .x-commerce-totals dl:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-totals dl {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0;
+}
+.x-commerce .x-commerce-totals dl > div:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-totals dl > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.x-commerce .x-commerce-totals dl > div:last-child:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-totals dl > div:last-child {
+  font-weight: 700;
+}
+.x-commerce .x-commerce-totals dd:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-totals dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.x-commerce .x-commerce-totals dd[data-placeholder]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-totals dd[data-placeholder] {
+  color: var(--x-fg-tertiary);
+}
+.x-commerce .x-commerce-summary-lines .x-commerce-totals dl:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-summary-lines .x-commerce-totals dl {
+  gap: 0.75rem;
+}
+.x-commerce .x-commerce-summary-lines .x-commerce-totals dl > div:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-summary-lines .x-commerce-totals dl > div {
+  color: var(--x-fg-secondary);
+  line-height: 1.25rem;
+}
+.x-commerce .x-commerce-summary-lines .x-commerce-totals dl > div:last-child:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-summary-lines .x-commerce-totals dl > div:last-child {
+  color: var(--x-fg-primary);
+  font-weight: 500;
+}
+.x-commerce .x-commerce-summary-unification .x-commerce-totals dl > div:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-summary-unification .x-commerce-totals dl > div {
+  color: var(--x-fg-primary);
+  line-height: 1.375rem;
+}
+.x-commerce .x-commerce-summary-lines .x-commerce-totals [data-billing-summary]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-summary-lines .x-commerce-totals [data-billing-summary] {
+  margin-bottom: 0.5rem;
+}
+.x-commerce .x-commerce-totals dd:empty:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-totals dd:empty {
+  width: 3rem;
+  height: 1em;
+  border-radius: 0.25rem;
+  background: var(--x-bg-secondary);
+  align-self: center;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .x-commerce .x-commerce-totals dd:empty:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-totals dd:empty {
+    animation: x-commerce-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}
+.x-commerce .x-commerce-error-state:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-error-state {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.x-commerce .x-commerce-error-state > p:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.x-commerce-error-state > p {
+  color: var(--x-fg-secondary);
+  font-size: var(--text-headline1);
+  line-height: var(--text-headline1--line-height);
+  text-align: center;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ease {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-scroll-snap-strictness {
+  syntax: "*";
+  inherits: false;
+  initial-value: proximity;
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ordinal {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-slashed-zero {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-figure {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-spacing {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-fraction {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-content {
+  syntax: "*";
+  initial-value: "";
+  inherits: false;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes checkmark {
+  0% {
+    stroke-dashoffset: 24;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    .x-commerce *:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce, .x-commerce :not(:where(.not-x-commerce,.not-x-commerce *))::before, .x-commerce::before, .x-commerce :not(:where(.not-x-commerce,.not-x-commerce *))::after, .x-commerce::after, .x-commerce :not(:where(.not-x-commerce,.not-x-commerce *))::backdrop, .x-commerce::backdrop {
+      --tw-font-weight: initial;
+      --tw-outline-style: solid;
+      --tw-duration: initial;
+      --tw-ease: initial;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-scale-z: 1;
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
+      --tw-scroll-snap-strictness: proximity;
+      --tw-space-y-reverse: 0;
+      --tw-border-style: solid;
+      --tw-gradient-position: initial;
+      --tw-gradient-from: #0000;
+      --tw-gradient-via: #0000;
+      --tw-gradient-to: #0000;
+      --tw-gradient-stops: initial;
+      --tw-gradient-via-stops: initial;
+      --tw-gradient-from-position: 0%;
+      --tw-gradient-via-position: 50%;
+      --tw-gradient-to-position: 100%;
+      --tw-leading: initial;
+      --tw-tracking: initial;
+      --tw-ordinal: initial;
+      --tw-slashed-zero: initial;
+      --tw-numeric-figure: initial;
+      --tw-numeric-spacing: initial;
+      --tw-numeric-fraction: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+      --tw-backdrop-blur: initial;
+      --tw-backdrop-brightness: initial;
+      --tw-backdrop-contrast: initial;
+      --tw-backdrop-grayscale: initial;
+      --tw-backdrop-hue-rotate: initial;
+      --tw-backdrop-invert: initial;
+      --tw-backdrop-opacity: initial;
+      --tw-backdrop-saturate: initial;
+      --tw-backdrop-sepia: initial;
+      --tw-content: "";
+    }
+  }
+}

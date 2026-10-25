@@ -1,0 +1,1 @@
+(/* @cursor-reversed:include "000521-FunctionExpression.js" */)()

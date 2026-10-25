@@ -1,0 +1,10 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+export const decompressResponsePolicyName = "decompressResponsePolicy";
+/**
+ * decompressResponsePolicy is not supported in the browser and attempting
+ * to use it will raise an error.
+ */
+export function decompressResponsePolicy() {
+    throw new Error("decompressResponsePolicy is not supported in browser environment");
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@typespec/ts-http-runtime/dist/browser/policies/decompressResponsePolicy.js.map

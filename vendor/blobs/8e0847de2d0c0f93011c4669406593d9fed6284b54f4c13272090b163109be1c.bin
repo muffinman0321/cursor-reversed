@@ -1,0 +1,6 @@
+/** Internal global with common properties and Sentry extensions  */
+
+/** Get's the global object for the current JavaScript runtime */
+const GLOBAL_OBJ = globalThis ;
+
+export { GLOBAL_OBJ };//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/core/build/esm/utils/worldwide.js.map

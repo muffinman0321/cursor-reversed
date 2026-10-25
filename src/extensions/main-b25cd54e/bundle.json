@@ -1,0 +1,14 @@
+{
+  "target": "resources/app/extensions/cursor-agent-worker/dist/main.js",
+  "entry": "src/extensions/main-b25cd54e/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "ba17250012f3e9412f190c50604190d05cba5bde7cb593e1c35d9c021dd81b1b",
+  "unitCount": 117,
+  "maxUnitBytes": 48941,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/main-b25cd54e/index/0000.json",
+    "src/extensions/main-b25cd54e/index/0001.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

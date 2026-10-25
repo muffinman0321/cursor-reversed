@@ -1,0 +1,13 @@
+* text=auto
+src/** -text
+assets/** -text
+vendor/blobs/** -text
+*.bin binary
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/.vscode/** text eol=lf
+/*.md text eol=lf
+/package.json text eol=lf
+/package-lock.json text eol=lf
+/config/** text eol=lf
+/tools/** text eol=lf

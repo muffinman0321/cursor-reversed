@@ -1,0 +1,10 @@
+export const defer = () => {
+    let resolve;
+    let reject;
+    const promise = new Promise((res, rej) => {
+        resolve = res;
+        reject = rej;
+    });
+    // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+    return { resolve: resolve, reject: reject, promise };
+};//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/cockatiel/dist/esm/common/defer.js.map

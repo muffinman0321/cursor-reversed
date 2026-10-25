@@ -1,0 +1,1 @@
+function () /* @cursor-reversed:include "000021-BlockStatement.js" */

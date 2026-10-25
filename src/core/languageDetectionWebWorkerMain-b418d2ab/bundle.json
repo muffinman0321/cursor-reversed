@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/vs/workbench/services/languageDetection/browser/languageDetectionWebWorkerMain.js",
+  "entry": "src/core/languageDetectionWebWorkerMain-b418d2ab/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "a55b816d7bfdede3c27bcb050719c81f5f64958dcc611bf83c13efd2dd6c62d4",
+  "unitCount": 8,
+  "maxUnitBytes": 33971,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/languageDetectionWebWorkerMain-b418d2ab/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

@@ -1,0 +1,3 @@
+Qr(Ewr, {
+  default: () => Ahe
+});

@@ -1,0 +1,9 @@
+/*
+ * Copyright The OpenTelemetry Authors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+export const isPromiseLike = (val) => {
+    return (val !== null &&
+        typeof val === 'object' &&
+        typeof val.then === 'function');
+};//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@opentelemetry/sdk-trace-node/node_modules/@opentelemetry/resources/build/esm/utils.js.map

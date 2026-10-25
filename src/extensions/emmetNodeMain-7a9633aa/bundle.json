@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/emmet/dist/node/emmetNodeMain.js",
+  "entry": "src/extensions/emmetNodeMain-7a9633aa/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "8dfb2d9ba5d936ce433f9fa135a5be661516e8f1b5d5c5a9cbca4cab3d1e11f3",
+  "unitCount": 11,
+  "maxUnitBytes": 42975,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/emmetNodeMain-7a9633aa/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

@@ -1,0 +1,283 @@
+      "friendlyName": "Atom",
+      "windowsPath": "%USERPROFILE%\\AppData\\Local\\atom\\bin\\atom.cmd",
+      "recommendations": {
+        "ms-vscode.atom-keybindings": {
+          "name": "Atom Keymap"
+        }
+      }
+    },
+    "brackets": {
+      "friendlyName": "Brackets",
+      "windowsPath": "%ProgramFiles(x86)%\\Brackets\\Brackets.exe",
+      "recommendations": {
+        "ms-vscode.brackets-keybindings": {
+          "name": "Brackets Keymap"
+        }
+      }
+    },
+    "notepadplusplus": {
+      "friendlyName": "Notepad++",
+      "windowsPath": "%ProgramFiles%\\Notepad++\\Notepad++.exe",
+      "recommendations": {
+        "ms-vscode.notepadplusplus-keybindings": {
+          "name": "Notepad++ keymap"
+        }
+      }
+    },
+    "vi": {
+      "friendlyName": "VIM",
+      "windowsPath": "%ProgramFiles(x86)%\\Vim\\vim80\\gvim.exe",
+      "recommendations": {
+        "vscodevim.vim": {
+          "name": "Vim"
+        }
+      }
+    },
+    "mvn": {
+      "friendlyName": "Maven",
+      "recommendations": {
+        "vscjava.vscode-java-pack": {
+          "name": "Java",
+          "important": true,
+          "isExtensionPack": true,
+          "whenNotInstalled": [
+            "ASF.apache-netbeans-java",
+            "Oracle.oracle-java"
+          ]
+        }
+      }
+    },
+    "gradle": {
+      "friendlyName": "Gradle",
+      "recommendations": {
+        "vscjava.vscode-java-pack": {
+          "name": "Java",
+          "important": true,
+          "isExtensionPack": true,
+          "whenNotInstalled": [
+            "ASF.apache-netbeans-java",
+            "Oracle.oracle-java"
+          ]
+        }
+      }
+    },
+    "Microsoft Edge": {
+      "friendlyName": "Microsoft Edge",
+      "windowsPath": "%USERPROFILE%\\AppData\\Local\\Microsoft\\Edge\\Application\\msedge.exe",
+      "recommendations": {
+        "ms-edgedevtools.vscode-edge-devtools": {
+          "name": "Microsoft Edge Developer Tools"
+        }
+      }
+    },
+    "Microsoft Edge Dev": {
+      "friendlyName": "Microsoft Edge Dev",
+      "windowsPath": "%USERPROFILE%\\AppData\\Local\\Microsoft\\Edge Dev\\Application\\msedge.exe",
+      "recommendations": {
+        "ms-edgedevtools.vscode-edge-devtools": {
+          "name": "Microsoft Edge Developer Tools"
+        }
+      }
+    },
+    "Microsoft Edge Beta": {
+      "friendlyName": "Microsoft Edge Beta",
+      "windowsPath": "%USERPROFILE%\\AppData\\Local\\Microsoft\\Edge Beta\\Application\\msedge.exe",
+      "recommendations": {
+        "ms-edgedevtools.vscode-edge-devtools": {
+          "name": "Microsoft Edge Developer Tools"
+        }
+      }
+    },
+    "Microsoft Edge Canary": {
+      "friendlyName": "Microsoft Edge Canary",
+      "windowsPath": "%USERPROFILE%\\AppData\\Local\\Microsoft\\Edge SxS\\Application\\msedge.exe",
+      "recommendations": {
+        "ms-edgedevtools.vscode-edge-devtools": {
+          "name": "Microsoft Edge Developer Tools"
+        }
+      }
+    },
+    "Mozilla Firefox (x86)": {
+      "friendlyName": "Mozilla Firefox",
+      "windowsPath": "%ProgramFiles(x86)%\\Mozilla Firefox\\firefox.exe",
+      "recommendations": {
+        "firefox-devtools.vscode-firefox-debug": {
+          "name": "Debugger for Firefox"
+        }
+      }
+    },
+    "Mozilla Firefox Developer Edition (x86)": {
+      "friendlyName": "Mozilla Firefox Developer Edition",
+      "windowsPath": "%ProgramFiles(x86)%\\Firefox Developer Edition\\firefox.exe",
+      "recommendations": {
+        "firefox-devtools.vscode-firefox-debug": {
+          "name": "Debugger for Firefox"
+        }
+      }
+    },
+    "Mozilla Firefox": {
+      "friendlyName": "Mozilla Firefox",
+      "windowsPath": "%ProgramFiles%\\Mozilla Firefox\\firefox.exe",
+      "recommendations": {
+        "firefox-devtools.vscode-firefox-debug": {
+          "name": "Debugger for Firefox"
+        }
+      }
+    },
+    "Mozilla Firefox Developer Edition": {
+      "friendlyName": "Mozilla Firefox Developer Edition",
+      "windowsPath": "%ProgramFiles%\\Firefox Developer Edition\\firefox.exe",
+      "recommendations": {
+        "firefox-devtools.vscode-firefox-debug": {
+          "name": "Debugger for Firefox"
+        }
+      }
+    },
+    "gcloud": {
+      "friendlyName": "Google GCloud CLI",
+      "windowsPath": "%ProgramFiles(x86)%\\Google\\Cloud SDK\\google-cloud-sdk\\bin\\gcloud.cmd",
+      "recommendations": {
+        "GoogleCloudTools.cloudcode": {
+          "name": "Cloud Code"
+        }
+      }
+    },
+    "skaffold": {
+      "friendlyName": "Skaffold Code to Cluster",
+      "recommendations": {
+        "ms-azuretools.vscode-docker": {
+          "name": "Docker"
+        },
+        "ms-kubernetes-tools.vscode-kubernetes-tools": {
+          "name": "Kubernetes"
+        }
+      }
+    },
+    "minikube": {
+      "friendlyName": "MiniKube Local Kubernetes Cluster",
+      "recommendations": {
+        "ms-azuretools.vscode-docker": {
+          "name": "Docker"
+        },
+        "ms-kubernetes-tools.vscode-kubernetes-tools": {
+          "name": "Kubernetes"
+        },
+        "anysphere.remote-containers": {
+          "name": "Dev Containers"
+        }
+      }
+    },
+    "podman": {
+      "friendlyName": "Podman",
+      "recommendations": {
+        "anysphere.remote-containers": {
+          "name": "Dev Containers"
+        }
+      }
+    },
+    "wsl": {
+      "friendlyName": "Windows Subsystem for Linux (WSL)",
+      "windowsPath": "%WINDIR%\\system32\\lxss\\LxssManager.dll",
+      "important": true,
+      "recommendations": {
+        "anysphere.remote-wsl": {
+          "name": "WSL",
+          "important": true
+        }
+      }
+    }
+  },
+  "keymapExtensionTips": [
+    "vscodevim.vim",
+    "ms-vscode.sublime-keybindings",
+    "ms-vscode.atom-keybindings",
+    "ms-vscode.brackets-keybindings",
+    "ms-vscode.vs-keybindings",
+    "ms-vscode.notepadplusplus-keybindings",
+    "k--kato.intellij-idea-keybindings",
+    "alphabotsec.vscode-eclipse-keybindings",
+    "alefragnani.delphi-keybindings"
+  ],
+  "languageExtensionTips": [
+    "ms-python.python",
+    "ms-vscode.cpptools-extension-pack",
+    "ms-dotnettools.csdevkit",
+    "ms-toolsai.jupyter",
+    "vscjava.vscode-java-pack",
+    "ecmel.vscode-html-css",
+    "vue.volar",
+    "bmewburn.vscode-intelephense-client",
+    "dsznajder.es7-react-js-snippets",
+    "golang.go",
+    "ms-vscode.powershell",
+    "dart-code.dart-code",
+    "rust-lang.rust-analyzer",
+    "Shopify.ruby-lsp",
+    "swiftlang.swift-vscode"
+  ],
+  "version": "3.25.6",
+  "removeTelemetryMachineId": true,
+  "enabledTelemetryLevels": {
+    "error": true,
+    "usage": true
+  },
+  "enableTelemetry": true,
+  "simulateProdOnDev": false,
+  "honorManagedReleaseTrackOverride": true,
+  "openToWelcomeMainPage": true,
+  "agentHarnessCdnUrl": "https://downloads.cursor.com/agent-host-harness/",
+  "removeLinesBeforeCompilingIfTheyContainTheseWords": [
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____EXTENSION_IS_DEV__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_development_tooling__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_separate_product_json_for_remote_ssh__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_composer_handle_debugging__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_backend_selection_keyboard_shortcuts__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____remove_to_default_use_prod_backend__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_console_log__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_cpp_control_token__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_cursoreval__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_ai_assert__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____dont_print_all_stack_traces_when_listener_leak__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_cpp_this_is_set_in_prod_and_nightly__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_ai_debugger__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_context_ast_typescript_fork__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_cpp_eval__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_dev_flush_logs__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_multi_file_applies__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_embedding_model_switch__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_cursor_prediction_options__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_ttft_logging__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_always_on_fast_apply_chunk_speculation__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_runnable_code_blocks__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_auto_import_experiments__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_warning_on_too_many_update_locks__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_dev_only_prompt_quality_link__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_menubar_debugging__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_multiple_embeddings__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_hmr__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_resume__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_console_error__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_composer_migration_warning__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_rcp_server__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_agent_cli_formatter__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____allow_skip_privacy_mode_grace_period__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_kill_all_modes_and_surface_bg__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_statsig__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_dev_backend_and_login_argv_args__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_fill_screen__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_user_intent_agents__",
+    "__GULPFILE_REMOVE_LINE_BEFORE_COMPILING____disable_local_mode__"
+  ],
+  "commit": "f0df777c412b670d09e3eaf214967d779e67c080",
+  "realCommit": "f0df777c412b670d09e3eaf214967d779e67c088",
+  "date": "2026-10-14T22:46:28.448Z",
+  "checksums": {
+    "vs/base/parts/sandbox/electron-sandbox/preload.js": "OLXR+aKPl51ksfhto8+fsH073UZBDIhoPk1WH9xKNKQ",
+    "vs/workbench/workbench.desktop.main.js": "PzOnAFLofHLK+u0sQwHoD/6L9UJ9eVIT/9Nqi7FCAMU",
+    "vs/workbench/workbench.desktop.main.css": "ifhZuuzTDsQ5KAvQCmDlzxC0yb02gNSjR22DblmieRQ",
+    "vs/workbench/api/node/extensionHostProcess.js": "jnPWYUQWR/8DcKR0SsBKnnOJaSPqDb15AWPS2U6MaWI",
+    "vs/code/electron-sandbox/workbench/workbench.html": "BZ8Zb4TGBbDPaaGjA+MuDJxaFsxjmmG0YMyttD4zgcU",
+    "vs/code/electron-sandbox/workbench/workbench.js": "PdxzIi54x1L2bMc9kUtbPXrC6G/kir6D9Zc8StJnmtI"
+  },
+  "target": "user"
+}

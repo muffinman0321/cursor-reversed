@@ -1,0 +1,1 @@
+akl.HIGH_FREQUENCY_UPDATE_CASES = new Set(["textDelta", "thinkingDelta", "tokenDelta", "toolCallDelta", "heartbeat", "shellOutputDelta", "partialToolCall"]), _It = akl

@@ -1,0 +1,16 @@
+import { Observable, operate } from '../Observable.js';
+export function pairwise() {
+    return (source) => new Observable((destination) => {
+        let prev;
+        let hasPrev = false;
+        source.subscribe(operate({
+            destination,
+            next: (value) => {
+                const p = prev;
+                prev = value;
+                hasPrev && destination.next([p, value]);
+                hasPrev = true;
+            },
+        }));
+    });
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/pairwise.js.map

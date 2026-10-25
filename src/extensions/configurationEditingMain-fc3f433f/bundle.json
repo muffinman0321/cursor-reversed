@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/configuration-editing/dist/configurationEditingMain.js",
+  "entry": "src/extensions/configurationEditingMain-fc3f433f/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "3c855e26d91cbcd96c07df5d2c6ae56ae52301df582a259adfd2769df4a74ae1",
+  "unitCount": 21,
+  "maxUnitBytes": 36396,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/configurationEditingMain-fc3f433f/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

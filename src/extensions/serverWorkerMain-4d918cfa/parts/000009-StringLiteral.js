@@ -1,0 +1,1 @@
+"node_modules/@vscode/l10n/dist/main.js"(exports, module

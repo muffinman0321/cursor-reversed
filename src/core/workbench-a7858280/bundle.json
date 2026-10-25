@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/vs/code/electron-sandbox/workbench/workbench.js",
+  "entry": "src/core/workbench-a7858280/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "3ddc73222e78c752f66cc73d914b5b3d7ac2e86fe48abe83f5973c4ad2679ad2",
+  "unitCount": 1,
+  "maxUnitBytes": 42251,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/workbench-a7858280/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

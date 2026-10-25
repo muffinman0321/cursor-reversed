@@ -1,0 +1,1588 @@
+		const client = new MacComputerUseRPCClient("remote", () => {
+			writeFileSync(
+				join(directory, "service.json"),
+				serviceStateJson({
+					pid,
+					rpcSocketPath: ready.socketPath,
+					updatedAt: 1,
+				})
+			);
+		});
+
+		await expect(
+			client.restartAndGetPermissionStatus(createContext())
+		).resolves.toEqual({
+			accessibilityTrusted: true,
+			screenRecordingGranted: true,
+		});
+		expect(methods).toEqual(["ping", "permissions/status"]);
+	});
+
+	it("recovers broken rendezvous once across concurrent preflights", async () => {
+		const methods: string[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const request = JSON.parse(requestLine) as { method?: string };
+				methods.push(request.method ?? "");
+				connection.end(
+					request.method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":true}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		await writeFile(
+			join(directory, "service.json"),
+			serviceStateJson({
+				rpcSocketPath: join(directory, "broken.sock"),
+				pid: 999_999,
+			})
+		);
+		const baseLaunch = await useFakeHelperApp({
+			launchSocketPath: ready.socketPath,
+		});
+		let launches = 0;
+		const client = new MacComputerUseRPCClient("remote", appPath => {
+			launches += 1;
+			baseLaunch(appPath);
+		});
+
+		await Promise.all([
+			client.preflight(createContext()),
+			client.preflight(createContext()),
+		]);
+
+		expect(launches).toBe(1);
+		expect(methods).toEqual(["ping", "permissions/status"]);
+	});
+
+	// A probe or restart that could not run says nothing about permissions,
+	// so it must not latch: the next preflight probes again.
+	it("does not latch when recovery fails", async () => {
+		const running = await spawnHelperProcess();
+		let connections = 0;
+		const live = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				connections += 1;
+				connection.end(
+					parseRequest(requestLine).method === "shutdown"
+						? '{"id":1,"error":"Computer Use is busy."}\n'
+						: "not-json\n"
+				);
+			});
+		});
+		servers.push(live.server);
+		try {
+			await writeFile(
+				join(directory, "service.json"),
+				serviceStateJson({
+					rpcSocketPath: live.socketPath,
+					pid: running.pid,
+				})
+			);
+			const client = new MacComputerUseRPCClient("remote");
+
+			await expect(client.preflight(createContext())).rejects.toThrow(
+				"Computer Use is busy"
+			);
+			expect(connections).toBe(2);
+			await expect(client.preflight(createContext())).rejects.toThrow(
+				"Computer Use is busy"
+			);
+			expect(connections).toBe(4);
+		} finally {
+			running.kill();
+		}
+	});
+
+	// The production race: the harness dispatches computer_check_permissions
+	// and an app tool together on a cold client. The permission check launches
+	// the helper (no service.json yet); the other call's preflight must wait for
+	// that launch rather than read service.json passively, fail, and try to
+	// restart while the first call is active.
+	it("waits for a launch already in flight instead of failing a cold preflight", async () => {
+		const methods: string[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const method = parseRequest(requestLine).method;
+				methods.push(method);
+				connection.end(
+					method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: method === "permissions/status"
+							? '{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":true}}\n'
+							: `${JSON.stringify({
+								id: 1,
+								result: {
+									message: "permissions",
+									isError: false,
+									structuredContent: {
+										tool: "computer_use_check_permissions",
+										status: "ok",
+										message: "permissions",
+										permissions: {
+											accessibilityTrusted: true,
+											screenRecordingGranted: true,
+											openedSettings: false,
+											missingPermissions: [],
+										},
+									},
+								},
+							})}\n`
+				);
+			});
+		});
+		servers.push(ready.server);
+		const baseLaunch = await useFakeHelperApp({
+			launchSocketPath: ready.socketPath,
+			launchDelaySeconds: 0.2,
+		});
+		let launches = 0;
+		const client = new MacComputerUseRPCClient("remote", appPath => {
+			launches += 1;
+			baseLaunch(appPath);
+		});
+
+		const [check] = await Promise.all([
+			client.checkPermissions(createContext()),
+			client.preflight(createContext()),
+		]);
+
+		expect(check.isError).toBe(false);
+		expect(launches).toBe(1);
+		expect(methods).toEqual(
+			expect.arrayContaining(["ping", "tools/call", "permissions/status"])
+		);
+		expect(methods.filter(method => method === "shutdown")).toEqual([]);
+		// Nothing latched: the next gated call probes and passes.
+		await expect(client.preflight(createContext())).resolves.toBeUndefined();
+	});
+
+	// A preflight that arrives after another call has started the launch joins
+	// that exact launch and takes its status as final: the helper is fresh, so
+	// a denial must not restart it (launch, shutdown, launch again before the
+	// permissions dialog can appear).
+	it("takes a denied status from a launch it joined late without restarting", async () => {
+		const methods: string[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const method = parseRequest(requestLine).method;
+				methods.push(method);
+				connection.end(
+					method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: method === "permissions/status"
+							? '{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":true}}\n'
+							: `${JSON.stringify({
+								id: 1,
+								result: {
+									message: "permissions",
+									isError: false,
+									structuredContent: {
+										tool: "computer_use_check_permissions",
+										status: "ok",
+										message: "permissions",
+										permissions: {
+											accessibilityTrusted: false,
+											screenRecordingGranted: true,
+											openedSettings: false,
+											missingPermissions: ["accessibility"],
+										},
+									},
+								},
+							})}\n`
+				);
+			});
+		});
+		servers.push(ready.server);
+		const baseLaunch = await useFakeHelperApp({
+			launchSocketPath: ready.socketPath,
+			launchDelaySeconds: 0.2,
+		});
+		let launches = 0;
+		const client = new MacComputerUseRPCClient("remote", appPath => {
+			launches += 1;
+			baseLaunch(appPath);
+		});
+
+		const check = client.checkPermissions(createContext());
+		await new Promise(resolve => setTimeout(resolve, 30));
+		const preflight = client.preflight(createContext()).then(
+			() => "resolved",
+			(error: Error) => error.message
+		);
+
+		await expect(check).resolves.toMatchObject({ isError: false });
+		await expect(preflight).resolves.toContain(
+			"Computer Use requires Accessibility."
+		);
+		expect(launches).toBe(1);
+		expect(methods.filter(method => method === "shutdown")).toEqual([]);
+		expect(methods.filter(method => method === "permissions/status")).toHaveLength(1);
+	});
+
+	// Bugbot: a status error right after joining a launch must surface as is,
+	// not fall into the restart path and tear down the helper just started.
+	it("surfaces a status error from a joined launch without restarting the fresh helper", async () => {
+		const methods: string[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const method = parseRequest(requestLine).method;
+				methods.push(method);
+				connection.end(
+					method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: method === "permissions/status"
+							? '{"id":1,"error":"permission status unavailable"}\n'
+							: `${JSON.stringify({ id: 1, result: successfulResult })}\n`
+				);
+			});
+		});
+		servers.push(ready.server);
+		const baseLaunch = await useFakeHelperApp({
+			launchSocketPath: ready.socketPath,
+			launchDelaySeconds: 0.2,
+		});
+		let launches = 0;
+		const client = new MacComputerUseRPCClient("remote", appPath => {
+			launches += 1;
+			baseLaunch(appPath);
+		});
+
+		const screenshot = client.screenshot(createContext());
+		const preflight = client.preflight(createContext()).then(
+			() => "resolved",
+			(error: Error) => error.message
+		);
+
+		await expect(screenshot).resolves.toEqual(successfulResult);
+		await expect(preflight).resolves.toBe("permission status unavailable");
+		expect(launches).toBe(1);
+		expect(methods.filter(method => method === "shutdown")).toEqual([]);
+		expect(methods.filter(method => method === "permissions/status")).toHaveLength(1);
+	});
+
+	// A grant cached for the helper session must not skip an in-flight
+	// refresh restart: the cache is only dropped once the queued restart
+	// begins, so a later preflight would otherwise succeed while the
+	// helper is being torn down or about to report a denial.
+	it("does not answer a cached grant while a refresh restart is in flight", async () => {
+		await useSocket(connection => {
+			connection.end(
+				'{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":true}}\n'
+			);
+		});
+		const methods: string[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const method = parseRequest(requestLine).method;
+				methods.push(method);
+				connection.end(
+					method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":true}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		const baseLaunch = await useFakeHelperApp({
+			launchSocketPath: ready.socketPath,
+			launchDelaySeconds: 0.1,
+		});
+		let launches = 0;
+		const client = new MacComputerUseRPCClient("remote", appPath => {
+			launches += 1;
+			baseLaunch(appPath);
+		});
+
+		await client.preflight(createContext());
+		await writeFile(
+			join(directory, "service.json"),
+			serviceStateJson({
+				pid: 999_999,
+				rpcSocketPath: join(directory, "stale.sock"),
+				updatedAt: 0,
+			})
+		);
+
+		const refresh = client.refreshPermissionEpisode(createContext());
+		const preflight = client.preflight(createContext()).then(
+			() => "resolved",
+			(error: Error) => error.message
+		);
+
+		await expect(refresh).resolves.toEqual({
+			accessibilityTrusted: false,
+			screenRecordingGranted: true,
+		});
+		await expect(preflight).resolves.toContain(
+			"Computer Use requires Accessibility."
+		);
+		expect(launches).toBe(1);
+		expect(methods).toEqual(["ping", "permissions/status"]);
+	});
+
+	// A refresh already restarting is the pending preflight's recovery: the
+	// preflight consumes that restart's status instead of probing around it,
+	// so a denial costs exactly one restart.
+	it("consumes a denied refresh restart from a pending preflight with exactly one restart", async () => {
+		const methods: string[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const method = parseRequest(requestLine).method;
+				methods.push(method);
+				connection.end(
+					method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":true}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		await writeFile(
+			join(directory, "service.json"),
+			serviceStateJson({
+				pid: 999_999,
+				rpcSocketPath: join(directory, "stale.sock"),
+				updatedAt: 0,
+			})
+		);
+		const baseLaunch = await useFakeHelperApp({
+			launchSocketPath: ready.socketPath,
+			launchDelaySeconds: 0.1,
+		});
+		let launches = 0;
+		const client = new MacComputerUseRPCClient("remote", appPath => {
+			launches += 1;
+			baseLaunch(appPath);
+		});
+
+		const refresh = client.refreshPermissionEpisode(createContext());
+		const preflight = client.preflight(createContext()).then(
+			() => "resolved",
+			(error: Error) => error.message
+		);
+
+		await expect(refresh).resolves.toEqual({
+			accessibilityTrusted: false,
+			screenRecordingGranted: true,
+		});
+		await expect(preflight).resolves.toContain(
+			"Computer Use requires Accessibility."
+		);
+		expect(launches).toBe(1);
+		expect(methods).toEqual(["ping", "permissions/status"]);
+	});
+
+	// The reverse ordering: a preflight whose recovery restart is already in
+	// flight when the refresh arrives shares that restart instead of a second.
+	it("shares a preflight's in-flight restart with a refresh that follows it", async () => {
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				connection.end(
+					parseRequest(requestLine).method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":true}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		await writeFile(
+			join(directory, "service.json"),
+			serviceStateJson({
+				pid: 999_999,
+				rpcSocketPath: join(directory, "stale.sock"),
+				updatedAt: 0,
+			})
+		);
+		const baseLaunch = await useFakeHelperApp({
+			launchSocketPath: ready.socketPath,
+			launchDelaySeconds: 0.2,
+		});
+		let launches = 0;
+		const client = new MacComputerUseRPCClient("remote", appPath => {
+			launches += 1;
+			baseLaunch(appPath);
+		});
+
+		const preflight = client.preflight(createContext());
+		await new Promise(resolve => setTimeout(resolve, 30));
+		const refresh = client.refreshPermissionEpisode(createContext());
+
+		await expect(preflight).resolves.toBeUndefined();
+		await expect(refresh).resolves.toEqual({
+			accessibilityTrusted: true,
+			screenRecordingGranted: true,
+		});
+		expect(launches).toBe(1);
+	});
+
+	// With no launch in flight, a cold preflight recovers through the one-shot
+	// restart, and a denial from that fresh helper latches without a second
+	// restart.
+	it("recovers a cold preflight through one restart and latches on its denial", async () => {
+		const methods: string[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const method = parseRequest(requestLine).method;
+				methods.push(method);
+				connection.end(
+					method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":true}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		const baseLaunch = await useFakeHelperApp({ launchSocketPath: ready.socketPath });
+		const statuses: unknown[] = [];
+		let launches = 0;
+		const client = new MacComputerUseRPCClient(
+			"remote",
+			appPath => {
+				launches += 1;
+				baseLaunch(appPath);
+			},
+			status => {
+				statuses.push(status);
+			}
+		);
+
+		await expect(client.preflight(createContext())).rejects.toThrow(
+			"Computer Use requires Accessibility."
+		);
+
+		expect(launches).toBe(1);
+		expect(methods).toEqual(["ping", "permissions/status"]);
+		expect(statuses).toHaveLength(1);
+	});
+
+	// A manual refresh relaunches the helper; a preflight arriving meanwhile
+	// must wait for that restart instead of launching a second helper that
+	// contends for the rendezvous file.
+	it("waits for an in-flight refresh restart instead of launching a second helper", async () => {
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				connection.end(
+					parseRequest(requestLine).method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":true}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		await writeFile(
+			join(directory, "service.json"),
+			serviceStateJson({
+				pid: 999_999,
+				rpcSocketPath: join(directory, "stale.sock"),
+				updatedAt: 0,
+			})
+		);
+		const running = await spawnHelperProcess();
+		try {
+			let launches = 0;
+			const client = new MacComputerUseRPCClient(
+				"remote",
+				() => {
+					launches += 1;
+					setTimeout(
+						() =>
+							writeFileSync(
+								join(directory, "service.json"),
+								serviceStateJson({
+									pid: running.pid,
+									rpcSocketPath: ready.socketPath,
+									updatedAt: 1,
+								})
+							),
+						100
+					);
+				},
+				undefined,
+				{ appPath: running.appPath, source: "download-cache", identity: MAC_HELPER_IDENTITY }
+			);
+
+			const refresh = client.refreshPermissionEpisode(createContext());
+			const preflight = client.preflight(createContext());
+
+			await expect(refresh).resolves.toEqual({
+				accessibilityTrusted: true,
+				screenRecordingGranted: true,
+			});
+			await expect(preflight).resolves.toBeUndefined();
+			expect(launches).toBe(1);
+		} finally {
+			running.kill();
+		}
+	});
+
+
+	it("manual refresh starts one new episode and clears a blocked grant", async () => {
+		await useSocket(connection => {
+			connection.end(
+				'{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":false}}\n'
+			);
+		});
+		const permissionServer = async (
+			granted: boolean
+		): Promise<SocketFixture> =>
+			listen(directory, socket => {
+				readRequest(socket, (connection, requestLine) => {
+					const request = JSON.parse(requestLine) as { method?: string };
+					connection.end(
+						request.method === "ping"
+							? '{"id":1,"ok":true}\n'
+							: `${JSON.stringify({
+								id: 1,
+								permissionStatus: {
+									accessibilityTrusted: granted,
+									screenRecordingGranted: granted,
+								},
+							})}\n`
+					);
+				});
+			});
+		const missing = await permissionServer(false);
+		const granted = await permissionServer(true);
+		servers.push(missing.server, granted.server);
+		await useFakeHelperApp();
+		let launches = 0;
+		const client = new MacComputerUseRPCClient("remote", () => {
+			const rpcSocketPath =
+				launches === 0 ? missing.socketPath : granted.socketPath;
+			launches += 1;
+			writeFileSync(
+				join(directory, "service.json"),
+				serviceStateJson({ rpcSocketPath, pid: 999_998 })
+			);
+		});
+
+		await expect(client.preflight(createContext())).rejects.toThrow(
+			"requires Accessibility and Screen Recording"
+		);
+		await expect(client.preflight(createContext())).rejects.toThrow(
+			"requires Accessibility and Screen Recording"
+		);
+		await expect(
+			client.refreshPermissionEpisode(createContext())
+		).resolves.toEqual({
+			accessibilityTrusted: true,
+			screenRecordingGranted: true,
+		});
+		await expect(client.preflight(createContext())).resolves.toBeUndefined();
+
+		expect(launches).toBe(2);
+	});
+
+	// Once latched, the modal's poll and `computer_check_permissions` are the
+	// readers that see a grant made without Open Settings; either must end the
+	// blocked episode so the next gated call passes without another restart.
+	// The reader's grant is also cached, so that next preflight passes without
+	// even reprobing permissions/status.
+	for (const reader of [
+		{
+			name: "status read",
+			read: (client: MacComputerUseRPCClient) =>
+				client.getOrLaunchPermissionStatus(createContext()),
+			wire: "permissions/status",
+		},
+		{
+			name: "permission check",
+			read: (client: MacComputerUseRPCClient) =>
+				client.checkPermissions(createContext()),
+			wire: "tools/call",
+		},
+	]) {
+		it(`a granted ${reader.name} clears a latched episode without a restart`, async () => {
+			await useSocket(connection => {
+				connection.end(
+					'{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":true}}\n'
+				);
+			});
+			let granted = false;
+			const methods: string[] = [];
+			const ready = await listen(directory, socket => {
+				readRequest(socket, (connection, requestLine) => {
+					const method = parseRequest(requestLine).method;
+					methods.push(method);
+					const permissions = {
+						accessibilityTrusted: granted,
+						screenRecordingGranted: true,
+					};
+					connection.end(
+						method === "ping"
+							? '{"id":1,"ok":true}\n'
+							: method === "tools/call"
+								? `${JSON.stringify({
+									id: 1,
+									result: {
+										message: "permissions",
+										isError: false,
+										structuredContent: {
+											tool: "computer_use_check_permissions",
+											status: "ok",
+											message: "permissions",
+											permissions: {
+												...permissions,
+												openedSettings: false,
+												missingPermissions: [],
+											},
+										},
+									},
+								})}\n`
+								: `${JSON.stringify({ id: 1, permissionStatus: permissions })}\n`
+					);
+				});
+			});
+			servers.push(ready.server);
+			const baseLaunch = await useFakeHelperApp({
+				launchSocketPath: ready.socketPath,
+			});
+			let launches = 0;
+			const client = new MacComputerUseRPCClient("remote", appPath => {
+				launches += 1;
+				baseLaunch(appPath);
+			});
+
+			await expect(client.preflight(createContext())).rejects.toThrow(
+				"Computer Use requires Accessibility."
+			);
+			await expect(client.preflight(createContext())).rejects.toThrow(
+				"Computer Use requires Accessibility."
+			);
+			granted = true;
+			await reader.read(client);
+			await expect(client.preflight(createContext())).resolves.toBeUndefined();
+
+			expect(launches).toBe(1);
+			expect(methods).toEqual(["ping", "permissions/status", reader.wire]);
+		});
+	}
+
+	it("opens only the requested permission settings kind", async () => {
+		let capturedRequest: unknown;
+		await useSocket((connection, requestLine) => {
+			capturedRequest = JSON.parse(requestLine);
+			connection.end(
+				'{"id":1,"permissionSettings":{"permission":"screenRecording","opened":true}}\n'
+			);
+		});
+
+		await expect(
+			new MacComputerUseRPCClient("remote").openPermissionSettings(
+				createContext(),
+				"screenRecording"
+			)
+		).resolves.toEqual({
+			permission: "screenRecording",
+			opened: true,
+		});
+
+		expect(capturedRequest).toMatchObject({
+			method: "permissions/open-settings",
+			permission: "screenRecording",
+		});
+	});
+
+	it("asks the helper for an app icon and returns it as a PNG data URI", async () => {
+		let capturedRequest: unknown;
+		await useSocket((connection, requestLine) => {
+			capturedRequest = JSON.parse(requestLine);
+			connection.end('{"id":1,"payload":{"pngBase64":"AAAA"}}\n');
+		});
+
+		await expect(
+			new MacComputerUseRPCClient("remote").appIconDataUri(
+				createContext(),
+				"/System/Applications/Calculator.app"
+			)
+		).resolves.toBe("data:image/png;base64,AAAA");
+		expect(capturedRequest).toMatchObject({
+			method: "apps/icon",
+			arguments: { bundlePath: "/System/Applications/Calculator.app" },
+		});
+	});
+
+	it("surfaces a typed permission navigation failure", async () => {
+		await useSocket(connection => {
+			connection.end(
+				'{"id":1,"permissionSettings":{"permission":"accessibility","opened":false}}\n'
+			);
+		});
+
+		await expect(
+			new MacComputerUseRPCClient("remote").openPermissionSettings(
+				createContext(),
+				"accessibility"
+			)
+		).rejects.toThrow("Could not open Accessibility in System Settings.");
+	});
+
+	it("sends a unique diagnostic request ID for each tool call", async () => {
+		const requestIDs: string[] = [];
+		await useSocket((connection, requestLine) => {
+			requestIDs.push(parseCapturedRequest(requestLine).requestID ?? "");
+			connection.end(
+				`${JSON.stringify({ id: 1, result: successfulResult })}\n`
+			);
+		});
+		const client = new MacComputerUseRPCClient("remote");
+
+		await client.screenshot(createContext());
+		await client.screenshot(createContext());
+
+		expect(requestIDs).toHaveLength(2);
+		expect(new Set(requestIDs).size).toBe(2);
+		expect(requestIDs.every(id => /^[0-9a-f-]{36}$/.test(id))).toBe(true);
+	});
+
+	it("rejects a response that closes without a newline", async () => {
+		await useSocket(connection => {
+			connection.end(JSON.stringify({ id: 1, result: successfulResult }));
+		});
+
+		await expect(
+			new MacComputerUseRPCClient("remote").screenshot(createContext())
+		).rejects.toThrow("ended without a newline");
+	});
+
+	it("rejects an oversized response before buffering another frame", async () => {
+		await useSocket(connection => {
+			connection.end(Buffer.alloc(MacRPCProtocol.responseMaxBytes + 1, 0x78));
+		});
+
+		await expect(
+			new MacComputerUseRPCClient("remote").screenshot(createContext())
+		).rejects.toThrow("exceeded the size limit");
+	});
+
+	it("rejects a response with the wrong request ID", async () => {
+		await useSocket(connection => {
+			connection.end(
+				`${JSON.stringify({ id: 2, result: successfulResult })}\n`
+			);
+		});
+
+		await expect(
+			new MacComputerUseRPCClient("remote").screenshot(createContext())
+		).rejects.toThrow("response ID did not match");
+	});
+
+	it("preserves additive response fields for forward compatibility", async () => {
+		await useSocket(connection => {
+			connection.end(
+				`${JSON.stringify({
+					id: 1,
+					addedEnvelopeField: true,
+					result: {
+						...successfulResult,
+						addedResultField: "future",
+						screenshot: {
+							data: "image-data",
+							mimeType: "image/png",
+							addedImageField: 1,
+						},
+					},
+				})}\n`
+			);
+		});
+
+		await expect(
+			new MacComputerUseRPCClient("remote").screenshot(createContext())
+		).resolves.toEqual({
+			...successfulResult,
+			addedResultField: "future",
+			screenshot: {
+				data: "image-data",
+				mimeType: "image/png",
+				addedImageField: 1,
+			},
+		});
+	});
+
+	it.each([
+		{
+			description: "invalid JSON",
+			frame: "not-json\n",
+			message: "computer-use RPC response is not valid JSON",
+		},
+		{
+			description: "a contradictory result/error envelope",
+			frame: `${JSON.stringify({
+				id: 1,
+				result: successfulResult,
+				error: "also failed",
+			})}\n`,
+			message: "computer-use RPC response is malformed",
+		},
+		{
+			description: "a result with the wrong field types",
+			frame: `${JSON.stringify({
+				id: 1,
+				result: { message: 42, isError: false },
+			})}\n`,
+			message: "computer-use RPC response is malformed",
+		},
+	])("rejects $description", async ({ frame, message }) => {
+		await useSocket(connection => {
+			connection.end(frame);
+		});
+
+		const result = new MacComputerUseRPCClient("remote").screenshot(
+			createContext()
+		);
+		await expect(result).rejects.toBeInstanceOf(MacRPCProtocolError);
+		await expect(result).rejects.toThrow(message);
+	});
+
+	it("accepts a legacy service state carrying only appControlSocketPath", async () => {
+		const fixture = await listen(directory, socket =>
+			readRequest(socket, connection => {
+				connection.end(
+					`${JSON.stringify({ id: 1, result: successfulResult })}\n`
+				);
+			})
+		);
+		servers.push(fixture.server);
+		await writeFile(
+			join(directory, "service.json"),
+			serviceStateJson({ appControlSocketPath: fixture.socketPath })
+		);
+
+		await expect(
+			new MacComputerUseRPCClient("remote").screenshot(createContext())
+		).resolves.toEqual(successfulResult);
+	});
+
+	it.each([0, -1])("rejects the unsafe service pid %i", pid => {
+		expect(() =>
+			MacRPCProtocol.parseServiceState(
+				serviceStateJson({
+					rpcSocketPath: join(directory, "unsafe.sock"),
+					pid,
+				})
+			)
+		).toThrow("service state is malformed");
+	});
+
+	it("surfaces a tool-level error result", async () => {
+		await useSocket(connection => {
+			connection.end(
+				`${JSON.stringify({
+					id: 1,
+					result: { message: "permission denied", isError: true },
+				})}\n`
+			);
+		});
+
+		await expect(
+			new MacComputerUseRPCClient("remote").screenshot(createContext())
+		).rejects.toThrow("permission denied");
+	});
+
+	it("sends app-scoped calls in companion mode without a screen session", async () => {
+		const requests: SidecarRequest[] = [];
+		const companionCalls: CompanionSidecarToolCall[] = [];
+		await useSocket((connection, requestLine) => {
+			requests.push(parseRequest(requestLine));
+			companionCalls.push(
+				CompanionSidecarToolCallSchema.parse(JSON.parse(requestLine))
+			);
+			connection.end(
+				`${JSON.stringify({ id: 1, result: successfulResult })}\n`
+			);
+		});
+		const client = new MacComputerUseRPCClient("remote");
+		const conversationA = createContext().with(conversationIdKey, "conv-a");
+		const conversationB = createContext().with(conversationIdKey, "conv-b");
+		const appTarget = { pid: 42, target_id: "target-42" };
+
+		await client.callCompanion(createContext(), "computer_use_apps_list", {});
+		await client.callCompanion(conversationA, "computer_use_click", {
+			...appTarget,
+			x: 11,
+			y: 12,
+			coordinate_token: "coord-1",
+		});
+		await client.callCompanion(conversationB, "computer_use_app_state", {
+			...appTarget,
+			// A caller cannot pick the session; the conversation decides it.
+			session_id: "spoofed",
+		});
+		await client.callCompanion(createContext(), "computer_use_app_state", appTarget);
+
+		// No control/start was ever sent; the remote session stays untouched.
+		expect(requests.map(request => request.method)).toEqual(
+			Array<string>(4).fill("tools/call")
+		);
+		expect(requests.some(request => "sessionId" in request)).toBe(false);
+		expect(companionCalls.map(call => call.mode)).toEqual(
+			Array<string>(4).fill("companion")
+		);
+		const [, click] = companionCalls;
+		expect(click.name).toBe("computer_use_click");
+		expect(click.arguments).toMatchObject({
+			...appTarget,
+			x: 11,
+			y: 12,
+			coordinate_token: "coord-1",
+		});
+		// The sidecar's per-target app state is scoped per conversation, so two
+		// conversations driving one pid never share handles; calls without a
+		// conversation share one session per client.
+		const sessionIds = companionCalls.map(
+			call => (call.arguments as { session_id?: string } | null)?.session_id
+		);
+		expect(sessionIds[1]).toBe("conv-a");
+		expect(sessionIds[2]).toBe("conv-b");
+		expect(sessionIds[0]).toMatch(UUID_V4);
+		expect(sessionIds[3]).toBe(sessionIds[0]);
+	});
+
+	it("reports a conversation's targeted companion calls once they return", async () => {
+		let fail = false;
+		await useSocket(connection => {
+			connection.end(
+				fail
+					? `${JSON.stringify({ id: 1, error: "target is gone" })}\n`
+					: `${JSON.stringify({ id: 1, result: successfulResult })}\n`
+			);
+		});
+		const reported: string[] = [];
+		const client = new MacComputerUseRPCClient(
+			"remote",
+			undefined,
+			undefined,
+			undefined,
+			conversationId => reported.push(conversationId)
+		);
+		const conversation = createContext().with(conversationIdKey, "conv-a");
+		const appTarget = { pid: 42, target_id: "target-42" };
+
+		await client.callCompanion(conversation, "computer_use_apps_list", {});
+		await client.callCompanion(createContext(), "computer_use_app_state", appTarget);
+		expect(reported).toEqual([]);
+
+		await client.callCompanion(conversation, "computer_use_app_state", appTarget);
+		expect(reported).toEqual(["conv-a"]);
+
+		fail = true;
+		await expect(
+			client.callCompanion(conversation, "computer_use_app_state", appTarget)
+		).rejects.toThrow("target is gone");
+		expect(reported).toEqual(["conv-a"]);
+	});
+
+	// The remote sidecar paces typing at 12 ms per scalar, so a fixed 15 s call
+	// timeout fails before a long text finishes; the deadline it advertises to
+	// the sidecar has to grow with the text. Companion typing is not paced
+	// that way and keeps the default.
+	it("derives the typing timeout from the text length for screen typing only", async () => {
+		const timeouts: number[] = [];
+		await useSocket((connection, requestLine) => {
+			const request = parseRequest(requestLine);
+			if (request.method === "control/start") {
+				connection.end(START_RESPONSE);
+				return;
+			}
+			if (
+				typeof request.timeoutSeconds === "number" &&
+				typeof request.deadlineEpochSeconds === "number" &&
+				typeof request.startedAtEpochSeconds === "number"
+			) {
+				timeouts.push(request.timeoutSeconds);
+				expect(
+					request.deadlineEpochSeconds - request.startedAtEpochSeconds
+				).toBeCloseTo(request.timeoutSeconds, 6);
+			}
+			connection.end(
+				`${JSON.stringify({ id: 1, result: successfulResult })}\n`
+			);
+		});
+		const client = new MacComputerUseRPCClient("remote");
+		await client.startControl(createContext());
+
+		await client.typeText(createContext(), "hello");
+		await client.typeText(createContext(), "x".repeat(4000));
+		await client.click(createContext(), clickArgs);
+		await client.callCompanion(createContext(), "computer_use_typing", {
+			pid: 42,
+			target_id: "target-42",
+			value: "y".repeat(1000),
+		});
+
+		expect(timeouts).toEqual([15, 53, 15, 15]);
+	});
+
+	it("keeps a failed app-scoped input from latching remote input", async () => {
+		await useSocket((connection, requestLine) => {
+			const request = parseRequest(requestLine);
+			if (request.method === "control/start") {
+				connection.end(START_RESPONSE);
+				return;
+			}
+			connection.end(
+				`${JSON.stringify({
+					id: 1,
+					result:
+						request.mode === "companion"
+							? {
+								message: "ERROR type=operation_failed message=\"Coordinate token is stale.\" recovery=take_screenshot",
+								isError: true,
+								structuredContent: {
+									tool: "computer_use_click",
+									status: "error",
+									message: "Coordinate token is stale.",
+									error: { type: "operation_failed", recovery: "take_screenshot" },
+								},
+							}
+							: successfulResult,
+				})}\n`
+			);
+		});
+		const client = new MacComputerUseRPCClient("remote");
+
+		await expect(
+			client.callCompanion(createContext(), "computer_use_click", {
+				pid: 42,
+				target_id: "target-42",
+				x: 1,
+				y: 2,
+				coordinate_token: "stale",
+			})
+		).rejects.toThrow("recovery=take_screenshot");
+
+		await client.startControl(createContext());
+		await expect(
+			client.click(createContext(), clickArgs)
+		).resolves.toEqual(successfulResult);
+		await expect(
+			client.callCompanion(createContext(), "computer_use_apps_list", {})
+		).rejects.toThrow("Coordinate token is stale.");
+	});
+
+	it("requires start, sends its session on input, and clears it on release", async () => {
+		const requests: SidecarRequest[] = [];
+		await useSocket((connection, requestLine) => {
+			const request = parseRequest(requestLine);
+			requests.push(request);
+			connection.end(
+				request.method === "control/start"
+					? START_RESPONSE
+					: request.method === "control/release"
+						? '{"id":1,"ok":true}\n'
+						: `${JSON.stringify({ id: 1, result: successfulResult })}\n`
+			);
+		});
+		const client = new MacComputerUseRPCClient("remote");
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow("Start remote control first.");
+		// Release without a session is a successful no-op that never reaches
+		// the sidecar: app-only work ends with the same cleanup call.
+		await client.releaseControl(createContext());
+		expect(requests).toEqual([]);
+
+		await client.startControl(createContext());
+		await client.click(createContext(), clickArgs);
+		await client.releaseControl(createContext());
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow("Start remote control first.");
+		await client.releaseControl(createContext());
+
+		expect(requests.map(request => request.method)).toEqual([
+			"control/start",
+			"tools/call",
+			"control/release",
+		]);
+		expect(
+			requests.filter(request => "sessionId" in request)
+				.map(request => request.sessionId)
+		).toEqual([TEST_SESSION_ID, TEST_SESSION_ID]);
+	});
+
+	it("shutdown releases a known session without waiting for in-flight input", async () => {
+		const methods: string[] = [];
+		let inputConnection: Socket | undefined;
+		let markInputStarted: () => void = () => {
+			throw new Error("input did not start");
+		};
+		const inputStarted = new Promise<void>(resolve => {
+			markInputStarted = resolve;
+		});
+		await useSocket((connection, requestLine) => {
+			const request = parseRequest(requestLine);
+			methods.push(request.method);
+			if (request.method === "control/start") {
+				connection.end(START_RESPONSE);
+			} else if (request.method === "control/release") {
+				connection.end('{"id":1,"ok":true}\n');
+				inputConnection?.end(
+					'{"id":1,"error":"The user stopped remote control.","errorCode":"user_aborted"}\n'
+				);
+			} else {
+				inputConnection = connection;
+				markInputStarted();
+			}
+		});
+		const client = new MacComputerUseRPCClient("remote");
+		await client.startControl(createContext());
+		const input = client.click(createContext(), clickArgs);
+		await inputStarted;
+
+		await client.shutdown(createContext());
+
+		expect(methods).toEqual([
+			"control/start",
+			"tools/call",
+			"control/release",
+		]);
+		await expect(input).rejects.toMatchObject({ code: "user_aborted" });
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow("Start remote control first.");
+	});
+
+	it("returns busy from start without creating provider session state", async () => {
+		await useSocket(connection => {
+			connection.end(
+				'{"id":1,"error":"Remote control is busy with another session."}\n'
+			);
+		});
+		const client = new MacComputerUseRPCClient("remote");
+
+		await expect(client.startControl(createContext())).rejects.toThrow(
+			"Remote control is busy"
+		);
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow("Start remote control first.");
+	});
+
+	it("preserves typed permission-required start failures", async () => {
+		await useSocket(connection => {
+			connection.end(
+				'{"id":1,"error":"Remote control requires Accessibility permission.","errorCode":"permission_required"}\n'
+			);
+		});
+		const client = new MacComputerUseRPCClient("remote");
+
+		await expect(client.startControl(createContext())).rejects.toMatchObject({
+			code: "permission_required",
+		});
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow("Start remote control first.");
+	});
+
+	it("replays the same hidden start request after a lost response", async () => {
+		const requestIDs: string[] = [];
+		await useSocket((connection, requestLine) => {
+			const request = parseRequest(requestLine);
+			if (request.method !== "control/start") {
+				throw new Error("expected control/start");
+			}
+			requestIDs.push(request.requestID ?? "");
+			if (requestIDs.length === 1) {
+				connection.destroy();
+			} else {
+				connection.end(START_RESPONSE);
+			}
+		});
+		const client = new MacComputerUseRPCClient("remote");
+
+		await expect(client.startControl(createContext())).resolves.toBeUndefined();
+
+		expect(requestIDs).toHaveLength(2);
+		expect(requestIDs[1]).toBe(requestIDs[0]);
+	});
+
+	it("best-effort releases its session after an input disconnect", async () => {
+		const methods: string[] = [];
+		await useSocket((connection, requestLine) => {
+			const request = parseRequest(requestLine);
+			methods.push(request.method);
+			if (request.method === "control/start") {
+				connection.end(START_RESPONSE);
+			} else if (request.method === "control/release") {
+				connection.end('{"id":1,"ok":true}\n');
+			} else {
+				connection.destroy();
+			}
+		});
+		const client = new MacComputerUseRPCClient("remote");
+		await client.startControl(createContext());
+
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow("after request delivery");
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow("Start remote control first.");
+
+		expect(methods).toEqual([
+			"control/start",
+			"tools/call",
+			"control/release",
+		]);
+	});
+
+	it.each([
+		{ name: "malformed response", response: "not-json\n" },
+		{
+			name: "wrong-session response",
+			response:
+				'{"id":1,"error":"Remote control session is not active.","errorCode":"session_required"}\n',
+		},
+	])("$name clears and best-effort releases the session", async testCase => {
+		const methods: string[] = [];
+		await useSocket((connection, requestLine) => {
+			const request = parseRequest(requestLine);
+			methods.push(request.method);
+			connection.end(
+				request.method === "control/start"
+					? START_RESPONSE
+					: request.method === "control/release"
+						? '{"id":1,"ok":true}\n'
+						: testCase.response
+			);
+		});
+		const client = new MacComputerUseRPCClient("remote");
+		await client.startControl(createContext());
+
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow();
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow("Start remote control first.");
+
+		expect(methods).toEqual([
+			"control/start",
+			"tools/call",
+			"control/release",
+		]);
+	});
+
+	it.each([
+		{
+			name: "active input result",
+			response: JSON.stringify({
+				id: 1,
+				result: {
+					message: "The user stopped remote control.",
+					structuredContent: {
+						tool: "computer_use_click",
+						status: "error",
+						message: "The user stopped remote control.",
+						error: { type: "user_aborted" },
+					},
+					isError: true,
+				},
+			}),
+		},
+		{
+			name: "stale-session RPC error",
+			response:
+				'{"id":1,"error":"The user stopped remote control.","errorCode":"user_aborted"}',
+		},
+	])("$name clears the provider session on user_aborted", async testCase => {
+		const methods: string[] = [];
+		await useSocket((connection, requestLine) => {
+			const request = parseRequest(requestLine);
+			methods.push(request.method);
+			connection.end(
+				request.method === "control/start"
+					? START_RESPONSE
+					: "name" in request &&
+						request.name === "computer_use_screenshot"
+						? `${JSON.stringify({ id: 1, result: successfulResult })}\n`
+						: `${testCase.response}\n`
+			);
+		});
+		const client = new MacComputerUseRPCClient("remote");
+		await client.startControl(createContext());
+
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toMatchObject({ code: "user_aborted" });
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow("Start remote control first.");
+		await expect(client.screenshot(createContext())).resolves.toEqual(
+			successfulResult
+		);
+		expect(methods).toEqual(["control/start", "tools/call", "tools/call"]);
+	});
+
+	it("never auto-starts a stale session after helper restart", async () => {
+		const methods: string[] = [];
+		let starts = 0;
+		await useSocket((connection, requestLine) => {
+			const request = parseRequest(requestLine);
+			methods.push(request.method);
+			if (request.method === "control/start") {
+				starts += 1;
+				connection.end(
+					`${JSON.stringify({
+						id: 1,
+						ok: true,
+						sessionId: starts === 1
+							? TEST_SESSION_ID
+							: "22222222-2222-4222-8222-222222222222",
+					})}\n`
+				);
+			} else if (starts === 1) {
+				connection.end(
+					'{"id":1,"error":"Remote control session is not active."}\n'
+				);
+			} else {
+				connection.end(
+					`${JSON.stringify({ id: 1, result: successfulResult })}\n`
+				);
+			}
+		});
+		const client = new MacComputerUseRPCClient("remote");
+		await client.startControl(createContext());
+
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow("session is not active");
+		await expect(
+			client.click(createContext(), clickArgs)
+		).rejects.toThrow("session is not active");
+		expect(starts).toBe(1);
+
+		await client.startControl(createContext());
+		await expect(
+			client.click(createContext(), clickArgs)
+		).resolves.toEqual(successfulResult);
+		expect(methods).toEqual([
+			"control/start",
+			"tools/call",
+			"tools/call",
+			"control/start",
+			"tools/call",
+		]);
+	});
+
+	it.each(["timeout", "operation_failed"] as const)(
+		"blocks restart after a delivered input reports $errorType",
+		async errorType => {
+			const message = errorType === "timeout" ? "timed out" : "input failed";
+			let inputCalls = 0;
+			await useSocket((connection, requestLine) => {
+				const request = parseRequest(requestLine);
+				if (request.method === "control/start") {
+					connection.end(START_RESPONSE);
+				} else if (request.method === "control/release") {
+					connection.end('{"id":1,"ok":true}\n');
+				} else {
+					inputCalls += 1;
+					connection.end(
+						inputCalls === 1
+							? `${JSON.stringify({
+								id: 1,
+								result: {
+									message,
+									isError: true,
+									structuredContent: {
+										tool: "computer_use_click",
+										status: "error",
+										message,
+										error: { type: errorType },
+									},
+								},
+							})}\n`
+							: `${JSON.stringify({ id: 1, result: successfulResult })}\n`
+					);
+				}
+			});
+			const client = new MacComputerUseRPCClient("remote");
+			await client.startControl(createContext());
+
+			await expect(
+				client.click(createContext(), {
+					coordinate: { x: 1, y: 2 },
+					button: "left",
+					count: 1,
+				})
+			).rejects.toThrow(message);
+			expect(() =>
+				client.restartAndGetPermissionStatus(createContext())
+			).toThrow("unknown outcome");
+			await expect(
+				client.click(createContext(), clickArgs)
+			).rejects.toThrow("Start remote control first.");
+
+			await client.startControl(createContext());
+			await expect(client.click(createContext(), clickArgs)).resolves.toEqual(
+				successfulResult
+			);
+		}
+	);
+
+	it("does not retry a disconnect after request delivery", async () => {
+		let inputConnections = 0;
+		await useSocket((connection, requestLine) => {
+			const request = parseRequest(requestLine);
+			if (request.method === "control/start") {
+				connection.end(START_RESPONSE);
+			} else if (request.method === "control/release") {
+				connection.end('{"id":1,"ok":true}\n');
+			} else {
+				inputConnections += 1;
+				connection.destroy();
+			}
+		});
+		const client = new MacComputerUseRPCClient("remote");
+		await client.startControl(createContext());
+
+		await expect(
+			client.click(createContext(), {
+				coordinate: { x: 10, y: 20 },
+				button: "left",
+				count: 1,
+			})
+		).rejects.toThrow("after request delivery");
+		expect(inputConnections).toBe(1);
+		expect(() =>
+			client.restartAndGetPermissionStatus(createContext())
+		).toThrow("unknown outcome");
+		await expect(
+			client.click(createContext(), {
+				coordinate: { x: 10, y: 20 },
+				button: "left",
+				count: 1,
+			})
+		).rejects.toThrow("Start remote control first.");
+	});
+
+	it("relaunches and retries when the initial connection fails pre-delivery", async () => {
+		const methods: string[] = [];
+		const toolCallDeadlines: number[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const parsed: unknown = JSON.parse(requestLine);
+				if (
+					typeof parsed !== "object" ||
+					parsed === null ||
+					!("method" in parsed) ||
+					typeof parsed.method !== "string"
+				) {
+					connection.destroy();
+					return;
+				}
+				methods.push(parsed.method);
+				if (
+					parsed.method === "tools/call" &&
+					"deadlineEpochSeconds" in parsed &&
+					typeof parsed.deadlineEpochSeconds === "number"
+				) {
+					toolCallDeadlines.push(parsed.deadlineEpochSeconds);
+				}
+				connection.end(
+					parsed.method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: `${JSON.stringify({ id: 1, result: successfulResult })}\n`
+				);
+			});
+		});
+		servers.push(ready.server);
+
+		const staleSocketPath = join(directory, "stale.sock");
+		await writeFile(
+			join(directory, "service.json"),
+			serviceStateJson({ rpcSocketPath: staleSocketPath })
+		);
+		const launchHelper = await useFakeHelperApp({
+			launchSocketPath: ready.socketPath,
+		});
+
+		const beforeRetry = Date.now() / 1000;
+		await expect(
+			new MacComputerUseRPCClient("remote", launchHelper).screenshot(
+				createContext()
+			)
+		).resolves.toEqual(successfulResult);
+		expect(methods).toEqual(["ping", "tools/call"]);
+		expect(toolCallDeadlines).toHaveLength(1);
+		// Retry must mint a fresh deadline after relaunch, not reuse the first attempt's.
+		expect(toolCallDeadlines[0]).toBeGreaterThanOrEqual(beforeRetry);
+	});
+
+	it("relaunches after ENOENT while dead helper state remains stale", async () => {
+		const methods: string[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const method = parseRequest(requestLine).method;
+				methods.push(method);
+				connection.end(
+					method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: `${JSON.stringify({ id: 1, result: successfulResult })}\n`
+				);
+			});
+		});
+		servers.push(ready.server);
+		const running = await spawnHelperProcess();
+		let replacement: ReturnType<typeof spawn> | undefined;
+		let publishTimer: ReturnType<typeof setTimeout> | undefined;
+		try {
+			await writeFile(
+				join(directory, "service.json"),
+				serviceStateJson({
+					pid: running.pid,
+					rpcSocketPath: join(directory, "missing.sock"),
+					updatedAt: 1,
+				})
+			);
+			const client = new MacComputerUseRPCClient(
+				"remote",
+				() => {
+					running.kill();
+					replacement = spawn(
+						join(
+							running.appPath,
+							"Contents",
+							"MacOS",
+							"CUCursorService"
+						),
+						["30"],
+						{ stdio: "ignore" }
+					);
+					if (replacement.pid === undefined) {
+						throw new Error("replacement helper did not start");
+					}
+					const replacementPid = replacement.pid;
+					publishTimer = setTimeout(() => {
+						writeFileSync(
+							join(directory, "service.json"),
+							serviceStateJson({
+								pid: replacementPid,
+								rpcSocketPath: ready.socketPath,
+								updatedAt: 2,
+							})
+						);
+					}, 25);
+				},
+				undefined,
+				{ appPath: running.appPath, source: "download-cache", identity: MAC_HELPER_IDENTITY }
+			);
+
+			await expect(client.screenshot(createContext())).resolves.toEqual(
+				successfulResult
+			);
+			expect(methods).toEqual(["ping", "tools/call"]);
+		} finally {
+			if (publishTimer !== undefined) {
+				clearTimeout(publishTimer);
+			}
+			running.kill();
+			replacement?.kill("SIGKILL");
+		}
+	});
+

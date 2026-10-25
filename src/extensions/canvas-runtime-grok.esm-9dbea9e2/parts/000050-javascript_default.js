@@ -1,0 +1,1 @@
+javascript_default = [lang4]

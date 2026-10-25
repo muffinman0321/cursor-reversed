@@ -1,0 +1,1 @@
+exports2.EUCKRCharToFreqOrder

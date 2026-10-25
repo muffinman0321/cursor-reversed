@@ -1,0 +1,1 @@
+"../../node_modules/.pnpm/jschardet@3.1.4/node_modules/jschardet/src/big5freq.js"(exports2

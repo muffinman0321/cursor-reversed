@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/html-language-features/client/dist/node/htmlClientMain.js",
+  "entry": "src/extensions/htmlClientMain-fba0e336/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "00bcd715e11a5cfbdf25290c6f0fadc63e580783918f1a565b244f2d38afd5a9",
+  "unitCount": 32,
+  "maxUnitBytes": 47674,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/htmlClientMain-fba0e336/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

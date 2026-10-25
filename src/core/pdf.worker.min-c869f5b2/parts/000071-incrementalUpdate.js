@@ -1,0 +1,796 @@
+async function incrementalUpdate({
+  originalData: e,
+  xrefInfo: t,
+  changes: a,
+  xref: r = null,
+  hasXfa: i = !1,
+  xfaDatasetsRef: n = null,
+  hasXfaDatasetsEntry: s = !1,
+  needAppearances: o,
+  acroFormRef: c = null,
+  acroForm: l = null,
+  xfaData: h = null,
+  useXrefStream: u = !1
+}) {
+  await async function updateAcroform({
+    xref: e,
+    acroForm: t,
+    acroFormRef: a,
+    hasXfa: r,
+    hasXfaDatasetsEntry: i,
+    xfaDatasetsRef: n,
+    needAppearances: s,
+    changes: o
+  }) {
+    !r || i || n || warn("XFA - Cannot save it");
+    if (!s && (!r || !n || i)) return;
+    const c = t.clone();
+    if (r && !i) {
+      const e = t.get("XFA").slice();
+      e.splice(2, 0, "datasets");
+      e.splice(3, 0, n);
+      c.set("XFA", e);
+    }
+    s && c.set("NeedAppearances", !0);
+    o.put(a, {
+      data: c
+    });
+  }({
+    xref: r,
+    acroForm: l,
+    acroFormRef: c,
+    hasXfa: i,
+    hasXfaDatasetsEntry: s,
+    xfaDatasetsRef: n,
+    needAppearances: o,
+    changes: a
+  });
+  i && updateXFA({
+    xfaData: h,
+    xfaDatasetsRef: n,
+    changes: a,
+    xref: r
+  });
+  const d = function getTrailerDict(e, t, a) {
+      const r = new Dict(null);
+      r.set("Prev", e.startXRef);
+      const i = e.newRef;
+      if (a) {
+        t.put(i, {
+          data: ""
+        });
+        r.set("Size", i.num + 1);
+        r.setIfName("Type", "XRef");
+      } else r.set("Size", i.num);
+      null !== e.rootRef && r.set("Root", e.rootRef);
+      null !== e.infoRef && r.set("Info", e.infoRef);
+      null !== e.encryptRef && r.set("Encrypt", e.encryptRef);
+      return r;
+    }(t, a, u),
+    f = [],
+    g = await async function writeChanges(e, t, a = []) {
+      const r = [];
+      for (const [i, {
+        data: n
+      }] of e.items()) if (null !== n && "string" != typeof n) {
+        await writeObject(i, n, a, t);
+        r.push({
+          ref: i,
+          data: a.join("")
+        });
+        a.length = 0;
+      } else r.push({
+        ref: i,
+        data: n
+      });
+      return r.sort((e, t) => e.ref.num - t.ref.num);
+    }(a, r, f);
+  let p = e.length;
+  const m = e.at(-1);
+  if (10 !== m && 13 !== m) {
+    f.push("\n");
+    p += 1;
+  }
+  for (const {
+    data: e
+  } of g) null !== e && f.push(e);
+  await (u ? async function getXRefStreamTable(e, t, a, r, i) {
+    const n = [];
+    let s = 0,
+      o = 0;
+    for (const {
+      ref: e,
+      data: r
+    } of a) {
+      let a;
+      s = Math.max(s, t);
+      if (null !== r) {
+        a = Math.min(e.gen, 65535);
+        n.push([1, t, a]);
+        t += r.length;
+      } else {
+        a = Math.min(e.gen + 1, 65535);
+        n.push([0, 0, a]);
+      }
+      o = Math.max(o, a);
+    }
+    r.set("Index", getIndexes(a));
+    const c = [1, getSizeInBytes(s), getSizeInBytes(o)];
+    r.set("W", c);
+    computeIDs(t, e, r);
+    const l = Math.sumPrecise(c),
+      h = new Uint8Array(l * n.length),
+      u = new Stream(h);
+    u.dict = r;
+    let d = 0;
+    for (const [e, t, a] of n) {
+      d = writeInt(e, c[0], d, h);
+      d = writeInt(t, c[1], d, h);
+      d = writeInt(a, c[2], d, h);
+    }
+    await writeObject(e.newRef, u, i, {});
+    i.push("startxref\n", t.toString(), "\n%%EOF\n");
+  }(t, p, g, d, f) : async function getXRefTable(e, t, a, r, i) {
+    i.push("xref\n");
+    const n = getIndexes(a);
+    let s = 0;
+    for (const {
+      ref: e,
+      data: r
+    } of a) {
+      if (e.num === n[s]) {
+        i.push(`${n[s]} ${n[s + 1]}\n`);
+        s += 2;
+      }
+      if (null !== r) {
+        i.push(`${t.toString().padStart(10, "0")} ${Math.min(e.gen, 65535).toString().padStart(5, "0")} n\r\n`);
+        t += r.length;
+      } else i.push(`0000000000 ${Math.min(e.gen + 1, 65535).toString().padStart(5, "0")} f\r\n`);
+    }
+    computeIDs(t, e, r);
+    i.push("trailer\n");
+    await writeDict(r, i);
+    i.push("\nstartxref\n", t.toString(), "\n%%EOF\n");
+  }(t, p, g, d, f));
+  const b = e.length + Math.sumPrecise(f.map(e => e.length)),
+    y = new Uint8Array(b);
+  y.set(e);
+  let w = e.length;
+  for (const e of f) w = writeString(e, w, y);
+  return y;
+}
+class PDFWorkerStream {
+  constructor(e) {
+    this._msgHandler = e;
+    this._contentLength = null;
+    this._fullRequestReader = null;
+    this._rangeRequestReaders = [];
+  }
+  getFullReader() {
+    assert(!this._fullRequestReader, "PDFWorkerStream.getFullReader can only be called once.");
+    this._fullRequestReader = new PDFWorkerStreamReader(this._msgHandler);
+    return this._fullRequestReader;
+  }
+  getRangeReader(e, t) {
+    const a = new PDFWorkerStreamRangeReader(e, t, this._msgHandler);
+    this._rangeRequestReaders.push(a);
+    return a;
+  }
+  cancelAllRequests(e) {
+    this._fullRequestReader?.cancel(e);
+    for (const t of this._rangeRequestReaders.slice(0)) t.cancel(e);
+  }
+}
+class PDFWorkerStreamReader {
+  constructor(e) {
+    this._msgHandler = e;
+    this.onProgress = null;
+    this._contentLength = null;
+    this._isRangeSupported = !1;
+    this._isStreamingSupported = !1;
+    const t = this._msgHandler.sendWithStream("GetReader");
+    this._reader = t.getReader();
+    this._headersReady = this._msgHandler.sendWithPromise("ReaderHeadersReady").then(e => {
+      this._isStreamingSupported = e.isStreamingSupported;
+      this._isRangeSupported = e.isRangeSupported;
+      this._contentLength = e.contentLength;
+    });
+  }
+  get headersReady() {
+    return this._headersReady;
+  }
+  get contentLength() {
+    return this._contentLength;
+  }
+  get isStreamingSupported() {
+    return this._isStreamingSupported;
+  }
+  get isRangeSupported() {
+    return this._isRangeSupported;
+  }
+  async read() {
+    const {
+      value: e,
+      done: t
+    } = await this._reader.read();
+    return t ? {
+      value: void 0,
+      done: !0
+    } : {
+      value: e.buffer,
+      done: !1
+    };
+  }
+  cancel(e) {
+    this._reader.cancel(e);
+  }
+}
+class PDFWorkerStreamRangeReader {
+  constructor(e, t, a) {
+    this._msgHandler = a;
+    this.onProgress = null;
+    const r = this._msgHandler.sendWithStream("GetRangeReader", {
+      begin: e,
+      end: t
+    });
+    this._reader = r.getReader();
+  }
+  get isStreamingSupported() {
+    return !1;
+  }
+  async read() {
+    const {
+      value: e,
+      done: t
+    } = await this._reader.read();
+    return t ? {
+      value: void 0,
+      done: !0
+    } : {
+      value: e.buffer,
+      done: !1
+    };
+  }
+  cancel(e) {
+    this._reader.cancel(e);
+  }
+}
+class WorkerTask {
+  constructor(e) {
+    this.name = e;
+    this.terminated = !1;
+    this._capability = Promise.withResolvers();
+  }
+  get finished() {
+    return this._capability.promise;
+  }
+  finish() {
+    this._capability.resolve();
+  }
+  terminate() {
+    this.terminated = !0;
+  }
+  ensureNotTerminated() {
+    if (this.terminated) throw new Error("Worker task was terminated");
+  }
+}
+class WorkerMessageHandler {
+  static {
+    "undefined" == typeof window && !e && "undefined" != typeof self && "function" == typeof self.postMessage && "onmessage" in self && this.initializeFromPort(self);
+  }
+  static setup(e, t) {
+    let a = !1;
+    e.on("test", t => {
+      if (!a) {
+        a = !0;
+        e.send("test", t instanceof Uint8Array);
+      }
+    });
+    e.on("configure", e => {
+      !function setVerbosityLevel(e) {
+        Number.isInteger(e) && (Kt = e);
+      }(e.verbosity);
+    });
+    e.on("GetDocRequest", e => this.createDocumentHandler(e, t));
+  }
+  static createDocumentHandler(e, t) {
+    let a,
+      r = !1,
+      i = null;
+    const n = new Set(),
+      s = getVerbosityLevel(),
+      {
+        docId: o,
+        apiVersion: c
+      } = e,
+      l = "5.4.296";
+    if (c !== l) throw new Error(`The API version "${c}" does not match the Worker version "${l}".`);
+    const buildMsg = (e, t) => `The \`${e}.prototype\` contains unexpected enumerable property "${t}", thus breaking e.g. \`for...in\` iteration of ${e}s.`;
+    for (const e in {}) throw new Error(buildMsg("Object", e));
+    for (const e in []) throw new Error(buildMsg("Array", e));
+    const h = o + "_worker";
+    let u = new MessageHandler(h, o, t);
+    function ensureNotTerminated() {
+      if (r) throw new Error("Worker was terminated");
+    }
+    function startWorkerTask(e) {
+      n.add(e);
+    }
+    function finishWorkerTask(e) {
+      e.finish();
+      n.delete(e);
+    }
+    async function loadDocument(e) {
+      await a.ensureDoc("checkHeader");
+      await a.ensureDoc("parseStartXRef");
+      await a.ensureDoc("parse", [e]);
+      await a.ensureDoc("checkFirstPage", [e]);
+      await a.ensureDoc("checkLastPage", [e]);
+      const t = await a.ensureDoc("isPureXfa");
+      if (t) {
+        const e = new WorkerTask("loadXfaResources");
+        startWorkerTask(e);
+        await a.ensureDoc("loadXfaResources", [u, e]);
+        finishWorkerTask(e);
+      }
+      const [r, i] = await Promise.all([a.ensureDoc("numPages"), a.ensureDoc("fingerprints")]);
+      return {
+        numPages: r,
+        fingerprints: i,
+        htmlForXfa: t ? await a.ensureDoc("htmlForXfa") : null
+      };
+    }
+    function setupDoc(e) {
+      function onSuccess(e) {
+        ensureNotTerminated();
+        u.send("GetDoc", {
+          pdfInfo: e
+        });
+      }
+      function onFailure(e) {
+        ensureNotTerminated();
+        if (e instanceof PasswordException) {
+          const t = new WorkerTask(`PasswordException: response ${e.code}`);
+          startWorkerTask(t);
+          u.sendWithPromise("PasswordRequest", e).then(function ({
+            password: e
+          }) {
+            finishWorkerTask(t);
+            a.updatePassword(e);
+            pdfManagerReady();
+          }).catch(function () {
+            finishWorkerTask(t);
+            u.send("DocException", e);
+          });
+        } else u.send("DocException", wrapReason(e));
+      }
+      function pdfManagerReady() {
+        ensureNotTerminated();
+        loadDocument(!1).then(onSuccess, function (e) {
+          ensureNotTerminated();
+          e instanceof XRefParseException ? a.requestLoadedStream().then(function () {
+            ensureNotTerminated();
+            loadDocument(!0).then(onSuccess, onFailure);
+          }) : onFailure(e);
+        });
+      }
+      ensureNotTerminated();
+      (async function getPdfManager({
+        data: e,
+        password: t,
+        disableAutoFetch: a,
+        rangeChunkSize: r,
+        length: n,
+        docBaseUrl: s,
+        enableXfa: c,
+        evaluatorOptions: l
+      }) {
+        const h = {
+          source: null,
+          disableAutoFetch: a,
+          docBaseUrl: s,
+          docId: o,
+          enableXfa: c,
+          evaluatorOptions: l,
+          handler: u,
+          length: n,
+          password: t,
+          rangeChunkSize: r
+        };
+        if (e) {
+          h.source = e;
+          return new LocalPdfManager(h);
+        }
+        const d = new PDFWorkerStream(u),
+          f = d.getFullReader(),
+          g = Promise.withResolvers();
+        let p,
+          m = [],
+          b = 0;
+        f.headersReady.then(function () {
+          if (f.isRangeSupported) {
+            h.source = d;
+            h.length = f.contentLength;
+            h.disableAutoFetch ||= f.isStreamingSupported;
+            p = new NetworkPdfManager(h);
+            for (const e of m) p.sendProgressiveData(e);
+            m = [];
+            g.resolve(p);
+            i = null;
+          }
+        }).catch(function (e) {
+          g.reject(e);
+          i = null;
+        });
+        new Promise(function (e, t) {
+          const readChunk = function ({
+            value: e,
+            done: a
+          }) {
+            try {
+              ensureNotTerminated();
+              if (a) {
+                if (!p) {
+                  const e = arrayBuffersToBytes(m);
+                  m = [];
+                  n && e.length !== n && warn("reported HTTP length is different from actual");
+                  h.source = e;
+                  p = new LocalPdfManager(h);
+                  g.resolve(p);
+                }
+                i = null;
+                return;
+              }
+              b += e.byteLength;
+              f.isStreamingSupported || u.send("DocProgress", {
+                loaded: b,
+                total: Math.max(b, f.contentLength || 0)
+              });
+              p ? p.sendProgressiveData(e) : m.push(e);
+              f.read().then(readChunk, t);
+            } catch (e) {
+              t(e);
+            }
+          };
+          f.read().then(readChunk, t);
+        }).catch(function (e) {
+          g.reject(e);
+          i = null;
+        });
+        i = e => {
+          d.cancelAllRequests(e);
+        };
+        return g.promise;
+      })(e).then(function (e) {
+        if (r) {
+          e.terminate(new AbortException("Worker was terminated."));
+          throw new Error("Worker was terminated");
+        }
+        a = e;
+        a.requestLoadedStream(!0).then(e => {
+          u.send("DataLoaded", {
+            length: e.bytes.byteLength
+          });
+        });
+      }).then(pdfManagerReady, onFailure);
+    }
+    u.on("GetPage", function (e) {
+      return a.getPage(e.pageIndex).then(function (e) {
+        return Promise.all([a.ensure(e, "rotate"), a.ensure(e, "ref"), a.ensure(e, "userUnit"), a.ensure(e, "view")]).then(function ([e, t, a, r]) {
+          return {
+            rotate: e,
+            ref: t,
+            refStr: t?.toString() ?? null,
+            userUnit: a,
+            view: r
+          };
+        });
+      });
+    });
+    u.on("GetPageIndex", function (e) {
+      const t = Ref.get(e.num, e.gen);
+      return a.ensureCatalog("getPageIndex", [t]);
+    });
+    u.on("GetDestinations", function (e) {
+      return a.ensureCatalog("destinations");
+    });
+    u.on("GetDestination", function (e) {
+      return a.ensureCatalog("getDestination", [e.id]);
+    });
+    u.on("GetPageLabels", function (e) {
+      return a.ensureCatalog("pageLabels");
+    });
+    u.on("GetPageLayout", function (e) {
+      return a.ensureCatalog("pageLayout");
+    });
+    u.on("GetPageMode", function (e) {
+      return a.ensureCatalog("pageMode");
+    });
+    u.on("GetViewerPreferences", function (e) {
+      return a.ensureCatalog("viewerPreferences");
+    });
+    u.on("GetOpenAction", function (e) {
+      return a.ensureCatalog("openAction");
+    });
+    u.on("GetAttachments", function (e) {
+      return a.ensureCatalog("attachments");
+    });
+    u.on("GetDocJSActions", function (e) {
+      return a.ensureCatalog("jsActions");
+    });
+    u.on("GetPageJSActions", function ({
+      pageIndex: e
+    }) {
+      return a.getPage(e).then(e => a.ensure(e, "jsActions"));
+    });
+    u.on("GetAnnotationsByType", async function ({
+      types: e,
+      pageIndexesToSkip: t
+    }) {
+      const [r, i] = await Promise.all([a.ensureDoc("numPages"), a.ensureDoc("annotationGlobals")]);
+      if (!i) return null;
+      const n = [],
+        s = [];
+      let o = null;
+      try {
+        for (let c = 0, l = r; c < l; c++) if (!t?.has(c)) {
+          if (!o) {
+            o = new WorkerTask("GetAnnotationsByType");
+            startWorkerTask(o);
+          }
+          n.push(a.getPage(c).then(async t => t && t.collectAnnotationsByType(u, o, e, s, i) || []));
+        }
+        await Promise.all(n);
+        return (await Promise.all(s)).filter(e => !!e);
+      } finally {
+        o && finishWorkerTask(o);
+      }
+    });
+    u.on("GetOutline", function (e) {
+      return a.ensureCatalog("documentOutline");
+    });
+    u.on("GetOptionalContentConfig", function (e) {
+      return a.ensureCatalog("optionalContentConfig");
+    });
+    u.on("GetPermissions", function (e) {
+      return a.ensureCatalog("permissions");
+    });
+    u.on("GetMetadata", function (e) {
+      return Promise.all([a.ensureDoc("documentInfo"), a.ensureCatalog("metadata")]);
+    });
+    u.on("GetMarkInfo", function (e) {
+      return a.ensureCatalog("markInfo");
+    });
+    u.on("GetData", function (e) {
+      return a.requestLoadedStream().then(e => e.bytes);
+    });
+    u.on("GetAnnotations", function ({
+      pageIndex: e,
+      intent: t
+    }) {
+      return a.getPage(e).then(function (a) {
+        const r = new WorkerTask(`GetAnnotations: page ${e}`);
+        startWorkerTask(r);
+        return a.getAnnotationsData(u, r, t).then(e => {
+          finishWorkerTask(r);
+          return e;
+        }, e => {
+          finishWorkerTask(r);
+          throw e;
+        });
+      });
+    });
+    u.on("GetFieldObjects", function (e) {
+      return a.ensureDoc("fieldObjects").then(e => e?.allFields || null);
+    });
+    u.on("HasJSActions", function (e) {
+      return a.ensureDoc("hasJSActions");
+    });
+    u.on("GetCalculationOrderIds", function (e) {
+      return a.ensureDoc("calculationOrderIds");
+    });
+    u.on("SaveDocument", async function ({
+      isPureXfa: e,
+      numPages: t,
+      annotationStorage: r,
+      filename: i
+    }) {
+      const n = [a.requestLoadedStream(), a.ensureCatalog("acroForm"), a.ensureCatalog("acroFormRef"), a.ensureDoc("startXRef"), a.ensureDoc("xref"), a.ensureCatalog("structTreeRoot")],
+        s = new RefSetCache(),
+        o = [],
+        c = e ? null : getNewAnnotationsMap(r),
+        [l, h, d, f, g, p] = await Promise.all(n),
+        m = g.trailer.getRaw("Root") || null;
+      let b;
+      if (c) {
+        p ? (await p.canUpdateStructTree({
+          pdfManager: a,
+          newAnnotationsByPage: c
+        })) && (b = p) : (await StructTreeRoot.canCreateStructureTree({
+          catalogRef: m,
+          pdfManager: a,
+          newAnnotationsByPage: c
+        })) && (b = null);
+        const e = AnnotationFactory.generateImages(r.values(), g, a.evaluatorOptions.isOffscreenCanvasSupported),
+          t = void 0 === b ? o : [];
+        for (const [r, i] of c) t.push(a.getPage(r).then(t => {
+          const a = new WorkerTask(`Save (editor): page ${r}`);
+          startWorkerTask(a);
+          return t.saveNewAnnotations(u, a, i, e, s).finally(function () {
+            finishWorkerTask(a);
+          });
+        }));
+        null === b ? o.push(Promise.all(t).then(async () => {
+          await StructTreeRoot.createStructureTree({
+            newAnnotationsByPage: c,
+            xref: g,
+            catalogRef: m,
+            pdfManager: a,
+            changes: s
+          });
+        })) : b && o.push(Promise.all(t).then(async () => {
+          await b.updateStructureTree({
+            newAnnotationsByPage: c,
+            pdfManager: a,
+            changes: s
+          });
+        }));
+      }
+      if (e) o.push(a.ensureDoc("serializeXfaData", [r]));else for (let e = 0; e < t; e++) o.push(a.getPage(e).then(function (t) {
+        const a = new WorkerTask(`Save: page ${e}`);
+        startWorkerTask(a);
+        return t.save(u, a, r, s).finally(function () {
+          finishWorkerTask(a);
+        });
+      }));
+      const y = await Promise.all(o);
+      let w = null;
+      if (e) {
+        w = y[0];
+        if (!w) return l.bytes;
+      } else if (0 === s.size) return l.bytes;
+      const x = d && h instanceof Dict && s.values().some(e => e.needAppearances),
+        S = h instanceof Dict && h.get("XFA") || null;
+      let k = null,
+        C = !1;
+      if (Array.isArray(S)) {
+        for (let e = 0, t = S.length; e < t; e += 2) if ("datasets" === S[e]) {
+          k = S[e + 1];
+          C = !0;
+        }
+        null === k && (k = g.getNewTemporaryRef());
+      } else S && warn("Unsupported XFA type.");
+      let v = Object.create(null);
+      if (g.trailer) {
+        const e = new Map(),
+          t = g.trailer.get("Info") || null;
+        if (t instanceof Dict) for (const [a, r] of t) "string" == typeof r && e.set(a, stringToPDFString(r));
+        v = {
+          rootRef: m,
+          encryptRef: g.trailer.getRaw("Encrypt") || null,
+          newRef: g.getNewTemporaryRef(),
+          infoRef: g.trailer.getRaw("Info") || null,
+          infoMap: e,
+          fileIds: g.trailer.get("ID") || null,
+          startXRef: f,
+          filename: i
+        };
+      }
+      return incrementalUpdate({
+        originalData: l.bytes,
+        xrefInfo: v,
+        changes: s,
+        xref: g,
+        hasXfa: !!S,
+        xfaDatasetsRef: k,
+        hasXfaDatasetsEntry: C,
+        needAppearances: x,
+        acroFormRef: d,
+        acroForm: h,
+        xfaData: w,
+        useXrefStream: isDict(g.topDict, "XRef")
+      }).finally(() => {
+        g.resetNewTemporaryRef();
+      });
+    });
+    u.on("GetOperatorList", function (e, t) {
+      const r = e.pageIndex;
+      a.getPage(r).then(function (a) {
+        const i = new WorkerTask(`GetOperatorList: page ${r}`);
+        startWorkerTask(i);
+        const n = s >= ne ? Date.now() : 0;
+        a.getOperatorList({
+          handler: u,
+          sink: t,
+          task: i,
+          intent: e.intent,
+          cacheKey: e.cacheKey,
+          annotationStorage: e.annotationStorage,
+          modifiedIds: e.modifiedIds
+        }).then(function (e) {
+          finishWorkerTask(i);
+          n && info(`page=${r + 1} - getOperatorList: time=${Date.now() - n}ms, len=${e.length}`);
+          t.close();
+        }, function (e) {
+          finishWorkerTask(i);
+          i.terminated || t.error(e);
+        });
+      });
+    });
+    u.on("GetTextContent", function (e, t) {
+      const {
+        pageIndex: r,
+        includeMarkedContent: i,
+        disableNormalization: n
+      } = e;
+      a.getPage(r).then(function (e) {
+        const a = new WorkerTask("GetTextContent: page " + r);
+        startWorkerTask(a);
+        const o = s >= ne ? Date.now() : 0;
+        e.extractTextContent({
+          handler: u,
+          task: a,
+          sink: t,
+          includeMarkedContent: i,
+          disableNormalization: n
+        }).then(function () {
+          finishWorkerTask(a);
+          o && info(`page=${r + 1} - getTextContent: time=` + (Date.now() - o) + "ms");
+          t.close();
+        }, function (e) {
+          finishWorkerTask(a);
+          a.terminated || t.error(e);
+        });
+      });
+    });
+    u.on("GetStructTree", function (e) {
+      return a.getPage(e.pageIndex).then(e => a.ensure(e, "getStructTree"));
+    });
+    u.on("FontFallback", function (e) {
+      return a.fontFallback(e.id, u);
+    });
+    u.on("Cleanup", function (e) {
+      return a.cleanup(!0);
+    });
+    u.on("Terminate", function (e) {
+      r = !0;
+      const t = [];
+      if (a) {
+        a.terminate(new AbortException("Worker was terminated."));
+        const e = a.cleanup();
+        t.push(e);
+        a = null;
+      } else clearGlobalCaches();
+      i?.(new AbortException("Worker was terminated."));
+      for (const e of n) {
+        t.push(e.finished);
+        e.terminate();
+      }
+      return Promise.all(t).then(function () {
+        u.destroy();
+        u = null;
+      });
+    });
+    u.on("Ready", function (t) {
+      setupDoc(e);
+      e = null;
+    });
+    return h;
+  }
+  static initializeFromPort(e) {
+    const t = new MessageHandler("worker", "main", e);
+    this.setup(t, e);
+    t.send("ready", null);
+  }
+}
+globalThis.pdfjsWorker = {
+  WorkerMessageHandler
+};
+export { WorkerMessageHandler };
+!function () {
+  try {
+    var e = "undefined" != typeof window ? window : "undefined" != typeof global ? global : "undefined" != typeof globalThis ? globalThis : "undefined" != typeof self ? self : {},
+      n = new e.Error().stack;
+    n && (e._sentryDebugIds = e._sentryDebugIds || {}, e._sentryDebugIds[n] = "f99f5cb8-8e18-557f-b01b-2b91957db966");
+  } catch (e) {}
+}();

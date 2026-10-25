@@ -1,0 +1,10 @@
+NOo,
+  OOo,
+  gae,
+  rGh,
+  sGh,
+  oGh,
+  aGh,
+  cGh,
+  XZ,
+  kor

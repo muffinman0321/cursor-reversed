@@ -1,0 +1,13 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+import { formDataPolicyName as tspFormDataPolicyName, formDataPolicy as tspFormDataPolicy, } from "@typespec/ts-http-runtime/internal/policies";
+/**
+ * The programmatic identifier of the formDataPolicy.
+ */
+export const formDataPolicyName = tspFormDataPolicyName;
+/**
+ * A policy that encodes FormData on the request into the body.
+ */
+export function formDataPolicy() {
+    return tspFormDataPolicy();
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@azure/core-rest-pipeline/dist/esm/policies/formDataPolicy.js.map

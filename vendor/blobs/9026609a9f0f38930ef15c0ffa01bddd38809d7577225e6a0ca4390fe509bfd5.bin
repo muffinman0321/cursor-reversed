@@ -1,0 +1,6 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.umask = void 0;
+// separate file so I stop getting nagged in vim about deprecated API.
+const umask = () => process.umask();
+exports.umask = umask;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/tar/dist/commonjs/process-umask.js.map

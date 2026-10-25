@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/markdown-math/dist/extension.js",
+  "entry": "src/extensions/extension-cf2a2ef3/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "e649b3a8c213d5b0d1090f131ffd9c65f07a12c9df38fe1e1de9b211b4465581",
+  "unitCount": 38,
+  "maxUnitBytes": 36857,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/extension-cf2a2ef3/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

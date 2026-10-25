@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ms-vscode.js-debug/src/watchdog.js",
+  "entry": "src/extensions/watchdog-681e22a1/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "c6c76a409dfd54380fdb54be0e9cc806939b760bbc60c32afdfeb182cd986f84",
+  "unitCount": 15,
+  "maxUnitBytes": 36746,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/watchdog-681e22a1/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

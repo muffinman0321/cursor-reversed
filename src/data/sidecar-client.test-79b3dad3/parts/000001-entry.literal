@@ -1,0 +1,1309 @@
+import { spawn } from "node:child_process";
+import { writeFileSync } from "node:fs";
+import {
+	chmod,
+	copyFile,
+	lstat,
+	mkdir,
+	mkdtemp,
+	rm,
+	symlink,
+	writeFile,
+} from "node:fs/promises";
+import { createServer, type Server, type Socket } from "node:net";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { runInNewContext } from "node:vm";
+import {
+	CompanionSidecarToolCallSchema,
+	RemoteSidecarToolCallSchema,
+	SIDECAR_PROTOCOL_MAJOR,
+	SidecarRequestSchema,
+	type CompanionSidecarToolCall,
+	type RemoteSidecarToolCall,
+	type SidecarRequest,
+} from "@anysphere/computer-use/protocol";
+import {
+	type Context,
+	createContext,
+	type LogEntry,
+	loggerKey,
+} from "@anysphere/context";
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import {
+	MAC_PROCESS_PATH_SCRIPT,
+	MacComputerUseRPCClient,
+} from "./sidecar-client";
+import {
+	SIDECAR_INSTALL_LOCK_NAME,
+	withSidecarInstallLock,
+} from "../common/sidecar-install-lock";
+import { macSidecarInstallLockOptions } from "./install-lock";
+import { MacRPCProtocol, MacRPCProtocolError } from "./rpc-codec";
+import { MAC_DEV_HELPER_IDENTITY, MAC_HELPER_IDENTITY } from "./helper-discovery";
+import {
+	conversationIdKey,
+	type ComputerUseClick,
+} from "../types";
+
+const successfulResult = {
+	message: "ok",
+	isError: false,
+};
+const UUID_V4 =
+	/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+const TEST_SESSION_ID = "11111111-1111-4111-8111-111111111111";
+const START_RESPONSE = `${JSON.stringify({
+	id: 1,
+	ok: true,
+	sessionId: TEST_SESSION_ID,
+})}\n`;
+
+/** Contract-valid service.json content with test-supplied fields on top. */
+function serviceStateJson(fields: Record<string, unknown>): string {
+	return JSON.stringify({
+		pid: 4242,
+		transport: "unix-json-rpc",
+		updatedAt: 0,
+		protocolMajor: SIDECAR_PROTOCOL_MAJOR,
+		...fields,
+	});
+}
+
+const clickArgs = {
+	coordinate: { x: 10, y: 20 },
+	button: "left",
+	count: 1,
+} satisfies ComputerUseClick;
+
+interface SocketFixture {
+	server: Server;
+	socketPath: string;
+}
+
+interface WireContractCase {
+	description: string;
+	invoke: (client: MacComputerUseRPCClient, ctx: Context) => Promise<unknown>;
+	name: string;
+	arguments: Record<string, unknown>;
+	requiresSession?: true;
+}
+
+const wireContractCases: WireContractCase[] = [
+	{
+		description: "screenshot",
+		invoke: (client, ctx) => client.screenshot(ctx),
+		name: "computer_use_screenshot",
+		arguments: {},
+	},
+	{
+		description: "click",
+		invoke: (client, ctx) =>
+			client.click(ctx, {
+				coordinate: { x: 11, y: 12 },
+				button: "right",
+				count: 2,
+			}),
+		name: "computer_use_click",
+		arguments: {
+			x: 11,
+			y: 12,
+			button: "right",
+			count: 2,
+		},
+		requiresSession: true,
+	},
+	{
+		description: "scroll",
+		invoke: (client, ctx) =>
+			client.scroll(ctx, {
+				coordinate: { x: 21, y: 22 },
+				direction: "left",
+				amount: 4,
+			}),
+		name: "computer_use_scroll",
+		arguments: {
+			x: 21,
+			y: 22,
+			direction: "left",
+			amount: 4,
+		},
+		requiresSession: true,
+	},
+	{
+		description: "move",
+		invoke: (client, ctx) =>
+			client.move(ctx, { x: 31, y: 32 }),
+		name: "computer_use_mouse_move",
+		arguments: { x: 31, y: 32 },
+		requiresSession: true,
+	},
+	{
+		description: "drag",
+		invoke: (client, ctx) =>
+			client.drag(ctx, {
+				button: "left",
+				path: [
+					{ x: 41, y: 42 },
+					{ x: 43, y: 44 },
+				],
+			}),
+		name: "computer_use_drag",
+		arguments: {
+			button: "left",
+			path: [
+				{ x: 41, y: 42 },
+				{ x: 43, y: 44 },
+			],
+		},
+		requiresSession: true,
+	},
+	{
+		description: "type text",
+		invoke: (client, ctx) =>
+			client.typeText(ctx, "hello"),
+		name: "computer_use_typing",
+		arguments: { value: "hello" },
+		requiresSession: true,
+	},
+	{
+		description: "press key",
+		invoke: (client, ctx) =>
+			client.pressKey(ctx, "Return"),
+		name: "computer_use_press_key",
+		arguments: { key: "Return" },
+		requiresSession: true,
+	},
+];
+
+async function listen(
+	directory: string,
+	onConnection: (socket: Socket) => void
+): Promise<SocketFixture> {
+	const socketPath = join(directory, `rpc-${crypto.randomUUID()}.sock`);
+	const server = createServer(onConnection);
+	await new Promise<void>((resolve, reject) => {
+		server.once("error", reject);
+		server.listen(socketPath, resolve);
+	});
+	return { server, socketPath };
+}
+
+async function closeServer(server: Server): Promise<void> {
+	await new Promise<void>(resolve => server.close(() => resolve()));
+}
+
+function readRequest(
+	socket: Socket,
+	response: (socket: Socket, requestLine: string) => void
+): void {
+	let request = "";
+	const onData = (chunk: Buffer): void => {
+		request += chunk.toString("utf8");
+		const newlineIndex = request.indexOf("\n");
+		if (newlineIndex >= 0) {
+			socket.off("data", onData);
+			response(socket, request.slice(0, newlineIndex));
+		}
+	};
+	socket.on("data", onData);
+}
+
+/** Every captured request must validate against the shared wire contract. */
+function parseCapturedRequest(requestLine: string): RemoteSidecarToolCall {
+	return RemoteSidecarToolCallSchema.parse(JSON.parse(requestLine));
+}
+
+function parseRequest(requestLine: string): SidecarRequest {
+	return SidecarRequestSchema.parse(JSON.parse(requestLine));
+}
+
+describe("macOS process path script", () => {
+	it("decodes the returned bytes without importing libproc", () => {
+		const reportedPath =
+			"/Users/arthur.lee/.cursor/computer-use-sidecar/55a8/Cursor Computer Üse.app/Contents/MacOS/CUCursorService";
+		const imports: string[] = [];
+		const dollar = {
+			NSMutableData: {
+				dataWithLength: (length: number) => ({
+					mutableBytes: new Uint8Array(length),
+				}),
+			},
+			NSData: {
+				dataWithBytesLength: (buffer: Uint8Array, length: number) =>
+					buffer.slice(0, length),
+			},
+			NSString: {
+				alloc: {
+					initWithDataEncoding: (bytes: Uint8Array) =>
+						Buffer.from(bytes).toString("utf8"),
+				},
+			},
+			NSUTF8StringEncoding: 4,
+			proc_pidpath: (
+				_pid: number,
+				_buffer: Uint8Array,
+				_length: number
+			): number => 0,
+		};
+		const ObjC = {
+			import: (framework: string): void => {
+				imports.push(framework);
+				if (framework !== "Foundation") {
+					throw new Error(`invalid framework: ${framework}`);
+				}
+			},
+			bindFunction: (): void => {
+				dollar.proc_pidpath = (_pid, buffer) => {
+					const bytes = Buffer.from(reportedPath, "utf8");
+					buffer.set(bytes);
+					return bytes.length;
+				};
+			},
+			unwrap: (value: unknown): unknown => value,
+		};
+
+		expect(
+			runInNewContext(`${MAC_PROCESS_PATH_SCRIPT}; run(["42"])`, {
+				ObjC,
+				$: dollar,
+			})
+		).toBe(reportedPath);
+		expect(imports).toEqual(["Foundation"]);
+	});
+});
+
+describe("MacComputerUseRPCClient", { concurrent: false }, () => {
+	let directory: string;
+	let executableDirectories: string[];
+	let servers: Server[];
+
+	beforeEach(async () => {
+		directory = await mkdtemp(join(tmpdir(), "sidecar-client-"));
+		executableDirectories = [];
+		servers = [];
+		process.env.CUA_APP_SUPPORT_DIR = directory;
+	});
+
+	afterEach(async () => {
+		delete process.env.CUA_APP_SUPPORT_DIR;
+		delete process.env.CUA_SERVICE_APP;
+		for (const server of servers) {
+			await closeServer(server);
+		}
+		await rm(directory, { recursive: true, force: true });
+		for (const executableDirectory of executableDirectories) {
+			await rm(executableDirectory, { recursive: true, force: true });
+		}
+	});
+
+	async function useSocket(
+		onRequest: (socket: Socket, requestLine: string) => void
+	): Promise<string> {
+		const fixture = await listen(directory, socket =>
+			readRequest(socket, onRequest)
+		);
+		servers.push(fixture.server);
+		await writeFile(
+			join(directory, "service.json"),
+			serviceStateJson({ rpcSocketPath: fixture.socketPath })
+		);
+		return fixture.socketPath;
+	}
+
+	/**
+	 * Fake helper app: env-override resolvable, with a CUCursorService
+	 * "binary" that rewrites service.json like the real
+	 * sidecar's startup does. Lives under node_modules/.cache, not tmpdir:
+	 * CI mounts tmpdir noexec (spawn EACCES), while node_modules provably
+	 * allows exec because vitest itself runs from node_modules/.bin.
+	 */
+	async function useFakeHelperApp(options: {
+		launchSocketPath?: string;
+		launchDelaySeconds?: number;
+	} = {}): Promise<(appPath: string) => void> {
+		const cacheRoot = join(process.cwd(), "node_modules", ".cache");
+		await mkdir(cacheRoot, { recursive: true });
+		const executableDirectory = await mkdtemp(join(cacheRoot, "cua-helper-"));
+		executableDirectories.push(executableDirectory);
+		const appPath = join(executableDirectory, "Cursor Computer Use.app");
+		await mkdir(join(appPath, "Contents", "MacOS"), { recursive: true });
+		const executablePath = join(
+			appPath,
+			"Contents",
+			"MacOS",
+			"CUCursorService"
+		);
+		const launchState = serviceStateJson({
+			rpcSocketPath: options.launchSocketPath ?? join(directory, "none.sock"),
+		});
+		await writeFile(
+			executablePath,
+			`#!/bin/sh\n${options.launchDelaySeconds === undefined ? "" : `sleep ${options.launchDelaySeconds}\n`}printf '%s' '${launchState}' > '${join(directory, "service.json")}'\n`
+		);
+		await chmod(executablePath, 0o755);
+		process.env.CUA_SERVICE_APP = appPath;
+		return () => {
+			spawn(executablePath, [], {
+				detached: true,
+				stdio: "ignore",
+			}).unref();
+		};
+	}
+
+	/** A stand-in running helper process that restart admission can inspect. */
+	async function spawnHelperProcess(processName = "CUCursorService"): Promise<{
+		pid: number;
+		exited: Promise<string | null>;
+		kill: () => void;
+		appPath: string;
+	}> {
+		const cacheRoot = join(process.cwd(), "node_modules", ".cache");
+		await mkdir(cacheRoot, { recursive: true });
+		const executableDirectory = await mkdtemp(join(cacheRoot, "cua-process-"));
+		executableDirectories.push(executableDirectory);
+		const appPath = join(executableDirectory, "Cursor Computer Use.app");
+		const macOSDirectory = join(appPath, "Contents", "MacOS");
+		await mkdir(macOSDirectory, { recursive: true });
+		await writeFile(
+			join(appPath, "Contents", "Info.plist"),
+			"<plist><dict><key>CFBundleShortVersionString</key><string>1.0.0</string></dict></plist>"
+		);
+		const executablePath = join(macOSDirectory, processName);
+		await copyFile("/bin/sleep", executablePath);
+		await chmod(executablePath, 0o755);
+		process.env.CUA_SERVICE_APP = appPath;
+		const child = spawn(executablePath, ["30"], { stdio: "ignore" });
+		const exited = new Promise<string | null>(resolve => {
+			child.once("exit", (_code, signal) => resolve(signal));
+		});
+		if (child.pid === undefined) {
+			throw new Error("failed to spawn the helper stand-in");
+		}
+		return {
+			pid: child.pid,
+			exited,
+			kill: () => child.kill("SIGKILL"),
+			appPath,
+		};
+	}
+
+	it("decodes a response fragmented across socket chunks", async () => {
+		await useSocket(connection => {
+			connection.write('{"id":1,"result":{"message":"');
+			connection.end('ok","isError":false}}\n');
+		});
+
+		await expect(
+			new MacComputerUseRPCClient("remote").screenshot(createContext())
+		).resolves.toEqual(successfulResult);
+	});
+
+	it("uses the first complete frame when multiple frames arrive together", async () => {
+		await useSocket(connection => {
+			connection.end(
+				`${JSON.stringify({ id: 1, result: successfulResult })}\nnot-json\n`
+			);
+		});
+
+		await expect(
+			new MacComputerUseRPCClient("remote").screenshot(createContext())
+		).resolves.toEqual(successfulResult);
+	});
+
+	it.each(
+		wireContractCases
+	)("maps the $description method to its exact wire contract", async testCase => {
+		let capturedRequest: RemoteSidecarToolCall | undefined;
+		await useSocket((connection, requestLine) => {
+			if (parseRequest(requestLine).method === "control/start") {
+				connection.end(START_RESPONSE);
+				return;
+			}
+			capturedRequest = parseCapturedRequest(requestLine);
+			connection.end(
+				`${JSON.stringify({ id: 1, result: successfulResult })}\n`
+			);
+		});
+
+		const client = new MacComputerUseRPCClient("remote");
+		if (testCase.requiresSession) {
+			await client.startControl(createContext());
+		}
+		await testCase.invoke(client, createContext());
+
+		expect(capturedRequest).toBeDefined();
+		expect({
+			name: capturedRequest?.name,
+			arguments: capturedRequest?.arguments,
+			mode: capturedRequest?.mode,
+		}).toEqual({
+			name: testCase.name,
+			arguments: testCase.arguments,
+			mode: "remote",
+		});
+		expect(
+			capturedRequest !== undefined && "sessionId" in capturedRequest
+		).toBe(testCase.requiresSession === true);
+		if (capturedRequest !== undefined && "sessionId" in capturedRequest) {
+			expect(capturedRequest.sessionId).toBe(TEST_SESSION_ID);
+		}
+		expect(capturedRequest?.requestID).toMatch(UUID_V4);
+		expect(capturedRequest?.timeoutSeconds).toBeGreaterThan(0);
+		expect(capturedRequest?.deadlineEpochSeconds).toBeGreaterThan(0);
+	});
+
+	// A check reports the state to the model; only a blocked action may ask
+	// for the permissions window.
+	it("reads permissions passively, says to go ahead with the action, and does not ask for the window", async () => {
+		let capturedMethod: string | undefined;
+		const observed: unknown[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				if (parseRequest(requestLine).method === "ping") {
+					connection.end('{"id":1,"ok":true}\n');
+					return;
+				}
+				capturedMethod = parseCapturedRequest(requestLine).method;
+				connection.end(
+					`${JSON.stringify({
+						id: 1,
+						result: {
+							message: "permissions",
+							isError: false,
+							structuredContent: {
+								tool: "computer_use_check_permissions",
+								status: "ok",
+								message: "permissions",
+								permissions: {
+									accessibilityTrusted: false,
+									screenRecordingGranted: true,
+									openedSettings: false,
+									missingPermissions: ["accessibility"],
+								},
+							},
+						},
+					})}\n`
+				);
+			});
+		});
+		servers.push(ready.server);
+		const baseLaunch = await useFakeHelperApp({
+			launchSocketPath: ready.socketPath,
+		});
+		let launches = 0;
+		const client = new MacComputerUseRPCClient(
+			"remote",
+			appPath => {
+				launches += 1;
+				baseLaunch(appPath);
+			},
+			status => {
+				observed.push(status);
+			}
+		);
+
+		const result = await client.checkPermissions(createContext());
+
+		expect(launches).toBe(1);
+		expect(capturedMethod).toBe("tools/call");
+		expect(observed).toEqual([]);
+		expect(result.message).toBe(
+			"permissions Go ahead with the Computer Use action the task needs; if a missing permission blocks it, the refusal says what the user has to do."
+		);
+		expect(result.structuredContent?.permissions).toMatchObject({
+			accessibilityTrusted: false,
+			screenRecordingGranted: true,
+			openedSettings: false,
+			missingPermissions: ["accessibility"],
+		});
+	});
+
+	it("does not replace a running helper during a passive status read", async () => {
+		const live = await listen(directory, socket => {
+			readRequest(socket, connection => {
+				connection.end(
+					'{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":false}}\n'
+				);
+			});
+		});
+		servers.push(live.server);
+		const running = await spawnHelperProcess();
+		try {
+			await writeFile(
+				join(directory, "service.json"),
+				serviceStateJson({
+					rpcSocketPath: live.socketPath,
+					pid: running.pid,
+				})
+			);
+
+			await new MacComputerUseRPCClient("remote").getPermissionStatus();
+
+			expect(() => process.kill(running.pid, 0)).not.toThrow();
+		} finally {
+			running.kill();
+		}
+	});
+
+	it("preflights a healthy granted sidecar without restarting it", async () => {
+		await useSocket(connection => {
+			connection.end(
+				'{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":true}}\n'
+			);
+		});
+		let launches = 0;
+
+		await new MacComputerUseRPCClient("remote", () => {
+			launches += 1;
+		}).preflight(createContext());
+
+		expect(launches).toBe(0);
+	});
+
+	// The first granted preflight opens a permissions/status RPC and caches the
+	// grant for the helper session, so the next preflights are answered without
+	// another probe: N preflighted tool calls now cost one probe, not N.
+	it("caches a granted preflight so later preflights send no probe", async () => {
+		let probes = 0;
+		await useSocket((connection, requestLine) => {
+			if (parseRequest(requestLine).method === "permissions/status") {
+				probes += 1;
+			}
+			connection.end(
+				'{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":true}}\n'
+			);
+		});
+		const client = new MacComputerUseRPCClient("remote");
+
+		for (let i = 0; i < 3; i++) {
+			await client.preflight(createContext());
+		}
+
+		expect(probes).toBe(1);
+	});
+
+	it("keeps a passive status read from launching a missing sidecar", async () => {
+		let launches = 0;
+		const client = new MacComputerUseRPCClient("remote", () => {
+			launches += 1;
+		});
+
+		await expect(client.getPermissionStatus()).rejects.toThrow(
+			"sidecar is not running"
+		);
+		expect(launches).toBe(0);
+	});
+
+	it.each([
+		{ name: "missing rendezvous", stale: false },
+		{ name: "dead stale rendezvous", stale: true },
+	])("launches the exact selected helper after a $name", async ({ stale }) => {
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				connection.end(
+					parseRequest(requestLine).method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":true}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		if (stale) {
+			await writeFile(
+				join(directory, "service.json"),
+				serviceStateJson({
+					pid: 999_999,
+					rpcSocketPath: join(directory, "stale.sock"),
+					updatedAt: 0,
+				})
+			);
+		}
+		const running = await spawnHelperProcess();
+		try {
+			const launchedPaths: string[] = [];
+			const publishState = (): void =>
+				writeFileSync(
+					join(directory, "service.json"),
+					serviceStateJson({
+						pid: running.pid,
+						rpcSocketPath: ready.socketPath,
+						updatedAt: 1,
+					})
+				);
+			const client = new MacComputerUseRPCClient(
+				"remote",
+				appPath => {
+					launchedPaths.push(appPath);
+					stale ? setTimeout(publishState, 25) : publishState();
+				},
+				undefined,
+				{ appPath: running.appPath, source: "download-cache", identity: MAC_HELPER_IDENTITY }
+			);
+			process.env.CUA_SERVICE_APP = "/changed-after-selection.app";
+
+			await client.getOrLaunchPermissionStatus(createContext());
+
+			expect(launchedPaths).toEqual([running.appPath]);
+		} finally {
+			running.kill();
+		}
+	});
+
+	it("reads the Dev helper's own rendezvous beside a live production helper", async () => {
+		const previousHome = process.env.HOME;
+		process.env.HOME = directory;
+		delete process.env.CUA_APP_SUPPORT_DIR;
+		const prod = await spawnHelperProcess("CUCursorService");
+		const dev = await spawnHelperProcess("CUCursorDevService");
+		const answer = (screenRecordingGranted: boolean) =>
+			listen(directory, socket => {
+				readRequest(socket, connection => {
+					connection.end(
+						`${JSON.stringify({ id: 1, permissionStatus: { accessibilityTrusted: true, screenRecordingGranted } })}\n`
+					);
+				});
+			});
+		const prodSocket = await answer(false);
+		const devSocket = await answer(true);
+		servers.push(prodSocket.server, devSocket.server);
+		for (const [identity, helper, socket] of [
+			[MAC_HELPER_IDENTITY, prod, prodSocket],
+			[MAC_DEV_HELPER_IDENTITY, dev, devSocket],
+		] as const) {
+			const supportDir = join(directory, "Library", "Application Support", identity.appSupportFolder);
+			await mkdir(supportDir, { recursive: true });
+			await writeFile(
+				join(supportDir, "service.json"),
+				serviceStateJson({ pid: helper.pid, rpcSocketPath: socket.socketPath })
+			);
+		}
+		try {
+			const client = new MacComputerUseRPCClient("remote", undefined, undefined, {
+				appPath: dev.appPath,
+				source: "dev-install",
+				identity: MAC_DEV_HELPER_IDENTITY,
+			});
+			await expect(client.getPermissionStatus()).resolves.toMatchObject({
+				screenRecordingGranted: true,
+			});
+		} finally {
+			process.env.HOME = previousHome;
+			prod.kill();
+			dev.kill();
+		}
+	});
+
+	it("excludes installation until downloaded-helper launch is identity-verified", async () => {
+		const running = await spawnHelperProcess();
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				connection.end(
+					parseRequest(requestLine).method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":true}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		let markLaunchStarted = (): void => {
+			throw new Error("launch did not start");
+		};
+		const launchStarted = new Promise<void>(resolve => {
+			markLaunchStarted = resolve;
+		});
+		const client = new MacComputerUseRPCClient(
+			"remote",
+			markLaunchStarted,
+			undefined,
+			{ appPath: running.appPath, source: "download-cache", identity: MAC_HELPER_IDENTITY }
+		);
+		try {
+			const status = client.getOrLaunchPermissionStatus(createContext());
+			await launchStarted;
+			let installerEntered = false;
+			await expect(
+				withSidecarInstallLock(dirname(running.appPath), async () => {
+					installerEntered = true;
+				})
+			).rejects.toThrow("Another Cursor window is installing");
+			expect(installerEntered).toBe(false);
+
+			await writeFile(
+				join(directory, "service.json"),
+				serviceStateJson({
+					pid: running.pid,
+					rpcSocketPath: ready.socketPath,
+					updatedAt: 1,
+				})
+			);
+			await status;
+			await withSidecarInstallLock(dirname(running.appPath), async () => {
+				installerEntered = true;
+			});
+			expect(installerEntered).toBe(true);
+		} finally {
+			running.kill();
+		}
+	});
+
+	it("leaves a fresh lock untouched for concurrent callers", async () => {
+		const installRoot = join(directory, "install-root");
+		const lockPath = join(installRoot, SIDECAR_INSTALL_LOCK_NAME);
+		await mkdir(lockPath, { recursive: true });
+		const results = await Promise.allSettled(
+			[1, 2].map(() =>
+				withSidecarInstallLock(
+					installRoot,
+					async () => undefined,
+					macSidecarInstallLockOptions()
+				)
+			)
+		);
+
+		expect(results.every(result => result.status === "rejected")).toBe(true);
+		expect((await lstat(lockPath)).isDirectory()).toBe(true);
+	});
+
+	it("uses the identity-verified socket when service state changes after ping", async () => {
+		let rogueRequests = 0;
+		const rogue = await listen(directory, socket => {
+			rogueRequests += 1;
+			socket.end(
+				'{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":false}}\n'
+			);
+		});
+		servers.push(rogue.server);
+		const running = await spawnHelperProcess();
+		const selected = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				if (parseRequest(requestLine).method === "ping") {
+					writeFileSync(
+						join(directory, "service.json"),
+						serviceStateJson({
+							pid: 999_999,
+							rpcSocketPath: rogue.socketPath,
+							updatedAt: 2,
+						})
+					);
+					connection.end('{"id":1,"ok":true}\n');
+					return;
+				}
+				connection.end(
+					'{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":false}}\n'
+				);
+			});
+		});
+		servers.push(selected.server);
+		try {
+			const client = new MacComputerUseRPCClient(
+				"remote",
+				() => {
+					writeFileSync(
+						join(directory, "service.json"),
+						serviceStateJson({
+							pid: running.pid,
+							rpcSocketPath: selected.socketPath,
+							updatedAt: 1,
+						})
+					);
+				},
+				undefined,
+				{ appPath: running.appPath, source: "download-cache", identity: MAC_HELPER_IDENTITY }
+			);
+
+			await expect(
+				client.getOrLaunchPermissionStatus(createContext())
+			).resolves.toEqual({
+				accessibilityTrusted: true,
+				screenRecordingGranted: false,
+			});
+			expect(rogueRequests).toBe(0);
+		} finally {
+			running.kill();
+		}
+	});
+
+	it("rejects passive status from a helper outside the selected app", async () => {
+		const unexpected = await spawnHelperProcess();
+		const selected = await spawnHelperProcess();
+		try {
+			await writeFile(
+				join(directory, "service.json"),
+				serviceStateJson({
+					pid: unexpected.pid,
+					rpcSocketPath: join(directory, "unexpected.sock"),
+				})
+			);
+			const client = new MacComputerUseRPCClient(
+				"remote",
+				undefined,
+				undefined,
+				{ appPath: selected.appPath, source: "download-cache", identity: MAC_HELPER_IDENTITY }
+			);
+
+			await expect(client.getPermissionStatus()).rejects.toThrow(
+				"unexpected app path"
+			);
+		} finally {
+			unexpected.kill();
+			selected.kill();
+		}
+	});
+
+	it("reads a conversation's companion preview from the running helper", async () => {
+		const frame = {
+			status: "ok",
+			appName: "TextEdit",
+			windows: [
+				{ windowId: 42, jpeg: "/9j/", width: 320, height: 200, windowTitle: "Untitled" },
+			],
+		};
+		const requests: SidecarRequest[] = [];
+		await useSocket((connection, requestLine) => {
+			requests.push(parseRequest(requestLine));
+			connection.end(`${JSON.stringify({ id: 1, payload: frame })}\n`);
+		});
+
+		await expect(
+			new MacComputerUseRPCClient("remote").companionPreview(TEST_SESSION_ID, {
+				maxWidth: 320,
+			})
+		).resolves.toEqual(frame);
+		expect(requests).toEqual([
+			{
+				id: 1,
+				method: "companion/preview",
+				sessionId: TEST_SESSION_ID,
+				arguments: { maxWidth: 320 },
+				deadlineEpochSeconds: expect.any(Number),
+			},
+		]);
+	});
+
+	it("asks the running helper to bring a conversation's window forward", async () => {
+		const requests: SidecarRequest[] = [];
+		await useSocket((connection, requestLine) => {
+			requests.push(parseRequest(requestLine));
+			connection.end(`${JSON.stringify({ id: 1, payload: { status: "ok" } })}\n`);
+		});
+
+		const client = new MacComputerUseRPCClient("remote");
+		await client.focusCompanionWindow(TEST_SESSION_ID);
+		await client.focusCompanionWindow(TEST_SESSION_ID, 42);
+		expect(requests).toEqual([
+			{
+				id: 1,
+				method: "companion/focus",
+				sessionId: TEST_SESSION_ID,
+				arguments: {},
+				deadlineEpochSeconds: expect.any(Number),
+			},
+			{
+				id: 1,
+				method: "companion/focus",
+				sessionId: TEST_SESSION_ID,
+				arguments: { windowId: 42 },
+				deadlineEpochSeconds: expect.any(Number),
+			},
+		]);
+	});
+
+	it("keeps a companion preview from launching a missing sidecar", async () => {
+		let launches = 0;
+		const client = new MacComputerUseRPCClient("remote", () => {
+			launches += 1;
+		});
+
+		await expect(client.companionPreview(TEST_SESSION_ID)).rejects.toThrow(
+			"sidecar is not running"
+		);
+		expect(launches).toBe(0);
+	});
+
+	it("checks each helper launch's identity once on the passive path", async () => {
+		// This test process stands in for the helper: the selected app's
+		// executable links to its Node binary.
+		const appPath = join(directory, "Cursor Computer Use.app");
+		const executablePath = join(
+			appPath,
+			"Contents",
+			"MacOS",
+			MAC_HELPER_IDENTITY.executableName
+		);
+		await mkdir(dirname(executablePath), { recursive: true });
+		await symlink(process.execPath, executablePath);
+		const live = await listen(directory, socket => {
+			readRequest(socket, connection => {
+				connection.end(`${JSON.stringify({ id: 1, payload: { status: "unavailable" } })}\n`);
+			});
+		});
+		servers.push(live.server);
+		const advertise = (pid: number, updatedAt = 1): Promise<void> =>
+			writeFile(
+				join(directory, "service.json"),
+				serviceStateJson({ pid, updatedAt, rpcSocketPath: live.socketPath })
+			);
+		const other = spawn("/bin/sleep", ["30"], { stdio: "ignore" });
+		if (other.pid === undefined) {
+			throw new Error("failed to spawn the other process");
+		}
+		const client = new MacComputerUseRPCClient("remote", undefined, undefined, {
+			appPath,
+			source: "download-cache",
+			identity: MAC_HELPER_IDENTITY,
+		});
+		try {
+			await advertise(process.pid);
+			await expect(client.companionPreview(TEST_SESSION_ID)).resolves.toEqual({
+				status: "unavailable",
+			});
+
+			await advertise(other.pid);
+			await expect(client.companionPreview(TEST_SESSION_ID)).rejects.toThrow(
+				"unexpected app path"
+			);
+
+			await advertise(999_999);
+			await expect(client.companionPreview(TEST_SESSION_ID)).rejects.toThrow(
+				"sidecar is not running"
+			);
+
+			// The app no longer matches this process, so only a skipped check
+			// lets the launch verified first answer again.
+			await rm(executablePath);
+			await symlink("/bin/sleep", executablePath);
+			await advertise(process.pid);
+			await expect(client.companionPreview(TEST_SESSION_ID)).resolves.toEqual({
+				status: "unavailable",
+			});
+
+			// A new launch that reuses the pid is checked again.
+			await advertise(process.pid, 2);
+			await expect(client.companionPreview(TEST_SESSION_ID)).rejects.toThrow(
+				"unexpected app path"
+			);
+		} finally {
+			other.kill("SIGKILL");
+		}
+	});
+
+	it("checks each helper launch's identity once for the permissions window's poll", async () => {
+		const appPath = join(directory, "Cursor Computer Use.app");
+		const executablePath = join(
+			appPath,
+			"Contents",
+			"MacOS",
+			MAC_HELPER_IDENTITY.executableName
+		);
+		await mkdir(dirname(executablePath), { recursive: true });
+		await symlink(process.execPath, executablePath);
+		const granted = { accessibilityTrusted: true, screenRecordingGranted: true };
+		const live = await listen(directory, socket => {
+			readRequest(socket, connection => {
+				connection.end(`${JSON.stringify({ id: 1, permissionStatus: granted })}\n`);
+			});
+		});
+		servers.push(live.server);
+		const advertise = (updatedAt: number): Promise<void> =>
+			writeFile(
+				join(directory, "service.json"),
+				serviceStateJson({ pid: process.pid, updatedAt, rpcSocketPath: live.socketPath })
+			);
+		const client = new MacComputerUseRPCClient(
+			"remote",
+			() => {
+				throw new Error("the poll launched a helper");
+			},
+			undefined,
+			{ appPath, source: "download-cache", identity: MAC_HELPER_IDENTITY }
+		);
+
+		await advertise(1);
+		await expect(client.getOrLaunchPermissionStatus(createContext())).resolves.toEqual(granted);
+
+		await rm(executablePath);
+		await symlink("/bin/sleep", executablePath);
+		await expect(client.getOrLaunchPermissionStatus(createContext())).resolves.toEqual(granted);
+
+		await advertise(2);
+		await expect(client.getOrLaunchPermissionStatus(createContext())).rejects.toThrow(
+			"different app path"
+		);
+	});
+
+	it.each([
+		{
+			name: "canonical executable from another app",
+			processName: "CUCursorService",
+			sameApp: false,
+		},
+		{
+			name: "legacy CUService from the selected downloaded app",
+			processName: "CUService",
+			sameApp: true,
+		},
+	])("refuses a $name", async ({ processName, sameApp }) => {
+		const running = await spawnHelperProcess(processName);
+		try {
+			await writeFile(
+				join(directory, "service.json"),
+				serviceStateJson({
+					rpcSocketPath: join(directory, "untrusted.sock"),
+					pid: running.pid,
+				})
+			);
+			let launches = 0;
+			const client = new MacComputerUseRPCClient(
+				"remote",
+				() => {
+					launches += 1;
+				},
+				undefined,
+				{
+					appPath: sameApp
+						? running.appPath
+						: join(directory, "selected.app"),
+					source: "download-cache",
+					identity: MAC_HELPER_IDENTITY,
+				}
+			);
+
+			await expect(client.screenshot(createContext())).rejects.toThrow(
+				"running from a different app path"
+			);
+			expect(launches).toBe(0);
+		} finally {
+			running.kill();
+		}
+	});
+
+	it("restarts once when the first preflight is missing and proceeds when fresh status grants", async () => {
+		let initialReads = 0;
+		await useSocket(connection => {
+			initialReads += 1;
+			connection.end(
+				'{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":true}}\n'
+			);
+		});
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const request = JSON.parse(requestLine) as { method?: string };
+				connection.end(
+					request.method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":true}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		const baseLaunch = await useFakeHelperApp({
+			launchSocketPath: ready.socketPath,
+			launchDelaySeconds: 0.1,
+		});
+		let launches = 0;
+		const client = new MacComputerUseRPCClient("remote", appPath => {
+			launches += 1;
+			baseLaunch(appPath);
+		});
+
+		await client.preflight(createContext());
+
+		expect(initialReads).toBe(1);
+		expect(launches).toBe(1);
+	});
+
+	it("restarts and routes true missing once, then blocks repeated preflights", async () => {
+		let initialReads = 0;
+		await useSocket(connection => {
+			initialReads += 1;
+			connection.end(
+				'{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":true}}\n'
+			);
+		});
+		const readyMethods: string[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const request = JSON.parse(requestLine) as { method?: string };
+				readyMethods.push(request.method ?? "");
+				connection.end(
+					request.method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":true}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		const baseLaunch = await useFakeHelperApp({
+			launchSocketPath: ready.socketPath,
+			launchDelaySeconds: 0.1,
+		});
+		const statuses: unknown[] = [];
+		let launches = 0;
+		const client = new MacComputerUseRPCClient(
+			"remote",
+			appPath => {
+				launches += 1;
+				baseLaunch(appPath);
+			},
+			status => {
+				statuses.push(status);
+			}
+		);
+
+		await expect(client.preflight(createContext())).rejects.toThrow(
+			"Computer Use requires Accessibility."
+		);
+		await expect(client.preflight(createContext())).rejects.toThrow(
+			"Computer Use requires Accessibility."
+		);
+		expect(statuses).toHaveLength(1);
+		expect(initialReads).toBe(1);
+		expect(launches).toBe(1);
+		expect(readyMethods).toEqual(["ping", "permissions/status"]);
+	});
+
+	// The permissions window is the only caller of a refresh and renders the
+	// status itself; reporting the denial would ask it to show itself again.
+	it("does not report a denied refresh to the permission router, but still blocks preflight", async () => {
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				connection.end(
+					parseRequest(requestLine).method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":false}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		const baseLaunch = await useFakeHelperApp({ launchSocketPath: ready.socketPath });
+		const statuses: unknown[] = [];
+		const client = new MacComputerUseRPCClient("remote", baseLaunch, status => {
+			statuses.push(status);
+		});
+
+		await expect(client.refreshPermissionEpisode(createContext())).resolves.toEqual({
+			accessibilityTrusted: false,
+			screenRecordingGranted: false,
+		});
+		await expect(client.preflight(createContext())).rejects.toThrow(
+			"requires Accessibility and Screen Recording"
+		);
+		expect(statuses).toEqual([]);
+	});
+
+	for (const testCase of [
+		{
+			name: "points a blocked action at the Enable Computer Use window once it opened",
+			opened: true,
+			refusal: "Waiting for the user to allow Computer Use in the Enable Computer Use window; tell the user, and retry after they allow it.",
+		},
+		{
+			name: "points a blocked action at System Settings when no window opened",
+			opened: false,
+			refusal: "Ask the user to turn both on for Cursor Computer Use in System Settings > Privacy & Security.",
+		},
+	]) {
+		it(testCase.name, async () => {
+			const ready = await listen(directory, socket => {
+				readRequest(socket, (connection, requestLine) => {
+					connection.end(
+						parseRequest(requestLine).method === "ping"
+							? '{"id":1,"ok":true}\n'
+							: '{"id":1,"permissionStatus":{"accessibilityTrusted":false,"screenRecordingGranted":false}}\n'
+					);
+				});
+			});
+			servers.push(ready.server);
+			const baseLaunch = await useFakeHelperApp({ launchSocketPath: ready.socketPath });
+			let reports = 0;
+			const client = new MacComputerUseRPCClient("remote", baseLaunch, () => {
+				reports += 1;
+				return testCase.opened;
+			});
+
+			await expect(client.preflight(createContext())).rejects.toThrow(testCase.refusal);
+			await expect(client.preflight(createContext())).rejects.toThrow(testCase.refusal);
+			expect(reports).toBe(1);
+		});
+	}
+
+	for (const testCase of [
+		{
+			name: "names only Accessibility when Screen Recording is granted",
+			status: { accessibilityTrusted: false, screenRecordingGranted: true },
+			refusal: "Computer Use requires Accessibility. Ask the user to turn it on",
+			missing: "Accessibility",
+		},
+		{
+			name: "names only Screen Recording when Accessibility is granted",
+			status: { accessibilityTrusted: true, screenRecordingGranted: false },
+			refusal: "Computer Use requires Screen Recording. Ask the user to turn it on",
+			missing: "Screen Recording",
+		},
+		{
+			name: "names both permissions when both are missing",
+			status: { accessibilityTrusted: false, screenRecordingGranted: false },
+			refusal: "Computer Use requires Accessibility and Screen Recording. Ask the user to turn both on",
+			missing: "Accessibility, Screen Recording",
+		},
+	]) {
+		it(`${testCase.name} in the refusal and logs the helper it checked`, async () => {
+			const ready = await listen(directory, socket => {
+				readRequest(socket, (connection, requestLine) => {
+					connection.end(
+						parseRequest(requestLine).method === "ping"
+							? '{"id":1,"ok":true}\n'
+							: `${JSON.stringify({ id: 1, permissionStatus: testCase.status })}\n`
+					);
+				});
+			});
+			servers.push(ready.server);
+			const baseLaunch = await useFakeHelperApp({ launchSocketPath: ready.socketPath });
+			const entries: LogEntry[] = [];
+			const ctx = createContext().with(loggerKey, {
+				log: (_ctx, entry) => entries.push(entry),
+			});
+			const client = new MacComputerUseRPCClient("remote", baseLaunch);
+
+			await expect(client.preflight(ctx)).rejects.toThrow(testCase.refusal);
+			await expect(client.preflight(ctx)).rejects.toThrow(testCase.refusal);
+			expect(
+				entries
+					.filter(entry => entry.message === "computer-use preflight found permissions missing")
+					.map(entry => entry.metadata)
+			).toEqual([
+				{
+					missing: testCase.missing,
+					helperPath: process.env.CUA_SERVICE_APP,
+					helperSource: "env-override",
+					helperPid: 4242,
+				},
+			]);
+		});
+	}
+
+	it("recognizes a relaunched rendezvous when only its timestamp changes", async () => {
+		const methods: string[] = [];
+		const ready = await listen(directory, socket => {
+			readRequest(socket, (connection, requestLine) => {
+				const request = JSON.parse(requestLine) as { method?: string };
+				methods.push(request.method ?? "");
+				connection.end(
+					request.method === "ping"
+						? '{"id":1,"ok":true}\n'
+						: '{"id":1,"permissionStatus":{"accessibilityTrusted":true,"screenRecordingGranted":true}}\n'
+				);
+			});
+		});
+		servers.push(ready.server);
+		const pid = 999_999;
+		await writeFile(
+			join(directory, "service.json"),
+			serviceStateJson({
+				pid,
+				rpcSocketPath: ready.socketPath,
+				updatedAt: 0,
+			})
+		);
+		await useFakeHelperApp();

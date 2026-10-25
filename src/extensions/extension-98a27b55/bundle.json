@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-computer-use/dist/extension.js",
+  "entry": "src/extensions/extension-98a27b55/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "abbceb84f5433c6ad274d0f70ca5187467f590467c98e083b1061d2bc9e04747",
+  "unitCount": 90,
+  "maxUnitBytes": 45072,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/extension-98a27b55/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

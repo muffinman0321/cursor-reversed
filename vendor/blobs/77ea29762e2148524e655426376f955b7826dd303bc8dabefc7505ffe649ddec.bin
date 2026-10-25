@@ -1,0 +1,22 @@
+version: 1
+policies:
+  - paths:
+      - "src/**/*[Cc]anvas*"
+    team: agent-harness
+    self_review: true
+
+  - paths:
+      - "src/agentStore*"
+      - "src/userAgentStore*"
+    team: cloud-harness
+    self_review: true
+    delegated_automations:
+      - name: "#cloud-pr-reviews triage"
+        id: https://cursor.com/automations/4eec0585-8f87-11f1-a7d1-d6b4613131ce
+      - name: "#cloud-pr-reviews triage in xai"
+        id: https://cursor.com/automations/16d723e1-9a7d-11f1-ba66-0e7d0216e441
+
+  - paths:
+      - .agentic-owners/**
+    team: agent-harness
+    human_review_required: true

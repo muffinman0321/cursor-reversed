@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/vs/workbench/contrib/webview/browser/pre/service-worker.js",
+  "entry": "src/core/service-worker-8b093a03/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "2ee31b6ade0a2f5f9ce12fc466818d87efa35a5b83d9c3d1e040f3107f0989c3",
+  "unitCount": 1,
+  "maxUnitBytes": 12460,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/service-worker-8b093a03/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

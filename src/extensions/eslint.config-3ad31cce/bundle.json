@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ms-vscode.js-debug-companion/eslint.config.mjs",
+  "entry": "src/extensions/eslint.config-3ad31cce/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "184306e5ed5ad6163ba5227cef3a99de3a7210ca03ae2a24b0f7f2530fd12064",
+  "unitCount": 1,
+  "maxUnitBytes": 168,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/eslint.config-3ad31cce/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

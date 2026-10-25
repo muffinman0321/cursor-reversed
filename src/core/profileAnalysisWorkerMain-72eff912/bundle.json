@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/vs/platform/profiling/electron-sandbox/profileAnalysisWorkerMain.js",
+  "entry": "src/core/profileAnalysisWorkerMain-72eff912/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "f673ec48ad67272c7211fa11dbe2c80498392057c373944d52373641cc36898f",
+  "unitCount": 6,
+  "maxUnitBytes": 36829,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/profileAnalysisWorkerMain-72eff912/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

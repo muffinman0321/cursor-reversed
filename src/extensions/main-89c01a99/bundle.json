@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-polyfills-remote/dist/main.js",
+  "entry": "src/extensions/main-89c01a99/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "9fe36fbdeb8fc217265e8f26d938a117325d7b3e182c681d400a55ff2e40fda0",
+  "unitCount": 16,
+  "maxUnitBytes": 36756,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/main-89c01a99/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

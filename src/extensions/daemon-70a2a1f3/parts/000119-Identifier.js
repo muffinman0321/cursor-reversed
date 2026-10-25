@@ -1,0 +1,1 @@
+require_sbcs_data_generated

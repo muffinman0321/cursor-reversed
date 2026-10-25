@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ms-vscode.vscode-js-profile-table/out/heapsnapshot-client.bundle.js",
+  "entry": "src/extensions/heapsnapshot-client.bundle-78441339/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "61cf9119bdef03c87dd511c1f1463ad5239751bc39533383b58261598c78b00a",
+  "unitCount": 14,
+  "maxUnitBytes": 34515,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/heapsnapshot-client.bundle-78441339/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

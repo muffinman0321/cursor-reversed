@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/extension-editing/dist/extensionEditingMain.js",
+  "entry": "src/extensions/extensionEditingMain-3a5b0027/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "526ca334131057f68fdae5cac7e7d2ae36fdf295361c3f30f4cd932626c89e33",
+  "unitCount": 39,
+  "maxUnitBytes": 48535,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/extensionEditingMain-3a5b0027/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

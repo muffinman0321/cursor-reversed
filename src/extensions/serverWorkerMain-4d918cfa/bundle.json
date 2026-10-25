@@ -1,0 +1,14 @@
+{
+  "target": "resources/app/extensions/markdown-language-features/dist/serverWorkerMain.js",
+  "entry": "src/extensions/serverWorkerMain-4d918cfa/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "f9f537f3c5b7d12f80b1bd9a2478ff55bd79e3fdf7a5bf1d3862aa281ad1b565",
+  "unitCount": 108,
+  "maxUnitBytes": 47484,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/serverWorkerMain-4d918cfa/index/0000.json",
+    "src/extensions/serverWorkerMain-4d918cfa/index/0001.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

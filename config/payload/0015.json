@@ -1,0 +1,1397 @@
+[
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/request/BaseAuthRequest.mjs",
+    "kind": "blob",
+    "chunks": [
+      "92b6910dbd2bff68d0a88891b296498d4493648567749fa3c0fca0f13f405ebe"
+    ],
+    "sha256": "92b6910dbd2bff68d0a88891b296498d4493648567749fa3c0fca0f13f405ebe",
+    "bytes": 1409
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/request/RequestParameterBuilder.mjs",
+    "kind": "blob",
+    "chunks": [
+      "747154424246206f018e33560f9d84fef3622bf4f2d444c78ee25bcde0ae0d72"
+    ],
+    "sha256": "747154424246206f018e33560f9d84fef3622bf4f2d444c78ee25bcde0ae0d72",
+    "bytes": 14584
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/request/ScopeSet.mjs",
+    "kind": "blob",
+    "chunks": [
+      "c5af7e0ccef78374101923ac9c68efa1b37feb1e42da1d7c2887633fa56a0b22"
+    ],
+    "sha256": "c5af7e0ccef78374101923ac9c68efa1b37feb1e42da1d7c2887633fa56a0b22",
+    "bytes": 7138
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/response/ResponseHandler.mjs",
+    "kind": "blob",
+    "chunks": [
+      "0b1e1da6e42daa6135d701fb204a788979b304820adb3fa628c17b26cca6ad0a"
+    ],
+    "sha256": "0b1e1da6e42daa6135d701fb204a788979b304820adb3fa628c17b26cca6ad0a",
+    "bytes": 20226
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/telemetry/performance/PerformanceClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "bd51a31e3196e8b646fb83b1d00ae734030125b340c23b67bbc8d40327f38b18"
+    ],
+    "sha256": "bd51a31e3196e8b646fb83b1d00ae734030125b340c23b67bbc8d40327f38b18",
+    "bytes": 20468
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/telemetry/performance/PerformanceEvent.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e57a900d205e315666f04a2f09f1096f9ab6badbe7b54e0100df3eb78f556997"
+    ],
+    "sha256": "e57a900d205e315666f04a2f09f1096f9ab6badbe7b54e0100df3eb78f556997",
+    "bytes": 1378
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/telemetry/performance/PerformanceEvents.mjs",
+    "kind": "blob",
+    "chunks": [
+      "377da4f3e7a6e48ba8a4b9a3aa82c122c6ce9e8b3dd0eae4465681c4bc46bc1e"
+    ],
+    "sha256": "377da4f3e7a6e48ba8a4b9a3aa82c122c6ce9e8b3dd0eae4465681c4bc46bc1e",
+    "bytes": 4055
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/telemetry/performance/StubPerformanceClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ee535c4e464f4efe4a2f4bfbf280a5f0209024367b54f4898bb481acbccbb34c"
+    ],
+    "sha256": "ee535c4e464f4efe4a2f4bfbf280a5f0209024367b54f4898bb481acbccbb34c",
+    "bytes": 1457
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/telemetry/server/ServerTelemetryManager.mjs",
+    "kind": "blob",
+    "chunks": [
+      "17c756c8b8858cc024531839f804eb9f6e298343dcc62c8dfef07538bf7b2e95"
+    ],
+    "sha256": "17c756c8b8858cc024531839f804eb9f6e298343dcc62c8dfef07538bf7b2e95",
+    "bytes": 10847
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/url/UrlString.mjs",
+    "kind": "blob",
+    "chunks": [
+      "eaf80d847a3af6e3038ca9ac263ea282d57e9d27a9b8072c0969eab7f30b7028"
+    ],
+    "sha256": "eaf80d847a3af6e3038ca9ac263ea282d57e9d27a9b8072c0969eab7f30b7028",
+    "bytes": 6000
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/utils/ClientAssertionUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "920a4b0b6f8b0e209155a8c02eb23d66f5d2b8c71f12e4498205bf8d29b4944d"
+    ],
+    "sha256": "920a4b0b6f8b0e209155a8c02eb23d66f5d2b8c71f12e4498205bf8d29b4944d",
+    "bytes": 591
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/utils/Constants.mjs",
+    "kind": "blob",
+    "chunks": [
+      "df10ef6e4b459e18279e8804d0d466eaad93b05ec851a702257acb43a0faad92"
+    ],
+    "sha256": "df10ef6e4b459e18279e8804d0d466eaad93b05ec851a702257acb43a0faad92",
+    "bytes": 11649
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/utils/FunctionWrappers.mjs",
+    "kind": "blob",
+    "chunks": [
+      "9cead4753d8165266a3729c6502a486f153ae1e5cf997597e8ac36d292235c6e"
+    ],
+    "sha256": "9cead4753d8165266a3729c6502a486f153ae1e5cf997597e8ac36d292235c6e",
+    "bytes": 3243
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/utils/ProtocolUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "5a1072980b2cdbc4937abffdfdda364f3f109fd03f19486d748469fd245b22f4"
+    ],
+    "sha256": "5a1072980b2cdbc4937abffdfdda364f3f109fd03f19486d748469fd245b22f4",
+    "bytes": 2468
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/utils/StringUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e475c8ffcb91b1f5e56ddfd65179b13497eb8ceef5515aaec4eaa3400da94aa7"
+    ],
+    "sha256": "e475c8ffcb91b1f5e56ddfd65179b13497eb8ceef5515aaec4eaa3400da94aa7",
+    "bytes": 2122
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/utils/TimeUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "740c1edbb5499afd8224d877445149a2f653b6a616a7750163d27aefa65f27e7"
+    ],
+    "sha256": "740c1edbb5499afd8224d877445149a2f653b6a616a7750163d27aefa65f27e7",
+    "bytes": 2441
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/dist-browser/utils/UrlUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "fd3a8d4000b6478c9e4b46f6ad40b4bd035328f04393c5a7e0a721e6f3b908c9"
+    ],
+    "sha256": "fd3a8d4000b6478c9e4b46f6ad40b4bd035328f04393c5a7e0a721e6f3b908c9",
+    "bytes": 4062
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/lib/index-browser.cjs",
+    "kind": "blob",
+    "chunks": [
+      "072e9f12caffaa32d5b01c710ae389e7ca332c783d1305f827b37028975b2172"
+    ],
+    "sha256": "072e9f12caffaa32d5b01c710ae389e7ca332c783d1305f827b37028975b2172",
+    "bytes": 27431
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/lib/index-node-BtcbvYTx.js",
+    "kind": "blob",
+    "chunks": [
+      "c8d742f01093d6195fda37da28cc561563cc55c1dfa16f0e0f5f144b4878eeea"
+    ],
+    "sha256": "c8d742f01093d6195fda37da28cc561563cc55c1dfa16f0e0f5f144b4878eeea",
+    "bytes": 317585
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/lib/index-node.cjs",
+    "kind": "blob",
+    "chunks": [
+      "651a0fd80aef90457129c97d4b0ef0053d83b52c30fb7b0e85c7a227fe3247e7"
+    ],
+    "sha256": "651a0fd80aef90457129c97d4b0ef0053d83b52c30fb7b0e85c7a227fe3247e7",
+    "bytes": 4420
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/lib/index.cjs",
+    "kind": "blob",
+    "chunks": [
+      "ea959d1f5dcd55e923faf2fc1e1167a59918e4ddb85a3485006797c5dc3eded1"
+    ],
+    "sha256": "ea959d1f5dcd55e923faf2fc1e1167a59918e4ddb85a3485006797c5dc3eded1",
+    "bytes": 4794
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/lib/package.json",
+    "kind": "blob",
+    "chunks": [
+      "fa6944a20ca5e6fbaf98fd202eb8c7004d5b4ab786e36b9ed02ee31dbe196c9f"
+    ],
+    "sha256": "fa6944a20ca5e6fbaf98fd202eb8c7004d5b4ab786e36b9ed02ee31dbe196c9f",
+    "bytes": 19
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/node/package.json",
+    "kind": "blob",
+    "chunks": [
+      "21d3fcee537c93ddd1d08640a870872e7c15a4678f4a9a9e4bd0514250460df0"
+    ],
+    "sha256": "21d3fcee537c93ddd1d08640a870872e7c15a4678f4a9a9e4bd0514250460df0",
+    "bytes": 114
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/types/index-browser.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "bc68f103a015e5cab08199cad1b308286da1e8acfe9a5cdd81f467e00d45ec7f"
+    ],
+    "sha256": "bc68f103a015e5cab08199cad1b308286da1e8acfe9a5cdd81f467e00d45ec7f",
+    "bytes": 36
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/types/index-node.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "7da3cbadd5feb76b561e7ad6147cd66390168f37580078d36161f4c9cb26a925"
+    ],
+    "sha256": "7da3cbadd5feb76b561e7ad6147cd66390168f37580078d36161f4c9cb26a925",
+    "bytes": 33
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-common/types/index.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "97e1818573679b5d3d697406abd3e5f1e9cd00da1f2783ab236912180462f5be"
+    ],
+    "sha256": "97e1818573679b5d3d697406abd3e5f1e9cd00da1f2783ab236912180462f5be",
+    "bytes": 28
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352"
+    ],
+    "sha256": "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352",
+    "bytes": 1066
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/package.json",
+    "kind": "blob",
+    "chunks": [
+      "9a069d65a7d385074eb9a3b62e6ffb7ec8dd69995aae3948ad62b7b57d96cf68"
+    ],
+    "sha256": "9a069d65a7d385074eb9a3b62e6ffb7ec8dd69995aae3948ad62b7b57d96cf68",
+    "bytes": 2597
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/index.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b810ed9536ce344f1ff594e2d846a048a4c5dda8dd44297710ad467ea5cd009b"
+    ],
+    "sha256": "b810ed9536ce344f1ff594e2d846a048a4c5dda8dd44297710ad467ea5cd009b",
+    "bytes": 1789
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/internals.mjs",
+    "kind": "blob",
+    "chunks": [
+      "37c373667eb570aea3ae6a28870f6d9bd011680b97e211d456a1c043ca26c7c8"
+    ],
+    "sha256": "37c373667eb570aea3ae6a28870f6d9bd011680b97e211d456a1c043ca26c7c8",
+    "bytes": 653
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/packageMetadata.mjs",
+    "kind": "blob",
+    "chunks": [
+      "f925bae667c45619f4788d1bb86920dfe0805547d0756cf50676ad5c8d44dc95"
+    ],
+    "sha256": "f925bae667c45619f4788d1bb86920dfe0805547d0756cf50676ad5c8d44dc95",
+    "bytes": 223
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/cache/CacheHelpers.mjs",
+    "kind": "blob",
+    "chunks": [
+      "fd37bd08b28f99939f1654b292522bcf440564fd103d6f007b69100ef069b4c0"
+    ],
+    "sha256": "fd37bd08b28f99939f1654b292522bcf440564fd103d6f007b69100ef069b4c0",
+    "bytes": 1412
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/cache/NodeStorage.mjs",
+    "kind": "blob",
+    "chunks": [
+      "c31dc90405e174d1304e934d727d594294eea7ed5dc61b9f5531e7a5f14567de"
+    ],
+    "sha256": "c31dc90405e174d1304e934d727d594294eea7ed5dc61b9f5531e7a5f14567de",
+    "bytes": 15293
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/cache/TokenCache.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ccc64301e6fc24ceed259057d7d650c02789991c2e193612d01958176f6d0bee"
+    ],
+    "sha256": "ccc64301e6fc24ceed259057d7d650c02789991c2e193612d01958176f6d0bee",
+    "bytes": 11570
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/cache/distributed/DistributedCachePlugin.mjs",
+    "kind": "blob",
+    "chunks": [
+      "6c9b7bf2c6f6ec7cf64f5a9c4d0250ad82f4e354af8f4ae6f9d5fda01cb12191"
+    ],
+    "sha256": "6c9b7bf2c6f6ec7cf64f5a9c4d0250ad82f4e354af8f4ae6f9d5fda01cb12191",
+    "bytes": 1791
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/cache/serializer/Deserializer.mjs",
+    "kind": "blob",
+    "chunks": [
+      "9a79a5f419b62cd124a26d00e129d885bd9649f7d0b893a18aab8b6fcfa97b88"
+    ],
+    "sha256": "9a79a5f419b62cd124a26d00e129d885bd9649f7d0b893a18aab8b6fcfa97b88",
+    "bytes": 7306
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/cache/serializer/Serializer.mjs",
+    "kind": "blob",
+    "chunks": [
+      "f834728f726e0f6e697fe57b68a894d885c2baab139e861d5808f30b3e2842ee"
+    ],
+    "sha256": "f834728f726e0f6e697fe57b68a894d885c2baab139e861d5808f30b3e2842ee",
+    "bytes": 5295
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/BaseClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "94fe91959cb650edb5bf277ecbf95c48e51952c672fb5f269cebdb747ceef57e"
+    ],
+    "sha256": "94fe91959cb650edb5bf277ecbf95c48e51952c672fb5f269cebdb747ceef57e",
+    "bytes": 3016
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ClientApplication.mjs",
+    "kind": "blob",
+    "chunks": [
+      "7cdb6f1dd64e49fc366d02199f3b37ce850ae62fe95074cd86bd2c9b764c1a1b"
+    ],
+    "sha256": "7cdb6f1dd64e49fc366d02199f3b37ce850ae62fe95074cd86bd2c9b764c1a1b",
+    "bytes": 20440
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ClientAssertion.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b55acd8817db1e314f96abad44f229cc2ff66bcb100b442e02cea288ce5a90e2"
+    ],
+    "sha256": "b55acd8817db1e314f96abad44f229cc2ff66bcb100b442e02cea288ce5a90e2",
+    "bytes": 6583
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ClientCredentialClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "9588129738ad014f4624c896d2a415cbd3bf2e5c3431a4db83d5e7ecebe0e1cf"
+    ],
+    "sha256": "9588129738ad014f4624c896d2a415cbd3bf2e5c3431a4db83d5e7ecebe0e1cf",
+    "bytes": 11280
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ConfidentialClientApplication.mjs",
+    "kind": "blob",
+    "chunks": [
+      "2744a91b691bda99d0c369fa32bf2a14cf866c51ffdeb2c8605374381494323c"
+    ],
+    "sha256": "2744a91b691bda99d0c369fa32bf2a14cf866c51ffdeb2c8605374381494323c",
+    "bytes": 10759
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/DeviceCodeClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "cac9a0d1c4572836523df4b68ea10255380aa2e1159eeab024bf62d4818e2dab"
+    ],
+    "sha256": "cac9a0d1c4572836523df4b68ea10255380aa2e1159eeab024bf62d4818e2dab",
+    "bytes": 12164
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ManagedIdentityApplication.mjs",
+    "kind": "blob",
+    "chunks": [
+      "4875c07ce3f20ce92a9cb56e5b7099fbf5fc16d5f713f285f93fe6d48389e8c4"
+    ],
+    "sha256": "4875c07ce3f20ce92a9cb56e5b7099fbf5fc16d5f713f285f93fe6d48389e8c4",
+    "bytes": 7926
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ManagedIdentityClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "a5cede232d8e00d709fafaec594d2fe514d85caa837330bfb7ba8b45b05753e2"
+    ],
+    "sha256": "a5cede232d8e00d709fafaec594d2fe514d85caa837330bfb7ba8b45b05753e2",
+    "bytes": 4740
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/OnBehalfOfClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "5079203b9ac7cb917c7bf402f8e23cbd4745d6b1070a2551f4ec730476d3d09c"
+    ],
+    "sha256": "5079203b9ac7cb917c7bf402f8e23cbd4745d6b1070a2551f4ec730476d3d09c",
+    "bytes": 11679
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/PublicClientApplication.mjs",
+    "kind": "blob",
+    "chunks": [
+      "e6243a316699a60eed361dbe3a9bcf022c56fed56d96ba0ddfc296dad96906b0"
+    ],
+    "sha256": "e6243a316699a60eed361dbe3a9bcf022c56fed56d96ba0ddfc296dad96906b0",
+    "bytes": 14813
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/UsernamePasswordClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "156fa9a46a2f9b0fa9e0cd598af63fe96cccd030b03cce5bb7f4d7e0986106d6"
+    ],
+    "sha256": "156fa9a46a2f9b0fa9e0cd598af63fe96cccd030b03cce5bb7f4d7e0986106d6",
+    "bytes": 5834
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ManagedIdentitySources/AppService.mjs",
+    "kind": "blob",
+    "chunks": [
+      "963c2e1f0784071dab9cbfa569b3062b09862f16d52c6d214738eeddc80c3e95"
+    ],
+    "sha256": "963c2e1f0784071dab9cbfa569b3062b09862f16d52c6d214738eeddc80c3e95",
+    "bytes": 6916
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ManagedIdentitySources/AzureArc.mjs",
+    "kind": "blob",
+    "chunks": [
+      "aeb1f10e3cc64256a34eeb5a147fd7cf98e96ea9d3d3a960aef4ae5e2f0f23f9"
+    ],
+    "sha256": "aeb1f10e3cc64256a34eeb5a147fd7cf98e96ea9d3d3a960aef4ae5e2f0f23f9",
+    "bytes": 15454
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ManagedIdentitySources/BaseManagedIdentitySource.mjs",
+    "kind": "blob",
+    "chunks": [
+      "a4f130b69ca4f41aa24dde4e9d051e5485b3362725415c39d0d096e2571fbf5c"
+    ],
+    "sha256": "a4f130b69ca4f41aa24dde4e9d051e5485b3362725415c39d0d096e2571fbf5c",
+    "bytes": 14372
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ManagedIdentitySources/CloudShell.mjs",
+    "kind": "blob",
+    "chunks": [
+      "91720cbffcd47756ae2ce5b3bd32b185b83772992f30ce9be89b3e0582c532c1"
+    ],
+    "sha256": "91720cbffcd47756ae2ce5b3bd32b185b83772992f30ce9be89b3e0582c532c1",
+    "bytes": 6049
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ManagedIdentitySources/Imds.mjs",
+    "kind": "blob",
+    "chunks": [
+      "7984eb810e3ae4432e289d698ae0f77220d98cd1ac87fa3b681e20c53f2a31fc"
+    ],
+    "sha256": "7984eb810e3ae4432e289d698ae0f77220d98cd1ac87fa3b681e20c53f2a31fc",
+    "bytes": 7068
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ManagedIdentitySources/MachineLearning.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b56dfd94c514a3935df3ed570728fc8156282c9e4676cdf1e83374dc1fc8d9ac"
+    ],
+    "sha256": "b56dfd94c514a3935df3ed570728fc8156282c9e4676cdf1e83374dc1fc8d9ac",
+    "bytes": 8230
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/client/ManagedIdentitySources/ServiceFabric.mjs",
+    "kind": "blob",
+    "chunks": [
+      "02a15e4f921ec3036b4b710a57b44092e07dda120b61eaad35407df93149467d"
+    ],
+    "sha256": "02a15e4f921ec3036b4b710a57b44092e07dda120b61eaad35407df93149467d",
+    "bytes": 8703
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/config/Configuration.mjs",
+    "kind": "blob",
+    "chunks": [
+      "03774b969dc33035221463f2193a4c00214f6477b16c50f6a80237e7aa42f418"
+    ],
+    "sha256": "03774b969dc33035221463f2193a4c00214f6477b16c50f6a80237e7aa42f418",
+    "bytes": 3605
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/config/ManagedIdentityId.mjs",
+    "kind": "blob",
+    "chunks": [
+      "24c3455834ccf5d41a60368162108131b253623bdd7182f9cf5150c800081a8c"
+    ],
+    "sha256": "24c3455834ccf5d41a60368162108131b253623bdd7182f9cf5150c800081a8c",
+    "bytes": 2214
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/config/ManagedIdentityRequestParameters.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b6d46117d02177a1681830e07eb864c617e46ee69656123492272d22ae2a5a8f"
+    ],
+    "sha256": "b6d46117d02177a1681830e07eb864c617e46ee69656123492272d22ae2a5a8f",
+    "bytes": 1486
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/crypto/CryptoProvider.mjs",
+    "kind": "blob",
+    "chunks": [
+      "297e1efc9133e8e9fc990ecffed0ff3bbcc28c84e17c8ffba5dc30179a94c749"
+    ],
+    "sha256": "297e1efc9133e8e9fc990ecffed0ff3bbcc28c84e17c8ffba5dc30179a94c749",
+    "bytes": 3350
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/crypto/GuidGenerator.mjs",
+    "kind": "blob",
+    "chunks": [
+      "008e6aa092c6e4110e4ba45d4aabf0937d43229735171ab65fedeec74c84b0d4"
+    ],
+    "sha256": "008e6aa092c6e4110e4ba45d4aabf0937d43229735171ab65fedeec74c84b0d4",
+    "bytes": 805
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/crypto/HashUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ba38ceb8d7ad96d943f7629c0a60f531eeb0f2abc748f7733b4e2705c117e6e7"
+    ],
+    "sha256": "ba38ceb8d7ad96d943f7629c0a60f531eeb0f2abc748f7733b4e2705c117e6e7",
+    "bytes": 495
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/crypto/PkceGenerator.mjs",
+    "kind": "blob",
+    "chunks": [
+      "ea4080dc304e6caf6f345dab5ef0c996a17863cd3544f7df4d1217dc290cdc8f"
+    ],
+    "sha256": "ea4080dc304e6caf6f345dab5ef0c996a17863cd3544f7df4d1217dc290cdc8f",
+    "bytes": 2345
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/error/ClientAuthErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "8b244c2edc20afe8528b250eef9f9b86d9fdedd87edf8f1ac7bb21fdf4d2da83"
+    ],
+    "sha256": "8b244c2edc20afe8528b250eef9f9b86d9fdedd87edf8f1ac7bb21fdf4d2da83",
+    "bytes": 778
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/error/ManagedIdentityError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "1541f1d5dc4d43af3f205237565ba6828f1de17af736a1e892b19cc174316cfe"
+    ],
+    "sha256": "1541f1d5dc4d43af3f205237565ba6828f1de17af736a1e892b19cc174316cfe",
+    "bytes": 3798
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/error/ManagedIdentityErrorCodes.mjs",
+    "kind": "blob",
+    "chunks": [
+      "7a0d0832f578980520ee485b903c1e7f56d5c637064409c113b4c9ffe919e508"
+    ],
+    "sha256": "7a0d0832f578980520ee485b903c1e7f56d5c637064409c113b4c9ffe919e508",
+    "bytes": 2037
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/error/NodeAuthError.mjs",
+    "kind": "blob",
+    "chunks": [
+      "8c5a23db59498e9d8a7256a3a49266ce91342d2ca65e45cabac764c1cc4a89fe"
+    ],
+    "sha256": "8c5a23db59498e9d8a7256a3a49266ce91342d2ca65e45cabac764c1cc4a89fe",
+    "bytes": 4887
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/network/HttpClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "7bc0f7def48a4161027b378ab051de229ed73bee5f8e65e97221a2d2ddb3ed30"
+    ],
+    "sha256": "7bc0f7def48a4161027b378ab051de229ed73bee5f8e65e97221a2d2ddb3ed30",
+    "bytes": 7499
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/network/HttpClientWithRetries.mjs",
+    "kind": "blob",
+    "chunks": [
+      "81a7c88a3ad11fc4e822538baca2f4b1db7d5744a699ea1b4ae205dedd65b071"
+    ],
+    "sha256": "81a7c88a3ad11fc4e822538baca2f4b1db7d5744a699ea1b4ae205dedd65b071",
+    "bytes": 1870
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/network/LoopbackClient.mjs",
+    "kind": "blob",
+    "chunks": [
+      "bd7bfc622a871b2e37485a97e021fd438606d9abb9604ce3bd39f8ecf7853184"
+    ],
+    "sha256": "bd7bfc622a871b2e37485a97e021fd438606d9abb9604ce3bd39f8ecf7853184",
+    "bytes": 3659
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/protocol/Authorize.mjs",
+    "kind": "blob",
+    "chunks": [
+      "bc7de8e3a6a1238f41416f5509ff73ec66055f70736aff7c42e7c2a7a4464dd2"
+    ],
+    "sha256": "bc7de8e3a6a1238f41416f5509ff73ec66055f70736aff7c42e7c2a7a4464dd2",
+    "bytes": 1734
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/retry/DefaultManagedIdentityRetryPolicy.mjs",
+    "kind": "blob",
+    "chunks": [
+      "3f2f57cf694b21fdd1e0a7251194e4b33d0434e2ff03808105a467e288eea8db"
+    ],
+    "sha256": "3f2f57cf694b21fdd1e0a7251194e4b33d0434e2ff03808105a467e288eea8db",
+    "bytes": 2329
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/retry/ExponentialRetryStrategy.mjs",
+    "kind": "blob",
+    "chunks": [
+      "0441cc9029789b4286c23ce600027088dcca0fca258ec5f06040ff9d4d054cf7"
+    ],
+    "sha256": "0441cc9029789b4286c23ce600027088dcca0fca258ec5f06040ff9d4d054cf7",
+    "bytes": 1597
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/retry/ImdsRetryPolicy.mjs",
+    "kind": "blob",
+    "chunks": [
+      "3da0952e30683ddfe98ceec3a6b48e7dc22a88eea9689afa9551a3e2d1ebb642"
+    ],
+    "sha256": "3da0952e30683ddfe98ceec3a6b48e7dc22a88eea9689afa9551a3e2d1ebb642",
+    "bytes": 3923
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/retry/LinearRetryStrategy.mjs",
+    "kind": "blob",
+    "chunks": [
+      "abe7534bbb8582705d4569835f5274a91bd358ded44edce071614c9eca01c460"
+    ],
+    "sha256": "abe7534bbb8582705d4569835f5274a91bd358ded44edce071614c9eca01c460",
+    "bytes": 1411
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/utils/Constants.mjs",
+    "kind": "blob",
+    "chunks": [
+      "822c60099b05a76b7c0ed85684dfe704f1b5f18f269e3c7ef1da1270fd1182b9"
+    ],
+    "sha256": "822c60099b05a76b7c0ed85684dfe704f1b5f18f269e3c7ef1da1270fd1182b9",
+    "bytes": 4785
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/utils/EncodingUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "91191588c5c4cce9f92904d9f2217aca440be5ea0c8406710b8f9e2c977b85a9"
+    ],
+    "sha256": "91191588c5c4cce9f92904d9f2217aca440be5ea0c8406710b8f9e2c977b85a9",
+    "bytes": 1551
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/dist/utils/TimeUtils.mjs",
+    "kind": "blob",
+    "chunks": [
+      "0ff05ad6275c2e9a00040432ea6d8994a880042bc89d3cff754c38bd0638bc77"
+    ],
+    "sha256": "0ff05ad6275c2e9a00040432ea6d8994a880042bc89d3cff754c38bd0638bc77",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/lib/msal-node.cjs",
+    "kind": "blob",
+    "chunks": [
+      "27b23ccfd84a0653c1a7b3790ed9d0d5962230632236993775df5e64fdf7a6ee"
+    ],
+    "sha256": "27b23ccfd84a0653c1a7b3790ed9d0d5962230632236993775df5e64fdf7a6ee",
+    "bytes": 539117
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/lib/package.json",
+    "kind": "blob",
+    "chunks": [
+      "fa6944a20ca5e6fbaf98fd202eb8c7004d5b4ab786e36b9ed02ee31dbe196c9f"
+    ],
+    "sha256": "fa6944a20ca5e6fbaf98fd202eb8c7004d5b4ab786e36b9ed02ee31dbe196c9f",
+    "bytes": 19
+  },
+  {
+    "path": "resources/app/node_modules/@azure/msal-node/types/index.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "97e1818573679b5d3d697406abd3e5f1e9cd00da1f2783ab236912180462f5be"
+    ],
+    "sha256": "97e1818573679b5d3d697406abd3e5f1e9cd00da1f2783ab236912180462f5be",
+    "bytes": 28
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/package.json",
+    "kind": "blob",
+    "chunks": [
+      "e2c9339229089aa0d358904a22aa05a4a7295bdfbfff31e53e19cec8ae26e1f8"
+    ],
+    "sha256": "e2c9339229089aa0d358904a22aa05a4a7295bdfbfff31e53e19cec8ae26e1f8",
+    "bytes": 1819
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/binary-encoding.js",
+    "kind": "blob",
+    "chunks": [
+      "9d642c26c55660bf15b8663e943f5cda4653b394784ba20a56495b7d311cfab4"
+    ],
+    "sha256": "9d642c26c55660bf15b8663e943f5cda4653b394784ba20a56495b7d311cfab4",
+    "bytes": 14286
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/binary-format.js",
+    "kind": "blob",
+    "chunks": [
+      "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7"
+    ],
+    "sha256": "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/codegen-info.js",
+    "kind": "blob",
+    "chunks": [
+      "b59e5634460a52bf43b9c5bf19313e4880f928f780a32b882ed2002d7ea3a4d4"
+    ],
+    "sha256": "b59e5634460a52bf43b9c5bf19313e4880f928f780a32b882ed2002d7ea3a4d4",
+    "bytes": 4306
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/create-descriptor-set.js",
+    "kind": "blob",
+    "chunks": [
+      "0d98b8ee6201862394d43163274237b9aee24212a64c89edc8fa545cb7e85ad7"
+    ],
+    "sha256": "0d98b8ee6201862394d43163274237b9aee24212a64c89edc8fa545cb7e85ad7",
+    "bytes": 39628
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/create-registry-from-desc.js",
+    "kind": "blob",
+    "chunks": [
+      "fcd188f648a081c5d4ef256e897bb1bf151b20599d9b9bfe918cc83db3906198"
+    ],
+    "sha256": "fcd188f648a081c5d4ef256e897bb1bf151b20599d9b9bfe918cc83db3906198",
+    "bytes": 10028
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/create-registry.js",
+    "kind": "blob",
+    "chunks": [
+      "224f700e3ea43593aa8c681fe6344cc89a49be121f9a2b2f9f21e901fca5b532"
+    ],
+    "sha256": "224f700e3ea43593aa8c681fe6344cc89a49be121f9a2b2f9f21e901fca5b532",
+    "bytes": 3748
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/descriptor-set.js",
+    "kind": "blob",
+    "chunks": [
+      "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7"
+    ],
+    "sha256": "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/enum.js",
+    "kind": "blob",
+    "chunks": [
+      "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7"
+    ],
+    "sha256": "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/extension-accessor.js",
+    "kind": "blob",
+    "chunks": [
+      "9d5f387ea27410b7825a547a6f04dfa69fb3324d80221be44d4ab151307a9529"
+    ],
+    "sha256": "9d5f387ea27410b7825a547a6f04dfa69fb3324d80221be44d4ab151307a9529",
+    "bytes": 5087
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/extension.js",
+    "kind": "blob",
+    "chunks": [
+      "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7"
+    ],
+    "sha256": "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/field-list.js",
+    "kind": "blob",
+    "chunks": [
+      "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7"
+    ],
+    "sha256": "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/field.js",
+    "kind": "blob",
+    "chunks": [
+      "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7"
+    ],
+    "sha256": "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/index.js",
+    "kind": "blob",
+    "chunks": [
+      "dd5a21ec1bde689136ceb41e0c6391b2d63c528adf06844880ee80b1745ab490"
+    ],
+    "sha256": "dd5a21ec1bde689136ceb41e0c6391b2d63c528adf06844880ee80b1745ab490",
+    "bytes": 7109
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/is-message.js",
+    "kind": "blob",
+    "chunks": [
+      "2547acaaaf53bef3ea82882d9ea72beadd0d9d6ee68cb9f7ff0cbba1672730cb"
+    ],
+    "sha256": "2547acaaaf53bef3ea82882d9ea72beadd0d9d6ee68cb9f7ff0cbba1672730cb",
+    "bytes": 2291
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/json-format.js",
+    "kind": "blob",
+    "chunks": [
+      "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7"
+    ],
+    "sha256": "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/message-type.js",
+    "kind": "blob",
+    "chunks": [
+      "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7"
+    ],
+    "sha256": "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/message.js",
+    "kind": "blob",
+    "chunks": [
+      "86e10560bede161c827b4ee3e971620b3238458b1a562646b7f42c34915e05c7"
+    ],
+    "sha256": "86e10560bede161c827b4ee3e971620b3238458b1a562646b7f42c34915e05c7",
+    "bytes": 4788
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/package.json",
+    "kind": "blob",
+    "chunks": [
+      "dbf8353f77358bc12169b7bb7301e1978d5b503e002ee927229a8993672818fc"
+    ],
+    "sha256": "dbf8353f77358bc12169b7bb7301e1978d5b503e002ee927229a8993672818fc",
+    "bytes": 20
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/proto-base64.js",
+    "kind": "blob",
+    "chunks": [
+      "97465397b13e8fe568cc511f991595bebe1b8ef78e975874a277899f5db66539"
+    ],
+    "sha256": "97465397b13e8fe568cc511f991595bebe1b8ef78e975874a277899f5db66539",
+    "bytes": 4805
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/proto-delimited.js",
+    "kind": "blob",
+    "chunks": [
+      "d85510274bb2899e1c5b6408e52967e6f1e62543a0c0016a15d8330217f05158"
+    ],
+    "sha256": "d85510274bb2899e1c5b6408e52967e6f1e62543a0c0016a15d8330217f05158",
+    "bytes": 7127
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/proto-double.js",
+    "kind": "blob",
+    "chunks": [
+      "973fa21a9acc99eb91fc33d54d35fab92b58992fafc676482f09fd2499a8e14f"
+    ],
+    "sha256": "973fa21a9acc99eb91fc33d54d35fab92b58992fafc676482f09fd2499a8e14f",
+    "bytes": 1422
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/proto-int64.js",
+    "kind": "blob",
+    "chunks": [
+      "794271c56af2768fc235ff6144a14040a9ed65ddc187a43e2c69e2e104781e1f"
+    ],
+    "sha256": "794271c56af2768fc235ff6144a14040a9ed65ddc187a43e2c69e2e104781e1f",
+    "bytes": 4363
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/proto2.js",
+    "kind": "blob",
+    "chunks": [
+      "6b318cf3adb80b37d4258cf32dd2946ca8bdb945650078c5e4411b4959a15ea7"
+    ],
+    "sha256": "6b318cf3adb80b37d4258cf32dd2946ca8bdb945650078c5e4411b4959a15ea7",
+    "bytes": 2318
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/proto3.js",
+    "kind": "blob",
+    "chunks": [
+      "5913d9607412e210db0ac34c994b8fe81da4075c4e494300cc25a95828f17bb4"
+    ],
+    "sha256": "5913d9607412e210db0ac34c994b8fe81da4075c4e494300cc25a95828f17bb4",
+    "bytes": 2161
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/scalar.js",
+    "kind": "blob",
+    "chunks": [
+      "71608a373429ff21c9a2ac0ac9fd20072bbbce7eddec924436cf1b3b7cb0a2cc"
+    ],
+    "sha256": "71608a373429ff21c9a2ac0ac9fd20072bbbce7eddec924436cf1b3b7cb0a2cc",
+    "bytes": 3407
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/service-type.js",
+    "kind": "blob",
+    "chunks": [
+      "448edd5f3b1d418de14f3bd5c52532f948e3f40fbdcacf976324111eac57a91d"
+    ],
+    "sha256": "448edd5f3b1d418de14f3bd5c52532f948e3f40fbdcacf976324111eac57a91d",
+    "bytes": 2284
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/to-plain-message.js",
+    "kind": "blob",
+    "chunks": [
+      "4823466a1a0e52bc185db44a644958dda5637e54aa62c509a8ddba5fa880c2e4"
+    ],
+    "sha256": "4823466a1a0e52bc185db44a644958dda5637e54aa62c509a8ddba5fa880c2e4",
+    "bytes": 2408
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/type-registry.js",
+    "kind": "blob",
+    "chunks": [
+      "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7"
+    ],
+    "sha256": "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/varint.js",
+    "kind": "blob",
+    "chunks": [
+      "3bd4c21dc6d9ed3647e666076dcea343f95bc3b09824452fde4d59f35e143db8"
+    ],
+    "sha256": "3bd4c21dc6d9ed3647e666076dcea343f95bc3b09824452fde4d59f35e143db8",
+    "bytes": 12142
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/any_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "c206d4c407ae03758f28f9ed51f2f9bc430b5beecdb0a83731ea0d6c285dba59"
+    ],
+    "sha256": "c206d4c407ae03758f28f9ed51f2f9bc430b5beecdb0a83731ea0d6c285dba59",
+    "bytes": 10015
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/api_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "08230c9cb7019bbaae00dac0ec3044f2c5eed25d7f01a97e2f553cb6cb81182b"
+    ],
+    "sha256": "08230c9cb7019bbaae00dac0ec3044f2c5eed25d7f01a97e2f553cb6cb81182b",
+    "bytes": 11918
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/descriptor_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "cea32b0a81d69d0b72e506b45cf5975a0539c2ec010dfb5f4e28c400f90e199f"
+    ],
+    "sha256": "cea32b0a81d69d0b72e506b45cf5975a0539c2ec010dfb5f4e28c400f90e199f",
+    "bytes": 95694
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/duration_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "ecc8abe67a3dd5edf93cd7ac52687843e20d175f3691041b8abe7070bddc6be4"
+    ],
+    "sha256": "ecc8abe67a3dd5edf93cd7ac52687843e20d175f3691041b8abe7070bddc6be4",
+    "bytes": 6877
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/empty_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "67024a23186351ab820b13522432a2b92156b2fe89dfb6a54a05d5674d0068c0"
+    ],
+    "sha256": "67024a23186351ab820b13522432a2b92156b2fe89dfb6a54a05d5674d0068c0",
+    "bytes": 1913
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/field_mask_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "8591299b52200c888f828ad8d516a9861687f6f4e404241e5135214ae611f0ad"
+    ],
+    "sha256": "8591299b52200c888f828ad8d516a9861687f6f4e404241e5135214ae611f0ad",
+    "bytes": 10230
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/source_context_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "9c0cf7ea74fb3c3ddf913017c4b1544439b881e4a43a87fb353ad60aeb04eb10"
+    ],
+    "sha256": "9c0cf7ea74fb3c3ddf913017c4b1544439b881e4a43a87fb353ad60aeb04eb10",
+    "bytes": 2190
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/struct_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "a80d06131f10cf1b500f0c0649a308c1be3bcc6b62a08d3d0e830eabee403e85"
+    ],
+    "sha256": "a80d06131f10cf1b500f0c0649a308c1be3bcc6b62a08d3d0e830eabee403e85",
+    "bytes": 9107
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/timestamp_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "6674023382ecc19afae7d68031844a70e339a96353e87d337a0302ff8e796757"
+    ],
+    "sha256": "6674023382ecc19afae7d68031844a70e339a96353e87d337a0302ff8e796757",
+    "bytes": 9280
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/type_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "d8d0a5eb51e75f27fe11106254638144e599509af0f3741ee03b90ac44c5c9d5"
+    ],
+    "sha256": "d8d0a5eb51e75f27fe11106254638144e599509af0f3741ee03b90ac44c5c9d5",
+    "bytes": 18924
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/wrappers_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "ab401519fe10c8e8c88d11cdd216fabf1138bf7bc3808bcae94633143b27f520"
+    ],
+    "sha256": "ab401519fe10c8e8c88d11cdd216fabf1138bf7bc3808bcae94633143b27f520",
+    "bytes": 18232
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/google/protobuf/compiler/plugin_pb.js",
+    "kind": "blob",
+    "chunks": [
+      "a98573a4ebbe386343c37e1c7d8861f3a4f44741cd7c0af6063d7ce194266ff2"
+    ],
+    "sha256": "a98573a4ebbe386343c37e1c7d8861f3a4f44741cd7c0af6063d7ce194266ff2",
+    "bytes": 10303
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/assert.js",
+    "kind": "blob",
+    "chunks": [
+      "11800b1491638fcc02fe44e724ed50c038360054c3baabbaba2d095aedb4b895"
+    ],
+    "sha256": "11800b1491638fcc02fe44e724ed50c038360054c3baabbaba2d095aedb4b895",
+    "bytes": 2607
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/binary-format.js",
+    "kind": "blob",
+    "chunks": [
+      "e45ff5d55a32fd200a7511c36f65f4410b8fe616e0b9285fb42e112a832e77d8"
+    ],
+    "sha256": "e45ff5d55a32fd200a7511c36f65f4410b8fe616e0b9285fb42e112a832e77d8",
+    "bytes": 17800
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/enum.js",
+    "kind": "blob",
+    "chunks": [
+      "6b98833188c8bbaef8575ba5a8abcd6347c1b8093f022b6264a0e5c72f6dab7f"
+    ],
+    "sha256": "6b98833188c8bbaef8575ba5a8abcd6347c1b8093f022b6264a0e5c72f6dab7f",
+    "bytes": 4529
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/extensions.js",
+    "kind": "blob",
+    "chunks": [
+      "2cfc9f57a1af54823567eb15d3f7f090e4c0014fb5c827a67bb2139b2325d36a"
+    ],
+    "sha256": "2cfc9f57a1af54823567eb15d3f7f090e4c0014fb5c827a67bb2139b2325d36a",
+    "bytes": 3100
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/feature-set.js",
+    "kind": "blob",
+    "chunks": [
+      "eeed5ead3b89699d4480e183fb93e0245fe9eb5075af5921291ff45d56c5744a"
+    ],
+    "sha256": "eeed5ead3b89699d4480e183fb93e0245fe9eb5075af5921291ff45d56c5744a",
+    "bytes": 5074
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/field-list.js",
+    "kind": "blob",
+    "chunks": [
+      "7701ccdd76e2e62e9ad63527326486c47b90e18be3ff191999ec0e199e4a6747"
+    ],
+    "sha256": "7701ccdd76e2e62e9ad63527326486c47b90e18be3ff191999ec0e199e4a6747",
+    "bytes": 2266
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/field-normalize.js",
+    "kind": "blob",
+    "chunks": [
+      "fc5430b1c7dd13a400eb7e9338fb4bb4ff9641eed705520f95411989f764463e"
+    ],
+    "sha256": "fc5430b1c7dd13a400eb7e9338fb4bb4ff9641eed705520f95411989f764463e",
+    "bytes": 2940
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/field-wrapper.js",
+    "kind": "blob",
+    "chunks": [
+      "b7fae81e2ac5adc521b34b0fa25972627a65681f933aec07498a4f3029cbfb99"
+    ],
+    "sha256": "b7fae81e2ac5adc521b34b0fa25972627a65681f933aec07498a4f3029cbfb99",
+    "bytes": 2255
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/field.js",
+    "kind": "blob",
+    "chunks": [
+      "f9a7c2bf8990297f3321a471c56a53937d03e1351cb820a93de5d149115971a7"
+    ],
+    "sha256": "f9a7c2bf8990297f3321a471c56a53937d03e1351cb820a93de5d149115971a7",
+    "bytes": 1668
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/json-format.js",
+    "kind": "blob",
+    "chunks": [
+      "9adf4a379c4c4b90c75c7f09dc28e37e518b567b2160b433d770e03485c71f97"
+    ],
+    "sha256": "9adf4a379c4c4b90c75c7f09dc28e37e518b567b2160b433d770e03485c71f97",
+    "bytes": 27600
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/message-type.js",
+    "kind": "blob",
+    "chunks": [
+      "70efcd2676829b7ecac3a26800f3fa3a69e27df7bfaac163b09aecacf0f52ef9"
+    ],
+    "sha256": "70efcd2676829b7ecac3a26800f3fa3a69e27df7bfaac163b09aecacf0f52ef9",
+    "bytes": 1924
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/names.js",
+    "kind": "blob",
+    "chunks": [
+      "6223697f9cbc9d5c6636bfded3378c8d7e3cffd095efe031d0b6e16779918e51"
+    ],
+    "sha256": "6223697f9cbc9d5c6636bfded3378c8d7e3cffd095efe031d0b6e16779918e51",
+    "bytes": 8189
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/options-map.js",
+    "kind": "blob",
+    "chunks": [
+      "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7"
+    ],
+    "sha256": "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/proto-runtime.js",
+    "kind": "blob",
+    "chunks": [
+      "f9597cde957866c6887d3f708f5e3f99d8a858e10584369539235f3d10ea427d"
+    ],
+    "sha256": "f9597cde957866c6887d3f708f5e3f99d8a858e10584369539235f3d10ea427d",
+    "bytes": 1843
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/reflect.js",
+    "kind": "blob",
+    "chunks": [
+      "9175a0e6b55f818a94b589908fb32b0d61dbe4d9f9bfffdaf62b5c70799ec782"
+    ],
+    "sha256": "9175a0e6b55f818a94b589908fb32b0d61dbe4d9f9bfffdaf62b5c70799ec782",
+    "bytes": 2837
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/reify-wkt.js",
+    "kind": "blob",
+    "chunks": [
+      "80fdc1aa5cbfe30f4738b4fab00287ad413636a994cd8effe1dfcde011240a96"
+    ],
+    "sha256": "80fdc1aa5cbfe30f4738b4fab00287ad413636a994cd8effe1dfcde011240a96",
+    "bytes": 7366
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/scalars.js",
+    "kind": "blob",
+    "chunks": [
+      "db5a5e19130cb79802e0bacc7bd2d3222659b8d85dc7a9486eb75e69c6a1b41e"
+    ],
+    "sha256": "db5a5e19130cb79802e0bacc7bd2d3222659b8d85dc7a9486eb75e69c6a1b41e",
+    "bytes": 4102
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/text-format.js",
+    "kind": "blob",
+    "chunks": [
+      "39daf3642f6b0e56405503cfe7fd44bfb2ebcca361affe367d9dcd567407d54f"
+    ],
+    "sha256": "39daf3642f6b0e56405503cfe7fd44bfb2ebcca361affe367d9dcd567407d54f",
+    "bytes": 7451
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/util-common.js",
+    "kind": "blob",
+    "chunks": [
+      "3d3774e4e61cd6c77f58d8b09e3bd9f8bc74e3d4628bbf64247cd49ebd98d98a"
+    ],
+    "sha256": "3d3774e4e61cd6c77f58d8b09e3bd9f8bc74e3d4628bbf64247cd49ebd98d98a",
+    "bytes": 11819
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/cjs/private/util.js",
+    "kind": "blob",
+    "chunks": [
+      "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7"
+    ],
+    "sha256": "af0511b8f0ae0499c44018c9d1e640744c118d955c865266b459984b8381b9e7",
+    "bytes": 682
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/binary-encoding.js",
+    "kind": "blob",
+    "chunks": [
+      "911d681128f3dbf5a7a81f3c347f129c51b5a53a71069feb06e5c5c4c007b25e"
+    ],
+    "sha256": "911d681128f3dbf5a7a81f3c347f129c51b5a53a71069feb06e5c5c4c007b25e",
+    "bytes": 13749
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/binary-format.js",
+    "kind": "blob",
+    "chunks": [
+      "4915b7dc680c25d1f479742e60a8a4890ca0accd0d96f0e5cb1060227e6650dc"
+    ],
+    "sha256": "4915b7dc680c25d1f479742e60a8a4890ca0accd0d96f0e5cb1060227e6650dc",
+    "bytes": 616
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/codegen-info.js",
+    "kind": "blob",
+    "chunks": [
+      "5ddcdb68d07c58bf5eceac21c5460861a2f8735103de12b1eb98c62dd925610e"
+    ],
+    "sha256": "5ddcdb68d07c58bf5eceac21c5460861a2f8735103de12b1eb98c62dd925610e",
+    "bytes": 4098
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/create-descriptor-set.js",
+    "kind": "blob",
+    "chunks": [
+      "bc6c27c6b3d55d7f461f0ee9e3b2d3a1d5847859c2c976bf16868d8bf8f0a55d"
+    ],
+    "sha256": "bc6c27c6b3d55d7f461f0ee9e3b2d3a1d5847859c2c976bf16868d8bf8f0a55d",
+    "bytes": 37718
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/create-registry-from-desc.js",
+    "kind": "blob",
+    "chunks": [
+      "aed7548d79b0aaee91ab7d7450003bd5c912a5b71d0a03de37f4d2705e4dfc80"
+    ],
+    "sha256": "aed7548d79b0aaee91ab7d7450003bd5c912a5b71d0a03de37f4d2705e4dfc80",
+    "bytes": 9380
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/create-registry.js",
+    "kind": "blob",
+    "chunks": [
+      "ebfece21d84d2fdd9b38a5894f25580bbf6505677fc2069965cb3a99b529dadb"
+    ],
+    "sha256": "ebfece21d84d2fdd9b38a5894f25580bbf6505677fc2069965cb3a99b529dadb",
+    "bytes": 3524
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/descriptor-set.js",
+    "kind": "blob",
+    "chunks": [
+      "cacdf3ff7bb0fce34cd6268c4bbd3e333bfd72f084b2b5925c9b7950a60385a9"
+    ],
+    "sha256": "cacdf3ff7bb0fce34cd6268c4bbd3e333bfd72f084b2b5925c9b7950a60385a9",
+    "bytes": 657
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/enum.js",
+    "kind": "blob",
+    "chunks": [
+      "4915b7dc680c25d1f479742e60a8a4890ca0accd0d96f0e5cb1060227e6650dc"
+    ],
+    "sha256": "4915b7dc680c25d1f479742e60a8a4890ca0accd0d96f0e5cb1060227e6650dc",
+    "bytes": 616
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/extension-accessor.js",
+    "kind": "blob",
+    "chunks": [
+      "342dcfa7927b776928719fb9555409f55cbdc5f156389aab39b1d4599bb7d673"
+    ],
+    "sha256": "342dcfa7927b776928719fb9555409f55cbdc5f156389aab39b1d4599bb7d673",
+    "bytes": 4749
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/extension.js",
+    "kind": "blob",
+    "chunks": [
+      "4915b7dc680c25d1f479742e60a8a4890ca0accd0d96f0e5cb1060227e6650dc"
+    ],
+    "sha256": "4915b7dc680c25d1f479742e60a8a4890ca0accd0d96f0e5cb1060227e6650dc",
+    "bytes": 616
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/field-list.js",
+    "kind": "blob",
+    "chunks": [
+      "4915b7dc680c25d1f479742e60a8a4890ca0accd0d96f0e5cb1060227e6650dc"
+    ],
+    "sha256": "4915b7dc680c25d1f479742e60a8a4890ca0accd0d96f0e5cb1060227e6650dc",
+    "bytes": 616
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/field.js",
+    "kind": "blob",
+    "chunks": [
+      "4915b7dc680c25d1f479742e60a8a4890ca0accd0d96f0e5cb1060227e6650dc"
+    ],
+    "sha256": "4915b7dc680c25d1f479742e60a8a4890ca0accd0d96f0e5cb1060227e6650dc",
+    "bytes": 616
+  },
+  {
+    "path": "resources/app/node_modules/@bufbuild/protobuf/dist/esm/index.js",
+    "kind": "blob",
+    "chunks": [
+      "a236739c7462a7179b44ca350293bdc98e33d7f29daee933a73da1c4bd97b26c"
+    ],
+    "sha256": "a236739c7462a7179b44ca350293bdc98e33d7f29daee933a73da1c4bd97b26c",
+    "bytes": 2254
+  }
+]

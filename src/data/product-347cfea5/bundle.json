@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/product.json",
+  "entry": "src/data/product-347cfea5/index.source",
+  "syntax": "text",
+  "baselineSha256": "87fbeb85a39bf416b27019af12061eac6fba70460f6647d0099c15fee14853b0",
+  "unitCount": 3,
+  "maxUnitBytes": 49123,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/data/product-347cfea5/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

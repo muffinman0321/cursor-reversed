@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ipynb/dist/ipynbMain.node.js",
+  "entry": "src/extensions/ipynbMain.node-8b55eb7a/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "ea0b1060081d9bf6dc87dec3cb10d9a9053a62077c53c4f936c055d8f9c2d4d5",
+  "unitCount": 26,
+  "maxUnitBytes": 36121,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/ipynbMain.node-8b55eb7a/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

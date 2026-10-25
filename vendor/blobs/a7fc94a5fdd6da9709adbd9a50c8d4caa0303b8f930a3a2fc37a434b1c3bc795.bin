@@ -1,0 +1,15 @@
+import { defineIntegration } from '@sentry/core';
+import { startSession, endSessionOnExit } from '../sessions.js';
+
+/** Tracks sessions as the main process lifetime. */
+const mainProcessSessionIntegration = defineIntegration((options = {}) => {
+    return {
+        name: 'MainProcessSession',
+        setup() {
+            startSession(!!options.sendOnCreate);
+            endSessionOnExit();
+        },
+    };
+});
+
+export { mainProcessSessionIntegration };//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/electron/esm/main/integrations/main-process-session.js.map

@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/bootstrap-fork.js",
+  "entry": "src/core/bootstrap-fork-6343d2a3/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "013c4c862d00192583aa647e70256f53dcfeb390cd8d800848f53b7e8555c47e",
+  "unitCount": 1,
+  "maxUnitBytes": 11768,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/bootstrap-fork-6343d2a3/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

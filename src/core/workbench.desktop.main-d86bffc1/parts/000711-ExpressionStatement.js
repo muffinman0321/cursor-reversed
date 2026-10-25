@@ -1,0 +1,3 @@
+rc(GBl, {
+  default: () => VBl
+});

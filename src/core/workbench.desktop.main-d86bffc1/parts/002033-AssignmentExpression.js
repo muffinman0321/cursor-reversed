@@ -1,0 +1,1 @@
+XOo.HIGH_FREQUENCY_UPDATE_CASES = new Set(["textDelta", "thinkingDelta", "tokenDelta", "toolCallDelta", "heartbeat", "shellOutputDelta", "partialToolCall"]), crt = XOo

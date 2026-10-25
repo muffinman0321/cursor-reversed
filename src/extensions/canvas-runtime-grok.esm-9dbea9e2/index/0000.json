@@ -1,0 +1,748 @@
+[
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000002-__create.js",
+    "bytes": 27414,
+    "kind": "shared-scope-code",
+    "original_start": 85,
+    "original_end": 27499,
+    "hint": "__create"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000004-Identifier.js",
+    "bytes": 35,
+    "kind": "shared-scope-code",
+    "original_start": 27503,
+    "original_end": 27538,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000006-Identifier.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 27541,
+    "original_end": 27551,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000009-StringLiteral.js",
+    "bytes": 116,
+    "kind": "shared-scope-code",
+    "original_start": 27558,
+    "original_end": 27674,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000011-Directive.js",
+    "bytes": 36523,
+    "kind": "shared-scope-code",
+    "original_start": 27684,
+    "original_end": 64207,
+    "hint": "Directive"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000012-mt.js",
+    "bytes": 36848,
+    "kind": "shared-scope-code",
+    "original_start": 64214,
+    "original_end": 101062,
+    "hint": "mt"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000013-Ii.js",
+    "bytes": 36344,
+    "kind": "shared-scope-code",
+    "original_start": 101069,
+    "original_end": 137413,
+    "hint": "Ii"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000014-Ao.js",
+    "bytes": 31395,
+    "kind": "shared-scope-code",
+    "original_start": 137420,
+    "original_end": 168815,
+    "hint": "Ao"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000015-Ol.js",
+    "bytes": 31330,
+    "kind": "shared-scope-code",
+    "original_start": 168822,
+    "original_end": 200152,
+    "hint": "Ol"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000016-rc.js",
+    "bytes": 34900,
+    "kind": "shared-scope-code",
+    "original_start": 200159,
+    "original_end": 235059,
+    "hint": "rc"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000017-ru.js",
+    "bytes": 33354,
+    "kind": "shared-scope-code",
+    "original_start": 235066,
+    "original_end": 268420,
+    "hint": "ru"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000018-Nm.js",
+    "bytes": 36518,
+    "kind": "shared-scope-code",
+    "original_start": 268427,
+    "original_end": 304945,
+    "hint": "Nm"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000019-Cd.js",
+    "bytes": 36569,
+    "kind": "shared-scope-code",
+    "original_start": 304952,
+    "original_end": 341521,
+    "hint": "Cd"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000020-ExpressionStatement.js",
+    "bytes": 33189,
+    "kind": "shared-scope-code",
+    "original_start": 341528,
+    "original_end": 374717,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000010-BlockStatement.js",
+    "bytes": 551,
+    "kind": "structural-container",
+    "original_start": 27676,
+    "original_end": 374723,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000008-..-..-node_modules-.pnpm-react-dom-19.3.0_.js",
+    "bytes": 115,
+    "kind": "structural-container",
+    "original_start": 27558,
+    "original_end": 374723,
+    "hint": "..-..-node_modules-.pnpm-react-dom-19.3.0_"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000007-ObjectExpression.js",
+    "bytes": 95,
+    "kind": "structural-container",
+    "original_start": 27552,
+    "original_end": 374727,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000005-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 27541,
+    "original_end": 374728,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000003-require_react_dom_client_production.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 27503,
+    "original_end": 374728,
+    "hint": "require_react_dom_client_production"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000021-require_client.js",
+    "bytes": 518,
+    "kind": "shared-scope-code",
+    "original_start": 374732,
+    "original_end": 375250,
+    "hint": "require_client"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000001-VariableDeclaration.js",
+    "bytes": 199,
+    "kind": "structural-container",
+    "original_start": 81,
+    "original_end": 375251,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000022-ExpressionStatement.js",
+    "bytes": 36818,
+    "kind": "shared-scope-code",
+    "original_start": 375252,
+    "original_end": 412070,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000023-hourRows.js",
+    "bytes": 36819,
+    "kind": "shared-scope-code",
+    "original_start": 412071,
+    "original_end": 448886,
+    "hint": "hourRows"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000024-segmentRadius.js",
+    "bytes": 31264,
+    "kind": "shared-scope-code",
+    "original_start": 448887,
+    "original_end": 480139,
+    "hint": "segmentRadius"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000025-LineChart.js",
+    "bytes": 35602,
+    "kind": "shared-scope-code",
+    "original_start": 480140,
+    "original_end": 515738,
+    "hint": "LineChart"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000026-Scatter.js",
+    "bytes": 36665,
+    "kind": "shared-scope-code",
+    "original_start": 515739,
+    "original_end": 552402,
+    "hint": "Scatter"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000027-VariableDeclaration.js",
+    "bytes": 36861,
+    "kind": "shared-scope-code",
+    "original_start": 552403,
+    "original_end": 589264,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000028-VariableDeclaration.js",
+    "bytes": 36558,
+    "kind": "shared-scope-code",
+    "original_start": 589265,
+    "original_end": 625803,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000029-LinkGlyph.js",
+    "bytes": 36840,
+    "kind": "shared-scope-code",
+    "original_start": 625804,
+    "original_end": 662643,
+    "hint": "LinkGlyph"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000030-Paren.js",
+    "bytes": 3441,
+    "kind": "shared-scope-code",
+    "original_start": 662644,
+    "original_end": 666079,
+    "hint": "Paren"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000032-import_react33.js",
+    "bytes": 1166,
+    "kind": "shared-scope-code",
+    "original_start": 666084,
+    "original_end": 667250,
+    "hint": "import_react33"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000033-lang.js",
+    "bytes": 41450,
+    "kind": "shared-scope-code",
+    "original_start": 667254,
+    "original_end": 708704,
+    "hint": "lang"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000034-shellscript_default.js",
+    "bytes": 28,
+    "kind": "shared-scope-code",
+    "original_start": 708708,
+    "original_end": 708736,
+    "hint": "shellscript_default"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000035-lang2.js",
+    "bytes": 49029,
+    "kind": "shared-scope-code",
+    "original_start": 708740,
+    "original_end": 757769,
+    "hint": "lang2"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000036-css_default.js",
+    "bytes": 21,
+    "kind": "shared-scope-code",
+    "original_start": 757773,
+    "original_end": 757794,
+    "hint": "css_default"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000037-lang3.js",
+    "bytes": 46790,
+    "kind": "shared-scope-code",
+    "original_start": 757798,
+    "original_end": 804588,
+    "hint": "lang3"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000038-go_default.js",
+    "bytes": 20,
+    "kind": "shared-scope-code",
+    "original_start": 804592,
+    "original_end": 804612,
+    "hint": "go_default"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000040-Identifier.js",
+    "bytes": 5,
+    "kind": "shared-scope-code",
+    "original_start": 804616,
+    "original_end": 804621,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000042-MemberExpression.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 804624,
+    "original_end": 804637,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000044-MemberExpression.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 804638,
+    "original_end": 804648,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000046-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000047-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000048-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000049-StringLiteral.literal",
+    "bytes": 27308,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000045-StringLiteral.js",
+    "bytes": 244,
+    "kind": "continuation-container"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000043-CallExpression.js",
+    "bytes": 117,
+    "kind": "structural-container",
+    "original_start": 804638,
+    "original_end": 979414,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000041-CallExpression.js",
+    "bytes": 118,
+    "kind": "structural-container",
+    "original_start": 804624,
+    "original_end": 979415,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000039-lang4.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 804616,
+    "original_end": 979415,
+    "hint": "lang4"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000050-javascript_default.js",
+    "bytes": 28,
+    "kind": "shared-scope-code",
+    "original_start": 979419,
+    "original_end": 979447,
+    "hint": "javascript_default"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000052-Identifier.js",
+    "bytes": 5,
+    "kind": "shared-scope-code",
+    "original_start": 979451,
+    "original_end": 979456,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000054-MemberExpression.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 979459,
+    "original_end": 979472,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000056-MemberExpression.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 979473,
+    "original_end": 979483,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000058-StringLiteral.literal",
+    "bytes": 39381,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000059-StringLiteral.literal",
+    "bytes": 17830,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000057-StringLiteral.js",
+    "bytes": 122,
+    "kind": "continuation-container"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000055-CallExpression.js",
+    "bytes": 117,
+    "kind": "structural-container",
+    "original_start": 979473,
+    "original_end": 1036476,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000053-CallExpression.js",
+    "bytes": 118,
+    "kind": "structural-container",
+    "original_start": 979459,
+    "original_end": 1036477,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000051-lang5.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 979451,
+    "original_end": 1036477,
+    "hint": "lang5"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000060-html_default.js",
+    "bytes": 5997,
+    "kind": "shared-scope-code",
+    "original_start": 1036481,
+    "original_end": 1042478,
+    "hint": "html_default"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000062-Identifier.js",
+    "bytes": 5,
+    "kind": "shared-scope-code",
+    "original_start": 1042482,
+    "original_end": 1042487,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000064-MemberExpression.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 1042490,
+    "original_end": 1042503,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000066-MemberExpression.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 1042504,
+    "original_end": 1042514,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000068-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000069-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000070-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000071-StringLiteral.literal",
+    "bytes": 30273,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000067-StringLiteral.js",
+    "bytes": 244,
+    "kind": "continuation-container"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000065-CallExpression.js",
+    "bytes": 117,
+    "kind": "structural-container",
+    "original_start": 1042504,
+    "original_end": 1220245,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000063-CallExpression.js",
+    "bytes": 118,
+    "kind": "structural-container",
+    "original_start": 1042490,
+    "original_end": 1220246,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000061-lang8.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 1042482,
+    "original_end": 1220246,
+    "hint": "lang8"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000072-jsx_default.js",
+    "bytes": 21,
+    "kind": "shared-scope-code",
+    "original_start": 1220250,
+    "original_end": 1220271,
+    "hint": "jsx_default"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000074-Identifier.js",
+    "bytes": 5,
+    "kind": "shared-scope-code",
+    "original_start": 1220275,
+    "original_end": 1220280,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000076-MemberExpression.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 1220283,
+    "original_end": 1220296,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000078-MemberExpression.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 1220297,
+    "original_end": 1220307,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000080-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000081-StringLiteral.literal",
+    "bytes": 10125,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000079-StringLiteral.js",
+    "bytes": 122,
+    "kind": "continuation-container"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000077-CallExpression.js",
+    "bytes": 117,
+    "kind": "structural-container",
+    "original_start": 1220297,
+    "original_end": 1279586,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000075-CallExpression.js",
+    "bytes": 118,
+    "kind": "structural-container",
+    "original_start": 1220283,
+    "original_end": 1279587,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000073-lang9.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 1220275,
+    "original_end": 1279587,
+    "hint": "lang9"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000082-markdown_default.js",
+    "bytes": 26,
+    "kind": "shared-scope-code",
+    "original_start": 1279591,
+    "original_end": 1279617,
+    "hint": "markdown_default"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000084-Identifier.js",
+    "bytes": 6,
+    "kind": "shared-scope-code",
+    "original_start": 1279621,
+    "original_end": 1279627,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000086-MemberExpression.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 1279630,
+    "original_end": 1279643,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000088-MemberExpression.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 1279644,
+    "original_end": 1279654,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000090-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000091-StringLiteral.literal",
+    "bytes": 20890,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000089-StringLiteral.js",
+    "bytes": 122,
+    "kind": "continuation-container"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000087-CallExpression.js",
+    "bytes": 117,
+    "kind": "structural-container",
+    "original_start": 1279644,
+    "original_end": 1349698,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000085-CallExpression.js",
+    "bytes": 118,
+    "kind": "structural-container",
+    "original_start": 1279630,
+    "original_end": 1349699,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000083-lang10.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 1279621,
+    "original_end": 1349699,
+    "hint": "lang10"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000092-python_default.js",
+    "bytes": 15103,
+    "kind": "shared-scope-code",
+    "original_start": 1349703,
+    "original_end": 1364806,
+    "hint": "python_default"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000093-lang12.js",
+    "bytes": 23405,
+    "kind": "shared-scope-code",
+    "original_start": 1364810,
+    "original_end": 1388215,
+    "hint": "lang12"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000095-Identifier.js",
+    "bytes": 6,
+    "kind": "shared-scope-code",
+    "original_start": 1388219,
+    "original_end": 1388225,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000097-MemberExpression.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 1388228,
+    "original_end": 1388241,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000099-MemberExpression.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 1388242,
+    "original_end": 1388252,
+    "hint": "MemberExpression"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000101-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000102-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000103-StringLiteral.literal",
+    "bytes": 49152,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000104-StringLiteral.literal",
+    "bytes": 28017,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/parts/000100-StringLiteral.js",
+    "bytes": 244,
+    "kind": "continuation-container"
+  }
+]

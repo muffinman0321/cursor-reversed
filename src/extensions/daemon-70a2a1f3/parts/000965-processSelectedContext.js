@@ -1,0 +1,1 @@
+async function /* @cursor-reversed:include "000966-Identifier.js" */) /* @cursor-reversed:include "000967-BlockStatement.js" */

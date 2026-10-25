@@ -1,0 +1,1 @@
+GP < jba.length; GP++) $ba = jba.charAt(GP), En(ri, qi, Ia, $ba, $ba);

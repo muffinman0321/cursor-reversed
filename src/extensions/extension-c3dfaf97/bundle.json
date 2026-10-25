@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/tunnel-forwarding/dist/extension.js",
+  "entry": "src/extensions/extension-c3dfaf97/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "fb9999a6bc26f8ffcefe1c193788bb3335d10d6db1e03fc0d2c0df7a2bed194b",
+  "unitCount": 1,
+  "maxUnitBytes": 9494,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/extension-c3dfaf97/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

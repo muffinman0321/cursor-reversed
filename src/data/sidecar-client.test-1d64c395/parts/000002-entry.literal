@@ -1,0 +1,588 @@
+			const calls = await toolCalls(requestLog);
+			const screenshot = calls.find(c => c.name === "computer_use_screenshot");
+			const typing = calls.find(c => c.name === "computer_use_typing");
+			expect(screenshot?.timeoutSeconds).toBe(15);
+			expect(typing?.timeoutSeconds).toBe(
+				WindowsComputerUseRPCClient.typingCallTimeoutMs(longText.length) / 1000
+			);
+			expect(typing!.timeoutSeconds!).toBeGreaterThan(
+				screenshot!.timeoutSeconds!
+			);
+			await client.dispose(ctx);
+		});
+	});
+
+	it("refuses to launch an unpinned sidecar when the client is pinned-signed", async () => {
+		// Derived enforcement: a signed client enforces the signer pin.
+		const { client } = harness(
+			{},
+			{
+				verifySigner: async imagePath =>
+					imagePath.endsWith("Cursor.exe")
+						? signedByAnysphere
+						: { kind: "untrusted-signer", subject: "Contoso Ltd." },
+			},
+			"unpinned"
+		);
+
+		await expect(client.screenshot(createContext())).rejects.toThrow(
+			'is signed by Contoso Ltd., not "Anysphere, Inc."'
+		);
+	});
+
+	// The local testing recipe: a signed Cursor driving a locally built,
+	// unsigned sidecar in the dev-install slot. Enforcement would refuse it;
+	// the escape hatch lets it through, from that slot only, and says so.
+	describe("developer escape hatch", () => {
+		const devInstall = {
+			executablePath: String.raw`C:\Users\jdoe\.cursor\cursor-computer-use\cursor-cua-sidecar.exe`,
+			source: "dev-install",
+		} as const;
+		const signedClientUnsignedSidecar = async (imagePath: string) =>
+			imagePath.endsWith("Cursor.exe")
+				? signedByAnysphere
+				: ({ kind: "unsigned", detail: "NotSigned" } as const);
+
+		it("refuses an unsigned dev-install sidecar under enforce and names the remedy", async () => {
+			const { client, spawns } = harness(
+				{},
+				{
+					resolveExecutable: () => devInstall,
+					verifySigner: signedClientUnsignedSidecar,
+				},
+				"dev-refused"
+			);
+
+			await expect(client.screenshot(createContext())).rejects.toThrow(
+				"CURSOR_CUA_ALLOW_UNSIGNED_SIDECAR=1"
+			);
+			expect(spawns).toHaveLength(0);
+		});
+
+		it("launches it with CURSOR_CUA_ALLOW_UNSIGNED_SIDECAR=1", async () => {
+			const { client, spawns } = harness(
+				{},
+				{
+					resolveExecutable: () => devInstall,
+					verifySigner: signedClientUnsignedSidecar,
+					env: { CURSOR_CUA_ALLOW_UNSIGNED_SIDECAR: "1" },
+				},
+				"dev-allowed"
+			);
+
+			await expect(
+				client.screenshot(createContext())
+			).resolves.toMatchObject({ isError: false });
+			expect(spawns).toEqual([devInstall.executablePath]);
+		});
+
+		it("does not honour it for a release the client downloaded itself", async () => {
+			const { client, spawns } = harness(
+				{},
+				{
+					resolveExecutable: () => ({
+						executablePath: String.raw`C:\Users\jdoe\.cursor\computer-use-sidecar\cursor-cua-sidecar.exe`,
+						source: "download-cache",
+					}),
+					verifySigner: signedClientUnsignedSidecar,
+					env: { CURSOR_CUA_ALLOW_UNSIGNED_SIDECAR: "1" },
+				},
+				"downloaded-unsigned"
+			);
+
+			await expect(client.screenshot(createContext())).rejects.toThrow(
+				"[unsigned_sidecar]"
+			);
+			expect(spawns).toHaveLength(0);
+		});
+	});
+
+	it("audits rather than enforces when the client itself is unsigned", async () => {
+		// A dev build driving a dev sidecar must keep working, matching the
+		// sidecar's own derived enforce-vs-audit rule.
+		const { client } = harness(
+			{},
+			{
+				verifySigner: async () => ({
+					kind: "unsigned",
+					detail: "NotSigned",
+				}),
+			},
+			"dev"
+		);
+
+		await expect(
+			client.screenshot(createContext())
+		).resolves.toMatchObject({ isError: false });
+	});
+
+	it("stops the sidecar it launched when the extension is torn down", async () => {
+		// A sidecar that outlives its client keeps the single pipe instance,
+		// so the next window's launch aborts as a squatter and tells the user
+		// to restart the machine. The sidecar's idle timer is the fallback for
+		// a hard host crash, not the mechanism for an orderly shutdown.
+		const { client, tokenPath, lastChild } = harness({}, {}, "teardown");
+		await client.screenshot(createContext());
+		expect(lastChild()?.exitCode).toBeNull();
+
+		await client.dispose(createContext());
+
+		const child = lastChild();
+		expect(child?.exitCode !== null || child?.signalCode !== null).toBe(true);
+		// The live credential leaves disk with the process that was bound to it.
+		await expect(readFile(tokenPath, "utf8")).rejects.toThrow("ENOENT");
+	});
+
+	// F1. `stopChild`'s timer handles were declared after the `try`, so the
+	// `kill()` catch path read them in the temporal dead zone. The
+	// `ReferenceError` escaped the promise executor, `stopChild` returned a
+	// rejected promise, the retirement chain went with it, and `deactivate`'s
+	// swallow hid all of it — leaving a live sidecar still holding the pipe
+	// while teardown reported success. Node throws from `kill()` on
+	// UV_EINVAL/UV_ENOSYS, and also when a second kill finds no `error`
+	// listener left on the child.
+	it("keeps retiring after a child whose kill() throws", async () => {
+		const endpoint = join(directory, "kill-throws.sock");
+		const tokenPath = join(directory, "kill-throws.token");
+		const spawns: string[] = [];
+		let patched = false;
+		const client = new WindowsComputerUseRPCClient("remote", {
+			resolvePipeName: async () => endpoint,
+			resolveTokenPath: async () => tokenPath,
+			resolveExecutable: () => resolvedSidecar,
+			verifySigner: async () => signedByAnysphere,
+			clientImagePath: String.raw`C:\Cursor\Cursor.exe`,
+			spawnSidecar: () => {
+				const child = spawn(
+					process.execPath,
+					[FIXTURE, endpoint, tokenPath, "{}"],
+					{ stdio: ["ignore", "ignore", "pipe"] }
+				);
+				children.push(child);
+				spawns.push("spawn");
+				if (!patched) {
+					patched = true;
+					const real = child.kill.bind(child);
+					// Only the teardown call (no signal) throws, so the suite's
+					// own cleanup can still reap the process.
+					child.kill = ((signal?: NodeJS.Signals) =>
+						signal === undefined
+							? (() => {
+								throw new Error("kill EPERM");
+							})()
+							: real(signal)) as typeof child.kill;
+				}
+				return child;
+			},
+		});
+		const ctx = createContext();
+		await client.screenshot(ctx);
+
+		rmSync(endpoint);
+		// The forced relaunch retires the first child, whose kill() throws, so
+		// it never exits. Two properties at once: retirement absorbs the throw
+		// rather than poisoning the chain (a poisoned chain surfaces the TDZ
+		// ReferenceError here instead), and the relaunch is refused rather than
+		// spawning over a predecessor that may still hold the pipe name.
+		await expect(client.screenshot(ctx)).rejects.toThrow(
+			"did not exit and may still hold the pipe"
+		);
+		expect(spawns).toHaveLength(1);
+	});
+
+	// F8, and the test that finally isolates F2. I had recorded that F2's
+	// rejection guard could not be pinned alone, because with F1 fixed nothing
+	// in `retireSidecar` can reject. That was true of `retireSidecar` and false
+	// of the chain: the guard's own `.catch` callback logs, and the output
+	// channel throws `Channel has been closed` once the extension host has
+	// disposed it — which teardown now deliberately outlives. A `.catch` whose
+	// callback can throw is not a guard, so the chain re-entered the absorbing
+	// state the guard exists to prevent.
+	it("survives a logger that throws while retiring", async () => {
+		const endpoint = join(directory, "throwing-logger.sock");
+		const tokenPath = join(directory, "throwing-logger.token");
+		const spawns: string[] = [];
+		let patched = false;
+		const client = new WindowsComputerUseRPCClient("remote", {
+			resolvePipeName: async () => endpoint,
+			resolveTokenPath: async () => tokenPath,
+			resolveExecutable: () => resolvedSidecar,
+			verifySigner: async () => signedByAnysphere,
+			clientImagePath: String.raw`C:\Cursor\Cursor.exe`,
+			spawnSidecar: () => {
+				spawns.push("spawn");
+				const child = spawn(
+					process.execPath,
+					[FIXTURE, endpoint, tokenPath, "{}"],
+					{ stdio: ["ignore", "ignore", "pipe"] }
+				);
+				children.push(child);
+				if (!patched) {
+					patched = true;
+					// Force the timed-out-retirement path, which is the one
+					// that logs from inside the chain.
+					makeUndying(child);
+				}
+				return child;
+			},
+		});
+		// Scoped to the chain's own messages on purpose. In the real system a
+		// closed channel breaks *every* logger call, which is why the fix that
+		// matters is in `OutputChannelLoggerBackend` (covered in
+		// extension.test.ts). Holding everything else constant is what makes
+		// this a test of the chain rather than of the logger.
+		const ctx = createContext().with(loggerKey, {
+			log: (_c, entry) => {
+				if (/retirement|did not exit within/.test(entry.message)) {
+					throw new Error("Channel has been closed");
+				}
+			},
+		});
+
+		await client.screenshot(ctx);
+		rmSync(endpoint);
+
+		// The chain must still be fulfilled: the next launch reaches its own
+		// refusal rather than rejecting with the logger's error forwarded from
+		// `await this.retiring`.
+		await expect(client.screenshot(ctx)).rejects.toThrow(
+			"did not exit and may still hold the pipe"
+		);
+		expect(spawns).toHaveLength(1);
+	}, 15_000);
+
+	// T4. The fixture normally dies in microseconds, so every existing test
+	// passes with any non-zero wait: they separate "no wait" from "some wait",
+	// not "waited for exit" from "gave up". A child that takes 150 ms must
+	// still be waited for — cutting RETIRE_HARD_MS below that has to redden
+	// something, or the bound is pinned by nothing.
+	it("waits out a slow exit rather than giving up on it", async () => {
+		const { client, endpoint, spawns, priorAliveAtSpawn } = harness(
+			{ exitDelayMs: 150 },
+			{},
+			"slow-exit"
+		);
+		const ctx = createContext();
+		await client.screenshot(ctx);
+
+		rmSync(endpoint);
+		await expect(client.screenshot(ctx)).resolves.toMatchObject({
+			isError: false,
+		});
+		expect(spawns).toHaveLength(2);
+		expect(priorAliveAtSpawn).toEqual([false, false]);
+	});
+
+	// F6. `openSession` reads `active` before a handshake that can take five
+	// seconds, and `retire()` used to re-read it afterwards — so a denial that
+	// arrived after a relaunch destroyed the healthy replacement. Driven at the
+	// transport, because the interleaving needs a connection parked inside the
+	// handshake window while a relaunch completes underneath it.
+	it("ignores a handshake denial for a binding that has been replaced", async () => {
+		const endpoint = join(directory, "stale-denial.sock");
+		const spawns: string[] = [];
+		const transport = new WindowsSidecarTransport({
+			resolvePipeName: async () => endpoint,
+			resolveTokenPath: async () => join(directory, "stale-denial.token"),
+			resolveExecutable: () => resolvedSidecar,
+			verifySigner: async () => signedByAnysphere,
+			clientImagePath: String.raw`C:\Cursor\Cursor.exe`,
+			spawnSidecar: () => {
+				spawns.push("spawn");
+				const child = spawn(
+					process.execPath,
+					[
+						FIXTURE,
+						endpoint,
+						join(directory, "stale-denial.token"),
+						"{}",
+					],
+					{ stdio: ["ignore", "ignore", "pipe"] }
+				);
+				children.push(child);
+				return child;
+			},
+		});
+		const ctx = createContext();
+		await transport.resolveEndpoint(ctx, false);
+
+		// Park a connection inside the handshake window: it has read `active`
+		// (binding A) and is waiting for a reply that has not arrived.
+		let deliverReply: (line: Buffer) => void = () => { };
+		const parked = transport.openSession(ctx, {
+			writeLine: async () => undefined,
+			readLine: async () =>
+				new Promise<Buffer>(resolve => {
+					deliverReply = resolve;
+				}),
+		});
+		parked.catch(() => undefined);
+
+		// Relaunch underneath it. `active` is now binding B.
+		await transport.resolveEndpoint(ctx, true);
+		expect(spawns).toHaveLength(2);
+
+		// Now let A's connection be refused. It must retire A, which is already
+		// gone — not B, which is healthy and freshly handshaken.
+		deliverReply(
+			Buffer.from(
+				JSON.stringify({ cua: "denied", reason: "handshake rejected" })
+			)
+		);
+		await expect(parked).rejects.toThrow("handshake rejected");
+
+		// B survived: a cached-endpoint call reuses it instead of relaunching.
+		await transport.resolveEndpoint(ctx, false);
+		expect(spawns).toHaveLength(2);
+		await transport.dispose(ctx);
+	});
+
+	// F7. A kill that returns cleanly without the process dying — the shape of
+	// TerminateProcess initiating teardown while handles, and the pipe instance
+	// with them, are still held. `stopChild` gives up after the bound; what it
+	// must not do is report that as an exit, because the caller then spawns
+	// into a name the predecessor still owns.
+	it("refuses to relaunch over a predecessor that would not die", async () => {
+		const endpoint = join(directory, "undying.sock");
+		const tokenPath = join(directory, "undying.token");
+		const spawns: string[] = [];
+		let patched = false;
+		const client = new WindowsComputerUseRPCClient("remote", {
+			resolvePipeName: async () => endpoint,
+			resolveTokenPath: async () => tokenPath,
+			resolveExecutable: () => resolvedSidecar,
+			verifySigner: async () => signedByAnysphere,
+			clientImagePath: String.raw`C:\Cursor\Cursor.exe`,
+			spawnSidecar: () => {
+				spawns.push("spawn");
+				const child = spawn(
+					process.execPath,
+					[FIXTURE, endpoint, tokenPath, "{}"],
+					{ stdio: ["ignore", "ignore", "pipe"] }
+				);
+				children.push(child);
+				if (!patched) {
+					patched = true;
+					// Indistinguishable from a real kill until the child
+					// fails to exit.
+					makeUndying(child);
+				}
+				return child;
+			},
+		});
+		const ctx = createContext();
+		await client.screenshot(ctx);
+
+		rmSync(endpoint);
+		await expect(client.screenshot(ctx)).rejects.toThrow(
+			"did not exit and may still hold the pipe"
+		);
+		// The point: no second spawn racing a live predecessor for the name.
+		expect(spawns).toHaveLength(1);
+	}, 15_000);
+
+	// F7 through the other door. The chain records a child that outlives the
+	// retirement bound, but `launch` retires inline when the readiness ping
+	// fails after the child already owns the name, and that path threw
+	// `stopChild`'s verdict away — so the undying predecessor was never
+	// recorded and the next launch spawned straight into its pipe name.
+	it("refuses to relaunch over a launch-failed sidecar that would not die", async () => {
+		const endpoint = join(directory, "undying-launch.sock");
+		const tokenPath = join(directory, "undying-launch.token");
+		const spawns: string[] = [];
+		let patched = false;
+		const client = new WindowsComputerUseRPCClient("remote", {
+			resolvePipeName: async () => endpoint,
+			resolveTokenPath: async () => tokenPath,
+			resolveExecutable: () => resolvedSidecar,
+			verifySigner: async () => signedByAnysphere,
+			clientImagePath: String.raw`C:\Cursor\Cursor.exe`,
+			spawnSidecar: () => {
+				spawns.push("spawn");
+				// Listens, then denies the launch-time ping's handshake: the
+				// launch fails only after the child holds the name.
+				const child = spawn(
+					process.execPath,
+					[FIXTURE, endpoint, tokenPath, JSON.stringify({ rejectAll: true })],
+					{ stdio: ["ignore", "ignore", "pipe"] }
+				);
+				children.push(child);
+				if (!patched) {
+					patched = true;
+					makeUndying(child);
+				}
+				return child;
+			},
+		});
+		const ctx = createContext();
+
+		await expect(client.screenshot(ctx)).rejects.toThrow("handshake rejected");
+		// The point: refuse rather than spawn a second sidecar to race the
+		// live predecessor for the name.
+		await expect(client.screenshot(ctx)).rejects.toThrow(
+			"did not exit and may still hold the pipe"
+		);
+		expect(spawns).toHaveLength(1);
+	}, 15_000);
+
+	// T1. The previous relaunch test drives `rejectAll`, which fails at the
+	// launch-time ping — so `launch`'s own inline retire runs and the chain is
+	// never involved. This reaches a live, bound sidecar first and then forces
+	// a relaunch the way production does, via the pre-delivery retry, which is
+	// the only path that retires a live `active` through `this.retiring`.
+	it("waits for a live sidecar to exit before a forced relaunch", async () => {
+		const { client, endpoint, spawns, priorAliveAtSpawn, lastChild } =
+			harness({}, {}, "forced");
+		const ctx = createContext();
+		await client.screenshot(ctx);
+		const first = lastChild();
+		expect(first?.exitCode).toBeNull();
+
+		// Remove the socket while its owner lives: the next dial fails
+		// pre-delivery with ENOENT, which is what triggers `forceLaunch`.
+		rmSync(endpoint);
+		await expect(client.screenshot(ctx)).resolves.toMatchObject({
+			isError: false,
+		});
+
+		expect(spawns).toHaveLength(2);
+		// A `true` here is the pipe-name race: the replacement spawned while
+		// its predecessor still held the single instance.
+		expect(priorAliveAtSpawn).toEqual([false, false]);
+	});
+
+	// T3. `rejectAll` never gets past the launch ping, so the denial branch in
+	// `openSession` — the only one that retires a live, bound sidecar with no
+	// relaunch behind it — was executed by no test at all.
+	it("drops a live binding when a later connection is denied", async () => {
+		// Admit the launch-time ping, deny everything after it.
+		const { client, spawns, priorAliveAtSpawn, lastChild } = harness(
+			{ denyAfter: 1 },
+			{},
+			"denied-later"
+		);
+		const ctx = createContext();
+
+		await expect(client.screenshot(ctx)).rejects.toThrow(
+			"refused the connection: handshake rejected"
+		);
+		const denied = lastChild();
+		expect(spawns).toHaveLength(1);
+
+		// The binding is dropped, so the next call relaunches exactly once and
+		// must not race the predecessor for the pipe name.
+		await expect(client.screenshot(ctx)).rejects.toThrow();
+		expect(spawns).toHaveLength(2);
+		expect(priorAliveAtSpawn).toEqual([false, false]);
+		expect(denied?.exitCode !== null || denied?.signalCode !== null).toBe(
+			true
+		);
+	});
+
+	// T2. Asserting after the launch has also settled cannot tell "dispose
+	// killed it" from "the launch's own cleanup killed it, moments after the
+	// host was already free to exit". The extension host calls exit() the
+	// instant deactivate resolves, so the liveness that matters is the
+	// liveness at that instant.
+	it("has already stopped the child by the time dispose resolves", async () => {
+		// A child that spawns and never reports listening, so the launch is
+		// parked after the spawn with a real process to orphan.
+		let spawned: ChildProcess | undefined;
+		const { client } = harness(
+			{},
+			{
+				spawnSidecar: () => {
+					spawned = spawn(process.execPath, ["-e", "setInterval(() => {}, 1000)"], {
+						stdio: ["ignore", "ignore", "pipe"],
+					});
+					children.push(spawned);
+					return spawned;
+				},
+			},
+			"never-ready"
+		);
+
+		const call = client.screenshot(createContext());
+		call.catch(() => undefined);
+		while (spawned === undefined) {
+			await new Promise(resolve => setTimeout(resolve, 5));
+		}
+
+		await client.dispose(createContext());
+		const aliveAtResolution =
+			spawned!.exitCode === null && spawned!.signalCode === null;
+
+		await expect(call).rejects.toThrow();
+		expect(aliveAtResolution).toBe(false);
+	});
+
+	it("stops a sidecar that was still launching when the client shut down", async () => {
+		// A reload during the very first tool call has a spawn in progress and
+		// nothing in `active` yet, so a teardown that only retires `active`
+		// finds nothing and the sidecar it started outlives the client — the
+		// same orphan the teardown exists to prevent, in the race window.
+		let releaseSigner = (): void => { };
+		const signerGate = new Promise<void>(resolve => {
+			releaseSigner = resolve;
+		});
+		const { client, tokenPath, spawns, lastChild } = harness(
+			{},
+			{
+				verifySigner: async () => {
+					await signerGate;
+					return signedByAnysphere;
+				},
+			},
+			"inflight"
+		);
+
+		const call = client.screenshot(createContext());
+		await Promise.resolve();
+		const teardown = client.dispose(createContext());
+		releaseSigner();
+
+		await expect(call).rejects.toThrow("transport has been shut down");
+		await teardown;
+
+		// The launch now short-circuits at the signer boundary rather than
+		// spawning and retiring: nothing is created, so nothing can be
+		// orphaned, and the token never reaches disk.
+		expect(spawns).toEqual([]);
+		expect(lastChild()).toBeUndefined();
+		await expect(readFile(tokenPath, "utf8")).rejects.toThrow("ENOENT");
+	});
+
+	it("refuses to launch once the client has shut down", async () => {
+		// The mid-launch check cannot cover this: by the time a call arrives
+		// after `dispose` has returned, the extension host is free to unload,
+		// so a spawn-then-retire may not outlive the process. Not spawning is
+		// the only half that cannot leak a sidecar holding the pipe.
+		const { client, spawns } = harness({}, {}, "after-teardown");
+		await client.screenshot(createContext());
+		expect(spawns).toHaveLength(1);
+
+		await client.dispose(createContext());
+
+		await expect(client.screenshot(createContext())).rejects.toThrow(
+			"transport has been shut down"
+		);
+		expect(spawns).toHaveLength(1);
+	});
+
+	it("waits for a retired sidecar to exit before relaunching", async () => {
+		// `kill()` returns long before the process dies and the kernel
+		// releases the pipe name, so a relaunch that does not wait races the
+		// corpse and loses FILE_FLAG_FIRST_PIPE_INSTANCE.
+		const { client, priorAliveAtSpawn } = harness(
+			{ rejectAll: true },
+			{},
+			"relaunch"
+		);
+		const ctx = createContext();
+
+		await expect(client.screenshot(ctx)).rejects.toThrow();
+		await expect(client.screenshot(ctx)).rejects.toThrow();
+
+		expect(priorAliveAtSpawn).toEqual([false, false]);
+	});
+});

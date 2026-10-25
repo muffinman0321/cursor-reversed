@@ -1,0 +1,1 @@
+this, typeof Nbs < "u" ? Nbs : typeof self < "u" ? self : typeof window < "u" ? window : {}

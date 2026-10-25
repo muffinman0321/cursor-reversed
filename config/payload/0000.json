@@ -1,0 +1,1242 @@
+[
+  {
+    "path": "resources/app/LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/LICENSE.txt"
+  },
+  {
+    "path": "resources/app/ThirdPartyNotices.txt",
+    "kind": "source",
+    "entry": "src/data/ThirdPartyNotices-57459208/index.source",
+    "syntax": "text",
+    "baselineSha256": "90691ba1e8f93781afce838769b0d79640cd687ebd05b8a4baea2fca0aa5cbbb"
+  },
+  {
+    "path": "resources/app/node_modules.asar",
+    "kind": "blob",
+    "chunks": [
+      "daf0b84ce274cb8dc423dc5e2a57a799d2c12c1d4793051716333beaade07982"
+    ],
+    "sha256": "daf0b84ce274cb8dc423dc5e2a57a799d2c12c1d4793051716333beaade07982",
+    "bytes": 28
+  },
+  {
+    "path": "resources/app/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/package.json"
+  },
+  {
+    "path": "resources/app/product.json",
+    "kind": "source",
+    "entry": "src/data/product-347cfea5/index.source",
+    "syntax": "text",
+    "baselineSha256": "87fbeb85a39bf416b27019af12061eac6fba70460f6647d0099c15fee14853b0"
+  },
+  {
+    "path": "resources/app/replaceCode.bat",
+    "kind": "asset",
+    "source": "assets/resources/app/replaceCode.bat"
+  },
+  {
+    "path": "resources/app/restoreCode.bat",
+    "kind": "asset",
+    "source": "assets/resources/app/restoreCode.bat"
+  },
+  {
+    "path": "resources/app/bin/code-tunnel.exe",
+    "kind": "blob",
+    "chunks": [
+      "b836496c0067d8ed9b5a4c5869438555bb3b24b9fac6098a763751d781e839e0",
+      "f7c22aa326c1c92f809186789f8091c8190deb6482a22b93499ce14af51821aa",
+      "1e3d47e9d1cd7b90bfe2593e7c981a4ea5cea9c36016cf5c64fa589e00ee10ba"
+    ],
+    "sha256": "72287ebd8ddf160638cfb47754918038684a492ac1f15c9ac13bf009b6de3b6b",
+    "bytes": 18009384
+  },
+  {
+    "path": "resources/app/bin/cursor",
+    "kind": "blob",
+    "chunks": [
+      "e6682f76df21ff8f6f27f839066445b1a4ddf66fbdd54d831000f37cfd552bed"
+    ],
+    "sha256": "e6682f76df21ff8f6f27f839066445b1a4ddf66fbdd54d831000f37cfd552bed",
+    "bytes": 2681
+  },
+  {
+    "path": "resources/app/bin/cursor-tunnel.exe",
+    "kind": "blob",
+    "chunks": [
+      "358b00d24620ee611372c636fa146a824166ee651ad9fb49f662322411751847",
+      "f7c22aa326c1c92f809186789f8091c8190deb6482a22b93499ce14af51821aa",
+      "55906056f7c0f41380e8048cd51031de4b111aaeab824ce09d2b7fbbe3f6b747"
+    ],
+    "sha256": "eba13e5bade5146d498a52b7888cc0452c5b74bcd30b5e42c0d2378c95840669",
+    "bytes": 18009384
+  },
+  {
+    "path": "resources/app/bin/cursor.cmd",
+    "kind": "asset",
+    "source": "assets/resources/app/bin/cursor.cmd"
+  },
+  {
+    "path": "resources/app/codeBin/code",
+    "kind": "blob",
+    "chunks": [
+      "e6682f76df21ff8f6f27f839066445b1a4ddf66fbdd54d831000f37cfd552bed"
+    ],
+    "sha256": "e6682f76df21ff8f6f27f839066445b1a4ddf66fbdd54d831000f37cfd552bed",
+    "bytes": 2681
+  },
+  {
+    "path": "resources/app/codeBin/code.cmd",
+    "kind": "asset",
+    "source": "assets/resources/app/codeBin/code.cmd"
+  },
+  {
+    "path": "resources/app/extensions/bat/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/bat/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/bat/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/bat/package.json"
+  },
+  {
+    "path": "resources/app/extensions/bat/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/bat/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/bat/snippets/batchfile.code-snippets",
+    "kind": "blob",
+    "chunks": [
+      "4d8756f32ff1b2197854b190b841ad56915459a72d200f4bc52f6374c66d27b0"
+    ],
+    "sha256": "4d8756f32ff1b2197854b190b841ad56915459a72d200f4bc52f6374c66d27b0",
+    "bytes": 191
+  },
+  {
+    "path": "resources/app/extensions/bat/syntaxes/batchfile.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/bat/syntaxes/batchfile.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/clojure/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/clojure/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/clojure/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/clojure/package.json"
+  },
+  {
+    "path": "resources/app/extensions/clojure/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/clojure/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/clojure/syntaxes/clojure.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/clojure/syntaxes/clojure.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/coffeescript/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/coffeescript/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/coffeescript/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/coffeescript/package.json"
+  },
+  {
+    "path": "resources/app/extensions/coffeescript/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/coffeescript/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/coffeescript/snippets/coffeescript.code-snippets",
+    "kind": "blob",
+    "chunks": [
+      "84263309af749598d200692bdd28a9e6348ef322ad710a18858605fc5de65aa6"
+    ],
+    "sha256": "84263309af749598d200692bdd28a9e6348ef322ad710a18858605fc5de65aa6",
+    "bytes": 187
+  },
+  {
+    "path": "resources/app/extensions/coffeescript/syntaxes/coffeescript.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/coffeescript/syntaxes/coffeescript.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/configuration-editing/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/configuration-editing/package.json"
+  },
+  {
+    "path": "resources/app/extensions/configuration-editing/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/configuration-editing/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/configuration-editing/dist/configurationEditingMain.js",
+    "kind": "source",
+    "entry": "src/extensions/configurationEditingMain-fc3f433f/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "3c855e26d91cbcd96c07df5d2c6ae56ae52301df582a259adfd2769df4a74ae1"
+  },
+  {
+    "path": "resources/app/extensions/configuration-editing/images/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "8fd4becda0e1ddf2edc3cf0b4fc7d71b380324effd8f89e957ed66f6c4105a93"
+    ],
+    "sha256": "8fd4becda0e1ddf2edc3cf0b4fc7d71b380324effd8f89e957ed66f6c4105a93",
+    "bytes": 2825
+  },
+  {
+    "path": "resources/app/extensions/configuration-editing/schemas/attachContainer.schema.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/configuration-editing/schemas/attachContainer.schema.json"
+  },
+  {
+    "path": "resources/app/extensions/cpp/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cpp/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/cpp/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cpp/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cpp/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cpp/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/cpp/snippets/c.code-snippets",
+    "kind": "blob",
+    "chunks": [
+      "e941999dfc8e6150665480f07eb1a2b55593eda8f0835dded52fd630c89ea9f6"
+    ],
+    "sha256": "e941999dfc8e6150665480f07eb1a2b55593eda8f0835dded52fd630c89ea9f6",
+    "bytes": 204
+  },
+  {
+    "path": "resources/app/extensions/cpp/snippets/cpp.code-snippets",
+    "kind": "blob",
+    "chunks": [
+      "e941999dfc8e6150665480f07eb1a2b55593eda8f0835dded52fd630c89ea9f6"
+    ],
+    "sha256": "e941999dfc8e6150665480f07eb1a2b55593eda8f0835dded52fd630c89ea9f6",
+    "bytes": 204
+  },
+  {
+    "path": "resources/app/extensions/cpp/syntaxes/c.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/c.tmLanguage-960ea4ac/index.source",
+    "syntax": "text",
+    "baselineSha256": "a4a720d99871e742a021a99f52d5bfd954f64388a45b46d80a29b58fdec1ad6a"
+  },
+  {
+    "path": "resources/app/extensions/cpp/syntaxes/cpp.embedded.macro.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/cpp.embedded.macro.tmLanguage-c4b78cea/index.source",
+    "syntax": "text",
+    "baselineSha256": "34c66bff7b0fbe4719c309418963dedd89eb02e939aa389b8c9c47e6cf6aca19"
+  },
+  {
+    "path": "resources/app/extensions/cpp/syntaxes/cpp.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/cpp.tmLanguage-1326fbca/index.source",
+    "syntax": "text",
+    "baselineSha256": "c9e4d246528dea1b2e9ebf93469cbd78c4ce8fa1c4a6e7094dcb0fdbc15fedfe"
+  },
+  {
+    "path": "resources/app/extensions/cpp/syntaxes/cuda-cpp.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/cuda-cpp.tmLanguage-5ee456e0/index.source",
+    "syntax": "text",
+    "baselineSha256": "a7179a294103abda7f2d8e55fd0c84e675e5e07298312d7a0a2f0f0c56c116f4"
+  },
+  {
+    "path": "resources/app/extensions/cpp/syntaxes/platform.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/platform.tmLanguage-84ad797d/index.source",
+    "syntax": "text",
+    "baselineSha256": "2a7d01f98cace6d30783034e3e90b88ea52e9a9e2ae67c68b61983cbd73b66d4"
+  },
+  {
+    "path": "resources/app/extensions/csharp/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/csharp/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/csharp/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/csharp/package.json"
+  },
+  {
+    "path": "resources/app/extensions/csharp/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/csharp/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/csharp/snippets/csharp.code-snippets",
+    "kind": "blob",
+    "chunks": [
+      "4342b56cd86d359343218b6d5f0ee1f84894199dadc664f2f82dc47b64c3fef6"
+    ],
+    "sha256": "4342b56cd86d359343218b6d5f0ee1f84894199dadc664f2f82dc47b64c3fef6",
+    "bytes": 190
+  },
+  {
+    "path": "resources/app/extensions/csharp/syntaxes/csharp.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/csharp.tmLanguage-38abc053/index.source",
+    "syntax": "text",
+    "baselineSha256": "f068b2a1cefdd75cefca95d4b6cb1990f437224ce18a25dd509763d5eccabce6"
+  },
+  {
+    "path": "resources/app/extensions/css/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/css/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/css/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/css/package.json"
+  },
+  {
+    "path": "resources/app/extensions/css/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/css/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/css/syntaxes/css.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/css.tmLanguage-3af8af90/index.source",
+    "syntax": "text",
+    "baselineSha256": "ee580a9ec5958ebb9294bb36be6c4b21bb25ca100bad3fb5188891bac1943d19"
+  },
+  {
+    "path": "resources/app/extensions/css-language-features/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/css-language-features/README.md"
+  },
+  {
+    "path": "resources/app/extensions/css-language-features/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/css-language-features/package.json"
+  },
+  {
+    "path": "resources/app/extensions/css-language-features/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/css-language-features/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/css-language-features/client/dist/node/cssClientMain.js",
+    "kind": "source",
+    "entry": "src/extensions/cssClientMain-0335c802/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "d8ff1ead30b23e7c92e939963064bbd831a4b9a69237b0ce81d65d5c89d7f95e"
+  },
+  {
+    "path": "resources/app/extensions/css-language-features/icons/css.png",
+    "kind": "blob",
+    "chunks": [
+      "9b0ac847f0440c4f04fc25ce73fb0030ac4cc697f95e7b3ca0a179fd8e3048fb"
+    ],
+    "sha256": "9b0ac847f0440c4f04fc25ce73fb0030ac4cc697f95e7b3ca0a179fd8e3048fb",
+    "bytes": 3719
+  },
+  {
+    "path": "resources/app/extensions/css-language-features/schemas/package.schema.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/css-language-features/schemas/package.schema.json"
+  },
+  {
+    "path": "resources/app/extensions/css-language-features/server/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/css-language-features/server/package.json"
+  },
+  {
+    "path": "resources/app/extensions/css-language-features/server/dist/node/cssServerMain.js",
+    "kind": "source",
+    "entry": "src/extensions/cssServerMain-af53cd53/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "13bb717cca657828410bad2125c2af0533f690f9f7036d8962cffe33382905d5"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/.agentic-owners/policy.yml",
+    "kind": "blob",
+    "chunks": [
+      "77ea29762e2148524e655426376f955b7826dd303bc8dabefc7505ffe649ddec"
+    ],
+    "sha256": "77ea29762e2148524e655426376f955b7826dd303bc8dabefc7505ffe649ddec",
+    "bytes": 614
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/135.js",
+    "kind": "source",
+    "entry": "src/extensions/135-a476e6be/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "dde3bde994cba1089deecd94fca2876fec0750cc836b29e30bd713917535788d"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/198.js",
+    "kind": "source",
+    "entry": "src/extensions/198-f789ae62/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "5ccfa98b0e432eebefe0e270a805cc996fa8f72bd893a0e071950534d0c97b16"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/238.js",
+    "kind": "source",
+    "entry": "src/extensions/238-606515e0/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "976a6bf8ae8c2e63b8dcd47206d012827a5d1a16657281ee8c4f3e7796cc5c4c"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/270.js",
+    "kind": "source",
+    "entry": "src/extensions/270-71cb916f/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e9b4e629dc60243db2577e826327c12956a588cad74ceb24e00db517145a7be4"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/273.js",
+    "kind": "source",
+    "entry": "src/extensions/273-0b1dac7e/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "1535e34d25a4081f49d8ac156c1f9453b2d7b8a6da32c6c47c3504b76c8e083d"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/273.js.LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/273.js.LICENSE.txt"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/319.js",
+    "kind": "source",
+    "entry": "src/extensions/319-55a4c818/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "d11d7829a25d9c797c4f02357f398f489974f7cd69796cf342a8853704850bcb"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/33.js",
+    "kind": "source",
+    "entry": "src/extensions/33-c2087a3f/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e0058bef872450d3178004fdf877cefee36fb932b6182f516bada860a4900eec"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/338.js",
+    "kind": "source",
+    "entry": "src/extensions/338-0fd727b9/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "eeabe989ae205122db0cede0c8cb48f0507464976d2d75705dfcdf105d3d54d7"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/355.js",
+    "kind": "source",
+    "entry": "src/extensions/355-50d9437b/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "3f626168f3b630e24201a431e47828a78931e4ea63f66384e441ac15f18fe2f5"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/46.js",
+    "kind": "source",
+    "entry": "src/extensions/46-4f3be6fa/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "150b2ded5831b31b98a73996fc1529f32ee06fb1625660d5158623cbd005c0fd"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/478.js",
+    "kind": "source",
+    "entry": "src/extensions/478-e6e2a410/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b7b73ea2d4448b79269c5d4f770aae3a0b403a5bb069d27ca9f1204b1ecabdc8"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/502.js",
+    "kind": "source",
+    "entry": "src/extensions/502-4fd474e1/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "633813d1101174321e6a24a16247fd4d1cdcd36236e33e879d46485f2e2c5030"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/516.js",
+    "kind": "source",
+    "entry": "src/extensions/516-d2aa2c1b/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "362e465230ec8a60e54e11909a55337ac48e8896c1e2d00b03773180849f4bc6"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/517.js",
+    "kind": "source",
+    "entry": "src/extensions/517-8ac38c01/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "cf8d5602c994f63fec02f290b1e4b84390aac2cb33a2add4697abbd077820d9a"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/538.js",
+    "kind": "source",
+    "entry": "src/extensions/538-1996d864/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "0f8d6d396b7f1950f74f323061cf243c02e3463ade4cd2aeb4139262571ba9df"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/565.js",
+    "kind": "source",
+    "entry": "src/extensions/565-c22e33f4/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "fcb7bcfd5efe029cd3590fda4a802e6a874b25601b31c809eb32e3f140ab5623"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/621.js",
+    "kind": "source",
+    "entry": "src/extensions/621-71c3489a/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "8c832dad3488cfcdaffe5dc9272826fa0c71b53f81041168671a55fbc3ab6fc8"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/652.js",
+    "kind": "source",
+    "entry": "src/extensions/652-f1e1699f/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "dbd6ffe073e84fe5d9cfc2815b5384bd812ba14cca6d0adc3783ca805bac7219"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/652.js.LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/652.js.LICENSE.txt"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/691.js",
+    "kind": "source",
+    "entry": "src/extensions/691-eb975725/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "578963fb20d0d1cdad45935072375269295fe29e1d6f330b6537d97b532105eb"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/700.js",
+    "kind": "source",
+    "entry": "src/extensions/700-56c47418/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "01fb7f84c038be83c3f72582e737cd2aae204148628d9bf32f0b66452106fbee"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/709.js",
+    "kind": "source",
+    "entry": "src/extensions/709-92b17087/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "75349fe7ce10120db82d4a71348b495fd588b52223e9910d7deda4ff5ae90e6e"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/716.js",
+    "kind": "source",
+    "entry": "src/extensions/716-11faed61/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "264e8623aa3b88daeff54b39cb7410b58f098aabe38367626cb0640ffad11da6"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/736.js",
+    "kind": "source",
+    "entry": "src/extensions/736-e2e6d529/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "93707ec4f2287b066c44c183d747b6e90f964d91b5bf7bd6d0dd4c9671c36fab"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/754.js",
+    "kind": "source",
+    "entry": "src/extensions/754-aebbb320/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e0be53f771c075cdf8bbd03b77d967d719003bb7a5cf7198b65023933d94a601"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/853.js",
+    "kind": "source",
+    "entry": "src/extensions/853-02bd18c5/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "ab6f27ad995d9ac1a14dafe9a2467432f302d0444e86a0ed29bfbfe53b687667"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/889.js",
+    "kind": "source",
+    "entry": "src/extensions/889-6bc51263/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "0ce8edbfb0d3f240d56bcedca5904f375e688e86408ebf4fc974903a8687fdc8"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/891.js",
+    "kind": "source",
+    "entry": "src/extensions/891-3e3b64ed/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "2f54d7522c229578081f5fd81a11eb78a5d55a32fe684f66b7719225e9246866"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/928.js",
+    "kind": "source",
+    "entry": "src/extensions/928-3386229b/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "ba4cba0a6550b2cf9a21b2e4bee3984eef3b043e52e0ca0ad5bad9a40f126993"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/957.js",
+    "kind": "source",
+    "entry": "src/extensions/957-1c1fb38c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "5f77b9451395f8ead70a34d489908ddfd1427e9324cbfcec79f27f0e41b83757"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/diff-patch-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/diff-patch-worker-c5fb0661/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "888ec297b60a42bc133c2121e74c2d98c063dfa81d232131a68fe4f8230c07d3"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/diff-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/diff-worker-c08366eb/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "85c4bf32b89df31297014ee2050b41ea4882920188c432b34cf4844dc325233c"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/mac-webp-runtime.cjs",
+    "kind": "source",
+    "entry": "src/extensions/mac-webp-runtime-65bfc3ab/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "8976d804f5dab8824f8f7b2a903d3ce0c5c5ae41420888c7c661cdc327abf07b"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-3e3d5701/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "84fe4734839b57552b48639e585c192e6fcc2ba5e97a0a600b950fb419a6e56c"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/main.js.LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/main.js.LICENSE.txt"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/pdf-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/pdf-worker-a6f3398e/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "148ee947c6830f8bb5e50af89bf41e7460129479c30dd7af5f032f7ef7d9d0e9"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/unified-diff-worker.js",
+    "kind": "source",
+    "entry": "src/extensions/unified-diff-worker-d27ffc52/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "ec5b39a00ebc7c8ce17d9fccbbfa79f78d1a542f8e302dbc660044a4b59b534b"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/canvas-sdk-version",
+    "kind": "blob",
+    "chunks": [
+      "3d182b66f7af549436da25d22c11ce795c8019251698fac369bcc85fdb033c7c"
+    ],
+    "sha256": "3d182b66f7af549436da25d22c11ce795c8019251698fac369bcc85fdb033c7c",
+    "bytes": 64
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/@types/react/index.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/@types/react/index.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/@types/react/jsx-runtime.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/@types/react/jsx-runtime.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/@types/react/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/@types/react/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/@types/react/tsconfig.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/@types/react/tsconfig.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/callout-tone-icons.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/callout-tone-icons.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/canvas-tokens.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/canvas-tokens.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/chart-primitives.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/chart-primitives.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/collapsible-section.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/collapsible-section.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/dag-layout.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/dag-layout.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/diff-view.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/diff-view.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/form-primitives.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/form-primitives.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/hooks.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/hooks.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/index.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/index.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/swatch.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/swatch.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/theme.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/theme.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/todo-list.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/todo-list.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/ui-primitives.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/ui-primitives.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/usage-bar.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/cursor/canvas/usage-bar.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/avatar.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/avatar.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/calendar-month.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/calendar-month.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/calendar-stack.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/calendar-stack.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/calendar-week.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/calendar-week.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/calendar.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/calendar.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/charts-series.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/charts-series.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/charts.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/charts.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/compile-env.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/compile-env.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/components.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/components.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/controls.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/controls.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/dag.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/dag.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/diagram-model.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/diagram-model.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/diagram.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/diagram.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/diagrams-simple.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/diagrams-simple.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/divider.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/divider.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/equation.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/equation.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/heatmap.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/heatmap.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/hooks.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/hooks.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/index.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/index.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/layout.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/layout.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/link-cards.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/link-cards.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/lists.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/lists.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/properties.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/properties.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/pros-cons.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/pros-cons.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/quote.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/quote.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/reference.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/reference.md"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/scatter.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/scatter.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/status.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/status.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/toc.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/toc.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/tokens.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/tokens.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/width.d.ts",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/agent-sdk/grok/canvas/width.d.ts"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/canvas-runtime/canvas-runtime-grok.esm.js",
+    "kind": "source",
+    "entry": "src/extensions/canvas-runtime-grok.esm-3f48a4f6/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "7a3bbe541fd901d2e90a9a8522d0432f59da7a1072a30ed435149bb709541640"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/canvas-runtime/canvas-runtime-grok.esm.js.LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/canvas-runtime/canvas-runtime-grok.esm.js.LICENSE.txt"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/canvas-runtime/canvas-runtime.esm.js",
+    "kind": "source",
+    "entry": "src/extensions/canvas-runtime.esm-a9b873b0/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e58ea61dc407b04568474118f1b29347de62b0de9b627d3e36180817d0ca2cab"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/canvas-runtime/canvas-runtime.esm.js.LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-agent-exec/dist/canvas-runtime/canvas-runtime.esm.js.LICENSE.txt"
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@anysphere/tree-chunk-napi/index.js",
+    "kind": "blob",
+    "chunks": [
+      "9fc8d5f8b99b510cb36c0f22d8586de5ec21c5d081bf0a63b2cfe765221022d5"
+    ],
+    "sha256": "9fc8d5f8b99b510cb36c0f22d8586de5ec21c5d081bf0a63b2cfe765221022d5",
+    "bytes": 17266
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@anysphere/tree-chunk-napi/package.json",
+    "kind": "blob",
+    "chunks": [
+      "b39fdd841df8a7a9129a1a7d85eedf75725f6c3506b49dcf305973065130d99c"
+    ],
+    "sha256": "b39fdd841df8a7a9129a1a7d85eedf75725f6c3506b49dcf305973065130d99c",
+    "bytes": 1432
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@anysphere/tree-chunk-napi/tree-chunk-napi.win32-x64-msvc.node",
+    "kind": "blob",
+    "chunks": [
+      "029072772dc2a0e26d6a5e9927daac41a92c3406c5e422412d0c2046df68fd51",
+      "480e1933b9f2c11e7cee9732a0a6c2b06e5eb8741017f5c5fbaf1946cd4ceeb5"
+    ],
+    "sha256": "5dc49b9af16701ccdbdb9833c40604b83b6a192bb31a786a1429922228ba1bd6",
+    "bytes": 10856232
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/CHANGELOG.md",
+    "kind": "blob",
+    "chunks": [
+      "56e1c97329da273049b017db53b6bcdbdbdc2bb8f816cd105b9062dc724503ee"
+    ],
+    "sha256": "56e1c97329da273049b017db53b6bcdbdbdc2bb8f816cd105b9062dc724503ee",
+    "bytes": 1051
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "8c3690b09c168f196446cf5904332023bbc15eb92b6a7cee470ac829e6a65d20"
+    ],
+    "sha256": "8c3690b09c168f196446cf5904332023bbc15eb92b6a7cee470ac829e6a65d20",
+    "bytes": 11343
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/decode.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "b33d320ed293db1b3e0f75ca13656bd4a35a0fd9d60103d319a6de317cc4cc29"
+    ],
+    "sha256": "b33d320ed293db1b3e0f75ca13656bd4a35a0fd9d60103d319a6de317cc4cc29",
+    "bytes": 822
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/decode.js",
+    "kind": "blob",
+    "chunks": [
+      "1cea9a14c4e50a1832160dfcd56d72a2230cda27d750a7f536f51fd0877e8bb0"
+    ],
+    "sha256": "1cea9a14c4e50a1832160dfcd56d72a2230cda27d750a7f536f51fd0877e8bb0",
+    "bytes": 435
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/emscripten-types.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "acc5de7ea6c944da8709c50a8ea0d7bb0a2c2a62db61c6f1dc1f248e876b1b40"
+    ],
+    "sha256": "acc5de7ea6c944da8709c50a8ea0d7bb0a2c2a62db61c6f1dc1f248e876b1b40",
+    "bytes": 4086
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/encode.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "ace69a337c24a8ebb276e75d2ee853506cea579eb10486c403e826a98d4efcc9"
+    ],
+    "sha256": "ace69a337c24a8ebb276e75d2ee853506cea579eb10486c403e826a98d4efcc9",
+    "bytes": 1236
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/encode.js",
+    "kind": "blob",
+    "chunks": [
+      "b9bac978f210f5a3e1a486c257784f48e079370817a0e203e0acbb794885926e"
+    ],
+    "sha256": "b9bac978f210f5a3e1a486c257784f48e079370817a0e203e0acbb794885926e",
+    "bytes": 768
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/index.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "3878cfb0f7c5dcfd6e6bce4d37719ed11318a359d362acfd4305d0082250f98b"
+    ],
+    "sha256": "3878cfb0f7c5dcfd6e6bce4d37719ed11318a359d362acfd4305d0082250f98b",
+    "bytes": 133
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/index.js",
+    "kind": "blob",
+    "chunks": [
+      "dd542c2c4a62f76be6e3dfdad762d360728621f4c1249df4fc131ab00f8d4f9c"
+    ],
+    "sha256": "dd542c2c4a62f76be6e3dfdad762d360728621f4c1249df4fc131ab00f8d4f9c",
+    "bytes": 86
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/meta.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "8c037aedcc35f69c0319b1b19c5cf490a94b154ff7c0b810a97d568b950bf5b6"
+    ],
+    "sha256": "8c037aedcc35f69c0319b1b19c5cf490a94b154ff7c0b810a97d568b950bf5b6",
+    "bytes": 906
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/meta.js",
+    "kind": "blob",
+    "chunks": [
+      "60f4eb9e308dc6ef0dd13ab12de9eebb0220d2d2aec32f99ef2eaa69709eaa9f"
+    ],
+    "sha256": "60f4eb9e308dc6ef0dd13ab12de9eebb0220d2d2aec32f99ef2eaa69709eaa9f",
+    "bytes": 523
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/package.json",
+    "kind": "blob",
+    "chunks": [
+      "82e596884e5d95157712798d723cdeb86a4bc71e9f8feb97e74cceed85617119"
+    ],
+    "sha256": "82e596884e5d95157712798d723cdeb86a4bc71e9f8feb97e74cceed85617119",
+    "bytes": 826
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/utils.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "8babb431007e8a980ad7719adaf6ae76979cae50ca1014c925f87e7bcb16012e"
+    ],
+    "sha256": "8babb431007e8a980ad7719adaf6ae76979cae50ca1014c925f87e7bcb16012e",
+    "bytes": 987
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "08c7d28e9348c200e1f0bc9ea27d557190698cffe06d1e6317edbc99cde050b1"
+    ],
+    "sha256": "08c7d28e9348c200e1f0bc9ea27d557190698cffe06d1e6317edbc99cde050b1",
+    "bytes": 180
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/LICENSE.codec.md",
+    "kind": "blob",
+    "chunks": [
+      "e293d1dddc9785200b1f58a4f5293543cf8566d9e0b8a3c02fad955035b19f42"
+    ],
+    "sha256": "e293d1dddc9785200b1f58a4f5293543cf8566d9e0b8a3c02fad955035b19f42",
+    "bytes": 1495
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/Makefile.animated.backup",
+    "kind": "blob",
+    "chunks": [
+      "b994b4ff1840a2b66087ed2ef3baf03965a3ba8e6642d8c4f6b7771dc92bf0af"
+    ],
+    "sha256": "b994b4ff1840a2b66087ed2ef3baf03965a3ba8e6642d8c4f6b7771dc92bf0af",
+    "bytes": 2954
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/pre.js",
+    "kind": "blob",
+    "chunks": [
+      "818eff4261f0dbaec2801471357aa3ea6bb18622df71a3053568efcc2405b3a4"
+    ],
+    "sha256": "818eff4261f0dbaec2801471357aa3ea6bb18622df71a3053568efcc2405b3a4",
+    "bytes": 584
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/dec/webp_dec.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "43771959601d9a0a45e4f68d5f730c2ad0a09441da0a99cb3b40668368880663"
+    ],
+    "sha256": "43771959601d9a0a45e4f68d5f730c2ad0a09441da0a99cb3b40668368880663",
+    "bytes": 211
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/dec/webp_dec.js",
+    "kind": "blob",
+    "chunks": [
+      "d547a12c97a6b1d2c4c7bf9d3a298246548b92461842a519f15ea3b688452762"
+    ],
+    "sha256": "d547a12c97a6b1d2c4c7bf9d3a298246548b92461842a519f15ea3b688452762",
+    "bytes": 17799
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/dec/webp_dec.wasm",
+    "kind": "blob",
+    "chunks": [
+      "30fb52fa2a80166d25ba7debf902218904ba1f05ccce9f959f722beff9e2f344"
+    ],
+    "sha256": "30fb52fa2a80166d25ba7debf902218904ba1f05ccce9f959f722beff9e2f344",
+    "bytes": 137960
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/enc/webp_enc.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "ca06b07b4a41f7e53e57f5bea598600cb962e275ca76686a78c3f61d8a5cd458"
+    ],
+    "sha256": "ca06b07b4a41f7e53e57f5bea598600cb962e275ca76686a78c3f61d8a5cd458",
+    "bytes": 962
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/enc/webp_enc.js",
+    "kind": "blob",
+    "chunks": [
+      "8e219072e60bb998fccf3cb0be059f0979cff84487e73e2f7ef371a42a340610"
+    ],
+    "sha256": "8e219072e60bb998fccf3cb0be059f0979cff84487e73e2f7ef371a42a340610",
+    "bytes": 19658
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/enc/webp_enc.wasm",
+    "kind": "blob",
+    "chunks": [
+      "b6085bb6702f144e9dc6016d58d230b34a84976bf0d080b7390b4b4b137d6ab7"
+    ],
+    "sha256": "b6085bb6702f144e9dc6016d58d230b34a84976bf0d080b7390b4b4b137d6ab7",
+    "bytes": 281261
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/enc/webp_enc_simd.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "8fcd1a5abfa1db0de15a39581c23c712d9f904eec2bf22b241d9e98f489e6e23"
+    ],
+    "sha256": "8fcd1a5abfa1db0de15a39581c23c712d9f904eec2bf22b241d9e98f489e6e23",
+    "bytes": 41
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/enc/webp_enc_simd.js",
+    "kind": "blob",
+    "chunks": [
+      "1c214178501c682d1475c4490143e0ce24ba6f306a5db4b1b7d12923de6baba1"
+    ],
+    "sha256": "1c214178501c682d1475c4490143e0ce24ba6f306a5db4b1b7d12923de6baba1",
+    "bytes": 19587
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/@jsquash/webp/codec/enc/webp_enc_simd.wasm",
+    "kind": "blob",
+    "chunks": [
+      "39c279269ec1163b987b6d69749458e3d5b03b9585f58b6ca5455b76b504a305"
+    ],
+    "sha256": "39c279269ec1163b987b6d69749458e3d5b03b9585f58b6ca5455b76b504a305",
+    "bytes": 345584
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/package.json",
+    "kind": "blob",
+    "chunks": [
+      "e3d383c5a4bda80fbde44da48853ad0187b5645a83b7383b8c5fa9f1b7aa3ddf"
+    ],
+    "sha256": "e3d383c5a4bda80fbde44da48853ad0187b5645a83b7383b8c5fa9f1b7aa3ddf",
+    "bytes": 1157
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/build/Release/better_sqlite3.node",
+    "kind": "blob",
+    "chunks": [
+      "e5c8a789687c5632715b2ea5548b16947ececca9d00ed41be3cbddbdf244fa46"
+    ],
+    "sha256": "e5c8a789687c5632715b2ea5548b16947ececca9d00ed41be3cbddbdf244fa46",
+    "bytes": 1936168
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/database.js",
+    "kind": "blob",
+    "chunks": [
+      "bbab9adcee53021c050607c47e80c2424413014d58e3bf6d0fce6a30eb6fb701"
+    ],
+    "sha256": "bbab9adcee53021c050607c47e80c2424413014d58e3bf6d0fce6a30eb6fb701",
+    "bytes": 2833
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/index.js",
+    "kind": "blob",
+    "chunks": [
+      "89fbe7b9a64100aa33076b380d44816c3b23701a440b8d92f1298a05660a71bb"
+    ],
+    "sha256": "89fbe7b9a64100aa33076b380d44816c3b23701a440b8d92f1298a05660a71bb",
+    "bytes": 103
+  },
+  {
+    "path": "resources/app/extensions/cursor-agent-exec/dist/node_modules/better-sqlite3/lib/sqlite-error.js",
+    "kind": "blob",
+    "chunks": [
+      "42a4c86fb73e4740bc0c64dc95cb394f76af2e99f11730c7b5a4e8eb2550b70a"
+    ],
+    "sha256": "42a4c86fb73e4740bc0c64dc95cb394f76af2e99f11730c7b5a4e8eb2550b70a",
+    "bytes": 597
+  }
+]

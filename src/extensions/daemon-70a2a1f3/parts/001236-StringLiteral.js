@@ -1,0 +1,1 @@
+"../agent/dist/sand-auto-review/sand-auto-review-classifier.js"

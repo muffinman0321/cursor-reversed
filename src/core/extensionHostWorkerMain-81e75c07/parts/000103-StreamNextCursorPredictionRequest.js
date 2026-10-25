@@ -1,0 +1,1675 @@
+StreamNextCursorPredictionRequest = proto3.makeMessageType("aiserver.v1.StreamNextCursorPredictionRequest", () => [{
+    no: 1,
+    name: "current_file",
+    kind: "message",
+    T: CurrentFileInfo
+  }, {
+    no: 2,
+    name: "diff_history",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "model_name",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "linter_errors",
+    kind: "message",
+    T: LinterErrors,
+    opt: !0
+  }, {
+    no: 13,
+    name: "context_items",
+    kind: "message",
+    T: CppContextItem,
+    repeated: !0
+  }, {
+    no: 5,
+    name: "diff_history_keys",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 6,
+    name: "give_debug_output",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 7,
+    name: "file_diff_histories",
+    kind: "message",
+    T: CppFileDiffHistory,
+    repeated: !0
+  }, {
+    no: 8,
+    name: "merged_diff_histories",
+    kind: "message",
+    T: CppFileDiffHistory,
+    repeated: !0
+  }, {
+    no: 9,
+    name: "block_diff_patches",
+    kind: "message",
+    T: BlockDiffPatch,
+    repeated: !0
+  }, {
+    no: 10,
+    name: "is_nightly",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 11,
+    name: "is_debug",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 12,
+    name: "immediately_ack",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 17,
+    name: "enable_more_context",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 14,
+    name: "parameter_hints",
+    kind: "message",
+    T: CppParameterHint,
+    repeated: !0
+  }, {
+    no: 15,
+    name: "lsp_contexts",
+    kind: "message",
+    T: LspSubgraphFullContext,
+    repeated: !0
+  }, {
+    no: 16,
+    name: "cpp_intent_info",
+    kind: "message",
+    T: CppIntentInfo,
+    opt: !0
+  }, {
+    no: 18,
+    name: "workspace_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 19,
+    name: "file_sync_updates",
+    kind: "message",
+    T: FilesyncUpdateWithModelVersion,
+    repeated: !0
+  }, {
+    no: 20,
+    name: "file_visible_ranges",
+    kind: "message",
+    T: StreamNextCursorPredictionRequest_FileVisibleRange,
+    repeated: !0
+  }]),
+  StreamNextCursorPredictionRequest_VisibleRange = proto3.makeMessageType("aiserver.v1.StreamNextCursorPredictionRequest.VisibleRange", () => [{
+    no: 1,
+    name: "start_line_number_inclusive",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 2,
+    name: "end_line_number_exclusive",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "StreamNextCursorPredictionRequest_VisibleRange"
+  }),
+  StreamNextCursorPredictionRequest_FileVisibleRange = proto3.makeMessageType("aiserver.v1.StreamNextCursorPredictionRequest.FileVisibleRange", () => [{
+    no: 1,
+    name: "filename",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "visible_ranges",
+    kind: "message",
+    T: StreamNextCursorPredictionRequest_VisibleRange,
+    repeated: !0
+  }], {
+    localName: "StreamNextCursorPredictionRequest_FileVisibleRange"
+  }),
+  StreamNextCursorPredictionResponse = proto3.makeMessageType("aiserver.v1.StreamNextCursorPredictionResponse", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9,
+    oneof: "response"
+  }, {
+    no: 2,
+    name: "line_number",
+    kind: "scalar",
+    T: 5,
+    oneof: "response"
+  }, {
+    no: 3,
+    name: "is_not_in_range",
+    kind: "scalar",
+    T: 8,
+    oneof: "response"
+  }, {
+    no: 4,
+    name: "file_name",
+    kind: "scalar",
+    T: 9,
+    oneof: "response"
+  }]),
+  StreamWebCmdKV1Request = proto3.makeMessageType("aiserver.v1.StreamWebCmdKV1Request", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "file_contents",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "prompt",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "selection_range",
+    kind: "message",
+    T: LineRange
+  }, {
+    no: 5,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }, {
+    no: 10,
+    name: "images",
+    kind: "message",
+    T: ImageProto,
+    repeated: !0
+  }]),
+  StreamWebCmdKV1Response = proto3.makeMessageType("aiserver.v1.StreamWebCmdKV1Response", () => [{
+    no: 1,
+    name: "cmd_k_response",
+    kind: "message",
+    T: StreamCmdKResponse
+  }]),
+  ContextScoresRequest = proto3.makeMessageType("aiserver.v1.ContextScoresRequest", () => [{
+    no: 1,
+    name: "source_range",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "method_signatures",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  ContextScoresResponse = proto3.makeMessageType("aiserver.v1.ContextScoresResponse", () => [{
+    no: 1,
+    name: "scores",
+    kind: "scalar",
+    T: 2,
+    repeated: !0
+  }]),
+  ReportGenerationFeedbackRequest = proto3.makeMessageType("aiserver.v1.ReportGenerationFeedbackRequest", () => [{
+    no: 1,
+    name: "feedback_type",
+    kind: "enum",
+    T: proto3.getEnumType(ReportGenerationFeedbackRequest_FeedbackType)
+  }, {
+    no: 2,
+    name: "request_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "comment",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "stars_overall",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 6,
+    name: "stars_speed",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 7,
+    name: "stars_accuracy",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 8,
+    name: "stars_style_taste",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 9,
+    name: "never_ask_again",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 10,
+    name: "did_popup",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 11,
+    name: "source",
+    kind: "enum",
+    T: proto3.getEnumType(ReportGenerationFeedbackRequest_Source)
+  }]),
+  ReportGenerationFeedbackRequest_FeedbackType = proto3.makeEnum("aiserver.v1.ReportGenerationFeedbackRequest.FeedbackType", [{
+    no: 0,
+    name: "FEEDBACK_TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "FEEDBACK_TYPE_THUMBS_UP",
+    localName: "THUMBS_UP"
+  }, {
+    no: 2,
+    name: "FEEDBACK_TYPE_THUMBS_DOWN",
+    localName: "THUMBS_DOWN"
+  }, {
+    no: 3,
+    name: "FEEDBACK_TYPE_NEUTRAL",
+    localName: "NEUTRAL"
+  }, {
+    no: 4,
+    name: "FEEDBACK_TYPE_STARS",
+    localName: "STARS"
+  }]),
+  ReportGenerationFeedbackRequest_Source = proto3.makeEnum("aiserver.v1.ReportGenerationFeedbackRequest.Source", [{
+    no: 0,
+    name: "SOURCE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "SOURCE_INLINE",
+    localName: "INLINE"
+  }, {
+    no: 2,
+    name: "SOURCE_VIBEOMETER",
+    localName: "VIBEOMETER"
+  }]),
+  ReportGenerationFeedbackResponse = proto3.makeMessageType("aiserver.v1.ReportGenerationFeedbackResponse", []),
+  ReportAgentFeedbackRequest = proto3.makeMessageType("aiserver.v1.ReportAgentFeedbackRequest", () => [{
+    no: 1,
+    name: "request_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "sentiment",
+    kind: "enum",
+    T: proto3.getEnumType(ReportAgentFeedbackRequest_Sentiment)
+  }, {
+    no: 3,
+    name: "categories",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "comment",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "canonical_model_name",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "source",
+    kind: "enum",
+    T: proto3.getEnumType(ReportAgentFeedbackRequest_Source),
+    opt: !0
+  }, {
+    no: 7,
+    name: "variant",
+    kind: "enum",
+    T: proto3.getEnumType(ReportAgentFeedbackRequest_Variant),
+    opt: !0
+  }]),
+  ReportAgentFeedbackRequest_Sentiment = proto3.makeEnum("aiserver.v1.ReportAgentFeedbackRequest.Sentiment", [{
+    no: 0,
+    name: "SENTIMENT_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "SENTIMENT_UP",
+    localName: "UP"
+  }, {
+    no: 2,
+    name: "SENTIMENT_DOWN",
+    localName: "DOWN"
+  }, {
+    no: 3,
+    name: "SENTIMENT_RETRACTED",
+    localName: "RETRACTED"
+  }]),
+  ReportAgentFeedbackRequest_Source = proto3.makeEnum("aiserver.v1.ReportAgentFeedbackRequest.Source", [{
+    no: 0,
+    name: "SOURCE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "SOURCE_IDE",
+    localName: "IDE"
+  }, {
+    no: 2,
+    name: "SOURCE_GLASS",
+    localName: "GLASS"
+  }, {
+    no: 3,
+    name: "SOURCE_SAND",
+    localName: "SAND"
+  }, {
+    no: 4,
+    name: "SOURCE_WEB",
+    localName: "WEB"
+  }]),
+  ReportAgentFeedbackRequest_Variant = proto3.makeEnum("aiserver.v1.ReportAgentFeedbackRequest.Variant", [{
+    no: 0,
+    name: "VARIANT_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "VARIANT_PROMINENT",
+    localName: "PROMINENT"
+  }, {
+    no: 2,
+    name: "VARIANT_INLINE",
+    localName: "INLINE"
+  }]),
+  ReportAgentFeedbackResponse = proto3.makeMessageType("aiserver.v1.ReportAgentFeedbackResponse", []),
+  ReportAgentMessageFeedbackRequest = proto3.makeMessageType("aiserver.v1.ReportAgentMessageFeedbackRequest", () => [{
+    no: 1,
+    name: "request_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "bubble_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "composer_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "selected_text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "selection_start",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 6,
+    name: "selection_end",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 7,
+    name: "comment",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 8,
+    name: "canonical_model_name",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 9,
+    name: "category",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 10,
+    name: "sentiment",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  ReportAgentMessageFeedbackResponse = proto3.makeMessageType("aiserver.v1.ReportAgentMessageFeedbackResponse", () => [{
+    no: 1,
+    name: "s3_uri",
+    kind: "scalar",
+    T: 9
+  }]),
+  ReportAutoRoutingResultFeedbackRequest = proto3.makeMessageType("aiserver.v1.ReportAutoRoutingResultFeedbackRequest", () => [{
+    no: 1,
+    name: "request_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "rating",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "source",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "displayed_model_label",
+    kind: "scalar",
+    T: 9
+  }]),
+  ReportAutoRoutingResultFeedbackResponse = proto3.makeMessageType("aiserver.v1.ReportAutoRoutingResultFeedbackResponse", []),
+  ShowWelcomeScreenRequest = proto3.makeMessageType("aiserver.v1.ShowWelcomeScreenRequest", []),
+  ShowWelcomeScreenResponse = proto3.makeMessageType("aiserver.v1.ShowWelcomeScreenResponse", () => [{
+    no: 1,
+    name: "enable_cards",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  AiProjectRequest = proto3.makeMessageType("aiserver.v1.AiProjectRequest", () => [{
+    no: 1,
+    name: "description",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }]),
+  AiProjectResponse = proto3.makeMessageType("aiserver.v1.AiProjectResponse", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }]),
+  ToCamelCaseRequest = proto3.makeMessageType("aiserver.v1.ToCamelCaseRequest", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }]),
+  ToCamelCaseResponse = proto3.makeMessageType("aiserver.v1.ToCamelCaseResponse", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }]),
+  StreamPriomptPromptRequest = proto3.makeMessageType("aiserver.v1.StreamPriomptPromptRequest", () => [{
+    no: 2,
+    name: "prompt_props",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "prompt_props_type_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "skip_login_check",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 4,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }]),
+  StreamPriomptPromptResponse = proto3.makeMessageType("aiserver.v1.StreamPriomptPromptResponse", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }]),
+  CheckFeatureStatusRequest = proto3.makeMessageType("aiserver.v1.CheckFeatureStatusRequest", () => [{
+    no: 1,
+    name: "feature_name",
+    kind: "scalar",
+    T: 9
+  }]),
+  CheckFeaturesStatusRequest = proto3.makeMessageType("aiserver.v1.CheckFeaturesStatusRequest", () => [{
+    no: 1,
+    name: "feature_names",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  CheckFeaturesStatusResponse = proto3.makeMessageType("aiserver.v1.CheckFeaturesStatusResponse", () => [{
+    no: 1,
+    name: "feature_statuses",
+    kind: "message",
+    T: CheckFeaturesStatusResponse_FeatureStatus,
+    repeated: !0
+  }]),
+  CheckFeaturesStatusResponse_FeatureStatus = proto3.makeMessageType("aiserver.v1.CheckFeaturesStatusResponse.FeatureStatus", () => [{
+    no: 1,
+    name: "feature_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "enabled",
+    kind: "scalar",
+    T: 8
+  }], {
+    localName: "CheckFeaturesStatusResponse_FeatureStatus"
+  }),
+  GetEffectiveTokenLimitRequest = proto3.makeMessageType("aiserver.v1.GetEffectiveTokenLimitRequest", () => [{
+    no: 1,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }]),
+  GetEffectiveTokenLimitResponse = proto3.makeMessageType("aiserver.v1.GetEffectiveTokenLimitResponse", () => [{
+    no: 1,
+    name: "token_limit",
+    kind: "scalar",
+    T: 5
+  }]),
+  CheckFeatureStatusResponse = proto3.makeMessageType("aiserver.v1.CheckFeatureStatusResponse", () => [{
+    no: 1,
+    name: "enabled",
+    kind: "scalar",
+    T: 8
+  }]),
+  CheckNumberConfigRequest = proto3.makeMessageType("aiserver.v1.CheckNumberConfigRequest", () => [{
+    no: 1,
+    name: "key",
+    kind: "scalar",
+    T: 9
+  }]),
+  CheckNumberConfigResponse = proto3.makeMessageType("aiserver.v1.CheckNumberConfigResponse", () => [{
+    no: 1,
+    name: "value",
+    kind: "scalar",
+    T: 5
+  }]),
+  CheckNumberConfigsRequest = proto3.makeMessageType("aiserver.v1.CheckNumberConfigsRequest", () => [{
+    no: 1,
+    name: "config_names",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  CheckNumberConfigsResponse = proto3.makeMessageType("aiserver.v1.CheckNumberConfigsResponse", () => [{
+    no: 1,
+    name: "configs",
+    kind: "message",
+    T: CheckNumberConfigsResponse_Config,
+    repeated: !0
+  }]),
+  CheckNumberConfigsResponse_Config = proto3.makeMessageType("aiserver.v1.CheckNumberConfigsResponse.Config", () => [{
+    no: 1,
+    name: "config_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "value",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "CheckNumberConfigsResponse_Config"
+  }),
+  IntentPredictionRequest = proto3.makeMessageType("aiserver.v1.IntentPredictionRequest", () => [{
+    no: 1,
+    name: "messages",
+    kind: "message",
+    T: ConversationMessage,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "context_options",
+    kind: "message",
+    T: ContextOptions
+  }, {
+    no: 3,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }]),
+  IntentPredictionResponse = proto3.makeMessageType("aiserver.v1.IntentPredictionResponse", () => [{
+    no: 1,
+    name: "chosen_documentation",
+    kind: "message",
+    T: IntentPredictionResponse_ChosenDocumentation
+  }, {
+    no: 2,
+    name: "chosen_file_contents",
+    kind: "message",
+    T: IntentPredictionResponse_ChosenFileContents
+  }, {
+    no: 3,
+    name: "chosen_linter_diagnostics",
+    kind: "message",
+    T: IntentPredictionResponse_ChosenLinterDiagnostics
+  }, {
+    no: 4,
+    name: "use_global_context",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 5,
+    name: "use_with_folder_context",
+    kind: "scalar",
+    T: 8
+  }]),
+  IntentPredictionResponse_ChosenDocumentation = proto3.makeMessageType("aiserver.v1.IntentPredictionResponse.ChosenDocumentation", () => [{
+    no: 1,
+    name: "doc_indices",
+    kind: "scalar",
+    T: 5,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "doc_identifiers",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "doc_names",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }], {
+    localName: "IntentPredictionResponse_ChosenDocumentation"
+  }),
+  IntentPredictionResponse_ChosenFileContents = proto3.makeMessageType("aiserver.v1.IntentPredictionResponse.ChosenFileContents", [], {
+    localName: "IntentPredictionResponse_ChosenFileContents"
+  }),
+  IntentPredictionResponse_ChosenLinterDiagnostics = proto3.makeMessageType("aiserver.v1.IntentPredictionResponse.ChosenLinterDiagnostics", () => [{
+    no: 1,
+    name: "diagnostic_indices",
+    kind: "scalar",
+    T: 5,
+    repeated: !0
+  }], {
+    localName: "IntentPredictionResponse_ChosenLinterDiagnostics"
+  }),
+  ContextOptions = proto3.makeMessageType("aiserver.v1.ContextOptions", () => [{
+    no: 1,
+    name: "all_documentation",
+    kind: "message",
+    T: ContextOptions_AllDocumentation
+  }, {
+    no: 2,
+    name: "current_file_contents",
+    kind: "message",
+    T: ContextOptions_CurrentFileContents
+  }, {
+    no: 3,
+    name: "linter_diagnostics",
+    kind: "message",
+    T: ContextOptions_LinterDiagnostics
+  }, {
+    no: 4,
+    name: "global_context",
+    kind: "message",
+    T: ContextOptions_GlobalContext
+  }]),
+  ContextOptions_AllDocumentation = proto3.makeMessageType("aiserver.v1.ContextOptions.AllDocumentation", () => [{
+    no: 1,
+    name: "available_docs",
+    kind: "message",
+    T: ContextOptions_AllDocumentation_Documentation,
+    repeated: !0
+  }], {
+    localName: "ContextOptions_AllDocumentation"
+  }),
+  ContextOptions_AllDocumentation_Documentation = proto3.makeMessageType("aiserver.v1.ContextOptions.AllDocumentation.Documentation", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "url",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "identifier",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "ContextOptions_AllDocumentation_Documentation"
+  }),
+  ContextOptions_CurrentFileContents = proto3.makeMessageType("aiserver.v1.ContextOptions.CurrentFileContents", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "contents",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "cursor_position",
+    kind: "message",
+    T: CursorPosition
+  }, {
+    no: 4,
+    name: "dataframes",
+    kind: "message",
+    T: DataframeInfo,
+    repeated: !0
+  }, {
+    no: 5,
+    name: "language_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 6,
+    name: "selection",
+    kind: "message",
+    T: CursorRange
+  }], {
+    localName: "ContextOptions_CurrentFileContents"
+  }),
+  ContextOptions_LinterDiagnostics = proto3.makeMessageType("aiserver.v1.ContextOptions.LinterDiagnostics", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "contents",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "diagnostics",
+    kind: "message",
+    T: ContextOptions_LinterDiagnostics_Diagnostic,
+    repeated: !0
+  }], {
+    localName: "ContextOptions_LinterDiagnostics"
+  }),
+  ContextOptions_LinterDiagnostics_Diagnostic = proto3.makeMessageType("aiserver.v1.ContextOptions.LinterDiagnostics.Diagnostic", () => [{
+    no: 1,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "source",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "range",
+    kind: "message",
+    T: CursorRange
+  }, {
+    no: 4,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "ContextOptions_LinterDiagnostics_Diagnostic"
+  }),
+  ContextOptions_GlobalContext = proto3.makeMessageType("aiserver.v1.ContextOptions.GlobalContext", [], {
+    localName: "ContextOptions_GlobalContext"
+  }),
+  StreamCursorTutorRequest = proto3.makeMessageType("aiserver.v1.StreamCursorTutorRequest", () => [{
+    no: 1,
+    name: "conversation",
+    kind: "message",
+    T: ConversationMessage,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }]),
+  StreamCursorTutorResponse = proto3.makeMessageType("aiserver.v1.StreamCursorTutorResponse", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }]),
+  ModelQueryRequest = proto3.makeMessageType("aiserver.v1.ModelQueryRequest", () => [{
+    no: 1,
+    name: "current_file",
+    kind: "message",
+    T: CurrentFileInfo
+  }, {
+    no: 2,
+    name: "conversation",
+    kind: "message",
+    T: ConversationMessage,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "repositories",
+    kind: "message",
+    T: RepositoryInfo,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "explicit_context",
+    kind: "message",
+    T: ExplicitContext
+  }, {
+    no: 5,
+    name: "workspace_root_path",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "code_blocks",
+    kind: "message",
+    T: CodeBlock,
+    repeated: !0
+  }, {
+    no: 7,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }, {
+    no: 8,
+    name: "query_type",
+    kind: "enum",
+    T: proto3.getEnumType(ModelQueryRequest_QueryType)
+  }, {
+    no: 9,
+    name: "repository_info",
+    kind: "message",
+    T: RepositoryInfo
+  }, {
+    no: 10,
+    name: "faster_and_stupider",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 11,
+    name: "use_globs",
+    kind: "scalar",
+    T: 8
+  }]),
+  ModelQueryRequest_QueryType = proto3.makeEnum("aiserver.v1.ModelQueryRequest.QueryType", [{
+    no: 0,
+    name: "QUERY_TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "QUERY_TYPE_KEYWORDS",
+    localName: "KEYWORDS"
+  }, {
+    no: 2,
+    name: "QUERY_TYPE_EMBEDDINGS",
+    localName: "EMBEDDINGS"
+  }]),
+  ModelQueryResponse = proto3.makeMessageType("aiserver.v1.ModelQueryResponse", () => [{
+    no: 1,
+    name: "queries",
+    kind: "message",
+    T: ModelQueryResponse_Query,
+    repeated: !0
+  }]),
+  ModelQueryResponse_Query = proto3.makeMessageType("aiserver.v1.ModelQueryResponse.Query", () => [{
+    no: 1,
+    name: "query",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "successful_parse",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 3,
+    name: "good_file_extensions",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "bad_file_extensions",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 5,
+    name: "good_paths",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 6,
+    name: "bad_paths",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }], {
+    localName: "ModelQueryResponse_Query"
+  }),
+  ModelQueryResponseV2 = proto3.makeMessageType("aiserver.v1.ModelQueryResponseV2", () => [{
+    no: 1,
+    name: "query",
+    kind: "message",
+    T: ModelQueryResponseV2_QueryItem,
+    oneof: "query_or_reasoning"
+  }, {
+    no: 2,
+    name: "reasoning",
+    kind: "scalar",
+    T: 9,
+    oneof: "query_or_reasoning"
+  }]),
+  ModelQueryResponseV2_QueryItem = proto3.makeMessageType("aiserver.v1.ModelQueryResponseV2.QueryItem", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9,
+    oneof: "partial_query"
+  }, {
+    no: 2,
+    name: "glob",
+    kind: "scalar",
+    T: 9,
+    oneof: "partial_query"
+  }, {
+    no: 3,
+    name: "index",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "ModelQueryResponseV2_QueryItem"
+  }),
+  ApiDetails = proto3.makeMessageType("aiserver.v1.ApiDetails", () => [{
+    no: 1,
+    name: "api_key",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "enable_ghost_mode",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }]),
+  FullFileSearchResult = proto3.makeMessageType("aiserver.v1.FullFileSearchResult", () => [{
+    no: 1,
+    name: "results",
+    kind: "message",
+    T: FileResult,
+    repeated: !0
+  }]),
+  CodeSearchResult = proto3.makeMessageType("aiserver.v1.CodeSearchResult", () => [{
+    no: 1,
+    name: "results",
+    kind: "message",
+    T: CodeResult,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "all_files",
+    kind: "message",
+    T: File,
+    repeated: !0
+  }]),
+  RerankerRequest = proto3.makeMessageType("aiserver.v1.RerankerRequest", () => [{
+    no: 1,
+    name: "code_results",
+    kind: "message",
+    T: CodeResult,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "query",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "num_blocks",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "current_file",
+    kind: "message",
+    T: CurrentFileInfo
+  }, {
+    no: 5,
+    name: "conversation",
+    kind: "message",
+    T: ConversationMessage,
+    repeated: !0
+  }, {
+    no: 6,
+    name: "api_details",
+    kind: "message",
+    T: ApiDetails
+  }, {
+    no: 7,
+    name: "file_search_results",
+    kind: "message",
+    T: FullFileSearchResult,
+    oneof: "context_results"
+  }, {
+    no: 8,
+    name: "code_search_results",
+    kind: "message",
+    T: CodeSearchResult,
+    oneof: "context_results"
+  }]),
+  RerankerResponse = proto3.makeMessageType("aiserver.v1.RerankerResponse", () => [{
+    no: 1,
+    name: "results",
+    kind: "message",
+    T: CodeResult,
+    repeated: !0
+  }]),
+  GenerateTldrRequest = proto3.makeMessageType("aiserver.v1.GenerateTldrRequest", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }]),
+  GenerateTldrResponse = proto3.makeMessageType("aiserver.v1.GenerateTldrResponse", () => [{
+    no: 1,
+    name: "summary",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "all",
+    kind: "scalar",
+    T: 9
+  }]),
+  TaskStreamChatContextRequest = proto3.makeMessageType("aiserver.v1.TaskStreamChatContextRequest", () => [{
+    no: 1,
+    name: "current_file",
+    kind: "message",
+    T: CurrentFileInfo
+  }, {
+    no: 2,
+    name: "conversation",
+    kind: "message",
+    T: ConversationMessage,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "repositories",
+    kind: "message",
+    T: RepositoryInfo,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "explicit_context",
+    kind: "message",
+    T: ExplicitContext
+  }, {
+    no: 5,
+    name: "workspace_root_path",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "code_blocks",
+    kind: "message",
+    T: CodeBlock,
+    repeated: !0
+  }, {
+    no: 7,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }, {
+    no: 8,
+    name: "documentation_identifiers",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 14,
+    name: "linter_errors",
+    kind: "message",
+    T: LinterErrors
+  }, {
+    no: 15,
+    name: "advanced_codebase_context",
+    kind: "message",
+    T: AdvancedCodebaseContextOptions
+  }, {
+    no: 16,
+    name: "is_eval",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 17,
+    name: "request_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 18,
+    name: "desired_token_limit",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }]),
+  AdvancedCodebaseContextOptions = proto3.makeMessageType("aiserver.v1.AdvancedCodebaseContextOptions", () => [{
+    no: 1,
+    name: "num_results_per_search",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 2,
+    name: "include_pattern",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "exclude_pattern",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "reranker",
+    kind: "enum",
+    T: proto3.getEnumType(RerankerAlgorithm)
+  }, {
+    no: 5,
+    name: "index_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "reasoning_step",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 7,
+    name: "rechunker",
+    kind: "enum",
+    T: proto3.getEnumType(RechunkerChoice),
+    opt: !0
+  }]),
+  TaskStreamChatContextResponse = proto3.makeMessageType("aiserver.v1.TaskStreamChatContextResponse", () => [{
+    no: 1,
+    name: "output",
+    kind: "message",
+    T: TaskStreamChatContextResponse_Output,
+    oneof: "response"
+  }, {
+    no: 2,
+    name: "gathering_step",
+    kind: "message",
+    T: TaskStreamChatContextResponse_GatheringStep,
+    oneof: "response"
+  }, {
+    no: 3,
+    name: "gathering_file",
+    kind: "message",
+    T: TaskStreamChatContextResponse_GatheringFile,
+    oneof: "response"
+  }, {
+    no: 4,
+    name: "reranking_step",
+    kind: "message",
+    T: TaskStreamChatContextResponse_RerankingStep,
+    oneof: "response"
+  }, {
+    no: 5,
+    name: "reranking_file",
+    kind: "message",
+    T: TaskStreamChatContextResponse_RerankingFile,
+    oneof: "response"
+  }, {
+    no: 6,
+    name: "reasoning_step",
+    kind: "message",
+    T: TaskStreamChatContextResponse_ReasoningStep,
+    oneof: "response"
+  }, {
+    no: 7,
+    name: "reasoning_substep",
+    kind: "message",
+    T: TaskStreamChatContextResponse_ReasoningSubstep,
+    oneof: "response"
+  }]),
+  TaskStreamChatContextResponse_Output = proto3.makeMessageType("aiserver.v1.TaskStreamChatContextResponse.Output", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "TaskStreamChatContextResponse_Output"
+  }),
+  TaskStreamChatContextResponse_GatheringFile = proto3.makeMessageType("aiserver.v1.TaskStreamChatContextResponse.GatheringFile", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "range",
+    kind: "message",
+    T: SimpleRange
+  }, {
+    no: 3,
+    name: "step_index",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "score",
+    kind: "scalar",
+    T: 2
+  }], {
+    localName: "TaskStreamChatContextResponse_GatheringFile"
+  }),
+  TaskStreamChatContextResponse_GatheringStep = proto3.makeMessageType("aiserver.v1.TaskStreamChatContextResponse.GatheringStep", () => [{
+    no: 1,
+    name: "title",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "index",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "query",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "TaskStreamChatContextResponse_GatheringStep"
+  }),
+  TaskStreamChatContextResponse_RerankingStep = proto3.makeMessageType("aiserver.v1.TaskStreamChatContextResponse.RerankingStep", () => [{
+    no: 1,
+    name: "title",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "index",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "TaskStreamChatContextResponse_RerankingStep"
+  }),
+  TaskStreamChatContextResponse_RerankingFile = proto3.makeMessageType("aiserver.v1.TaskStreamChatContextResponse.RerankingFile", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "range",
+    kind: "message",
+    T: SimpleRange
+  }, {
+    no: 3,
+    name: "reason",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "failed",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 5,
+    name: "score",
+    kind: "scalar",
+    T: 2
+  }, {
+    no: 6,
+    name: "step_index",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "TaskStreamChatContextResponse_RerankingFile"
+  }),
+  TaskStreamChatContextResponse_ReasoningStep = proto3.makeMessageType("aiserver.v1.TaskStreamChatContextResponse.ReasoningStep", () => [{
+    no: 1,
+    name: "title",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "index",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "TaskStreamChatContextResponse_ReasoningStep"
+  }),
+  TaskStreamChatContextResponse_ReasoningSubstep = proto3.makeMessageType("aiserver.v1.TaskStreamChatContextResponse.ReasoningSubstep", () => [{
+    no: 1,
+    name: "markdown_explanation",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "step_index",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "TaskStreamChatContextResponse_ReasoningSubstep"
+  }),
+  TaskStreamChatContextResponseWrapped = proto3.makeMessageType("aiserver.v1.TaskStreamChatContextResponseWrapped", () => [{
+    no: 1,
+    name: "real_response",
+    kind: "message",
+    T: TaskStreamChatContextResponse,
+    oneof: "response"
+  }, {
+    no: 2,
+    name: "background_task_uuid",
+    kind: "scalar",
+    T: 9,
+    oneof: "response"
+  }]),
+  StreamChatContextRequest = proto3.makeMessageType("aiserver.v1.StreamChatContextRequest", () => [{
+    no: 1,
+    name: "current_file",
+    kind: "message",
+    T: CurrentFileInfo
+  }, {
+    no: 2,
+    name: "conversation",
+    kind: "message",
+    T: ConversationMessage,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "repositories",
+    kind: "message",
+    T: RepositoryInfo,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "explicit_context",
+    kind: "message",
+    T: ExplicitContext
+  }, {
+    no: 5,
+    name: "workspace_root_path",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "code_blocks",
+    kind: "message",
+    T: CodeBlock,
+    repeated: !0
+  }, {
+    no: 7,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }, {
+    no: 8,
+    name: "documentation_identifiers",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 9,
+    name: "query",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 10,
+    name: "code_context",
+    kind: "message",
+    T: StreamChatContextRequest_CodeContext
+  }, {
+    no: 11,
+    name: "rerank_results",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 12,
+    name: "file_search_results",
+    kind: "message",
+    T: FullFileSearchResult,
+    oneof: "context_results"
+  }, {
+    no: 13,
+    name: "code_search_results",
+    kind: "message",
+    T: CodeSearchResult,
+    oneof: "context_results"
+  }, {
+    no: 14,
+    name: "linter_errors",
+    kind: "message",
+    T: LinterErrors
+  }, {
+    no: 15,
+    name: "is_bash",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 16,
+    name: "rerank_results_v2",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 17,
+    name: "conversation_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 18,
+    name: "can_handle_filenames_after_language_ids",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 19,
+    name: "long_context_mode",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 20,
+    name: "is_eval",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 21,
+    name: "request_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 22,
+    name: "desired_max_tokens",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 23,
+    name: "runnable_code_blocks",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }]),
+  StreamChatContextRequest_CodeContext = proto3.makeMessageType("aiserver.v1.StreamChatContextRequest.CodeContext", () => [{
+    no: 1,
+    name: "chunks",
+    kind: "message",
+    T: CodeBlock,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "scored_chunks",
+    kind: "message",
+    T: CodeResult,
+    repeated: !0
+  }], {
+    localName: "StreamChatContextRequest_CodeContext"
+  }),
+  StreamChatContextResponse = proto3.makeMessageType("aiserver.v1.StreamChatContextResponse", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "debugging_only_chat_prompt",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "debugging_only_token_count",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 4,
+    name: "document_citation",
+    kind: "message",
+    T: DocumentationCitation
+  }, {
+    no: 5,
+    name: "filled_prompt",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "used_code",
+    kind: "message",
+    T: StreamChatContextResponse_UsedCode
+  }, {
+    no: 7,
+    name: "code_link",
+    kind: "message",
+    T: StreamChatContextResponse_CodeLink
+  }, {
+    no: 8,
+    name: "chunk_identity",
+    kind: "message",
+    T: StreamChatContextResponse_ChunkIdentity,
+    opt: !0
+  }, {
+    no: 9,
+    name: "docs_reference",
+    kind: "message",
+    T: DocsReference,
+    opt: !0
+  }, {
+    no: 10,
+    name: "symbol_link",
+    kind: "message",
+    T: SymbolLink,
+    opt: !0
+  }, {
+    no: 11,
+    name: "file_link",
+    kind: "message",
+    T: FileLink,
+    opt: !0
+  }]),
+  StreamChatContextResponse_UsedCode = proto3.makeMessageType("aiserver.v1.StreamChatContextResponse.UsedCode", () => [{
+    no: 1,
+    name: "code_results",
+    kind: "message",
+    T: CodeResult,
+    repeated: !0
+  }], {
+    localName: "StreamChatContextResponse_UsedCode"
+  }),
+  StreamChatContextResponse_CodeLink = proto3.makeMessageType("aiserver.v1.StreamChatContextResponse.CodeLink", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "start_line_number",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "end_line_number",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "StreamChatContextResponse_CodeLink"
+  }),
+  StreamChatContextResponse_ChunkIdentity = proto3.makeMessageType("aiserver.v1.StreamChatContextResponse.ChunkIdentity", () => [{
+    no: 1,
+    name: "file_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "start_line",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "end_line",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "chunk_type",
+    kind: "enum",
+    T: proto3.getEnumType(ChunkType)
+  }], {
+    localName: "StreamChatContextResponse_ChunkIdentity"
+  })

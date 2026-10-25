@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/vs/platform/browserView/electron-main/preload-browser.js",
+  "entry": "src/core/preload-browser-f6a404c1/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "9dd51bfe7a7077b5bd0b4ac1e8c5f80730f9074ac1fe12ddea6f1c5e1c93bda3",
+  "unitCount": 1,
+  "maxUnitBytes": 2570,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/preload-browser-f6a404c1/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

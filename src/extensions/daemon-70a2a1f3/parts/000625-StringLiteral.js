@@ -1,0 +1,1 @@
+"../../node_modules/.pnpm/mime-db@1.54.0/node_modules/mime-db/db.json"(exports2, module2

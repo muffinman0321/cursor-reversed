@@ -1,0 +1,14 @@
+{
+  "target": "resources/app/extensions/html-language-features/server/dist/node/htmlServerMain.js",
+  "entry": "src/extensions/htmlServerMain-98135afc/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "1f1cbaaa6c11028fc4e5ff5ccb2add1502568a21473b60746f7a1ab7a6085428",
+  "unitCount": 148,
+  "maxUnitBytes": 46412,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/htmlServerMain-98135afc/index/0000.json",
+    "src/extensions/htmlServerMain-98135afc/index/0001.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

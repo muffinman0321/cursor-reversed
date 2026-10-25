@@ -1,0 +1,3 @@
+Qr(Iwr, {
+  default: () => The
+});

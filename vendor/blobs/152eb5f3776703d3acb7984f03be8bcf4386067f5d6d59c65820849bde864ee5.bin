@@ -1,0 +1,8 @@
+import { isCjs } from './detection.js';
+
+const createMissingInstrumentationContext = (pkg) => ({
+  package: pkg,
+  'javascript.is_cjs': isCjs(),
+});
+
+export { createMissingInstrumentationContext };//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/node-core/build/esm/utils/createMissingInstrumentationContext.js.map

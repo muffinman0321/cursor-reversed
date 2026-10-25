@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/diff-patch-worker.js",
+  "entry": "src/extensions/diff-patch-worker-9f051584/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "86c274b6ccb0b9f1edcc944d0f0bdf4a268e573d39cff1edbeff01ce176bb71b",
+  "unitCount": 1,
+  "maxUnitBytes": 16896,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/diff-patch-worker-9f051584/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

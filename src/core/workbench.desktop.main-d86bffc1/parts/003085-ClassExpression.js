@@ -1,0 +1,1 @@
+class extends /* @cursor-reversed:include "003086-Identifier.js" */ /* @cursor-reversed:include "003087-ClassBody.js" */

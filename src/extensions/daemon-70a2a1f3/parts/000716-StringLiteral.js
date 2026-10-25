@@ -1,0 +1,1 @@
+"../proto/dist/generated/aiserver/v1/background_composer_pb.js"

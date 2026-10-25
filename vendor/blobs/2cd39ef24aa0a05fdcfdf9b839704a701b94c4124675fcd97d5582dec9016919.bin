@@ -1,0 +1,14 @@
+Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
+
+const AttributeNames = {
+  HONO_TYPE: 'hono.type',
+  HONO_NAME: 'hono.name',
+} ;
+
+const HonoTypes = {
+  MIDDLEWARE: 'middleware',
+  REQUEST_HANDLER: 'request_handler',
+} ;
+
+exports.AttributeNames = AttributeNames;
+exports.HonoTypes = HonoTypes;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/node/build/cjs/integrations/tracing/hono/constants.js.map

@@ -1,0 +1,14 @@
+{
+  "target": "resources/app/extensions/cursor-agent-host/dist/canvas-runtime/canvas-runtime-grok.esm.js",
+  "entry": "src/extensions/canvas-runtime-grok.esm-9dbea9e2/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "7a3bbe541fd901d2e90a9a8522d0432f59da7a1072a30ed435149bb709541640",
+  "unitCount": 119,
+  "maxUnitBytes": 49152,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/canvas-runtime-grok.esm-9dbea9e2/index/0000.json",
+    "src/extensions/canvas-runtime-grok.esm-9dbea9e2/index/0001.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

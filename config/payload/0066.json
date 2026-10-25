@@ -1,0 +1,1388 @@
+[
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useQueries.js",
+    "kind": "blob",
+    "chunks": [
+      "eefd403f0843233467f41983fa08b801219981926e6bd39b9746fad945914fe5"
+    ],
+    "sha256": "eefd403f0843233467f41983fa08b801219981926e6bd39b9746fad945914fe5",
+    "bytes": 3496
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useQuery.cjs",
+    "kind": "blob",
+    "chunks": [
+      "fca044b1f76742a460cbb4a2f06db861b60bb19fea10c88f26d3abaa2faf929e"
+    ],
+    "sha256": "fca044b1f76742a460cbb4a2f06db861b60bb19fea10c88f26d3abaa2faf929e",
+    "bytes": 1369
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useQuery.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "a4aeb1ded0dddbbe3f4666802ecda303318355a28e7d0486fb4ca4373a67bf88"
+    ],
+    "sha256": "a4aeb1ded0dddbbe3f4666802ecda303318355a28e7d0486fb4ca4373a67bf88",
+    "bytes": 1120
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useQuery.js",
+    "kind": "blob",
+    "chunks": [
+      "2c402d5b4c590a1f64e3cd10d761422b3a5ba7a7ab3b0871de30314d9e7b4b2b"
+    ],
+    "sha256": "2c402d5b4c590a1f64e3cd10d761422b3a5ba7a7ab3b0871de30314d9e7b4b2b",
+    "bytes": 420
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useSuspenseInfiniteQuery.cjs",
+    "kind": "blob",
+    "chunks": [
+      "9578d9a5b4e18a84c1ee7fc196d9a5b9eec730bac23c519a82d4b28d7472c10c"
+    ],
+    "sha256": "9578d9a5b4e18a84c1ee7fc196d9a5b9eec730bac23c519a82d4b28d7472c10c",
+    "bytes": 1897
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useSuspenseInfiniteQuery.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "7977fa736482ce0cad7620ad01afff4a9dca1ca174af9b273834378e4354bcf1"
+    ],
+    "sha256": "7977fa736482ce0cad7620ad01afff4a9dca1ca174af9b273834378e4354bcf1",
+    "bytes": 569
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useSuspenseInfiniteQuery.js",
+    "kind": "blob",
+    "chunks": [
+      "ff6e7a4bb98876f5b6501aea3e253e193aee9f32a55e04fb37f95bf1125f3da6"
+    ],
+    "sha256": "ff6e7a4bb98876f5b6501aea3e253e193aee9f32a55e04fb37f95bf1125f3da6",
+    "bytes": 857
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useSuspenseQueries.cjs",
+    "kind": "blob",
+    "chunks": [
+      "2d6352c876c2d0822ace2fa93a0dffdaa786c14b12c9cc60f77ce428f6458dbe"
+    ],
+    "sha256": "2d6352c876c2d0822ace2fa93a0dffdaa786c14b12c9cc60f77ce428f6458dbe",
+    "bytes": 1964
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useSuspenseQueries.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "5bf6d52eebd81acb68116206d56e2a3cf91d898dce40734582c3a0d95984fa05"
+    ],
+    "sha256": "5bf6d52eebd81acb68116206d56e2a3cf91d898dce40734582c3a0d95984fa05",
+    "bytes": 4896
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useSuspenseQueries.js",
+    "kind": "blob",
+    "chunks": [
+      "0015cdc3f531512c84776bad1d9a4370e1128bed802287fdd8f50c18c4a82e35"
+    ],
+    "sha256": "0015cdc3f531512c84776bad1d9a4370e1128bed802287fdd8f50c18c4a82e35",
+    "bytes": 951
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useSuspenseQuery.cjs",
+    "kind": "blob",
+    "chunks": [
+      "71e3094eab2a7152c5511cd2a8d32dba9302b9731d17f1e98e6434c8a0d7cc63"
+    ],
+    "sha256": "71e3094eab2a7152c5511cd2a8d32dba9302b9731d17f1e98e6434c8a0d7cc63",
+    "bytes": 1840
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useSuspenseQuery.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "f915ec48c09eea15502c6a9c782d5dac0c7ad6fc593cf0b7af23b62d9c34aa74"
+    ],
+    "sha256": "f915ec48c09eea15502c6a9c782d5dac0c7ad6fc593cf0b7af23b62d9c34aa74",
+    "bytes": 469
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/modern/useSuspenseQuery.js",
+    "kind": "blob",
+    "chunks": [
+      "fe3e4cb3387720954801c543db6cfc7f83239c914c11563aca988173700ec005"
+    ],
+    "sha256": "fe3e4cb3387720954801c543db6cfc7f83239c914c11563aca988173700ec005",
+    "bytes": 832
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/query-codemods/package.json",
+    "kind": "blob",
+    "chunks": [
+      "57c6c6346bb322fda88126130e78b4b8898862209a4e1cabf19a4cf514d616e2"
+    ],
+    "sha256": "57c6c6346bb322fda88126130e78b4b8898862209a4e1cabf19a4cf514d616e2",
+    "bytes": 949
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-query/build/query-codemods/root.eslint.config.js",
+    "kind": "blob",
+    "chunks": [
+      "39895f31b49343d970ac6c1c4a14bc938ba94214bc22058b5099e67e9caa4e2b"
+    ],
+    "sha256": "39895f31b49343d970ac6c1c4a14bc938ba94214bc22058b5099e67e9caa4e2b",
+    "bytes": 1709
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-virtual/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "a405ee70c632bb938acb7ac5f210e814409b3760ea9d2329d8ed8ffcfd11a0e7"
+    ],
+    "sha256": "a405ee70c632bb938acb7ac5f210e814409b3760ea9d2329d8ed8ffcfd11a0e7",
+    "bytes": 1079
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-virtual/package.json",
+    "kind": "blob",
+    "chunks": [
+      "998f01597625068db4edd2a10aa5d113ced94a5059a8e60c8ec2aef21760a776"
+    ],
+    "sha256": "998f01597625068db4edd2a10aa5d113ced94a5059a8e60c8ec2aef21760a776",
+    "bytes": 1864
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-virtual/dist/cjs/index.cjs",
+    "kind": "blob",
+    "chunks": [
+      "44601bc7966fcf4ac84610b5ea20509fdc0147055a306911c862bbcc794bc9b6"
+    ],
+    "sha256": "44601bc7966fcf4ac84610b5ea20509fdc0147055a306911c862bbcc794bc9b6",
+    "bytes": 2605
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-virtual/dist/cjs/index.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "84f189ace317785d87f1969cd26151e7087abf3ff3354836a3c2d0795fbc7bfb"
+    ],
+    "sha256": "84f189ace317785d87f1969cd26151e7087abf3ff3354836a3c2d0795fbc7bfb",
+    "bytes": 867
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/react-virtual/dist/esm/index.js",
+    "kind": "blob",
+    "chunks": [
+      "7fb622d28f8a1ea6096bf9e6049de1f4a4da18d3deed4e19d39dd9ae5ef341de"
+    ],
+    "sha256": "7fb622d28f8a1ea6096bf9e6049de1f4a4da18d3deed4e19d39dd9ae5ef341de",
+    "bytes": 1853
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/solid-query/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "a405ee70c632bb938acb7ac5f210e814409b3760ea9d2329d8ed8ffcfd11a0e7"
+    ],
+    "sha256": "a405ee70c632bb938acb7ac5f210e814409b3760ea9d2329d8ed8ffcfd11a0e7",
+    "bytes": 1079
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/solid-query/package.json",
+    "kind": "blob",
+    "chunks": [
+      "68e661faff6a5e803b0af791de60c6bcd415ea2d4707840632a5ee1b5e7b8510"
+    ],
+    "sha256": "68e661faff6a5e803b0af791de60c6bcd415ea2d4707840632a5ee1b5e7b8510",
+    "bytes": 2822
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/solid-query/build/dev.cjs",
+    "kind": "blob",
+    "chunks": [
+      "d6d1f9e5e461732ce9a73892c1e1f7b28ce17e451762464ddc023ad859ad0e00"
+    ],
+    "sha256": "d6d1f9e5e461732ce9a73892c1e1f7b28ce17e451762464ddc023ad859ad0e00",
+    "bytes": 16788
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/solid-query/build/dev.js",
+    "kind": "blob",
+    "chunks": [
+      "e99987567715c128918de4dec00a729a0a985490961551926aae6851854c68c1"
+    ],
+    "sha256": "e99987567715c128918de4dec00a729a0a985490961551926aae6851854c68c1",
+    "bytes": 16118
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/solid-query/build/index.cjs",
+    "kind": "blob",
+    "chunks": [
+      "838de155b187d7830e2e3e5809f4188a3890dd5f264f1f6effa1231d047a203f"
+    ],
+    "sha256": "838de155b187d7830e2e3e5809f4188a3890dd5f264f1f6effa1231d047a203f",
+    "bytes": 16361
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/solid-query/build/index.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "896d2f789c7c25e67dc3754f49367b210201ca582c2b983edb4637566f64ecf9"
+    ],
+    "sha256": "896d2f789c7c25e67dc3754f49367b210201ca582c2b983edb4637566f64ecf9",
+    "bytes": 20778
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/solid-query/build/index.js",
+    "kind": "blob",
+    "chunks": [
+      "074153a059797b98ba640bc4e81da10bb34cf9cfbf1e4912d0c83fee2b18f47e"
+    ],
+    "sha256": "074153a059797b98ba640bc4e81da10bb34cf9cfbf1e4912d0c83fee2b18f47e",
+    "bytes": 15691
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/virtual-core/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "a405ee70c632bb938acb7ac5f210e814409b3760ea9d2329d8ed8ffcfd11a0e7"
+    ],
+    "sha256": "a405ee70c632bb938acb7ac5f210e814409b3760ea9d2329d8ed8ffcfd11a0e7",
+    "bytes": 1079
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/virtual-core/package.json",
+    "kind": "blob",
+    "chunks": [
+      "95655ae5884dd17678065b7e20ca5e683c9c79bd4f9f4cf37b53afec83fadad0"
+    ],
+    "sha256": "95655ae5884dd17678065b7e20ca5e683c9c79bd4f9f4cf37b53afec83fadad0",
+    "bytes": 1338
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/virtual-core/dist/cjs/index.cjs",
+    "kind": "blob",
+    "chunks": [
+      "8f6f1411757e30f9df493977fd38bf6fba95565c5a3110665001cd899fea274c"
+    ],
+    "sha256": "8f6f1411757e30f9df493977fd38bf6fba95565c5a3110665001cd899fea274c",
+    "bytes": 31522
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/virtual-core/dist/cjs/index.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "151adf9f96875ce1c4b878e488b3c07857ee0dcf6e275945b7657fe40c3843e5"
+    ],
+    "sha256": "151adf9f96875ce1c4b878e488b3c07857ee0dcf6e275945b7657fe40c3843e5",
+    "bytes": 6884
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/virtual-core/dist/cjs/utils.cjs",
+    "kind": "blob",
+    "chunks": [
+      "2fbdc01f61dd08158b55e57031f59b0b56b455066c9f579317d3301ec196240d"
+    ],
+    "sha256": "2fbdc01f61dd08158b55e57031f59b0b56b455066c9f579317d3301ec196240d",
+    "bytes": 2380
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/virtual-core/dist/cjs/utils.d.cts",
+    "kind": "blob",
+    "chunks": [
+      "04ab252427e951ddd506f29c20148dcc4917c678f357dc765f79705ceb5c0a78"
+    ],
+    "sha256": "04ab252427e951ddd506f29c20148dcc4917c678f357dc765f79705ceb5c0a78",
+    "bytes": 822
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/virtual-core/dist/esm/index.js",
+    "kind": "blob",
+    "chunks": [
+      "352fd5d5ffb396771f384180148beb68e665c51688f6fc425b8e01d0e2f31ead"
+    ],
+    "sha256": "352fd5d5ffb396771f384180148beb68e665c51688f6fc425b8e01d0e2f31ead",
+    "bytes": 31180
+  },
+  {
+    "path": "resources/app/node_modules/@tanstack/virtual-core/dist/esm/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "d73527b6acd751d0582533eb4948467592e13cf11910666b467913532485e7fa"
+    ],
+    "sha256": "d73527b6acd751d0582533eb4948467592e13cf11910666b467913532485e7fa",
+    "bytes": 2348
+  },
+  {
+    "path": "resources/app/node_modules/@tokenizer/token/package.json",
+    "kind": "blob",
+    "chunks": [
+      "a677763aaed22462b4f9df2526b1038cef3a90bc6cf80be27b4e65d0f14472a9"
+    ],
+    "sha256": "a677763aaed22462b4f9df2526b1038cef3a90bc6cf80be27b4e65d0f14472a9",
+    "bytes": 700
+  },
+  {
+    "path": "resources/app/node_modules/@tootallnate/once/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "737a723fe0ef2b0e337e330b9f42f6b9f50d13d9b1087c2b2c6fc2486b68f8c2"
+    ],
+    "sha256": "737a723fe0ef2b0e337e330b9f42f6b9f50d13d9b1087c2b2c6fc2486b68f8c2",
+    "bytes": 1071
+  },
+  {
+    "path": "resources/app/node_modules/@tootallnate/once/package.json",
+    "kind": "blob",
+    "chunks": [
+      "d3c4b93296c9e859eb95bda24a901bfeca90dee94ef56df764913255bbd8bce0"
+    ],
+    "sha256": "d3c4b93296c9e859eb95bda24a901bfeca90dee94ef56df764913255bbd8bce0",
+    "bytes": 1341
+  },
+  {
+    "path": "resources/app/node_modules/@tootallnate/once/dist/index.js",
+    "kind": "blob",
+    "chunks": [
+      "82b43e32688ea84f3020013df4171d157248c458d37cdba3f4dedc5c1cd30f1c"
+    ],
+    "sha256": "82b43e32688ea84f3020013df4171d157248c458d37cdba3f4dedc5c1cd30f1c",
+    "bytes": 1186
+  },
+  {
+    "path": "resources/app/node_modules/@tootallnate/once/dist/overloaded-parameters.js",
+    "kind": "blob",
+    "chunks": [
+      "84562de06405f9fbe4c261dc6d1588d0db8605c433b1b8c79354391e091485de"
+    ],
+    "sha256": "84562de06405f9fbe4c261dc6d1588d0db8605c433b1b8c79354391e091485de",
+    "bytes": 167
+  },
+  {
+    "path": "resources/app/node_modules/@tootallnate/once/dist/types.js",
+    "kind": "blob",
+    "chunks": [
+      "d441620d4f75b2200da7a12c6a4aee61535c5099717b69bad42447a4d01a6502"
+    ],
+    "sha256": "d441620d4f75b2200da7a12c6a4aee61535c5099717b69bad42447a4d01a6502",
+    "bytes": 151
+  },
+  {
+    "path": "resources/app/node_modules/@types/connect/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/connect/package.json",
+    "kind": "blob",
+    "chunks": [
+      "41a217e1320dc43f88929ec7f1339955c5f6ea46081151788e6d8df7423a31db"
+    ],
+    "sha256": "41a217e1320dc43f88929ec7f1339955c5f6ea46081151788e6d8df7423a31db",
+    "bytes": 965
+  },
+  {
+    "path": "resources/app/node_modules/@types/connect/node_modules/@types/node/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/connect/node_modules/@types/node/package.json",
+    "kind": "blob",
+    "chunks": [
+      "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405"
+    ],
+    "sha256": "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405",
+    "bytes": 6525
+  },
+  {
+    "path": "resources/app/node_modules/@types/connect/node_modules/undici-types/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27"
+    ],
+    "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27",
+    "bytes": 1090
+  },
+  {
+    "path": "resources/app/node_modules/@types/connect/node_modules/undici-types/package.json",
+    "kind": "blob",
+    "chunks": [
+      "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4"
+    ],
+    "sha256": "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4",
+    "bytes": 1193
+  },
+  {
+    "path": "resources/app/node_modules/@types/mysql/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/mysql/package.json",
+    "kind": "blob",
+    "chunks": [
+      "c24b8e0fa2088d30854d91ca044b74f18d6146c4106aae6c270aed06cc26bcc2"
+    ],
+    "sha256": "c24b8e0fa2088d30854d91ca044b74f18d6146c4106aae6c270aed06cc26bcc2",
+    "bytes": 1295
+  },
+  {
+    "path": "resources/app/node_modules/@types/mysql/node_modules/@types/node/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/mysql/node_modules/@types/node/package.json",
+    "kind": "blob",
+    "chunks": [
+      "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405"
+    ],
+    "sha256": "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405",
+    "bytes": 6525
+  },
+  {
+    "path": "resources/app/node_modules/@types/mysql/node_modules/undici-types/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27"
+    ],
+    "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27",
+    "bytes": 1090
+  },
+  {
+    "path": "resources/app/node_modules/@types/mysql/node_modules/undici-types/package.json",
+    "kind": "blob",
+    "chunks": [
+      "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4"
+    ],
+    "sha256": "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4",
+    "bytes": 1193
+  },
+  {
+    "path": "resources/app/node_modules/@types/node-fetch/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/node-fetch/package.json",
+    "kind": "blob",
+    "chunks": [
+      "a10fe67cd7bb746ab9a0fd0ac35190566eaedf2e54bc97b012490825603d2c1b"
+    ],
+    "sha256": "a10fe67cd7bb746ab9a0fd0ac35190566eaedf2e54bc97b012490825603d2c1b",
+    "bytes": 2568
+  },
+  {
+    "path": "resources/app/node_modules/@types/node-fetch/node_modules/@types/node/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/node-fetch/node_modules/@types/node/package.json",
+    "kind": "blob",
+    "chunks": [
+      "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405"
+    ],
+    "sha256": "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405",
+    "bytes": 6525
+  },
+  {
+    "path": "resources/app/node_modules/@types/node-fetch/node_modules/undici-types/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27"
+    ],
+    "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27",
+    "bytes": 1090
+  },
+  {
+    "path": "resources/app/node_modules/@types/node-fetch/node_modules/undici-types/package.json",
+    "kind": "blob",
+    "chunks": [
+      "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4"
+    ],
+    "sha256": "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4",
+    "bytes": 1193
+  },
+  {
+    "path": "resources/app/node_modules/@types/novnc__novnc/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/novnc__novnc/package.json",
+    "kind": "blob",
+    "chunks": [
+      "cc034960ba69368c581c6fb307b884085922fb6cc9b79e64d3c683cba73a6408"
+    ],
+    "sha256": "cc034960ba69368c581c6fb307b884085922fb6cc9b79e64d3c683cba73a6408",
+    "bytes": 988
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg/package.json",
+    "kind": "blob",
+    "chunks": [
+      "c4aada18c29f91eeedabf92e585bb31786f60eaad4a542e2b9fc86153d6112a4"
+    ],
+    "sha256": "c4aada18c29f91eeedabf92e585bb31786f60eaad4a542e2b9fc86153d6112a4",
+    "bytes": 1089
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg/node_modules/@types/node/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg/node_modules/@types/node/package.json",
+    "kind": "blob",
+    "chunks": [
+      "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405"
+    ],
+    "sha256": "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405",
+    "bytes": 6525
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg/node_modules/undici-types/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27"
+    ],
+    "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27",
+    "bytes": 1090
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg/node_modules/undici-types/package.json",
+    "kind": "blob",
+    "chunks": [
+      "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4"
+    ],
+    "sha256": "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4",
+    "bytes": 1193
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg-pool/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg-pool/package.json",
+    "kind": "blob",
+    "chunks": [
+      "ebfc249d1395f456e4d64e671deb018acda05fc58bd44bb686709e4670684940"
+    ],
+    "sha256": "ebfc249d1395f456e4d64e671deb018acda05fc58bd44bb686709e4670684940",
+    "bytes": 961
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg-pool/node_modules/@types/node/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg-pool/node_modules/@types/node/package.json",
+    "kind": "blob",
+    "chunks": [
+      "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405"
+    ],
+    "sha256": "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405",
+    "bytes": 6525
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg-pool/node_modules/@types/pg/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg-pool/node_modules/@types/pg/package.json",
+    "kind": "blob",
+    "chunks": [
+      "b876b25926057c8b5f7f3ca519bbdcad6e8b6a4d34c1c3d4e34e854ba48cb6f4"
+    ],
+    "sha256": "b876b25926057c8b5f7f3ca519bbdcad6e8b6a4d34c1c3d4e34e854ba48cb6f4",
+    "bytes": 1089
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg-pool/node_modules/undici-types/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27"
+    ],
+    "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27",
+    "bytes": 1090
+  },
+  {
+    "path": "resources/app/node_modules/@types/pg-pool/node_modules/undici-types/package.json",
+    "kind": "blob",
+    "chunks": [
+      "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4"
+    ],
+    "sha256": "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4",
+    "bytes": 1193
+  },
+  {
+    "path": "resources/app/node_modules/@types/semver/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/semver/package.json",
+    "kind": "blob",
+    "chunks": [
+      "36bc780964b53028d1d395cc952abc72013a6b52934c0cf8fdc0ef27f3c25dcb"
+    ],
+    "sha256": "36bc780964b53028d1d395cc952abc72013a6b52934c0cf8fdc0ef27f3c25dcb",
+    "bytes": 1590
+  },
+  {
+    "path": "resources/app/node_modules/@types/shimmer/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/shimmer/package.json",
+    "kind": "blob",
+    "chunks": [
+      "a04daa225a802a055bbc14248dfe7f75b1d01e9cfde044575bf5b3ea4957a522"
+    ],
+    "sha256": "a04daa225a802a055bbc14248dfe7f75b1d01e9cfde044575bf5b3ea4957a522",
+    "bytes": 776
+  },
+  {
+    "path": "resources/app/node_modules/@types/tedious/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/tedious/package.json",
+    "kind": "blob",
+    "chunks": [
+      "e8496857b1b8e730bdc5912765984ac38b3e7e3cc8af8edaa0c716e0eaf232ac"
+    ],
+    "sha256": "e8496857b1b8e730bdc5912765984ac38b3e7e3cc8af8edaa0c716e0eaf232ac",
+    "bytes": 1286
+  },
+  {
+    "path": "resources/app/node_modules/@types/tedious/node_modules/@types/node/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/tedious/node_modules/@types/node/package.json",
+    "kind": "blob",
+    "chunks": [
+      "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405"
+    ],
+    "sha256": "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405",
+    "bytes": 6525
+  },
+  {
+    "path": "resources/app/node_modules/@types/tedious/node_modules/undici-types/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27"
+    ],
+    "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27",
+    "bytes": 1090
+  },
+  {
+    "path": "resources/app/node_modules/@types/tedious/node_modules/undici-types/package.json",
+    "kind": "blob",
+    "chunks": [
+      "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4"
+    ],
+    "sha256": "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4",
+    "bytes": 1193
+  },
+  {
+    "path": "resources/app/node_modules/@types/ws/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/ws/package.json",
+    "kind": "blob",
+    "chunks": [
+      "92f0a87117b71231a0864f7bb7c6a84b7fc91dbdd7d33379fc23d655980ad083"
+    ],
+    "sha256": "92f0a87117b71231a0864f7bb7c6a84b7fc91dbdd7d33379fc23d655980ad083",
+    "bytes": 2072
+  },
+  {
+    "path": "resources/app/node_modules/@types/ws/node_modules/@types/node/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ],
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@types/ws/node_modules/@types/node/package.json",
+    "kind": "blob",
+    "chunks": [
+      "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405"
+    ],
+    "sha256": "34c968f7cfa9e001c2e7443d89fc09ec12f82ff3f26dad40240c6c8b4dd8e405",
+    "bytes": 6525
+  },
+  {
+    "path": "resources/app/node_modules/@types/ws/node_modules/undici-types/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27"
+    ],
+    "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27",
+    "bytes": 1090
+  },
+  {
+    "path": "resources/app/node_modules/@types/ws/node_modules/undici-types/package.json",
+    "kind": "blob",
+    "chunks": [
+      "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4"
+    ],
+    "sha256": "11f873b423b96a5ad444a099685ca6b9de1379dcd83fd8d368e757ddb53658e4",
+    "bytes": 1193
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "7c77a44a8acd9b41fdc209864a8016b3d430b5d0e09309818d5b7444336df744"
+    ],
+    "sha256": "7c77a44a8acd9b41fdc209864a8016b3d430b5d0e09309818d5b7444336df744",
+    "bytes": 1074
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/package.json",
+    "kind": "blob",
+    "chunks": [
+      "1e37a0c7e25a4971f53220373178827bc9dfe5923f0e0bca467cb2b959ba383d"
+    ],
+    "sha256": "1e37a0c7e25a4971f53220373178827bc9dfe5923f0e0bca467cb2b959ba383d",
+    "bytes": 5606
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/constants.js",
+    "kind": "blob",
+    "chunks": [
+      "5c4c93d9172a4f707d5a02636c992a525dbe5fe1f49dbd581f2cbd23331155db"
+    ],
+    "sha256": "5c4c93d9172a4f707d5a02636c992a525dbe5fe1f49dbd581f2cbd23331155db",
+    "bytes": 316
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/createPipelineFromOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "79700411534603d051e90bde961d81da333aaf95e71a9600ae2a628567a584ac"
+    ],
+    "sha256": "79700411534603d051e90bde961d81da333aaf95e71a9600ae2a628567a584ac",
+    "bytes": 2489
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/defaultHttpClient.js",
+    "kind": "blob",
+    "chunks": [
+      "e992aab23f43b448d161dd41feee17ba426d8328d73cc09bb2e08f9f94c4848f"
+    ],
+    "sha256": "e992aab23f43b448d161dd41feee17ba426d8328d73cc09bb2e08f9f94c4848f",
+    "bytes": 457
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/fetchHttpClient.js",
+    "kind": "blob",
+    "chunks": [
+      "ed59ec2f42bd22b3dd82035749781662aba8450730004dd0f388af2db9dfceac"
+    ],
+    "sha256": "ed59ec2f42bd22b3dd82035749781662aba8450730004dd0f388af2db9dfceac",
+    "bytes": 10065
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/httpHeaders.js",
+    "kind": "blob",
+    "chunks": [
+      "68593bb482d6ff7c21ae3246ead38dd6ed502f555dcfbd07f7e277fc9645a239"
+    ],
+    "sha256": "68593bb482d6ff7c21ae3246ead38dd6ed502f555dcfbd07f7e277fc9645a239",
+    "bytes": 2980
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/index.js",
+    "kind": "blob",
+    "chunks": [
+      "823f275d076fe1604bcfb6a7fb2b1d586703222c00556d1055b74e904f47082b"
+    ],
+    "sha256": "823f275d076fe1604bcfb6a7fb2b1d586703222c00556d1055b74e904f47082b",
+    "bytes": 974
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/interfaces.js",
+    "kind": "blob",
+    "chunks": [
+      "5118ba83b93e1eab17ab4ff3f80a74d6ecf8aa4c941a22d04102d6dddc40aac2"
+    ],
+    "sha256": "5118ba83b93e1eab17ab4ff3f80a74d6ecf8aa4c941a22d04102d6dddc40aac2",
+    "bytes": 247
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/log.js",
+    "kind": "blob",
+    "chunks": [
+      "63387d6ebd27a6a08be21db20db29af3956eda05a7b5c3e19e6f882713d4669d"
+    ],
+    "sha256": "63387d6ebd27a6a08be21db20db29af3956eda05a7b5c3e19e6f882713d4669d",
+    "bytes": 347
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/nodeHttpClient.js",
+    "kind": "blob",
+    "chunks": [
+      "c9d877a1e0a5898b0880374475c8bf7dd6af28d2ec8ece03b7cdadc02da81be2"
+    ],
+    "sha256": "c9d877a1e0a5898b0880374475c8bf7dd6af28d2ec8ece03b7cdadc02da81be2",
+    "bytes": 13251
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/package.json",
+    "kind": "blob",
+    "chunks": [
+      "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+    ],
+    "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+    "bytes": 23
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/pipeline.js",
+    "kind": "blob",
+    "chunks": [
+      "8670d23a3c420039b5ca5d065a22d7dabe4134eb3d2c36bca9de398ada53eb2e"
+    ],
+    "sha256": "8670d23a3c420039b5ca5d065a22d7dabe4134eb3d2c36bca9de398ada53eb2e",
+    "bytes": 10538
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/pipelineRequest.js",
+    "kind": "blob",
+    "chunks": [
+      "fe4e9f3cfe75b264c8dd74e31137267bf2f45f91e84a3cfc9e6669064cd219c3"
+    ],
+    "sha256": "fe4e9f3cfe75b264c8dd74e31137267bf2f45f91e84a3cfc9e6669064cd219c3",
+    "bytes": 2134
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/restError.js",
+    "kind": "blob",
+    "chunks": [
+      "b38ee81085f6262fc44fde8106e2973e6bbe035f3289eb2cb069e5b28c1208d8"
+    ],
+    "sha256": "b38ee81085f6262fc44fde8106e2973e6bbe035f3289eb2cb069e5b28c1208d8",
+    "bytes": 3351
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/xhrHttpClient.js",
+    "kind": "blob",
+    "chunks": [
+      "9176b63af81675ff5a66f3a305ca710e68b1466cc4db8db07ff043d35f252545"
+    ],
+    "sha256": "9176b63af81675ff5a66f3a305ca710e68b1466cc4db8db07ff043d35f252545",
+    "bytes": 7029
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/abort-controller/AbortError.js",
+    "kind": "blob",
+    "chunks": [
+      "9ebcfef3cf04b2ae775e60b56a4291f5abea3b68d2a38281780396fc09f387fb"
+    ],
+    "sha256": "9ebcfef3cf04b2ae775e60b56a4291f5abea3b68d2a38281780396fc09f387fb",
+    "bytes": 1153
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/auth/credentials.js",
+    "kind": "blob",
+    "chunks": [
+      "5a0b133bf66b53d5bca8d282548194951bef7bf369c291984184118b890a6fde"
+    ],
+    "sha256": "5a0b133bf66b53d5bca8d282548194951bef7bf369c291984184118b890a6fde",
+    "bytes": 941
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/auth/oauth2Flows.js",
+    "kind": "blob",
+    "chunks": [
+      "505ecc1ed2d46c49033a2e6d1aa98e7bafd7c9464acbe3e4826be7e1ef67b06e"
+    ],
+    "sha256": "505ecc1ed2d46c49033a2e6d1aa98e7bafd7c9464acbe3e4826be7e1ef67b06e",
+    "bytes": 253
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/auth/schemes.js",
+    "kind": "blob",
+    "chunks": [
+      "1216792a05c216cf2f5f7197061744454107da7f921317cbd5000f5f0595a061"
+    ],
+    "sha256": "1216792a05c216cf2f5f7197061744454107da7f921317cbd5000f5f0595a061",
+    "bytes": 249
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/client/apiVersionPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "9641dde6b58b1a30444947e1e55d365b6ea572e096a249aa3a360cc88d3f266a"
+    ],
+    "sha256": "9641dde6b58b1a30444947e1e55d365b6ea572e096a249aa3a360cc88d3f266a",
+    "bytes": 1121
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/client/clientHelpers.js",
+    "kind": "blob",
+    "chunks": [
+      "fb6152307d08d5ef7d033d8b14803602c7be8f7a2ddabfcb6b6e5e736be2a9dc"
+    ],
+    "sha256": "fb6152307d08d5ef7d033d8b14803602c7be8f7a2ddabfcb6b6e5e736be2a9dc",
+    "bytes": 2209
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/client/common.js",
+    "kind": "blob",
+    "chunks": [
+      "12de0cbeeff0f59899345739af2529873d36b02f7e408ca70d03845898a1823c"
+    ],
+    "sha256": "12de0cbeeff0f59899345739af2529873d36b02f7e408ca70d03845898a1823c",
+    "bytes": 250
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/client/getClient.js",
+    "kind": "blob",
+    "chunks": [
+      "5023ebc607c61413cb01843c4d4c31d31c9ac63d2411afbd323d8d39df7c2f05"
+    ],
+    "sha256": "5023ebc607c61413cb01843c4d4c31d31c9ac63d2411afbd323d8d39df7c2f05",
+    "bytes": 4588
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/client/multipart.js",
+    "kind": "blob",
+    "chunks": [
+      "a34175b99e786553a7897bf1da7d3689f502781946cdf3e4568675cdebdb60de"
+    ],
+    "sha256": "a34175b99e786553a7897bf1da7d3689f502781946cdf3e4568675cdebdb60de",
+    "bytes": 4586
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/client/operationOptionHelpers.js",
+    "kind": "blob",
+    "chunks": [
+      "d8783738cf6553b3890986aabacfe01bc53daa6a024464321a07b6545511b2e4"
+    ],
+    "sha256": "d8783738cf6553b3890986aabacfe01bc53daa6a024464321a07b6545511b2e4",
+    "bytes": 1051
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/client/restError.js",
+    "kind": "blob",
+    "chunks": [
+      "c312e755a36a8ff34181efe4ea1a80cbde318179be6e1cb5b48bfffc64109e7c"
+    ],
+    "sha256": "c312e755a36a8ff34181efe4ea1a80cbde318179be6e1cb5b48bfffc64109e7c",
+    "bytes": 1280
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/client/sendRequest.js",
+    "kind": "blob",
+    "chunks": [
+      "67a009540dab4cf9bdddf909fa228d3ba8c28542585f0abd6ee71ff5d74eb998"
+    ],
+    "sha256": "67a009540dab4cf9bdddf909fa228d3ba8c28542585f0abd6ee71ff5d74eb998",
+    "bytes": 6987
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/client/urlHelpers.js",
+    "kind": "blob",
+    "chunks": [
+      "d4983359fcfd2b5a99879e18b424647374617719a725e0964cc36f30ff0f05da"
+    ],
+    "sha256": "d4983359fcfd2b5a99879e18b424647374617719a725e0964cc36f30ff0f05da",
+    "bytes": 10817
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/logger/debug.js",
+    "kind": "blob",
+    "chunks": [
+      "d8d5a1a61e98c749ec1c631cb7c5a070731b8306cc7db90fa6035ef2a5808d7f"
+    ],
+    "sha256": "d8d5a1a61e98c749ec1c631cb7c5a070731b8306cc7db90fa6035ef2a5808d7f",
+    "bytes": 6406
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/logger/internal.js",
+    "kind": "blob",
+    "chunks": [
+      "87c40744a80002e544c18e762d443e9c731410ada421853b89dfe16703b3d38a"
+    ],
+    "sha256": "87c40744a80002e544c18e762d443e9c731410ada421853b89dfe16703b3d38a",
+    "bytes": 293
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/logger/log.common.js",
+    "kind": "blob",
+    "chunks": [
+      "65473231d532d55a462dc5aa074e75f5d187b0dbbf9507ccf77a3969a9071e51"
+    ],
+    "sha256": "65473231d532d55a462dc5aa074e75f5d187b0dbbf9507ccf77a3969a9071e51",
+    "bytes": 784
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/logger/log.js",
+    "kind": "blob",
+    "chunks": [
+      "72762794d4533954377f4380da85ef26c936b7c4ebaf2ef147f042416c55a89b"
+    ],
+    "sha256": "72762794d4533954377f4380da85ef26c936b7c4ebaf2ef147f042416c55a89b",
+    "bytes": 275
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/logger/logger.js",
+    "kind": "blob",
+    "chunks": [
+      "a0820461aac3912ffb9b106083cb41083f74a1677c0df926a2d4d2c670b1f0e7"
+    ],
+    "sha256": "a0820461aac3912ffb9b106083cb41083f74a1677c0df926a2d4d2c670b1f0e7",
+    "bytes": 4440
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/agentPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "3f44fe6bbe7347dcddfa87f42da54a9d0e6d410c3c3fc6d96ccfb5b355758ff3"
+    ],
+    "sha256": "3f44fe6bbe7347dcddfa87f42da54a9d0e6d410c3c3fc6d96ccfb5b355758ff3",
+    "bytes": 729
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/decompressResponsePolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "d85d9eab6b45af8381a4c2b8f4c826dc1c54b4d18ff939a65f8dca5c73a4d06c"
+    ],
+    "sha256": "d85d9eab6b45af8381a4c2b8f4c826dc1c54b4d18ff939a65f8dca5c73a4d06c",
+    "bytes": 584
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/defaultRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "8a53eb8dca7b70d70d3d3f97ec954dec24f8c0a94e851f2234e3f92e3a92da5e"
+    ],
+    "sha256": "8a53eb8dca7b70d70d3d3f97ec954dec24f8c0a94e851f2234e3f92e3a92da5e",
+    "bytes": 1286
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/exponentialRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "a85a91263bb5ffca643b8e4b3ff37432a66f05ad3b6cc31b780710a9e8c3c750"
+    ],
+    "sha256": "a85a91263bb5ffca643b8e4b3ff37432a66f05ad3b6cc31b780710a9e8c3c750",
+    "bytes": 1035
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/formDataPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "30b0016dc9f28b161b3c2c9fb2b6f0c219639d683f3438be207988aeeb183f63"
+    ],
+    "sha256": "30b0016dc9f28b161b3c2c9fb2b6f0c219639d683f3438be207988aeeb183f63",
+    "bytes": 4075
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/internal.js",
+    "kind": "blob",
+    "chunks": [
+      "ab7dc853a71017eeac8923df5b11cbd87e5994614aa428a99cf4a7347c963efd"
+    ],
+    "sha256": "ab7dc853a71017eeac8923df5b11cbd87e5994614aa428a99cf4a7347c963efd",
+    "bytes": 1352
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/logPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "2078ad9a4899fcfd656b8cc64eb568a5fbead63aafea8f6cf7100292f4b5bdd5"
+    ],
+    "sha256": "2078ad9a4899fcfd656b8cc64eb568a5fbead63aafea8f6cf7100292f4b5bdd5",
+    "bytes": 1325
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/multipartPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "32acec5667b5d31d7b6576f3893fe829c568bb7beb9830fb64f312ea8d90c988"
+    ],
+    "sha256": "32acec5667b5d31d7b6576f3893fe829c568bb7beb9830fb64f312ea8d90c988",
+    "bytes": 4264
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/proxyPolicy.common.js",
+    "kind": "blob",
+    "chunks": [
+      "b43effe1c8f72c8353787c893bbbb0fb73d1e4d9b06c7a4275f5eabbbe3f16ff"
+    ],
+    "sha256": "b43effe1c8f72c8353787c893bbbb0fb73d1e4d9b06c7a4275f5eabbbe3f16ff",
+    "bytes": 901
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/proxyPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "604bf8bd2c7c43fa63cc12b6fa07eba09695db48c31317fbac1f7620abf381a9"
+    ],
+    "sha256": "604bf8bd2c7c43fa63cc12b6fa07eba09695db48c31317fbac1f7620abf381a9",
+    "bytes": 287
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/redirectPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "10409274253f171074a57f73e02f3bf3e347fdd3451fa8f58a5ab946b23bd201"
+    ],
+    "sha256": "10409274253f171074a57f73e02f3bf3e347fdd3451fa8f58a5ab946b23bd201",
+    "bytes": 2658
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/retryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "b390a09a6e5bb777bba901e82e4b7ece26afaac46f802f709f4e142bc1516331"
+    ],
+    "sha256": "b390a09a6e5bb777bba901e82e4b7ece26afaac46f802f709f4e142bc1516331",
+    "bytes": 5452
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/systemErrorRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "d0400fd956d654576df298df49f804acb3d87c1b3fd14b3883013c956a860f91"
+    ],
+    "sha256": "d0400fd956d654576df298df49f804acb3d87c1b3fd14b3883013c956a860f91",
+    "bytes": 1220
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/throttlingRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "704e76c5c5a6cdf42428118ca14ac52a44956932101cf9187859aa42687e127e"
+    ],
+    "sha256": "704e76c5c5a6cdf42428118ca14ac52a44956932101cf9187859aa42687e127e",
+    "bytes": 1318
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/tlsPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "d4b405c1d2ce0e81395f5cdb33c627a02d18ab55076a8442b23df0b9fcff1bbd"
+    ],
+    "sha256": "d4b405c1d2ce0e81395f5cdb33c627a02d18ab55076a8442b23df0b9fcff1bbd",
+    "bytes": 798
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/userAgentPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "f5cc31ebbab576b1668c3e3d73eb3587d982e4793433bbd7af215caf63c75468"
+    ],
+    "sha256": "f5cc31ebbab576b1668c3e3d73eb3587d982e4793433bbd7af215caf63c75468",
+    "bytes": 1088
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/auth/apiKeyAuthenticationPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "729634e8d0026e3622d76c32b84f1e3ddc0f0de947fd252d79c1b685dfbfe4ec"
+    ],
+    "sha256": "729634e8d0026e3622d76c32b84f1e3ddc0f0de947fd252d79c1b685dfbfe4ec",
+    "bytes": 1421
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/auth/basicAuthenticationPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "fbdc08af986a46bde5f555c1783e6e97047ec112c19d7d246d7e822affb8c3d3"
+    ],
+    "sha256": "fbdc08af986a46bde5f555c1783e6e97047ec112c19d7d246d7e822affb8c3d3",
+    "bytes": 1545
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/auth/bearerAuthenticationPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "0e8fd948cf6ef39d8b09f054f0d581e64e9bf1f06767df624b60c154d7b7a48d"
+    ],
+    "sha256": "0e8fd948cf6ef39d8b09f054f0d581e64e9bf1f06767df624b60c154d7b7a48d",
+    "bytes": 1421
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/auth/checkInsecureConnection.js",
+    "kind": "blob",
+    "chunks": [
+      "04aa06380c1ea9f311ebfc26c1f04e3deedd0c3d2a81c4fbe2afdb8a2842514e"
+    ],
+    "sha256": "04aa06380c1ea9f311ebfc26c1f04e3deedd0c3d2a81c4fbe2afdb8a2842514e",
+    "bytes": 2156
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/policies/auth/oauth2AuthenticationPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "ead06ed6383eeb8a14a4071cb80741b4cc146f999b0e3ff79e052dab60dd34f7"
+    ],
+    "sha256": "ead06ed6383eeb8a14a4071cb80741b4cc146f999b0e3ff79e052dab60dd34f7",
+    "bytes": 1413
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/retryStrategies/exponentialRetryStrategy.js",
+    "kind": "blob",
+    "chunks": [
+      "80db7cbf2e48260ceeaf1626937142a279b5d5e4ed7d14e0dc96b1306a49e2b3"
+    ],
+    "sha256": "80db7cbf2e48260ceeaf1626937142a279b5d5e4ed7d14e0dc96b1306a49e2b3",
+    "bytes": 2880
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/retryStrategies/retryStrategy.js",
+    "kind": "blob",
+    "chunks": [
+      "32b628424c20d17e49dd8c1cc486251ae1f73a486f788bad64944f5a30c7b182"
+    ],
+    "sha256": "32b628424c20d17e49dd8c1cc486251ae1f73a486f788bad64944f5a30c7b182",
+    "bytes": 266
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/retryStrategies/throttlingRetryStrategy.js",
+    "kind": "blob",
+    "chunks": [
+      "2f112ef333c0e40e588ae8d733a6db46d6cac0e8c21c36664f2ce9ffb9b212ff"
+    ],
+    "sha256": "2f112ef333c0e40e588ae8d733a6db46d6cac0e8c21c36664f2ce9ffb9b212ff",
+    "bytes": 3218
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/util/arrayBuffer.js",
+    "kind": "blob",
+    "chunks": [
+      "3565a825c1cbfb797888c3cb693788762fce77fddd7214003f05cd384c8fc693"
+    ],
+    "sha256": "3565a825c1cbfb797888c3cb693788762fce77fddd7214003f05cd384c8fc693",
+    "bytes": 868
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/util/bytesEncoding.common.js",
+    "kind": "blob",
+    "chunks": [
+      "1115d6abda0f8ec8b93f89dff4d2205eb7fc0eeb196285d09b9e92b003fda549"
+    ],
+    "sha256": "1115d6abda0f8ec8b93f89dff4d2205eb7fc0eeb196285d09b9e92b003fda549",
+    "bytes": 3590
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/util/bytesEncoding.js",
+    "kind": "blob",
+    "chunks": [
+      "948d37d98668d9c270593062751e0ee2e2d19e74e8451f8f0880c32b563658f1"
+    ],
+    "sha256": "948d37d98668d9c270593062751e0ee2e2d19e74e8451f8f0880c32b563658f1",
+    "bytes": 287
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/util/checkEnvironment.js",
+    "kind": "blob",
+    "chunks": [
+      "1bd41201f7689345dff25446fba824401332fcdbf26e8eab29d298ca415a0889"
+    ],
+    "sha256": "1bd41201f7689345dff25446fba824401332fcdbf26e8eab29d298ca415a0889",
+    "bytes": 2055
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/browser/util/concat.js",
+    "kind": "blob",
+    "chunks": [
+      "13e97d1158c705e237a86a5cf79672a703797a0db13e8dae923f70540351d255"
+    ],
+    "sha256": "13e97d1158c705e237a86a5cf79672a703797a0db13e8dae923f70540351d255",
+    "bytes": 1955
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001385-VariableDeclaration.js",
+    "bytes": 74,
+    "kind": "structural-container",
+    "original_start": 23042498,
+    "original_end": 23098539,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001402-clonedWork.js",
+    "bytes": 14125,
+    "kind": "shared-scope-code",
+    "original_start": 23098540,
+    "original_end": 23112665,
+    "hint": "clonedWork"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001403-createHostedSession.js",
+    "bytes": 36701,
+    "kind": "shared-scope-code",
+    "original_start": 23112666,
+    "original_end": 23149367,
+    "hint": "createHostedSession"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001404-resumedDescendantHandles.js",
+    "bytes": 35062,
+    "kind": "shared-scope-code",
+    "original_start": 23149368,
+    "original_end": 23184430,
+    "hint": "resumedDescendantHandles"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001405-VariableDeclaration.js",
+    "bytes": 36782,
+    "kind": "shared-scope-code",
+    "original_start": 23184431,
+    "original_end": 23221213,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001406-subagentModelConfigFromWire.js",
+    "bytes": 35572,
+    "kind": "shared-scope-code",
+    "original_start": 23221214,
+    "original_end": 23256786,
+    "hint": "subagentModelConfigFromWire"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001407-createManagedLocalSmartModeClassifierExecu.js",
+    "bytes": 36517,
+    "kind": "shared-scope-code",
+    "original_start": 23256787,
+    "original_end": 23293304,
+    "hint": "createManagedLocalSmartModeClassifierExecu"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001408-toolCallPartFromProto.js",
+    "bytes": 36498,
+    "kind": "shared-scope-code",
+    "original_start": 23293305,
+    "original_end": 23329803,
+    "hint": "toolCallPartFromProto"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001409-toLocalLoopAttemptTelemetryInput.js",
+    "bytes": 32736,
+    "kind": "shared-scope-code",
+    "original_start": 23329804,
+    "original_end": 23362540,
+    "hint": "toLocalLoopAttemptTelemetryInput"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001410-createRunInferencePromptSessionFactory.js",
+    "bytes": 36862,
+    "kind": "shared-scope-code",
+    "original_start": 23362541,
+    "original_end": 23399403,
+    "hint": "createRunInferencePromptSessionFactory"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001411-isSafeFuzzyModelSuffix.js",
+    "bytes": 34623,
+    "kind": "shared-scope-code",
+    "original_start": 23399404,
+    "original_end": 23434027,
+    "hint": "isSafeFuzzyModelSuffix"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001414-Identifier.js",
+    "bytes": 11,
+    "kind": "shared-scope-code",
+    "original_start": 23434032,
+    "original_end": 23434043,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001416-Identifier.js",
+    "bytes": 5,
+    "kind": "shared-scope-code",
+    "original_start": 23434046,
+    "original_end": 23434051,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001419-StringLiteral.js",
+    "bytes": 130,
+    "kind": "shared-scope-code",
+    "original_start": 23434056,
+    "original_end": 23434186,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001421-ExpressionStatement.js",
+    "bytes": 30937,
+    "kind": "shared-scope-code",
+    "original_start": 23434195,
+    "original_end": 23465132,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001422-ExpressionStatement.js",
+    "bytes": 20563,
+    "kind": "shared-scope-code",
+    "original_start": 23465137,
+    "original_end": 23485700,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001423-ExpressionStatement.js",
+    "bytes": 27949,
+    "kind": "shared-scope-code",
+    "original_start": 23485705,
+    "original_end": 23513654,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001420-BlockStatement.js",
+    "bytes": 206,
+    "kind": "structural-container",
+    "original_start": 23434189,
+    "original_end": 23513658,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001418-..-..-node_modules-.pnpm-ai-sdk-openai-1.3.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 23434056,
+    "original_end": 23513658,
+    "hint": "..-..-node_modules-.pnpm-ai-sdk-openai-1.3"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001417-ObjectExpression.js",
+    "bytes": 91,
+    "kind": "structural-container",
+    "original_start": 23434052,
+    "original_end": 23513660,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001415-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 23434046,
+    "original_end": 23513661,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001413-init_dist37.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 23434032,
+    "original_end": 23513661,
+    "hint": "init_dist37"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001412-VariableDeclaration.js",
+    "bytes": 59,
+    "kind": "structural-container",
+    "original_start": 23434028,
+    "original_end": 23513662,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001424-modelSupportsAssistantMessagePrefill.js",
+    "bytes": 36594,
+    "kind": "shared-scope-code",
+    "original_start": 23513663,
+    "original_end": 23550257,
+    "hint": "modelSupportsAssistantMessagePrefill"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001425-createResponsesPromptSession.js",
+    "bytes": 31239,
+    "kind": "shared-scope-code",
+    "original_start": 23550258,
+    "original_end": 23581497,
+    "hint": "createResponsesPromptSession"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001426-createAgentHostWithManagedLocalFactory.js",
+    "bytes": 36672,
+    "kind": "shared-scope-code",
+    "original_start": 23581498,
+    "original_end": 23618170,
+    "hint": "createAgentHostWithManagedLocalFactory"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001427-refuseDefaultHomeStorageDirInTests.js",
+    "bytes": 31527,
+    "kind": "shared-scope-code",
+    "original_start": 23618171,
+    "original_end": 23649698,
+    "hint": "refuseDefaultHomeStorageDirInTests"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001428-VariableDeclaration.js",
+    "bytes": 36534,
+    "kind": "shared-scope-code",
+    "original_start": 23649699,
+    "original_end": 23686233,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001429-toWatchSessionsEvent.js",
+    "bytes": 36856,
+    "kind": "shared-scope-code",
+    "original_start": 23686234,
+    "original_end": 23723090,
+    "hint": "toWatchSessionsEvent"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001430-sanitizeErrorMessage.js",
+    "bytes": 22185,
+    "kind": "shared-scope-code",
+    "original_start": 23723091,
+    "original_end": 23745276,
+    "hint": "sanitizeErrorMessage"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001431-VariableDeclaration.js",
+    "bytes": 35796,
+    "kind": "shared-scope-code",
+    "original_start": 23745277,
+    "original_end": 23781073,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001432-toProtoRunResult.js",
+    "bytes": 35336,
+    "kind": "shared-scope-code",
+    "original_start": 23781074,
+    "original_end": 23816410,
+    "hint": "toProtoRunResult"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001433-startAgentHostRpcServer.js",
+    "bytes": 5828,
+    "kind": "shared-scope-code",
+    "original_start": 23816411,
+    "original_end": 23822239,
+    "hint": "startAgentHostRpcServer"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001434-VariableDeclaration.js",
+    "bytes": 45279,
+    "kind": "shared-scope-code",
+    "original_start": 23822240,
+    "original_end": 23867519,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001435-isMcpToolServiceRefusal.js",
+    "bytes": 36696,
+    "kind": "shared-scope-code",
+    "original_start": 23867520,
+    "original_end": 23904216,
+    "hint": "isMcpToolServiceRefusal"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001436-parseAnnotationsJson.js",
+    "bytes": 13215,
+    "kind": "shared-scope-code",
+    "original_start": 23904217,
+    "original_end": 23917432,
+    "hint": "parseAnnotationsJson"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001437-VariableDeclaration.js",
+    "bytes": 42643,
+    "kind": "shared-scope-code",
+    "original_start": 23917433,
+    "original_end": 23960076,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001438-VariableDeclaration.js",
+    "bytes": 27351,
+    "kind": "shared-scope-code",
+    "original_start": 23960077,
+    "original_end": 23987428,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001439-VariableDeclaration.js",
+    "bytes": 36775,
+    "kind": "shared-scope-code",
+    "original_start": 23987429,
+    "original_end": 24024204,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001440-abortLeftoverShell.js",
+    "bytes": 36226,
+    "kind": "shared-scope-code",
+    "original_start": 24024205,
+    "original_end": 24060431,
+    "hint": "abortLeftoverShell"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001441-scheduleAgentDataCleanup.js",
+    "bytes": 36435,
+    "kind": "shared-scope-code",
+    "original_start": 24060432,
+    "original_end": 24096867,
+    "hint": "scheduleAgentDataCleanup"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001442-createHeadlessMcpLease.js",
+    "bytes": 36588,
+    "kind": "shared-scope-code",
+    "original_start": 24096868,
+    "original_end": 24133456,
+    "hint": "createHeadlessMcpLease"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001443-resolveSurfaceHookClient.js",
+    "bytes": 36827,
+    "kind": "shared-scope-code",
+    "original_start": 24133457,
+    "original_end": 24170284,
+    "hint": "resolveSurfaceHookClient"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001444-readForeignConnectError.js",
+    "bytes": 33307,
+    "kind": "shared-scope-code",
+    "original_start": 24170285,
+    "original_end": 24203592,
+    "hint": "readForeignConnectError"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001445-serveRun.js",
+    "bytes": 25957,
+    "kind": "shared-scope-code",
+    "original_start": 24203593,
+    "original_end": 24229550,
+    "hint": "serveRun"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001446-createStitchedAgentHost.js",
+    "bytes": 36812,
+    "kind": "shared-scope-code",
+    "original_start": 24229551,
+    "original_end": 24266363,
+    "hint": "createStitchedAgentHost"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001447-secretEnvNames.js",
+    "bytes": 14823,
+    "kind": "shared-scope-code",
+    "original_start": 24266364,
+    "original_end": 24281187,
+    "hint": "secretEnvNames"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/index.js",
+    "bytes": 48918,
+    "kind": "structural-container",
+    "original_start": 0,
+    "original_end": 24292219,
+    "hint": "entry"
+  }
+]

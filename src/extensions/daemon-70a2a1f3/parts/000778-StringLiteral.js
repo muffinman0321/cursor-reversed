@@ -1,0 +1,1 @@
+"../agent/dist/tools/mcp/mcp.js"

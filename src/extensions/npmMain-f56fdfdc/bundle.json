@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/npm/dist/npmMain.js",
+  "entry": "src/extensions/npmMain-f56fdfdc/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "176fc3a9ee4a2b7c9e3cf6c2f34192b3f7f6cd32dd75f14d6aa6d3ee92518efe",
+  "unitCount": 11,
+  "maxUnitBytes": 43144,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/npmMain-f56fdfdc/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

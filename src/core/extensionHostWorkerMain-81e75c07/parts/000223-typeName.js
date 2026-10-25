@@ -1,0 +1,1 @@
+typeName: "origin.v1.OriginService"

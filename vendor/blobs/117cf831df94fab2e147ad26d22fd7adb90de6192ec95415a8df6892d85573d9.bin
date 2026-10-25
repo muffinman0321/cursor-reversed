@@ -1,0 +1,19 @@
+import { Observable, operate } from '../Observable.js';
+export function defaultIfEmpty(defaultValue) {
+    return (source) => new Observable((destination) => {
+        let hasValue = false;
+        source.subscribe(operate({
+            destination,
+            next: (value) => {
+                hasValue = true;
+                destination.next(value);
+            },
+            complete: () => {
+                if (!hasValue) {
+                    destination.next(defaultValue);
+                }
+                destination.complete();
+            },
+        }));
+    });
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/defaultIfEmpty.js.map

@@ -1,0 +1,1 @@
+var /* @cursor-reversed:include "000204-require_euckrfreq.js" */;

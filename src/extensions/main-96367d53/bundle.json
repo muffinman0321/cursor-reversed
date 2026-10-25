@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-checkout/dist/main.js",
+  "entry": "src/extensions/main-96367d53/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "be81c77ff7f72a4f1bc2d9918c4a450316b229e4a825e9172c9ee35e9def242c",
+  "unitCount": 1,
+  "maxUnitBytes": 18857,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/main-96367d53/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

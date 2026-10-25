@@ -1,0 +1,230 @@
+const Pm = ws.makeMessageType("agent.v1.NetworkPolicyLoggingConfig", () => [{
+        no: 1,
+        name: "decision_log_path",
+        kind: "scalar",
+        T: 9,
+        opt: !0
+      }, {
+        no: 2,
+        name: "log_format",
+        kind: "scalar",
+        T: 9,
+        opt: !0
+      }]),
+      Dm = ws.makeMessageType("agent.v1.NetworkPolicy", () => [{
+        no: 1,
+        name: "version",
+        kind: "scalar",
+        T: 13,
+        opt: !0
+      }, {
+        no: 2,
+        name: "default_action",
+        kind: "enum",
+        T: ws.getEnumType(Um),
+        opt: !0
+      }, {
+        no: 3,
+        name: "deny",
+        kind: "scalar",
+        T: 9,
+        repeated: !0
+      }, {
+        no: 4,
+        name: "allow",
+        kind: "scalar",
+        T: 9,
+        repeated: !0
+      }, {
+        no: 5,
+        name: "logging",
+        kind: "message",
+        T: Pm,
+        opt: !0
+      }]),
+      Um = ws.makeEnum("agent.v1.NetworkPolicy.DefaultAction", [{
+        no: 0,
+        name: "DEFAULT_ACTION_UNSPECIFIED",
+        localName: "UNSPECIFIED"
+      }, {
+        no: 1,
+        name: "DEFAULT_ACTION_ALLOW",
+        localName: "ALLOW"
+      }, {
+        no: 2,
+        name: "DEFAULT_ACTION_DENY",
+        localName: "DENY"
+      }]),
+      Fm = ws.makeMessageType("agent.v1.SandboxPolicy", () => [{
+        no: 1,
+        name: "type",
+        kind: "enum",
+        T: ws.getEnumType(Lm)
+      }, {
+        no: 2,
+        name: "network_access",
+        kind: "scalar",
+        T: 8,
+        opt: !0
+      }, {
+        no: 3,
+        name: "additional_readwrite_paths",
+        kind: "scalar",
+        T: 9,
+        repeated: !0
+      }, {
+        no: 4,
+        name: "additional_readonly_paths",
+        kind: "scalar",
+        T: 9,
+        repeated: !0
+      }, {
+        no: 5,
+        name: "debug_output_dir",
+        kind: "scalar",
+        T: 9,
+        opt: !0
+      }, {
+        no: 7,
+        name: "disable_tmp_write",
+        kind: "scalar",
+        T: 8,
+        opt: !0
+      }, {
+        no: 8,
+        name: "allowlist_escalated",
+        kind: "scalar",
+        T: 8,
+        opt: !0
+      }, {
+        no: 9,
+        name: "enable_shared_build_cache",
+        kind: "scalar",
+        T: 8,
+        opt: !0
+      }, {
+        no: 10,
+        name: "network_policy",
+        kind: "message",
+        T: Dm,
+        opt: !0
+      }, {
+        no: 11,
+        name: "network_policy_strict",
+        kind: "scalar",
+        T: 8,
+        opt: !0
+      }, {
+        no: 12,
+        name: "capture_denies",
+        kind: "scalar",
+        T: 8,
+        opt: !0
+      }, {
+        no: 13,
+        name: "skip_statsig_defaults",
+        kind: "scalar",
+        T: 8,
+        opt: !0
+      }, {
+        no: 14,
+        name: "read_boundary",
+        kind: "enum",
+        T: ws.getEnumType(xm)
+      }, {
+        no: 15,
+        name: "additional_read_paths",
+        kind: "scalar",
+        T: 9,
+        repeated: !0
+      }]),
+      Lm = ws.makeEnum("agent.v1.SandboxPolicy.Type", [{
+        no: 0,
+        name: "TYPE_UNSPECIFIED",
+        localName: "UNSPECIFIED"
+      }, {
+        no: 1,
+        name: "TYPE_INSECURE_NONE",
+        localName: "INSECURE_NONE"
+      }, {
+        no: 2,
+        name: "TYPE_WORKSPACE_READWRITE",
+        localName: "WORKSPACE_READWRITE"
+      }, {
+        no: 3,
+        name: "TYPE_WORKSPACE_READONLY",
+        localName: "WORKSPACE_READONLY"
+      }]),
+      xm = ws.makeEnum("agent.v1.SandboxPolicy.ReadBoundaryMode", [{
+        no: 0,
+        name: "READ_BOUNDARY_MODE_UNSPECIFIED",
+        localName: "UNSPECIFIED"
+      }, {
+        no: 1,
+        name: "READ_BOUNDARY_MODE_SYSTEM",
+        localName: "SYSTEM"
+      }, {
+        no: 2,
+        name: "READ_BOUNDARY_MODE_WORKSPACE",
+        localName: "WORKSPACE"
+      }]),
+      Gm = ws.makeMessageType("agent.v1.Range", () => [{
+        no: 1,
+        name: "start",
+        kind: "message",
+        T: Bm
+      }, {
+        no: 2,
+        name: "end",
+        kind: "message",
+        T: Bm
+      }]),
+      Bm = ws.makeMessageType("agent.v1.Position", () => [{
+        no: 1,
+        name: "line",
+        kind: "scalar",
+        T: 13
+      }, {
+        no: 2,
+        name: "column",
+        kind: "scalar",
+        T: 13
+      }]),
+      qm = ws.makeMessageType("agent.v1.OutputLocation", () => [{
+        no: 1,
+        name: "file_path",
+        kind: "scalar",
+        T: 9
+      }, {
+        no: 2,
+        name: "size_bytes",
+        kind: "scalar",
+        T: 3
+      }, {
+        no: 3,
+        name: "line_count",
+        kind: "scalar",
+        T: 3
+      }]),
+      Vm = ws.makeMessageType("agent.v1.SmartModeApproval", () => [{
+        no: 1,
+        name: "request_id",
+        kind: "scalar",
+        T: 9
+      }, {
+        no: 2,
+        name: "reason",
+        kind: "scalar",
+        T: 9
+      }]),
+      Wm = ws.makeMessageType("agent.v1.HookAdditionalContext", () => [{
+        no: 1,
+        name: "hook_event_name",
+        kind: "scalar",
+        T: 9
+      }, {
+        no: 2,
+        name: "content",
+        kind: "scalar",
+        T: 9
+      }]);

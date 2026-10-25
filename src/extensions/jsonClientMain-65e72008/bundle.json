@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/json-language-features/client/dist/node/jsonClientMain.js",
+  "entry": "src/extensions/jsonClientMain-65e72008/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "7a8876ffd45b8d0352e85b523a31d7db94a3c8f8e7ca236e62cac9a755a3cc9e",
+  "unitCount": 33,
+  "maxUnitBytes": 47674,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/jsonClientMain-65e72008/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

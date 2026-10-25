@@ -1,0 +1,1 @@
+this, typeof global < "u" ? global : typeof self < "u" ? self : typeof window < "u" ? window : {}

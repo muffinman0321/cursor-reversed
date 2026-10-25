@@ -1,0 +1,1 @@
+/* @cursor-reversed:include "001006-Identifier.js" */(/* @cursor-reversed:include "001007-ObjectExpression.js" */)

@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-local-agent-runtime/dist/diff-worker.js",
+  "entry": "src/extensions/diff-worker-98047003/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "85c4bf32b89df31297014ee2050b41ea4882920188c432b34cf4844dc325233c",
+  "unitCount": 1,
+  "maxUnitBytes": 9809,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/diff-worker-98047003/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

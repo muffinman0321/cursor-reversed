@@ -1,0 +1,21 @@
+Oti({
+  consumerDeps: r,
+  editingAgent: e,
+  onCreateAgent: a,
+  onUpdateAgent: s,
+  onUpdateAgentMetadata: l,
+  onUpdateManagedBy: u,
+  onDeleteAgent: p,
+  onToggleEnabled: m,
+  tabs: b,
+  activeTab: g,
+  onTabChange: _,
+  prefillWorkflowData: k,
+  prefillParseError: x = !1,
+  prefillErrorMessage: C = null,
+  prefillWarningMessage: E = null,
+  isExternallyManaged: A = !1,
+  externallyManagedMessage: $,
+  allowExternalToolEdits: I = !1,
+  confirmDialogAppearance: R = "default"
+}

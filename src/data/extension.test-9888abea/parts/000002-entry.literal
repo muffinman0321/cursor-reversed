@@ -1,0 +1,345 @@
+			"signed Labs or production Cursor client"
+		);
+	});
+
+	it("logs a download failure and keeps the provider unavailable", async () => {
+		mocks.resolveMacHelperAppForLaunch.mockRejectedValue(
+			new Error("download returned 503")
+		);
+
+		await expect(activate(makeContext() as never)).resolves.toBeUndefined();
+
+		expect(mocks.registerMcpProvider).not.toHaveBeenCalled();
+		await expectUnavailablePermissionCommands("download returned 503");
+	});
+
+	it("registers the status, open, restart, preview, and focus command bridge", async () => {
+		await activate(makeContext() as never);
+
+		await mocks.registeredCommands.get(
+			"cursor.computerUse.getPermissionStatus"
+		)?.();
+		await mocks.registeredCommands.get(
+			"cursor.computerUse.openPermissionSettings"
+		)?.("screenRecording");
+		await mocks.registeredCommands.get(
+			"cursor.computerUse.restartAndGetPermissionStatus"
+		)?.();
+		await expect(
+			mocks.registeredCommands.get("cursor.computerUse.getPreview")?.(
+				"conversation-1",
+				{ includeIdle: true }
+			)
+		).resolves.toEqual({ status: "unavailable" });
+		await mocks.registeredCommands.get("cursor.computerUse.focusPreviewWindow")?.(
+			"conversation-1",
+			42
+		);
+
+		expect(mocks.clientCalls).toEqual([
+			{ method: "get" },
+			{ method: "open", permission: "screenRecording" },
+			{ method: "restart" },
+			{
+				method: "preview",
+				conversationId: "conversation-1",
+				options: { includeIdle: true },
+			},
+			{ method: "focus", conversationId: "conversation-1", windowId: 42 },
+		]);
+	});
+
+	it("resolves the preview commands when the helper call fails, logging only a failed focus", async () => {
+		await activate(makeContext() as never);
+		const linesBefore = mocks.channelLines.length;
+		const failure = new Error("Invalid RPC request.");
+		vi.spyOn(MacComputerUseRPCClient.prototype, "companionPreview").mockRejectedValueOnce(failure);
+		vi.spyOn(MacComputerUseRPCClient.prototype, "focusCompanionWindow").mockRejectedValueOnce(failure);
+
+		await expect(
+			mocks.registeredCommands.get("cursor.computerUse.getPreview")?.("conversation-1")
+		).resolves.toBeUndefined();
+		expect(mocks.channelLines.slice(linesBefore)).toEqual([]);
+		await expect(
+			mocks.registeredCommands.get("cursor.computerUse.focusPreviewWindow")?.("conversation-1", 42)
+		).resolves.toBeUndefined();
+		expect(mocks.channelLines.slice(linesBefore)).toEqual([
+			expect.stringMatching(
+				/ \[warn\] Failed to bring the Computer Use window to the front: Error: Invalid RPC request\.$/
+			),
+		]);
+	});
+
+	it("tells the Glass root a conversation is driving an app, only inside Glass", async () => {
+		await activate(makeContext() as never);
+		mocks.onTargetedCompanionCall?.("conversation-1");
+		mocks.onTargetedCompanionCall?.("conversation-2");
+		expect(mocks.executeCommand.mock.calls).toEqual([
+			["glass.computerUsePreview.didAct", "conversation-1"],
+			["glass.computerUsePreview.didAct", "conversation-2"],
+		]);
+
+		mocks.glass.workspaceRole = undefined;
+		mocks.onTargetedCompanionCall?.("conversation-1");
+		expect(mocks.executeCommand).toHaveBeenCalledTimes(2);
+	});
+
+	it("never opens the permissions window from a permission check", async () => {
+		await activate(makeContext() as never);
+		const provider = mocks.registerMcpProvider.mock.calls[0][0];
+
+		await provider.callTool("computer_check_permissions", {});
+		await provider.callTool("computer_apps", {});
+
+		expect(mocks.clientCalls.map(({ method }) => method)).toContain("check");
+		expect(mocks.executeCommand).not.toHaveBeenCalled();
+	});
+
+	it("opens the permissions window when an action is blocked", async () => {
+		mocks.preflight.blocked = true;
+		await activate(makeContext() as never);
+		const provider = mocks.registerMcpProvider.mock.calls[0][0];
+
+		await expect(provider.callTool("computer_screenshot", {})).rejects.toThrow(
+			"requires Accessibility and Screen Recording"
+		);
+
+		expect(mocks.executeCommand).toHaveBeenCalledExactlyOnceWith(
+			"glass.openComputerUsePermissions",
+			{ reason: "computerUseCall" }
+		);
+		expect(mocks.preflight.prompted).toBe(true);
+	});
+
+	// The window's own Refresh, and the relaunch it asks for after Allow, come
+	// back denied until the user grants; neither may ask for the window again.
+	it("does not open the permissions window from its own refresh", async () => {
+		await activate(makeContext() as never);
+
+		await mocks.registeredCommands.get(
+			"cursor.computerUse.restartAndGetPermissionStatus"
+		)?.();
+
+		expect(mocks.executeCommand).not.toHaveBeenCalled();
+	});
+
+	it("removes the stored time of the last automatic open", async () => {
+		mocks.globalState.set("computerUse.permissionsPromptShownAt", 1_000);
+
+		await activate(makeContext() as never);
+
+		expect([...mocks.globalState.keys()]).toEqual([]);
+	});
+
+	it("does not route a blocked action to a modal outside Glass", async () => {
+		mocks.glass.workspaceRole = undefined;
+		mocks.preflight.blocked = true;
+		await activate(makeContext() as never);
+		const provider = mocks.registerMcpProvider.mock.calls[0][0];
+
+		await expect(provider.callTool("computer_screenshot", {})).rejects.toThrow();
+
+		expect(mocks.executeCommand).not.toHaveBeenCalled();
+		expect(mocks.preflight.prompted).toBe(false);
+	});
+
+	// Every preflighted tool call invokes the permission preflight, so N calls
+	// drive N preflights here regardless of caching. The grant cache lives
+	// inside the client: the preflight still runs per call, but a granted one
+	// no longer opens a permissions/status RPC (asserted at the client layer in
+	// sidecar-client.test.ts).
+	it("preflights every screenshot and input tool", async () => {
+		await activate(makeContext() as never);
+		const provider = mocks.registerMcpProvider.mock.calls[0][0];
+		for (const [toolName, args] of [
+			["computer_screenshot", {}],
+			["computer_click", { x: 1, y: 2 }],
+			["computer_move", { x: 1, y: 2 }],
+			["computer_drag", { from: { x: 1, y: 2 }, to: { x: 3, y: 4 } }],
+			["computer_key", { key: "Return" }],
+			["computer_scroll", { x: 1, y: 2 }],
+			["computer_wait", { ms: 0 }],
+		] as const) {
+			await provider.callTool(toolName, args);
+		}
+
+		expect(
+			mocks.clientCalls.filter(({ method }) => method === "preflight")
+		).toHaveLength(6);
+		expect(
+			mocks.clientCalls.filter(({ method }) => method === "dispatch")
+		).toHaveLength(6);
+	});
+
+	// App-scoped actions need the same Accessibility grant, so they ride the
+	// same permission preflight, and they reach the sidecar through the
+	// companion path rather than any remote input method, carrying the calling
+	// conversation so the sidecar scopes app state to it. Listing and resolving
+	// apps need no permission or control, as their descriptions say, so they
+	// skip the preflight and cannot fail with the missing-permissions block.
+	it("preflights app-scoped actions but not app listing, and routes them to companion mode", async () => {
+		await activate(makeContext() as never);
+		const provider = mocks.registerMcpProvider.mock.calls[0][0];
+		const target = { scope: "app", pid: 42, target_id: "target-42" };
+		for (const [toolName, args, conversationId] of [
+			["computer_screenshot", { target }, "conv-a"],
+			["computer_click", { target, x: 1, y: 2, coordinate_token: "c" }, "conv-b"],
+			[
+				"computer_type",
+				{ target, text: "hello", element_id: 7, snapshot_id: "s-1" },
+				"conv-c",
+			],
+			["computer_apps", {}, "conv-a"],
+			["computer_resolve_app", { app_name: "Calculator" }, undefined],
+			["computer_app_state", { target }, "conv-a"],
+		] as const) {
+			await provider.callTool(toolName, args, { conversationId });
+		}
+
+		expect(mocks.clientCalls).toEqual([
+			{ method: "preflight" },
+			{ method: "companion", conversationId: "conv-a" },
+			{ method: "preflight" },
+			{ method: "companion", conversationId: "conv-b" },
+			{ method: "preflight" },
+			{ method: "companion", conversationId: "conv-c" },
+			{ method: "companion", conversationId: "conv-a" },
+			{ method: "companion", conversationId: undefined },
+			{ method: "preflight" },
+			{ method: "companion", conversationId: "conv-a" },
+		]);
+	});
+
+	it("still refuses a blocked action with the guidance when the window fails to open", async () => {
+		mocks.executeCommand.mockRejectedValueOnce(new Error("route failed"));
+		mocks.preflight.blocked = true;
+		await activate(makeContext() as never);
+		const provider = mocks.registerMcpProvider.mock.calls[0][0];
+
+		await expect(provider.callTool("computer_screenshot", {})).rejects.toThrow(
+			"requires Accessibility and Screen Recording"
+		);
+		expect(mocks.preflight.prompted).toBe(false);
+	});
+
+	// A gate change the experiment service reports is applied in-session (see
+	// "gate that turns on after activation"); one it never reports — the
+	// listener sees nothing — still waits for the next activation.
+	it("applies a gate change nobody reported only on the next activation", async () => {
+		mocks.checkFeatureGate.mockResolvedValue(false);
+		await activate(makeContext() as never);
+
+		mocks.checkFeatureGate.mockResolvedValue(true);
+		await activate(makeContext() as never);
+		expect(gateReads("mac_computer_use")).toBe(2);
+		expect(mocks.registerMcpProvider).toHaveBeenCalledTimes(1);
+	});
+
+	it("best-effort releases a known session on deactivate", async () => {
+		await activate(makeContext() as never);
+
+		await deactivate();
+
+		expect(mocks.shutdown).toHaveBeenCalledOnce();
+	});
+
+	// Forwarding only: that the sidecar process actually dies is asserted at
+	// the transport layer, where there is a real child to inspect ("stops the
+	// sidecar it launched when the extension is torn down"). Naming this after
+	// the outcome rather than the link it checks would overstate it.
+	it("forwards teardown to the backend on deactivate", async () => {
+		// A window reload runs deactivate. On Windows the sidecar owns the one
+		// instance of the per-user pipe, so leaving it running makes the next
+		// window's launch abort as a squatter.
+		setPlatform("win32");
+		await activate(makeContext() as never);
+		expect(mocks.constructedBackends).toEqual(["windows"]);
+
+		await deactivate();
+
+		expect(mocks.disposeBackend).toHaveBeenCalledTimes(1);
+	});
+
+	it("keeps unloading when sidecar teardown fails", async () => {
+		setPlatform("win32");
+		mocks.disposeBackend.mockRejectedValueOnce(new Error("kill failed"));
+		await activate(makeContext() as never);
+
+		await expect(deactivate()).resolves.toBeUndefined();
+	});
+});
+
+// A 73-minute session audit had to infer every launch, lease and overlay time
+// from other sources because the channel's lines carried none.
+describe("withTimestamps", () => {
+	it("stamps every line with the ISO time it was written and leaves the rest of the channel alone", () => {
+		const appendLine = vi.fn();
+		const dispose = vi.fn();
+		const channel = withTimestamps({
+			name: "Cursor Computer Use",
+			appendLine,
+			dispose,
+		} as never);
+
+		vi.useFakeTimers();
+		try {
+			vi.setSystemTime(new Date("2026-09-14T01:02:03.456Z"));
+			channel.appendLine("[info] sidecar launched");
+		} finally {
+			vi.useRealTimers();
+		}
+		expect(appendLine).toHaveBeenCalledWith("2026-09-14T01:02:03.456Z [info] sidecar launched");
+
+		channel.dispose();
+		expect(dispose).toHaveBeenCalledOnce();
+		expect(channel.name).toBe("Cursor Computer Use");
+	});
+});
+
+// F8. `ExtHostOutputChannel.appendLine` throws once the host has disposed the
+// channel, and teardown now deliberately outlives `deactivate`, so late writes
+// are expected rather than exceptional. Every logger call in the extension
+// routes through this backend — including the sidecar stderr drain, where the
+// throw would escape a stream `data` handler uncaught rather than as a
+// rejection anyone could catch.
+describe("OutputChannelLoggerBackend", () => {
+	const entry = { level: "info", message: "anything" } as never;
+
+	it("swallows a channel that has already been closed", () => {
+		const backend = new OutputChannelLoggerBackend({
+			appendLine: () => {
+				throw new Error("Channel has been closed");
+			},
+		} as never);
+
+		expect(() => backend.log(createContext(), entry)).not.toThrow();
+	});
+
+	it("swallows metadata that cannot be serialized", () => {
+		// The backend is the extension-wide guard, so it has to hold for
+		// callers it does not know about. Nothing on the lifecycle seam logs
+		// anything richer than `{pid}` today, which is exactly why formatting
+		// outside the guard would go unnoticed until a future caller hit it.
+		const circular: Record<string, unknown> = {};
+		circular.self = circular;
+		const appendLine = vi.fn();
+		const backend = new OutputChannelLoggerBackend({ appendLine } as never);
+
+		expect(() =>
+			backend.log(createContext(), {
+				level: "info",
+				message: "anything",
+				metadata: circular,
+			} as never)
+		).not.toThrow();
+	});
+
+	it("still writes when the channel is open", () => {
+		const appendLine = vi.fn();
+		const backend = new OutputChannelLoggerBackend({ appendLine } as never);
+
+		backend.log(createContext(), entry);
+
+		expect(appendLine).toHaveBeenCalledWith("[info] anything");
+	});
+});

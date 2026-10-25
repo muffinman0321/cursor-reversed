@@ -1,0 +1,911 @@
+  grid-template-columns: minmax(0,1fr) auto;
+}
+.x-commerce .grid-rows-\\[0fr\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.grid-rows-\\[0fr\\] {
+  grid-template-rows: 0fr;
+}
+.x-commerce .grid-rows-\\[1fr\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.grid-rows-\\[1fr\\] {
+  grid-template-rows: 1fr;
+}
+.x-commerce .grid-rows-\\[auto_auto\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.grid-rows-\\[auto_auto\\] {
+  grid-template-rows: auto auto;
+}
+.x-commerce .grid-rows-subgrid:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.grid-rows-subgrid {
+  grid-template-rows: subgrid;
+}
+.x-commerce .flex-col:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.flex-col {
+  flex-direction: column;
+}
+.x-commerce .flex-col-reverse:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.flex-col-reverse {
+  flex-direction: column-reverse;
+}
+.x-commerce .flex-row:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.flex-row {
+  flex-direction: row;
+}
+.x-commerce .flex-nowrap:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.flex-nowrap {
+  flex-wrap: nowrap;
+}
+.x-commerce .flex-wrap:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.flex-wrap {
+  flex-wrap: wrap;
+}
+.x-commerce .place-items-center:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.place-items-center {
+  place-items: center;
+}
+.x-commerce .content-start:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.content-start {
+  align-content: flex-start;
+}
+.x-commerce .items-baseline:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.items-baseline {
+  align-items: baseline;
+}
+.x-commerce .items-center:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.items-center {
+  align-items: center;
+}
+.x-commerce .items-end:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.items-end {
+  align-items: flex-end;
+}
+.x-commerce .items-start:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.items-start {
+  align-items: flex-start;
+}
+.x-commerce .items-stretch:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.items-stretch {
+  align-items: stretch;
+}
+.x-commerce .justify-between:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.justify-between {
+  justify-content: space-between;
+}
+.x-commerce .justify-center:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.justify-center {
+  justify-content: center;
+}
+.x-commerce .justify-center-safe:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.justify-center-safe {
+  justify-content: safe center;
+}
+.x-commerce .justify-end:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.justify-end {
+  justify-content: flex-end;
+}
+.x-commerce .justify-start:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.justify-start {
+  justify-content: flex-start;
+}
+.x-commerce .justify-items-center:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.justify-items-center {
+  justify-items: center;
+}
+.x-commerce .gap-0:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-0 {
+  gap: 0px;
+}
+.x-commerce .gap-0\\.5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-0\\.5 {
+  gap: calc(var(--spacing, 0.25rem) * 0.5);
+}
+.x-commerce .gap-1:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-1 {
+  gap: var(--spacing, 0.25rem);
+}
+.x-commerce .gap-1\\.5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-1\\.5 {
+  gap: calc(var(--spacing, 0.25rem) * 1.5);
+}
+.x-commerce .gap-2:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-2 {
+  gap: calc(var(--spacing, 0.25rem) * 2);
+}
+.x-commerce .gap-2\\.5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-2\\.5 {
+  gap: calc(var(--spacing, 0.25rem) * 2.5);
+}
+.x-commerce .gap-3:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-3 {
+  gap: calc(var(--spacing, 0.25rem) * 3);
+}
+.x-commerce .gap-3\\.5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-3\\.5 {
+  gap: calc(var(--spacing, 0.25rem) * 3.5);
+}
+.x-commerce .gap-4:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-4 {
+  gap: calc(var(--spacing, 0.25rem) * 4);
+}
+.x-commerce .gap-5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-5 {
+  gap: calc(var(--spacing, 0.25rem) * 5);
+}
+.x-commerce .gap-6:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-6 {
+  gap: calc(var(--spacing, 0.25rem) * 6);
+}
+.x-commerce .gap-7:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-7 {
+  gap: calc(var(--spacing, 0.25rem) * 7);
+}
+.x-commerce .gap-8:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-8 {
+  gap: calc(var(--spacing, 0.25rem) * 8);
+}
+.x-commerce .gap-10:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-10 {
+  gap: calc(var(--spacing, 0.25rem) * 10);
+}
+.x-commerce .gap-\\[7px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-\\[7px\\] {
+  gap: 7px;
+}
+.x-commerce .gap-px:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-px {
+  gap: 1px;
+}
+.x-commerce :where(.space-y-1 > :not(:last-child)):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce:where(.space-y-1 > :not(:last-child)) {
+  --tw-space-y-reverse: 0;
+  margin-block-start: calc(var(--spacing, 0.25rem) * var(--tw-space-y-reverse));
+  margin-block-end: calc(var(--spacing, 0.25rem) * calc(1 - var(--tw-space-y-reverse)));
+}
+.x-commerce :where(.space-y-2 > :not(:last-child)):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce:where(.space-y-2 > :not(:last-child)) {
+  --tw-space-y-reverse: 0;
+  margin-block-start: calc(calc(var(--spacing, 0.25rem) * 2) * var(--tw-space-y-reverse));
+  margin-block-end: calc(calc(var(--spacing, 0.25rem) * 2) * calc(1 - var(--tw-space-y-reverse)));
+}
+.x-commerce :where(.space-y-3 > :not(:last-child)):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce:where(.space-y-3 > :not(:last-child)) {
+  --tw-space-y-reverse: 0;
+  margin-block-start: calc(calc(var(--spacing, 0.25rem) * 3) * var(--tw-space-y-reverse));
+  margin-block-end: calc(calc(var(--spacing, 0.25rem) * 3) * calc(1 - var(--tw-space-y-reverse)));
+}
+.x-commerce .gap-x-1:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-x-1 {
+  column-gap: var(--spacing, 0.25rem);
+}
+.x-commerce .gap-x-1\\.5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-x-1\\.5 {
+  column-gap: calc(var(--spacing, 0.25rem) * 1.5);
+}
+.x-commerce .gap-x-2:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-x-2 {
+  column-gap: calc(var(--spacing, 0.25rem) * 2);
+}
+.x-commerce .gap-x-3:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-x-3 {
+  column-gap: calc(var(--spacing, 0.25rem) * 3);
+}
+.x-commerce .gap-x-4:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-x-4 {
+  column-gap: calc(var(--spacing, 0.25rem) * 4);
+}
+.x-commerce .gap-x-\\[300px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-x-\\[300px\\] {
+  column-gap: 300px;
+}
+.x-commerce .gap-x-px:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-x-px {
+  column-gap: 1px;
+}
+.x-commerce .gap-y-1:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-y-1 {
+  row-gap: var(--spacing, 0.25rem);
+}
+.x-commerce .gap-y-3:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-y-3 {
+  row-gap: calc(var(--spacing, 0.25rem) * 3);
+}
+.x-commerce .gap-y-4:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-y-4 {
+  row-gap: calc(var(--spacing, 0.25rem) * 4);
+}
+.x-commerce .gap-y-6:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-y-6 {
+  row-gap: calc(var(--spacing, 0.25rem) * 6);
+}
+.x-commerce .gap-y-\\[300px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.gap-y-\\[300px\\] {
+  row-gap: 300px;
+}
+.x-commerce .self-center:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.self-center {
+  align-self: center;
+}
+.x-commerce .self-end:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.self-end {
+  align-self: flex-end;
+}
+.x-commerce .self-start:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.self-start {
+  align-self: flex-start;
+}
+.x-commerce .self-stretch:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.self-stretch {
+  align-self: stretch;
+}
+.x-commerce .justify-self-end:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.justify-self-end {
+  justify-self: flex-end;
+}
+.x-commerce .truncate:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.x-commerce .overflow-clip:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overflow-clip {
+  overflow: clip;
+}
+.x-commerce .overflow-hidden:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overflow-hidden {
+  overflow: hidden;
+}
+.x-commerce .overflow-visible:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overflow-visible {
+  overflow: visible;
+}
+.x-commerce .overflow-visible\\!:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overflow-visible\\! {
+  overflow: visible !important;
+}
+.x-commerce .overflow-x-auto:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overflow-x-auto {
+  overflow-x: auto;
+}
+.x-commerce .overflow-x-clip:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overflow-x-clip {
+  overflow-x: clip;
+}
+.x-commerce .overflow-y-auto:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overflow-y-auto {
+  overflow-y: auto;
+}
+.x-commerce .overflow-y-hidden:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overflow-y-hidden {
+  overflow-y: hidden;
+}
+.x-commerce .overscroll-contain:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overscroll-contain {
+  overscroll-behavior: contain;
+}
+.x-commerce .overscroll-none:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overscroll-none {
+  overscroll-behavior: none;
+}
+.x-commerce .overscroll-x-contain:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overscroll-x-contain {
+  overscroll-behavior-x: contain;
+}
+.x-commerce .overscroll-x-none:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overscroll-x-none {
+  overscroll-behavior-x: none;
+}
+.x-commerce .overscroll-y-none:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.overscroll-y-none {
+  overscroll-behavior-y: none;
+}
+.x-commerce .rounded:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded {
+  border-radius: calc(12px * var(--x-radius-m));
+}
+.x-commerce .rounded-2xl:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-2xl {
+  border-radius: var(--radius-2xl, 1rem);
+}
+.x-commerce .rounded-3xl:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-3xl {
+  border-radius: var(--radius-3xl, 1.5rem);
+}
+.x-commerce .rounded-\\[10px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[10px\\] {
+  border-radius: 10px;
+}
+.x-commerce .rounded-\\[11px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[11px\\] {
+  border-radius: 11px;
+}
+.x-commerce .rounded-\\[12px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[12px\\] {
+  border-radius: 12px;
+}
+.x-commerce .rounded-\\[14\\.4px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[14\\.4px\\] {
+  border-radius: 14.4px;
+}
+.x-commerce .rounded-\\[14px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[14px\\] {
+  border-radius: 14px;
+}
+.x-commerce .rounded-\\[18px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[18px\\] {
+  border-radius: 18px;
+}
+.x-commerce .rounded-\\[20px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[20px\\] {
+  border-radius: 20px;
+}
+.x-commerce .rounded-\\[22\\%\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[22\\%\\] {
+  border-radius: 22%;
+}
+.x-commerce .rounded-\\[22px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[22px\\] {
+  border-radius: 22px;
+}
+.x-commerce .rounded-\\[24\\%\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[24\\%\\] {
+  border-radius: 24%;
+}
+.x-commerce .rounded-\\[24px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[24px\\] {
+  border-radius: 24px;
+}
+.x-commerce .rounded-\\[32px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[32px\\] {
+  border-radius: 32px;
+}
+.x-commerce .rounded-\\[44px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[44px\\] {
+  border-radius: 44px;
+}
+.x-commerce .rounded-\\[calc\\(12px\\*var\\(--x-radius-m\\,1\\)\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.rounded-\\[calc\\(12px\\*var\\(--x-radius-m\\,1\\)\\)\\] {
+  border-radius: calc(12px * var(--x-radius-m,1));
+}
+.x-commerce .rounded-\\[inherit\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-\\[inherit\\] {
+  border-radius: inherit;
+}
+.x-commerce .rounded-full:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-full {
+  border-radius: 9999px;
+}
+.x-commerce .rounded-lg:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-lg {
+  border-radius: calc(24px * var(--x-radius-m));
+}
+.x-commerce .rounded-md:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-md {
+  border-radius: calc(16px * var(--x-radius-m));
+}
+.x-commerce .rounded-none:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-none {
+  border-radius: 0px;
+}
+.x-commerce .rounded-sm:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-sm {
+  border-radius: calc(8px * var(--x-radius-m));
+}
+.x-commerce .rounded-xl:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-xl {
+  border-radius: calc(32px * var(--x-radius-m));
+}
+.x-commerce .rounded-xs:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-xs {
+  border-radius: calc(4px * var(--x-radius-m));
+}
+.x-commerce .rounded-e-lg:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-e-lg {
+  border-start-end-radius: calc(24px * var(--x-radius-m));
+  border-end-end-radius: calc(24px * var(--x-radius-m));
+}
+.x-commerce .rounded-t-\\[32px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-t-\\[32px\\] {
+  border-top-left-radius: 32px;
+  border-top-right-radius: 32px;
+}
+.x-commerce .rounded-t-lg:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-t-lg {
+  border-top-left-radius: calc(24px * var(--x-radius-m));
+  border-top-right-radius: calc(24px * var(--x-radius-m));
+}
+.x-commerce .rounded-l-lg:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-l-lg {
+  border-top-left-radius: calc(24px * var(--x-radius-m));
+  border-bottom-left-radius: calc(24px * var(--x-radius-m));
+}
+.x-commerce .rounded-b-\\[58px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-b-\\[58px\\] {
+  border-bottom-right-radius: 58px;
+  border-bottom-left-radius: 58px;
+}
+.x-commerce .rounded-b-lg:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.rounded-b-lg {
+  border-bottom-right-radius: calc(24px * var(--x-radius-m));
+  border-bottom-left-radius: calc(24px * var(--x-radius-m));
+}
+.x-commerce .border:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border {
+  border-style: var(--tw-border-style);
+  border-width: 1px;
+}
+.x-commerce .border-0:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-0 {
+  border-style: var(--tw-border-style);
+  border-width: 0px;
+}
+.x-commerce .border-2:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-2 {
+  border-style: var(--tw-border-style);
+  border-width: 2px;
+}
+.x-commerce .border-\\[0\\.5px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-\\[0\\.5px\\] {
+  border-style: var(--tw-border-style);
+  border-width: 0.5px;
+}
+.x-commerce .border-\\[10px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-\\[10px\\] {
+  border-style: var(--tw-border-style);
+  border-width: 10px;
+}
+.x-commerce .border-t:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-t {
+  border-top-style: var(--tw-border-style);
+  border-top-width: 1px;
+}
+.x-commerce .border-t-\\[0\\.5px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-t-\\[0\\.5px\\] {
+  border-top-style: var(--tw-border-style);
+  border-top-width: 0.5px;
+}
+.x-commerce .border-b:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-b {
+  border-bottom-style: var(--tw-border-style);
+  border-bottom-width: 1px;
+}
+.x-commerce .border-b-\\[0\\.5px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-b-\\[0\\.5px\\] {
+  border-bottom-style: var(--tw-border-style);
+  border-bottom-width: 0.5px;
+}
+.x-commerce .border-solid:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-solid {
+  --tw-border-style: solid;
+  border-style: solid;
+}
+.x-commerce .border-\\[\\#3d3d3d\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-\\[\\#3d3d3d\\] {
+  border-color: #3d3d3d;
+}
+.x-commerce .border-\\[\\#0088ff\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-\\[\\#0088ff\\] {
+  border-color: #0088ff;
+}
+.x-commerce .border-\\[\\#b42318\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-\\[\\#b42318\\] {
+  border-color: #b42318;
+}
+.x-commerce .border-\\[\\#c4c4c4\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-\\[\\#c4c4c4\\] {
+  border-color: #c4c4c4;
+}
+.x-commerce .border-\\[\\#d93025\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-\\[\\#d93025\\] {
+  border-color: #d93025;
+}
+.x-commerce .border-\\[\\#dadce0\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-\\[\\#dadce0\\] {
+  border-color: #dadce0;
+}
+.x-commerce .border-\\[\\#e5e5e5\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-\\[\\#e5e5e5\\] {
+  border-color: #e5e5e5;
+}
+.x-commerce .border-black-10:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-black-10 {
+  border-color: var(--x-black-10);
+}
+.x-commerce .border-black\\/4:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-black\\/4 {
+  border-color: var(--x-black);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--x-black) 4%, transparent);
+  }
+}
+.x-commerce .border-black\\/10:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-black\\/10 {
+  border-color: var(--x-black);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--x-black) 10%, transparent);
+  }
+}
+.x-commerce .border-blue-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-blue-500 {
+  border-color: var(--x-blue-500);
+}
+.x-commerce .border-brand:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-brand {
+  border-color: var(--x-fg-brand);
+}
+.x-commerce .border-current:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-current {
+  border-color: currentcolor;
+}
+.x-commerce .border-destructive:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-destructive {
+  border-color: var(--x-border-destructive);
+}
+.x-commerce .border-destructive\\/60:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-destructive\\/60 {
+  border-color: var(--x-border-destructive);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--x-border-destructive) 60%, transparent);
+  }
+}
+.x-commerce .border-elevated:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-elevated {
+  border-color: var(--x-border-elevated);
+}
+.x-commerce .border-fg-alpha-05:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-fg-alpha-05 {
+  border-color: var(--x-fg-alpha-05);
+}
+.x-commerce .border-fg-alpha-06:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-fg-alpha-06 {
+  border-color: var(--x-fg-alpha-06);
+}
+.x-commerce .border-fg-alpha-10:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-fg-alpha-10 {
+  border-color: var(--x-fg-alpha-10);
+}
+.x-commerce .border-fg-alpha-20:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-fg-alpha-20 {
+  border-color: var(--x-fg-alpha-20);
+}
+.x-commerce .border-media:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-media {
+  border-color: var(--x-border-media);
+}
+.x-commerce .border-neutral-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-neutral-500 {
+  border-color: var(--x-neutral-500);
+}
+.x-commerce .border-neutral-900:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-neutral-900 {
+  border-color: var(--x-neutral-900);
+}
+.x-commerce .border-normal:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-normal {
+  border-color: var(--x-border-normal);
+}
+.x-commerce .border-normal\\/40:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-normal\\/40 {
+  border-color: var(--x-border-normal);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--x-border-normal) 40%, transparent);
+  }
+}
+.x-commerce .border-red-400\\/80:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-red-400\\/80 {
+  border-color: var(--x-red-400);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--x-red-400) 80%, transparent);
+  }
+}
+.x-commerce .border-teal-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-teal-500 {
+  border-color: var(--x-teal-500);
+}
+.x-commerce .border-transparent:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-transparent {
+  border-color: transparent;
+}
+.x-commerce .border-white\\/30:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.border-white\\/30 {
+  border-color: var(--x-white);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--x-white) 30%, transparent);
+  }
+}
+.x-commerce .bg-\\[\\#0b5cab\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-\\[\\#0b5cab\\] {
+  background-color: #0b5cab;
+}
+.x-commerce .bg-\\[\\#1a73e8\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-\\[\\#1a73e8\\] {
+  background-color: #1a73e8;
+}
+.x-commerce .bg-\\[\\#1c1c1e\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-\\[\\#1c1c1e\\] {
+  background-color: #1c1c1e;
+}
+.x-commerce .bg-\\[\\#0890ff\\]\\/12:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-\\[\\#0890ff\\]\\/12 {
+  background-color: color-mix(in oklab, #0890ff 12%, transparent);
+}
+.x-commerce .bg-\\[\\#050505\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-\\[\\#050505\\] {
+  background-color: #050505;
+}
+.x-commerce .bg-\\[\\#626262\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-\\[\\#626262\\] {
+  background-color: #626262;
+}
+.x-commerce .bg-\\[\\#f5f5f5\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-\\[\\#f5f5f5\\] {
+  background-color: #f5f5f5;
+}
+.x-commerce .bg-\\[\\#f9f8f7\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-\\[\\#f9f8f7\\] {
+  background-color: #f9f8f7;
+}
+.x-commerce .bg-\\[\\#fafafb\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-\\[\\#fafafb\\] {
+  background-color: #fafafb;
+}
+.x-commerce .bg-\\[\\#fcfcfc\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-\\[\\#fcfcfc\\] {
+  background-color: #fcfcfc;
+}
+.x-commerce .bg-\\[rgba\\(118\\,118\\,128\\,0\\.12\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.bg-\\[rgba\\(118\\,118\\,128\\,0\\.12\\)\\] {
+  background-color: rgba(118,118,128,0.12);
+}
+.x-commerce .bg-\\[var\\(--x-modal-bg\\,var\\(--x-bg-modal\\)\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.bg-\\[var\\(--x-modal-bg\\,var\\(--x-bg-modal\\)\\)\\] {
+  background-color: var(--x-modal-bg,var(--x-bg-modal));
+}
+.x-commerce .bg-\\[var\\(--x-modal-bg\\,var\\(--x-bg-primary\\)\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.bg-\\[var\\(--x-modal-bg\\,var\\(--x-bg-primary\\)\\)\\] {
+  background-color: var(--x-modal-bg,var(--x-bg-primary));
+}
+.x-commerce .bg-amber-400:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-amber-400 {
+  background-color: var(--color-amber-400, oklch(82.8% 0.189 84.429));
+}
+.x-commerce .bg-black:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-black {
+  background-color: var(--x-black);
+}
+.x-commerce .bg-black-04:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-black-04 {
+  background-color: var(--x-black-04);
+}
+.x-commerce .bg-black-08:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-black-08 {
+  background-color: var(--x-black-08);
+}
+.x-commerce .bg-black-40:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-black-40 {
+  background-color: var(--x-black-40);
+}
+.x-commerce .bg-black-80:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-black-80 {
+  background-color: var(--x-black-80);
+}
+.x-commerce .bg-black\\/40:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-black\\/40 {
+  background-color: var(--x-black);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--x-black) 40%, transparent);
+  }
+}
+.x-commerce .bg-black\\/50:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-black\\/50 {
+  background-color: var(--x-black);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--x-black) 50%, transparent);
+  }
+}
+.x-commerce .bg-blue-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-blue-500 {
+  background-color: var(--x-blue-500);
+}
+.x-commerce .bg-blue-500\\/10:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-blue-500\\/10 {
+  background-color: var(--x-blue-500);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--x-blue-500) 10%, transparent);
+  }
+}
+.x-commerce .bg-blue-500\\/12:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-blue-500\\/12 {
+  background-color: var(--x-blue-500);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--x-blue-500) 12%, transparent);
+  }
+}
+.x-commerce .bg-brand-subtle:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-brand-subtle {
+  background-color: var(--x-brand-subtle);
+}
+.x-commerce .bg-btn-brand:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-btn-brand {
+  background-color: var(--x-btn-brand);
+}
+.x-commerce .bg-btn-destructive:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-btn-destructive {
+  background-color: var(--x-btn-destructive);
+}
+.x-commerce .bg-btn-inverted:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-btn-inverted {
+  background-color: var(--x-btn-inverted);
+}
+.x-commerce .bg-btn-primary:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-btn-primary {
+  background-color: var(--x-btn-primary);
+}
+.x-commerce .bg-btn-primary\\/15:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-btn-primary\\/15 {
+  background-color: var(--x-btn-primary);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--x-btn-primary) 15%, transparent);
+  }
+}
+.x-commerce .bg-btn-secondary:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-btn-secondary {
+  background-color: var(--x-btn-secondary);
+}
+.x-commerce .bg-btn-tertiary:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-btn-tertiary {
+  background-color: var(--x-btn-tertiary);
+}
+.x-commerce .bg-destructive:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-destructive {
+  background-color: var(--x-bg-destructive);
+}
+.x-commerce .bg-destructive\\/30:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-destructive\\/30 {
+  background-color: var(--x-bg-destructive);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--x-bg-destructive) 30%, transparent);
+  }
+}
+.x-commerce .bg-fg-alpha-05:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-fg-alpha-05 {
+  background-color: var(--x-fg-alpha-05);
+}
+.x-commerce .bg-fg-alpha-08:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-fg-alpha-08 {
+  background-color: var(--x-fg-alpha-08);
+}
+.x-commerce .bg-fg-alpha-10:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-fg-alpha-10 {
+  background-color: var(--x-fg-alpha-10);
+}
+.x-commerce .bg-fg-alpha-20:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-fg-alpha-20 {
+  background-color: var(--x-fg-alpha-20);
+}
+.x-commerce .bg-fg-alpha-40:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-fg-alpha-40 {
+  background-color: var(--x-fg-alpha-40);
+}
+.x-commerce .bg-green-000:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-green-000 {
+  background-color: var(--x-green-000);
+}
+.x-commerce .bg-green-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-green-500 {
+  background-color: var(--x-green-500);
+}
+.x-commerce .bg-inputs:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-inputs {
+  background-color: var(--x-bg-inputs);
+}
+.x-commerce .bg-magenta-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-magenta-500 {
+  background-color: var(--x-magenta-500);
+}
+.x-commerce .bg-modal:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-modal {
+  background-color: var(--x-bg-modal);
+}
+.x-commerce .bg-neutral-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-neutral-500 {
+  background-color: var(--x-neutral-500);
+}
+.x-commerce .bg-neutral-600:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-neutral-600 {
+  background-color: var(--x-neutral-600);
+}
+.x-commerce .bg-neutral-700:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-neutral-700 {
+  background-color: var(--x-neutral-700);
+}
+.x-commerce .bg-neutral-900:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-neutral-900 {
+  background-color: var(--x-neutral-900);
+}
+.x-commerce .bg-orange-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-orange-500 {
+  background-color: var(--x-orange-500);
+}
+.x-commerce .bg-overlay-normal:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-overlay-normal {
+  background-color: var(--x-overlay-normal);
+}
+.x-commerce .bg-plum-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-plum-500 {
+  background-color: var(--x-plum-500);
+}
+.x-commerce .bg-primary:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-primary {
+  background-color: var(--x-bg-primary);
+}
+.x-commerce .bg-primary\\/60:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-primary\\/60 {
+  background-color: var(--x-bg-primary);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--x-bg-primary) 60%, transparent);
+  }
+}
+.x-commerce .bg-purple-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-purple-500 {
+  background-color: var(--x-purple-500);
+}
+.x-commerce .bg-quaternary:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-quaternary {
+  background-color: var(--x-bg-quaternary);
+}
+.x-commerce .bg-red-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-red-500 {
+  background-color: var(--x-red-500);
+}
+.x-commerce .bg-secondary:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-secondary {
+  background-color: var(--x-bg-secondary);
+}
+.x-commerce .bg-sheets:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-sheets {
+  background-color: var(--x-bg-sheets);
+}
+.x-commerce .bg-success:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-success {
+  background-color: var(--x-bg-success);
+}
+.x-commerce .bg-teal-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-teal-500 {
+  background-color: var(--x-teal-500);
+}
+.x-commerce .bg-tertiary:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-tertiary {
+  background-color: var(--x-bg-tertiary);
+}
+.x-commerce .bg-transparent:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-transparent {
+  background-color: transparent;
+}
+.x-commerce .bg-warning:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-warning {
+  background-color: var(--x-bg-warning);
+}
+.x-commerce .bg-white:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-white {
+  background-color: var(--x-white);
+}
+.x-commerce .bg-white-20:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-white-20 {
+  background-color: var(--x-white-20);
+}
+.x-commerce .bg-yellow-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-yellow-500 {
+  background-color: var(--x-yellow-500);
+}
+.x-commerce .bg-linear-to-b:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-linear-to-b {
+  --tw-gradient-position: to bottom;
+  @supports (background-image: linear-gradient(in lab, red, red)) {
+    --tw-gradient-position: to bottom in oklab;
+  }
+  background-image: linear-gradient(var(--tw-gradient-stops));
+}
+.x-commerce .bg-linear-to-br:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.bg-linear-to-br {
+  --tw-gradient-position: to bottom right;
+  @supports (background-image: linear-gradient(in lab, red, red)) {
+    --tw-gradient-position: to bottom right in oklab;
+  }
+  background-image: linear-gradient(var(--tw-gradient-stops));
+}
+.x-commerce .bg-\\[linear-gradient\\(to_bottom\\,transparent\\,var\\(--x-bg-primary\\)_--spacing\\(4\\)\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.bg-\\[linear-gradient\\(to_bottom\\,transparent\\,var\\(--x-bg-primary\\)_--spacing\\(4\\)\\)\\] {
+  background-image: linear-gradient(to bottom,transparent,var(--x-bg-primary) calc(var(--spacing, 0.25rem) * 4));
+}
+.x-commerce .bg-\\[repeating-linear-gradient\\(45deg\\,\\#1d9bf0_0\\,\\#1d9bf0_22px\\,\\#8b5cf6_22px\\,\\#8b5cf6_44px\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.bg-\\[repeating-linear-gradient\\(45deg\\,\\#1d9bf0_0\\,\\#1d9bf0_22px\\,\\#8b5cf6_22px\\,\\#8b5cf6_44px\\)\\] {
+  background-image: repeating-linear-gradient(45deg,#1d9bf0 0,#1d9bf0 22px,#8b5cf6 22px,#8b5cf6 44px);
+}
+.x-commerce .from-\\(--x-btn-primary\\):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.from-\\(--x-btn-primary\\) {
+  --tw-gradient-from: var(--x-btn-primary);
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .from-\\[\\#0890ff\\]\\/1:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.from-\\[\\#0890ff\\]\\/1 {
+  --tw-gradient-from: color-mix(in oklab, #0890ff 1%, transparent);
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .from-\\[\\#d6e9ff\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.from-\\[\\#d6e9ff\\] {
+  --tw-gradient-from: #d6e9ff;
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .from-blue-400:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.from-blue-400 {
+  --tw-gradient-from: var(--x-blue-400);
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .from-blue-500\\/1:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.from-blue-500\\/1 {
+  --tw-gradient-from: var(--x-blue-500);
+  @supports (color: color-mix(in lab, red, red)) {
+    --tw-gradient-from: color-mix(in oklab, var(--x-blue-500) 1%, transparent);
+  }
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .from-gray-700:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.from-gray-700 {
+  --tw-gradient-from: var(--color-gray-700, oklch(37.3% 0.034 259.733));
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .from-indigo-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.from-indigo-500 {
+  --tw-gradient-from: var(--color-indigo-500, oklch(58.5% 0.233 277.117));
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .via-fuchsia-500:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.via-fuchsia-500 {
+  --tw-gradient-via: var(--color-fuchsia-500, oklch(66.7% 0.295 322.15));
+  --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-via-stops);
+}
+.x-commerce .to-\\[\\#0890ff\\]\\/8:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.to-\\[\\#0890ff\\]\\/8 {
+  --tw-gradient-to: color-mix(in oklab, #0890ff 8%, transparent);
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .to-\\[\\#b5d6ff\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.to-\\[\\#b5d6ff\\] {
+  --tw-gradient-to: #b5d6ff;
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .to-\\[color-mix\\(in_srgb\\,var\\(--x-btn-primary\\)\\,var\\(--x-bg-primary\\)_16\\%\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.to-\\[color-mix\\(in_srgb\\,var\\(--x-btn-primary\\)\\,var\\(--x-bg-primary\\)_16\\%\\)\\] {
+  --tw-gradient-to: var(--x-btn-primary);
+  @supports (color: color-mix(in lab, red, red)) {
+    --tw-gradient-to: color-mix(in srgb,var(--x-btn-primary),var(--x-bg-primary) 16%);
+  }
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .to-amber-400:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.to-amber-400 {
+  --tw-gradient-to: var(--color-amber-400, oklch(82.8% 0.189 84.429));
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .to-blue-500\\/5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.to-blue-500\\/5 {
+  --tw-gradient-to: var(--x-blue-500);
+  @supports (color: color-mix(in lab, red, red)) {
+    --tw-gradient-to: color-mix(in oklab, var(--x-blue-500) 5%, transparent);
+  }
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .to-gray-900:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.to-gray-900 {
+  --tw-gradient-to: var(--color-gray-900, oklch(21% 0.034 264.665));
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .to-purple-600:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.to-purple-600 {
+  --tw-gradient-to: var(--x-purple-600);
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.x-commerce .\\[mask-image\\:linear-gradient\\(to_bottom\\,black\\,transparent\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.\\[mask-image\\:linear-gradient\\(to_bottom\\,black\\,transparent\\)\\] {
+  mask-image: linear-gradient(to bottom,black,transparent);
+}
+.x-commerce .\\[mask-image\\:linear-gradient\\(to_right\\,transparent\\,black_24px\\,black_calc\\(100\\%-24px\\)\\,transparent\\)\\,linear-gradient\\(to_bottom\\,transparent\\,black_24px\\,black_calc\\(100\\%-24px\\)\\,transparent\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.\\[mask-image\\:linear-gradient\\(to_right\\,transparent\\,black_24px\\,black_calc\\(100\\%-24px\\)\\,transparent\\)\\,linear-gradient\\(to_bottom\\,transparent\\,black_24px\\,black_calc\\(100\\%-24px\\)\\,transparent\\)\\] {
+  mask-image: linear-gradient(to right,transparent,black 24px,black calc(100% - 24px),transparent),linear-gradient(to bottom,transparent,black 24px,black calc(100% - 24px),transparent);
+}
+.x-commerce .\\[mask-image\\:linear-gradient\\(to_top\\,black\\,transparent\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.\\[mask-image\\:linear-gradient\\(to_top\\,black\\,transparent\\)\\] {
+  mask-image: linear-gradient(to top,black,transparent);
+}
+.x-commerce .mask-\\[linear-gradient\\(to_bottom\\,transparent\\,black_min\\(var\\(--scroll-area-overflow-y-start\\,0px\\)\\,32px\\)\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.mask-\\[linear-gradient\\(to_bottom\\,transparent\\,black_min\\(var\\(--scroll-area-overflow-y-start\\,0px\\)\\,32px\\)\\)\\] {
+  mask-image: linear-gradient(to bottom,transparent,black min(var(--scroll-area-overflow-y-start,0px), 32px));
+}
+.x-commerce .mask-\\[linear-gradient\\(to_bottom\\,transparent\\,black_min\\(var\\(--scroll-area-overflow-y-start\\,0px\\)\\,32px\\)\\,black_calc\\(100\\%_-_min\\(var\\(--scroll-area-overflow-y-end\\,0px\\)\\,32px\\)\\)\\,transparent\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.mask-\\[linear-gradient\\(to_bottom\\,transparent\\,black_min\\(var\\(--scroll-area-overflow-y-start\\,0px\\)\\,32px\\)\\,black_calc\\(100\\%_-_min\\(var\\(--scroll-area-overflow-y-end\\,0px\\)\\,32px\\)\\)\\,transparent\\)\\] {
+  mask-image: linear-gradient(to bottom,transparent,black min(var(--scroll-area-overflow-y-start,0px), 32px),black calc(100% - min(var(--scroll-area-overflow-y-end,0px), 32px)),transparent);
+}
+.x-commerce .mask-\\[linear-gradient\\(to_bottom\\,transparent_var\\(--x-number-flow-fade-out\\)\\,black_var\\(--x-number-flow-bleed\\)\\,black_calc\\(100\\%_-_var\\(--x-number-flow-bleed\\)\\)\\,transparent_calc\\(100\\%_-_var\\(--x-number-flow-fade-out\\)\\)\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.mask-\\[linear-gradient\\(to_bottom\\,transparent_var\\(--x-number-flow-fade-out\\)\\,black_var\\(--x-number-flow-bleed\\)\\,black_calc\\(100\\%_-_var\\(--x-number-flow-bleed\\)\\)\\,transparent_calc\\(100\\%_-_var\\(--x-number-flow-fade-out\\)\\)\\)\\] {
+  mask-image: linear-gradient(to bottom,transparent var(--x-number-flow-fade-out),black var(--x-number-flow-bleed),black calc(100% - var(--x-number-flow-bleed)),transparent calc(100% - var(--x-number-flow-fade-out)));
+}
+.x-commerce .\\[mask-composite\\:intersect\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.\\[mask-composite\\:intersect\\] {
+  mask-composite: intersect;
+}
+.x-commerce .object-contain:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.object-contain {
+  object-fit: contain;
+}
+.x-commerce .object-cover:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.object-cover {
+  object-fit: cover;
+}
+.x-commerce .object-bottom:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.object-bottom {
+  object-position: bottom;
+}
+.x-commerce .p-\\(--x-modal-pad\\):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-\\(--x-modal-pad\\) {
+  padding: var(--x-modal-pad);
+}
+.x-commerce .p-0:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-0 {
+  padding: 0px;
+}
+.x-commerce .p-0\\.5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-0\\.5 {
+  padding: calc(var(--spacing, 0.25rem) * 0.5);
+}
+.x-commerce .p-1:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-1 {
+  padding: var(--spacing, 0.25rem);
+}
+.x-commerce .p-2:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-2 {
+  padding: calc(var(--spacing, 0.25rem) * 2);
+}
+.x-commerce .p-3:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-3 {
+  padding: calc(var(--spacing, 0.25rem) * 3);
+}
+.x-commerce .p-4:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-4 {
+  padding: calc(var(--spacing, 0.25rem) * 4);
+}
+.x-commerce .p-5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-5 {
+  padding: calc(var(--spacing, 0.25rem) * 5);
+}
+.x-commerce .p-6:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-6 {
+  padding: calc(var(--spacing, 0.25rem) * 6);
+}
+.x-commerce .p-8:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-8 {
+  padding: calc(var(--spacing, 0.25rem) * 8);
+}
+.x-commerce .p-16:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-16 {
+  padding: calc(var(--spacing, 0.25rem) * 16);
+}
+.x-commerce .p-20:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-20 {
+  padding: calc(var(--spacing, 0.25rem) * 20);
+}
+.x-commerce .p-\\[15px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-\\[15px\\] {
+  padding: 15px;
+}
+.x-commerce .p-\\[18px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-\\[18px\\] {
+  padding: 18px;
+}
+.x-commerce .p-\\[23px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.p-\\[23px\\] {
+  padding: 23px;
+}
+.x-commerce .px-\\(--x-modal-pad\\):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-\\(--x-modal-pad\\) {
+  padding-inline: var(--x-modal-pad);
+}
+.x-commerce .px-0:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-0 {
+  padding-inline: 0px;
+}
+.x-commerce .px-1\\.5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-1\\.5 {
+  padding-inline: calc(var(--spacing, 0.25rem) * 1.5);
+}
+.x-commerce .px-2:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-2 {
+  padding-inline: calc(var(--spacing, 0.25rem) * 2);
+}
+.x-commerce .px-2\\.5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-2\\.5 {
+  padding-inline: calc(var(--spacing, 0.25rem) * 2.5);
+}
+.x-commerce .px-3:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-3 {
+  padding-inline: calc(var(--spacing, 0.25rem) * 3);
+}
+.x-commerce .px-3\\.5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-3\\.5 {
+  padding-inline: calc(var(--spacing, 0.25rem) * 3.5);
+}
+.x-commerce .px-4:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-4 {
+  padding-inline: calc(var(--spacing, 0.25rem) * 4);
+}
+.x-commerce .px-5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-5 {
+  padding-inline: calc(var(--spacing, 0.25rem) * 5);
+}
+.x-commerce .px-6:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-6 {
+  padding-inline: calc(var(--spacing, 0.25rem) * 6);
+}
+.x-commerce .px-8:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-8 {
+  padding-inline: calc(var(--spacing, 0.25rem) * 8);
+}
+.x-commerce .px-12:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-12 {
+  padding-inline: calc(var(--spacing, 0.25rem) * 12);
+}
+.x-commerce .px-\\[25px\\]:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.px-\\[25px\\] {
+  padding-inline: 25px;
+}
+.x-commerce .px-\\[calc\\(var\\(--x-commerce-gutter\\,0px\\)\\+--spacing\\(2\\)\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.px-\\[calc\\(var\\(--x-commerce-gutter\\,0px\\)\\+--spacing\\(2\\)\\)\\] {
+  padding-inline: calc(var(--x-commerce-gutter,0px) + calc(var(--spacing, 0.25rem) * 2));
+}
+.x-commerce .px-\\[var\\(--x-commerce-gutter\\,0\\.75rem\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.px-\\[var\\(--x-commerce-gutter\\,0\\.75rem\\)\\] {
+  padding-inline: var(--x-commerce-gutter,0.75rem);
+}
+.x-commerce .px-\\[var\\(--x-commerce-gutter\\,0px\\)\\]:not(:where(.not-x-commerce,.not-x-commerce *)),.x-commerce.px-\\[var\\(--x-commerce-gutter\\,0px\\)\\] {
+  padding-inline: var(--x-commerce-gutter,0px);
+}
+.x-commerce .py-\\(--x-number-flow-bleed\\):not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.py-\\(--x-number-flow-bleed\\) {
+  padding-block: var(--x-number-flow-bleed);
+}
+.x-commerce .py-0:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.py-0 {
+  padding-block: 0px;
+}
+.x-commerce .py-0\\.5:not(:where(.not-x-commerce,.not-x-commerce *)), .x-commerce.py-0\\.5 {
+  padding-block: calc(var(--spacing, 0.25rem) * 0.5);
+}

@@ -1,0 +1,11 @@
+const AttributeNames = {
+  HONO_TYPE: 'hono.type',
+  HONO_NAME: 'hono.name',
+} ;
+
+const HonoTypes = {
+  MIDDLEWARE: 'middleware',
+  REQUEST_HANDLER: 'request_handler',
+} ;
+
+export { AttributeNames, HonoTypes };//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/node/build/esm/integrations/tracing/hono/constants.js.map

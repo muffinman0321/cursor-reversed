@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/vs/code/electron-sandbox/extensionMonitor/extensionMonitorMain.js",
+  "entry": "src/core/extensionMonitorMain-51c5cccb/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "7f9f42466430fb6889378d3c8594006b123a6802c58dd92962845e104f47c690",
+  "unitCount": 12,
+  "maxUnitBytes": 36765,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/extensionMonitorMain-51c5cccb/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

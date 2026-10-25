@@ -1,0 +1,20 @@
+{
+  "name": "cursor-reversed",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Editable reconstructed Cursor 3.25.6 client with small shared-scope source units",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node --max-old-space-size=6144 tools/build.mjs",
+    "start": "node tools/start.mjs",
+    "dev": "npm run build && npm start",
+    "verify": "node tools/verify.mjs",
+    "check": "node --max-old-space-size=6144 tools/check.mjs",
+    "find-source": "node tools/find-source.mjs"
+  },
+  "devDependencies": {
+    "@babel/parser": "7.28.5",
+    "@babel/generator": "7.28.5"
+  }
+}

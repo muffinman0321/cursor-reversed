@@ -1,0 +1,6 @@
+import { Observable } from '../Observable.js';
+export function throwError(errorFactory) {
+    return new Observable((subscriber) => {
+        subscriber.error(errorFactory());
+    });
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/observable/throwError.js.map

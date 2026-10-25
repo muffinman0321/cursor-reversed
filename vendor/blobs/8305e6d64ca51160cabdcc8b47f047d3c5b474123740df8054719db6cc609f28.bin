@@ -1,0 +1,4 @@
+import { promises as fs } from "fs";
+export { existsSync } from "fs";
+export const readFile = fs.readFile;
+export const writeFile = fs.writeFile;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@jimp/file-ops/dist/esm/index.js.map

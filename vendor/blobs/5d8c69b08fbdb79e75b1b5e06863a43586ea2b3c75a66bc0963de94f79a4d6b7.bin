@@ -1,0 +1,5 @@
+import { combineLatestInit } from '../observable/combineLatest.js';
+import { Observable } from '../Observable.js';
+export function combineLatestWith(...otherSources) {
+    return (source) => new Observable((subscriber) => combineLatestInit([source, ...otherSources])(subscriber));
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/combineLatestWith.js.map

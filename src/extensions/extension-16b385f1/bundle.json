@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/simple-browser/dist/extension.js",
+  "entry": "src/extensions/extension-16b385f1/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "6261cbfaa240eda4a3b91c2397c8e49422353ecae25c282f72279adf1c8c48a5",
+  "unitCount": 1,
+  "maxUnitBytes": 2377,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/extension-16b385f1/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

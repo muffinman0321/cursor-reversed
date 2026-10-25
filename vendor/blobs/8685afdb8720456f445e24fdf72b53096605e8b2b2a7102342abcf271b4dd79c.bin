@@ -1,0 +1,20 @@
+/*
+ * Copyright The OpenTelemetry Authors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+import { merge } from '@opentelemetry/core';
+import { loadDefaultConfig } from './config';
+import { reconfigureLimits } from './utility';
+import { TracerProvider } from '@opentelemetry/sdk-trace';
+/**
+ * A TracerProvider implementation that reads configuration defaults from
+ * OTEL_* environment variables per
+ * https://opentelemetry.io/docs/specs/otel/configuration/sdk-environment-variables/
+ */
+export class BasicTracerProvider extends TracerProvider {
+    constructor(config = {}) {
+        const mergedConfig = merge({}, loadDefaultConfig(), reconfigureLimits(config));
+        delete mergedConfig.generalLimits;
+        super(mergedConfig);
+    }
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@opentelemetry/sdk-trace-base/build/esm/BasicTracerProvider-shim.js.map

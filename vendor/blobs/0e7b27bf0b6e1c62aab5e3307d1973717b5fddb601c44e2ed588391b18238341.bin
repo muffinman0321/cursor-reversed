@@ -1,0 +1,25 @@
+function addHeader(responseHeaders = {}, name, value) {
+    if (responseHeaders[name]) {
+        const existing = responseHeaders[name];
+        if (Array.isArray(existing)) {
+            existing.push(value);
+        }
+        else {
+            responseHeaders[name] = [existing, value];
+        }
+    }
+    else {
+        responseHeaders[name] = value;
+    }
+    return { responseHeaders };
+}
+/**
+ * Adds a header to a session's web request
+ */
+function addHeaderToSession(sesh, header, value) {
+    sesh.webRequest.onHeadersReceived((details, callback) => {
+        callback(addHeader(details.responseHeaders, header, value));
+    });
+}
+
+exports.addHeaderToSession = addHeaderToSession;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/electron/main/header-injection.js.map

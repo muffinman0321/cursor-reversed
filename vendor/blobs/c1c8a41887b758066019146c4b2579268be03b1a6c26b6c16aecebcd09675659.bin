@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policyDefinitions revision="1.1" schemaVersion="1.0">
+	<policyNamespaces>
+		<target prefix="Cursor" namespace="Cursor.Policies.Cursor" />
+	</policyNamespaces>
+	<resources minRequiredRevision="1.0" />
+	<supportedOn>
+		<definitions>
+			<definition name="Supported_1_67" displayName="$(string.Supported_1_67)" />
+			<definition name="Supported_1_96" displayName="$(string.Supported_1_96)" />
+			<definition name="Supported_1_99" displayName="$(string.Supported_1_99)" />
+		</definitions>
+	</supportedOn>
+	<categories>
+		<category displayName="$(string.Application)" name="Application" />
+		<category displayName="$(string.Category_cursorAuthConfigurationTitle)" name="cursorAuthConfigurationTitle"><parentCategory ref="Application" /></category>
+		<category displayName="$(string.Category_securityConfigurationTitle)" name="securityConfigurationTitle"><parentCategory ref="Application" /></category>
+		<category displayName="$(string.Category_agentHostConfigurationTitle)" name="agentHostConfigurationTitle"><parentCategory ref="Application" /></category>
+		<category displayName="$(string.Category_updateConfigurationTitle)" name="updateConfigurationTitle"><parentCategory ref="Application" /></category>
+		<category displayName="$(string.Category_cursorGeneralConfigurationTitle)" name="cursorGeneralConfigurationTitle"><parentCategory ref="Application" /></category>
+		<category displayName="$(string.Category_extensionsConfigurationTitle)" name="extensionsConfigurationTitle"><parentCategory ref="Application" /></category>
+	</categories>
+	<policies>
+		<policy name="AllowedTeamId" class="Both" displayName="$(string.AllowedTeamId)" explainText="$(string.AllowedTeamId_cursor_allowedTeamId)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.AllowedTeamId)">
+			<parentCategory ref="cursorAuthConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<text id="AllowedTeamId" valueName="AllowedTeamId" required="true" />
+			</elements>
+		</policy>
+		<policy name="SignInEnforcement" class="Both" displayName="$(string.SignInEnforcement)" explainText="$(string.SignInEnforcement_cursor_signInEnforcement)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.SignInEnforcement)">
+			<parentCategory ref="cursorAuthConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<boolean id="SignInEnforcement" valueName="SignInEnforcement">
+			<trueValue><decimal value="1" /></trueValue><falseValue><decimal value="0" /></falseValue>
+		</boolean>
+			</elements>
+		</policy>
+		<policy name="AllowedOrganizationIds" class="Both" displayName="$(string.AllowedOrganizationIds)" explainText="$(string.AllowedOrganizationIds_cursor_allowedOrganizationIds)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.AllowedOrganizationIds)">
+			<parentCategory ref="cursorAuthConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<text id="AllowedOrganizationIds" valueName="AllowedOrganizationIds" required="true" />
+			</elements>
+		</policy>
+		<policy name="AllowedTeamIds" class="Both" displayName="$(string.AllowedTeamIds)" explainText="$(string.AllowedTeamIds_cursor_allowedTeamIds)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.AllowedTeamIds)">
+			<parentCategory ref="cursorAuthConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<text id="AllowedTeamIds" valueName="AllowedTeamIds" required="true" />
+			</elements>
+		</policy>
+		<policy name="AllowedLoginEmails" class="Both" displayName="$(string.AllowedLoginEmails)" explainText="$(string.AllowedLoginEmails_cursor_allowedLoginEmails)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.AllowedLoginEmails)">
+			<parentCategory ref="cursorAuthConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<text id="AllowedLoginEmails" valueName="AllowedLoginEmails" required="true" />
+			</elements>
+		</policy>
+		<policy name="AllowedLoginDomains" class="Both" displayName="$(string.AllowedLoginDomains)" explainText="$(string.AllowedLoginDomains_cursor_allowedLoginDomains)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.AllowedLoginDomains)">
+			<parentCategory ref="cursorAuthConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<text id="AllowedLoginDomains" valueName="AllowedLoginDomains" required="true" />
+			</elements>
+		</policy>
+		<policy name="XaiIdentityEnabled" class="Both" displayName="$(string.XaiIdentityEnabled)" explainText="$(string.XaiIdentityEnabled_cursor_xaiIdentity_enabled)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.XaiIdentityEnabled)">
+			<parentCategory ref="cursorAuthConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<boolean id="XaiIdentityEnabled" valueName="XaiIdentityEnabled">
+			<trueValue><decimal value="1" /></trueValue><falseValue><decimal value="0" /></falseValue>
+		</boolean>
+			</elements>
+		</policy>
+		<policy name="WorkspaceTrustEnabled" class="Both" displayName="$(string.WorkspaceTrustEnabled)" explainText="$(string.WorkspaceTrustEnabled_workspace_trust_description)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.WorkspaceTrustEnabled)">
+			<parentCategory ref="securityConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<boolean id="WorkspaceTrustEnabled" valueName="WorkspaceTrustEnabled">
+			<trueValue><decimal value="1" /></trueValue><falseValue><decimal value="0" /></falseValue>
+		</boolean>
+			</elements>
+		</policy>
+		<policy name="AgentHostUpdateMode" class="Both" displayName="$(string.AgentHostUpdateMode)" explainText="$(string.AgentHostUpdateMode_agentHostUpdateMode)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.AgentHostUpdateMode)">
+			<parentCategory ref="agentHostConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<enum id="AgentHostUpdateMode" valueName="AgentHostUpdateMode">
+			<item displayName="$(string.AgentHostUpdateMode_agentHostUpdateMode.default)"><value><string>default</string></value></item>
+			<item displayName="$(string.AgentHostUpdateMode_agentHostUpdateMode.on)"><value><string>on</string></value></item>
+			<item displayName="$(string.AgentHostUpdateMode_agentHostUpdateMode.none)"><value><string>none</string></value></item>
+		</enum>
+			</elements>
+		</policy>
+		<policy name="UpdateMode" class="Both" displayName="$(string.UpdateMode)" explainText="$(string.UpdateMode_updateMode)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.UpdateMode)">
+			<parentCategory ref="updateConfigurationTitle" />
+			<supportedOn ref="Supported_1_67" />
+			<elements>
+		<enum id="UpdateMode" valueName="UpdateMode">
+			<item displayName="$(string.UpdateMode_none)"><value><string>none</string></value></item>
+			<item displayName="$(string.UpdateMode_manual)"><value><string>manual</string></value></item>
+			<item displayName="$(string.UpdateMode_start)"><value><string>start</string></value></item>
+			<item displayName="$(string.UpdateMode_default)"><value><string>default</string></value></item>
+			<item displayName="$(string.UpdateMode_silentlyApplyOnQuit)"><value><string>silentlyApplyOnQuit</string></value></item>
+		</enum>
+			</elements>
+		</policy>
+		<policy name="AgentRemoteWorkspaceAuthorities" class="Both" displayName="$(string.AgentRemoteWorkspaceAuthorities)" explainText="$(string.AgentRemoteWorkspaceAuthorities_agent_remoteWorkspaceAuthorities_policyDescription)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.AgentRemoteWorkspaceAuthorities)">
+			<parentCategory ref="cursorGeneralConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<text id="AgentRemoteWorkspaceAuthorities" valueName="AgentRemoteWorkspaceAuthorities" required="true" />
+			</elements>
+		</policy>
+		<policy name="NetworkDisableHttp2" class="Both" displayName="$(string.NetworkDisableHttp2)" explainText="$(string.NetworkDisableHttp2_http2_disable_description)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.NetworkDisableHttp2)">
+			<parentCategory ref="cursorGeneralConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<boolean id="NetworkDisableHttp2" valueName="NetworkDisableHttp2">
+			<trueValue><decimal value="1" /></trueValue><falseValue><decimal value="0" /></falseValue>
+		</boolean>
+			</elements>
+		</policy>
+		<policy name="IndexRepositoriesForInstantGrep" class="Both" displayName="$(string.IndexRepositoriesForInstantGrep)" explainText="$(string.IndexRepositoriesForInstantGrep_instantGrep_indexRepositories_policyDescription)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.IndexRepositoriesForInstantGrep)">
+			<parentCategory ref="cursorGeneralConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<boolean id="IndexRepositoriesForInstantGrep" valueName="IndexRepositoriesForInstantGrep">
+			<trueValue><decimal value="1" /></trueValue><falseValue><decimal value="0" /></falseValue>
+		</boolean>
+			</elements>
+		</policy>
+		<policy name="ExtensionGalleryServiceUrl" class="Both" displayName="$(string.ExtensionGalleryServiceUrl)" explainText="$(string.ExtensionGalleryServiceUrl_extensions_gallery_serviceUrl)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.ExtensionGalleryServiceUrl)">
+			<parentCategory ref="extensionsConfigurationTitle" />
+			<supportedOn ref="Supported_1_99" />
+			<elements>
+		<text id="ExtensionGalleryServiceUrl" valueName="ExtensionGalleryServiceUrl" required="true" />
+			</elements>
+		</policy>
+		<policy name="AllowedExtensions" class="Both" displayName="$(string.AllowedExtensions)" explainText="$(string.AllowedExtensions_extensions_allowed_policy)" key="Software\Policies\Cursor\Cursor" presentation="$(presentation.AllowedExtensions)">
+			<parentCategory ref="extensionsConfigurationTitle" />
+			<supportedOn ref="Supported_1_96" />
+			<elements>
+		<multiText id="AllowedExtensions" valueName="AllowedExtensions" required="true" />
+			</elements>
+		</policy>
+	</policies>
+</policyDefinitions>

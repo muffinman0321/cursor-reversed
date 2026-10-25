@@ -1,0 +1,1626 @@
+ConversationMessage_CodeChunk = proto3.makeMessageType("aiserver.v1.ConversationMessage.CodeChunk", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "start_line_number",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "lines",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "summarization_strategy",
+    kind: "enum",
+    T: proto3.getEnumType(ConversationMessage_CodeChunk_SummarizationStrategy),
+    opt: !0
+  }, {
+    no: 5,
+    name: "language_identifier",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 6,
+    name: "intent",
+    kind: "enum",
+    T: proto3.getEnumType(ConversationMessage_CodeChunk_Intent),
+    opt: !0
+  }, {
+    no: 7,
+    name: "is_final_version",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 8,
+    name: "is_first_version",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 9,
+    name: "contents_are_missing",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 10,
+    name: "is_only_included_from_folder",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 11,
+    name: "code_chunk_git_context",
+    kind: "message",
+    T: ConversationMessage_CodeChunk_CodeChunkGitContext,
+    opt: !0
+  }], {
+    localName: "ConversationMessage_CodeChunk"
+  }),
+  ConversationMessage_CodeChunk_Intent = proto3.makeEnum("aiserver.v1.ConversationMessage.CodeChunk.Intent", [{
+    no: 0,
+    name: "INTENT_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "INTENT_COMPOSER_FILE",
+    localName: "COMPOSER_FILE"
+  }, {
+    no: 2,
+    name: "INTENT_COMPRESSED_COMPOSER_FILE",
+    localName: "COMPRESSED_COMPOSER_FILE"
+  }, {
+    no: 3,
+    name: "INTENT_RECENTLY_VIEWED_FILE",
+    localName: "RECENTLY_VIEWED_FILE"
+  }, {
+    no: 4,
+    name: "INTENT_OUTLINE",
+    localName: "OUTLINE"
+  }, {
+    no: 5,
+    name: "INTENT_MENTIONED_FILE",
+    localName: "MENTIONED_FILE"
+  }, {
+    no: 6,
+    name: "INTENT_CODE_SELECTION",
+    localName: "CODE_SELECTION"
+  }, {
+    no: 7,
+    name: "INTENT_AI_EDITED_FILE",
+    localName: "AI_EDITED_FILE"
+  }, {
+    no: 8,
+    name: "INTENT_VISIBLE_FILE",
+    localName: "VISIBLE_FILE"
+  }, {
+    no: 9,
+    name: "INTENT_TERMINAL_SELECTION",
+    localName: "TERMINAL_SELECTION"
+  }]),
+  ConversationMessage_CodeChunk_SummarizationStrategy = proto3.makeEnum("aiserver.v1.ConversationMessage.CodeChunk.SummarizationStrategy", [{
+    no: 0,
+    name: "SUMMARIZATION_STRATEGY_NONE_UNSPECIFIED",
+    localName: "NONE_UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "SUMMARIZATION_STRATEGY_SUMMARIZED",
+    localName: "SUMMARIZED"
+  }, {
+    no: 2,
+    name: "SUMMARIZATION_STRATEGY_EMBEDDED",
+    localName: "EMBEDDED"
+  }]),
+  ConversationMessage_CodeChunk_CodeChunkGitContext = proto3.makeMessageType("aiserver.v1.ConversationMessage.CodeChunk.CodeChunkGitContext", () => [{
+    no: 1,
+    name: "git_info",
+    kind: "message",
+    T: ConversationMessage_CodeChunk_CodeChunkGitContext_CodeChunkGitInfo,
+    repeated: !0
+  }], {
+    localName: "ConversationMessage_CodeChunk_CodeChunkGitContext"
+  }),
+  ConversationMessage_CodeChunk_CodeChunkGitContext_CodeChunkGitInfo = proto3.makeMessageType("aiserver.v1.ConversationMessage.CodeChunk.CodeChunkGitContext.CodeChunkGitInfo", () => [{
+    no: 1,
+    name: "commit",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "author",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "date",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "ConversationMessage_CodeChunk_CodeChunkGitContext_CodeChunkGitInfo"
+  }),
+  ConversationMessage_ToolResult = proto3.makeMessageType("aiserver.v1.ConversationMessage.ToolResult", () => [{
+    no: 1,
+    name: "tool_call_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "tool_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "tool_index",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 12,
+    name: "model_call_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "args",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "raw_args",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 6,
+    name: "attached_code_chunks",
+    kind: "message",
+    T: ConversationMessage_CodeChunk,
+    repeated: !0
+  }, {
+    no: 7,
+    name: "content",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 8,
+    name: "result",
+    kind: "message",
+    T: ClientSideToolV2Result
+  }, {
+    no: 9,
+    name: "error",
+    kind: "message",
+    T: ToolResultError,
+    opt: !0
+  }, {
+    no: 10,
+    name: "images",
+    kind: "message",
+    T: ImageProto,
+    repeated: !0
+  }, {
+    no: 11,
+    name: "tool_call",
+    kind: "message",
+    T: ClientSideToolV2Call,
+    opt: !0
+  }, {
+    no: 13,
+    name: "started_at_ms",
+    kind: "scalar",
+    T: 4,
+    opt: !0
+  }, {
+    no: 14,
+    name: "completed_at_ms",
+    kind: "scalar",
+    T: 4,
+    opt: !0
+  }], {
+    localName: "ConversationMessage_ToolResult"
+  }),
+  ConversationMessage_NotepadContext = proto3.makeMessageType("aiserver.v1.ConversationMessage.NotepadContext", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "attached_code_chunks",
+    kind: "message",
+    T: ConversationMessage_CodeChunk,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "attached_folders",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 5,
+    name: "commits",
+    kind: "message",
+    T: Commit,
+    repeated: !0
+  }, {
+    no: 6,
+    name: "pull_requests",
+    kind: "message",
+    T: PullRequest,
+    repeated: !0
+  }, {
+    no: 7,
+    name: "git_diffs",
+    kind: "message",
+    T: GitDiff,
+    repeated: !0
+  }, {
+    no: 8,
+    name: "images",
+    kind: "message",
+    T: ImageProto,
+    repeated: !0
+  }], {
+    localName: "ConversationMessage_NotepadContext"
+  }),
+  ConversationMessage_ComposerContext = proto3.makeMessageType("aiserver.v1.ConversationMessage.ComposerContext", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "conversation_summary",
+    kind: "message",
+    T: ConversationSummary
+  }], {
+    localName: "ConversationMessage_ComposerContext"
+  }),
+  ConversationMessage_EditLocation = proto3.makeMessageType("aiserver.v1.ConversationMessage.EditLocation", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "range",
+    kind: "message",
+    T: SimplestRange
+  }, {
+    no: 4,
+    name: "initial_range",
+    kind: "message",
+    T: SimplestRange
+  }, {
+    no: 5,
+    name: "context_lines",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 6,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 7,
+    name: "text_range",
+    kind: "message",
+    T: SimplestRange
+  }], {
+    localName: "ConversationMessage_EditLocation"
+  }),
+  ConversationMessage_EditTrailContext = proto3.makeMessageType("aiserver.v1.ConversationMessage.EditTrailContext", () => [{
+    no: 1,
+    name: "unique_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "edit_trail_sorted",
+    kind: "message",
+    T: ConversationMessage_EditLocation,
+    repeated: !0
+  }], {
+    localName: "ConversationMessage_EditTrailContext"
+  }),
+  ConversationMessage_ApproximateLintError = proto3.makeMessageType("aiserver.v1.ConversationMessage.ApproximateLintError", () => [{
+    no: 1,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "value",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "start_line",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "end_line",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 5,
+    name: "start_column",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 6,
+    name: "end_column",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "ConversationMessage_ApproximateLintError"
+  }),
+  ConversationMessage_Lints = proto3.makeMessageType("aiserver.v1.ConversationMessage.Lints", () => [{
+    no: 1,
+    name: "lints",
+    kind: "message",
+    T: GetLintsForChangeResponse
+  }, {
+    no: 2,
+    name: "chat_codeblock_model_value",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "ConversationMessage_Lints"
+  }),
+  ConversationMessage_RecentLocation = proto3.makeMessageType("aiserver.v1.ConversationMessage.RecentLocation", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "line_number",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "ConversationMessage_RecentLocation"
+  }),
+  ConversationMessage_RenderedDiff = proto3.makeMessageType("aiserver.v1.ConversationMessage.RenderedDiff", () => [{
+    no: 1,
+    name: "start_line_number",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 2,
+    name: "end_line_number_exclusive",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "before_context_lines",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "removed_lines",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 5,
+    name: "added_lines",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 6,
+    name: "after_context_lines",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }], {
+    localName: "ConversationMessage_RenderedDiff"
+  }),
+  ConversationMessage_HumanChange = proto3.makeMessageType("aiserver.v1.ConversationMessage.HumanChange", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "rendered_diffs",
+    kind: "message",
+    T: ConversationMessage_RenderedDiff,
+    repeated: !0
+  }], {
+    localName: "ConversationMessage_HumanChange"
+  }),
+  ConversationMessage_Thinking = proto3.makeMessageType("aiserver.v1.ConversationMessage.Thinking", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "signature",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "redacted_thinking",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "is_last_thinking_chunk",
+    kind: "scalar",
+    T: 8
+  }], {
+    localName: "ConversationMessage_Thinking"
+  }),
+  ConversationMessage_DiffSinceLastApply = proto3.makeMessageType("aiserver.v1.ConversationMessage.DiffSinceLastApply", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "diff",
+    kind: "message",
+    T: EditFileResult_FileDiff,
+    opt: !0
+  }, {
+    no: 4,
+    name: "is_accepted",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 5,
+    name: "is_rejected",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 6,
+    name: "last_apply_chained_from_n_human_messages_ago",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }], {
+    localName: "ConversationMessage_DiffSinceLastApply"
+  }),
+  ConversationMessage_DeletedFile = proto3.makeMessageType("aiserver.v1.ConversationMessage.DeletedFile", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "ConversationMessage_DeletedFile"
+  }),
+  ConversationMessage_KnowledgeItem = proto3.makeMessageType("aiserver.v1.ConversationMessage.KnowledgeItem", () => [{
+    no: 1,
+    name: "title",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "knowledge",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "knowledge_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "is_generated",
+    kind: "scalar",
+    T: 8
+  }], {
+    localName: "ConversationMessage_KnowledgeItem"
+  }),
+  ConversationMessage_DocumentationSelection = proto3.makeMessageType("aiserver.v1.ConversationMessage.DocumentationSelection", () => [{
+    no: 1,
+    name: "doc_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "ConversationMessage_DocumentationSelection"
+  }),
+  ConversationMessage_IdeEditorsState = proto3.makeMessageType("aiserver.v1.ConversationMessage.IdeEditorsState", () => [{
+    no: 1,
+    name: "is_pill_displayed",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 2,
+    name: "visible_file_paths",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "recently_viewed_file_paths",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "visible_files",
+    kind: "message",
+    T: ConversationMessage_IdeEditorsState_File,
+    repeated: !0
+  }, {
+    no: 5,
+    name: "recently_viewed_files",
+    kind: "message",
+    T: ConversationMessage_IdeEditorsState_File,
+    repeated: !0
+  }], {
+    localName: "ConversationMessage_IdeEditorsState"
+  }),
+  ConversationMessage_IdeEditorsState_File = proto3.makeMessageType("aiserver.v1.ConversationMessage.IdeEditorsState.File", () => [{
+    no: 1,
+    name: "relative_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "is_currently_focused",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 3,
+    name: "current_line_number",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 4,
+    name: "current_line_text",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "line_count",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 6,
+    name: "absolute_path",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }], {
+    localName: "ConversationMessage_IdeEditorsState_File"
+  }),
+  ConversationMessage_PlanUpdate = proto3.makeMessageType("aiserver.v1.ConversationMessage.PlanUpdate", () => [{
+    no: 1,
+    name: "current_plan",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "is_first_time_seen",
+    kind: "scalar",
+    T: 8
+  }], {
+    localName: "ConversationMessage_PlanUpdate"
+  }),
+  ConversationMessage_SimulatedMessageMetadata = proto3.makeMessageType("aiserver.v1.ConversationMessage.SimulatedMessageMetadata", () => [{
+    no: 1,
+    name: "title",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 2,
+    name: "task_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "fsd_finding_action",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "url",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "subscription_source",
+    kind: "enum",
+    T: proto3.getEnumType(SubscriptionSource),
+    opt: !0
+  }, {
+    no: 6,
+    name: "subscription_event_display",
+    kind: "message",
+    T: SubscriptionEventDisplay,
+    opt: !0
+  }, {
+    no: 7,
+    name: "interaction_response",
+    kind: "message",
+    T: InteractionResponseMetadata,
+    opt: !0
+  }], {
+    localName: "ConversationMessage_SimulatedMessageMetadata"
+  }),
+  ConversationMessage_McpDescriptor = proto3.makeMessageType("aiserver.v1.ConversationMessage.McpDescriptor", () => [{
+    no: 1,
+    name: "folder_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "server_name",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "tools",
+    kind: "message",
+    T: ConversationMessage_McpDescriptor_Tool,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "server_use_instructions",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }], {
+    localName: "ConversationMessage_McpDescriptor"
+  }),
+  ConversationMessage_McpDescriptor_Tool = proto3.makeMessageType("aiserver.v1.ConversationMessage.McpDescriptor.Tool", () => [{
+    no: 1,
+    name: "tool_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "description",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }], {
+    localName: "ConversationMessage_McpDescriptor_Tool"
+  }),
+  CurrentFileLocationData = proto3.makeMessageType("aiserver.v1.CurrentFileLocationData", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "line_number",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }]),
+  FolderInfo = proto3.makeMessageType("aiserver.v1.FolderInfo", () => [{
+    no: 1,
+    name: "relative_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "files",
+    kind: "message",
+    T: FolderFileInfo,
+    repeated: !0
+  }]),
+  FolderFileInfo = proto3.makeMessageType("aiserver.v1.FolderFileInfo", () => [{
+    no: 1,
+    name: "relative_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "content",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "truncated",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 4,
+    name: "score",
+    kind: "scalar",
+    T: 2
+  }]),
+  InterpreterResult = proto3.makeMessageType("aiserver.v1.InterpreterResult", () => [{
+    no: 1,
+    name: "output",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "success",
+    kind: "scalar",
+    T: 8
+  }]),
+  SimpleFileDiff = proto3.makeMessageType("aiserver.v1.SimpleFileDiff", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "chunks",
+    kind: "message",
+    T: SimpleFileDiff_Chunk,
+    repeated: !0
+  }]),
+  SimpleFileDiff_Chunk = proto3.makeMessageType("aiserver.v1.SimpleFileDiff.Chunk", () => [{
+    no: 1,
+    name: "old_lines",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "new_lines",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "old_range",
+    kind: "message",
+    T: LineRange
+  }, {
+    no: 4,
+    name: "new_range",
+    kind: "message",
+    T: LineRange
+  }], {
+    localName: "SimpleFileDiff_Chunk"
+  }),
+  Commit = proto3.makeMessageType("aiserver.v1.Commit", () => [{
+    no: 1,
+    name: "sha",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "description",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "diff",
+    kind: "message",
+    T: FileDiff,
+    repeated: !0
+  }, {
+    no: 5,
+    name: "author",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 6,
+    name: "date",
+    kind: "scalar",
+    T: 9
+  }]),
+  PullRequest = proto3.makeMessageType("aiserver.v1.PullRequest", () => [{
+    no: 1,
+    name: "title",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "body",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "diff",
+    kind: "message",
+    T: FileDiff,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "id",
+    kind: "scalar",
+    T: 3
+  }, {
+    no: 5,
+    name: "number",
+    kind: "scalar",
+    T: 3
+  }]),
+  SuggestedCodeBlock = proto3.makeMessageType("aiserver.v1.SuggestedCodeBlock", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }]),
+  UserResponseToSuggestedCodeBlock = proto3.makeMessageType("aiserver.v1.UserResponseToSuggestedCodeBlock", () => [{
+    no: 1,
+    name: "user_response_type",
+    kind: "enum",
+    T: proto3.getEnumType(UserResponseToSuggestedCodeBlock_UserResponseType)
+  }, {
+    no: 2,
+    name: "file_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "user_modifications_to_suggested_code_blocks",
+    kind: "message",
+    T: FileDiff,
+    opt: !0
+  }]),
+  UserResponseToSuggestedCodeBlock_UserResponseType = proto3.makeEnum("aiserver.v1.UserResponseToSuggestedCodeBlock.UserResponseType", [{
+    no: 0,
+    name: "USER_RESPONSE_TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "USER_RESPONSE_TYPE_ACCEPT",
+    localName: "ACCEPT"
+  }, {
+    no: 2,
+    name: "USER_RESPONSE_TYPE_REJECT",
+    localName: "REJECT"
+  }, {
+    no: 3,
+    name: "USER_RESPONSE_TYPE_MODIFY",
+    localName: "MODIFY"
+  }]),
+  ContextRerankingCandidateFile = proto3.makeMessageType("aiserver.v1.ContextRerankingCandidateFile", () => [{
+    no: 1,
+    name: "file_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "file_content",
+    kind: "scalar",
+    T: 9
+  }]),
+  ComposerFileDiff = proto3.makeMessageType("aiserver.v1.ComposerFileDiff", () => [{
+    no: 1,
+    name: "chunks",
+    kind: "message",
+    T: ComposerFileDiff_ChunkDiff,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "editor",
+    kind: "enum",
+    T: proto3.getEnumType(ComposerFileDiff_Editor)
+  }, {
+    no: 3,
+    name: "hit_timeout",
+    kind: "scalar",
+    T: 8
+  }]),
+  ComposerFileDiff_Editor = proto3.makeEnum("aiserver.v1.ComposerFileDiff.Editor", [{
+    no: 0,
+    name: "EDITOR_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "EDITOR_AI",
+    localName: "AI"
+  }, {
+    no: 2,
+    name: "EDITOR_HUMAN",
+    localName: "HUMAN"
+  }]),
+  ComposerFileDiff_ChunkDiff = proto3.makeMessageType("aiserver.v1.ComposerFileDiff.ChunkDiff", () => [{
+    no: 1,
+    name: "diff_string",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "old_start",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "new_start",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "old_lines",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 5,
+    name: "new_lines",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 6,
+    name: "lines_removed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 7,
+    name: "lines_added",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "ComposerFileDiff_ChunkDiff"
+  }),
+  DiffHistoryData = proto3.makeMessageType("aiserver.v1.DiffHistoryData", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "diffs",
+    kind: "message",
+    T: ComposerFileDiff,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "timestamp",
+    kind: "scalar",
+    T: 1
+  }, {
+    no: 4,
+    name: "unique_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "start_to_end_diff",
+    kind: "message",
+    T: ComposerFileDiff
+  }]),
+  WarmStreamUnifiedChatWithToolsResponse = proto3.makeMessageType("aiserver.v1.WarmStreamUnifiedChatWithToolsResponse", []),
+  CodeChunkContextInclusionInfoV2 = proto3.makeMessageType("aiserver.v1.CodeChunkContextInclusionInfoV2", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "start_line_number",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "end_line_number_inclusive",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "intent",
+    kind: "enum",
+    T: proto3.getEnumType(CodeChunkContextInclusionInfoV2_Intent)
+  }, {
+    no: 10,
+    name: "inclusion_type",
+    kind: "enum",
+    T: proto3.getEnumType(CodeChunkContextInclusionInfoV2_InclusionType)
+  }, {
+    no: 6,
+    name: "tooltip_text",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 9,
+    name: "pill_is_dashed",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 8,
+    name: "pill_sub_codicon_name",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "detail_text",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 7,
+    name: "codicon_name",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  CodeChunkContextInclusionInfoV2_Intent = proto3.makeEnum("aiserver.v1.CodeChunkContextInclusionInfoV2.Intent", [{
+    no: 0,
+    name: "INTENT_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "INTENT_FILE",
+    localName: "FILE"
+  }, {
+    no: 2,
+    name: "INTENT_SELECTION",
+    localName: "SELECTION"
+  }]),
+  CodeChunkContextInclusionInfoV2_InclusionType = proto3.makeEnum("aiserver.v1.CodeChunkContextInclusionInfoV2.InclusionType", [{
+    no: 0,
+    name: "INCLUSION_TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "INCLUSION_TYPE_FULL",
+    localName: "FULL"
+  }, {
+    no: 2,
+    name: "INCLUSION_TYPE_OUTLINE",
+    localName: "OUTLINE"
+  }, {
+    no: 3,
+    name: "INCLUSION_TYPE_FILENAME",
+    localName: "FILENAME"
+  }]),
+  GetPromptDryRunResponse = proto3.makeMessageType("aiserver.v1.GetPromptDryRunResponse", () => [{
+    no: 1,
+    name: "code_chunks",
+    kind: "message",
+    T: CodeChunkContextInclusionInfo,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "user_message_token_limit",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "user_message_token_count",
+    kind: "message",
+    T: GetPromptDryRunResponse_TokenCount
+  }, {
+    no: 5,
+    name: "full_conversation_token_count",
+    kind: "message",
+    T: GetPromptDryRunResponse_TokenCount
+  }, {
+    no: 6,
+    name: "code_chunks_v2",
+    kind: "message",
+    T: CodeChunkContextInclusionInfoV2,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "folder_exclusion_tooltip",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 7,
+    name: "bar_fraction",
+    kind: "scalar",
+    T: 2
+  }, {
+    no: 8,
+    name: "did_bar_overflow",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 9,
+    name: "should_show_new_chat_hint",
+    kind: "scalar",
+    T: 8
+  }]),
+  GetPromptDryRunResponse_TokenCount = proto3.makeMessageType("aiserver.v1.GetPromptDryRunResponse.TokenCount", () => [{
+    no: 1,
+    name: "is_over_token_limit",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 2,
+    name: "num_tokens",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }], {
+    localName: "GetPromptDryRunResponse_TokenCount"
+  }),
+  CodeChunkContextInclusionInfo = proto3.makeMessageType("aiserver.v1.CodeChunkContextInclusionInfo", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "start_line_number",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "end_line_number_inclusive",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "inclusion_type",
+    kind: "enum",
+    T: proto3.getEnumType(CodeChunkContextInclusionInfo_InclusionType)
+  }, {
+    no: 5,
+    name: "full_file_token_count",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 6,
+    name: "prompt_token_count",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 11,
+    name: "full_file_tokens_count",
+    kind: "message",
+    T: CodeChunkContextInclusionInfo_TokenCount
+  }, {
+    no: 7,
+    name: "exclusion_tooltip",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 8,
+    name: "intent",
+    kind: "enum",
+    T: proto3.getEnumType(CodeChunkContextInclusionInfo_Intent)
+  }, {
+    no: 9,
+    name: "chunk_is_from_last_user_message",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 10,
+    name: "is_compressed",
+    kind: "scalar",
+    T: 8
+  }]),
+  CodeChunkContextInclusionInfo_InclusionType = proto3.makeEnum("aiserver.v1.CodeChunkContextInclusionInfo.InclusionType", [{
+    no: 0,
+    name: "INCLUSION_TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "INCLUSION_TYPE_FULL",
+    localName: "FULL"
+  }, {
+    no: 2,
+    name: "INCLUSION_TYPE_OUTLINE",
+    localName: "OUTLINE"
+  }, {
+    no: 3,
+    name: "INCLUSION_TYPE_FILENAME",
+    localName: "FILENAME"
+  }]),
+  CodeChunkContextInclusionInfo_Intent = proto3.makeEnum("aiserver.v1.CodeChunkContextInclusionInfo.Intent", [{
+    no: 0,
+    name: "INTENT_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "INTENT_FILE",
+    localName: "FILE"
+  }, {
+    no: 2,
+    name: "INTENT_SELECTION",
+    localName: "SELECTION"
+  }]),
+  CodeChunkContextInclusionInfo_TokenCount = proto3.makeMessageType("aiserver.v1.CodeChunkContextInclusionInfo.TokenCount", () => [{
+    no: 1,
+    name: "is_too_large_to_count",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 2,
+    name: "num_tokens",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "CodeChunkContextInclusionInfo_TokenCount"
+  }),
+  SubagentReturnCall = proto3.makeMessageType("aiserver.v1.SubagentReturnCall", () => [{
+    no: 1,
+    name: "subagent_type",
+    kind: "enum",
+    T: proto3.getEnumType(SubagentType2)
+  }, {
+    no: 2,
+    name: "deep_search_return_value",
+    kind: "message",
+    T: DeepSearchSubagentReturnValue,
+    oneof: "return_value"
+  }, {
+    no: 3,
+    name: "fix_lints_return_value",
+    kind: "message",
+    T: FixLintsSubagentReturnValue,
+    oneof: "return_value"
+  }, {
+    no: 4,
+    name: "task_return_value",
+    kind: "message",
+    T: TaskSubagentReturnValue,
+    oneof: "return_value"
+  }, {
+    no: 5,
+    name: "spec_return_value",
+    kind: "message",
+    T: SpecSubagentReturnValue,
+    oneof: "return_value"
+  }]),
+  SubagentInfo = proto3.makeMessageType("aiserver.v1.SubagentInfo", () => [{
+    no: 1,
+    name: "subagent_type",
+    kind: "enum",
+    T: proto3.getEnumType(SubagentType2)
+  }, {
+    no: 2,
+    name: "subagent_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "deep_search_params",
+    kind: "message",
+    T: DeepSearchSubagentParams,
+    oneof: "params"
+  }, {
+    no: 4,
+    name: "fix_lints_params",
+    kind: "message",
+    T: FixLintsSubagentParams,
+    oneof: "params"
+  }, {
+    no: 6,
+    name: "task_params",
+    kind: "message",
+    T: TaskSubagentParams,
+    oneof: "params"
+  }, {
+    no: 7,
+    name: "spec_params",
+    kind: "message",
+    T: SpecSubagentParams,
+    oneof: "params"
+  }, {
+    no: 5,
+    name: "parent_request_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  DeepSearchSubagentParams = proto3.makeMessageType("aiserver.v1.DeepSearchSubagentParams", () => [{
+    no: 1,
+    name: "query",
+    kind: "scalar",
+    T: 9
+  }]),
+  DeepSearchSubagentReturnValue = proto3.makeMessageType("aiserver.v1.DeepSearchSubagentReturnValue", () => [{
+    no: 1,
+    name: "context_items",
+    kind: "message",
+    T: DeepSearchSubagentReturnValue_ContextItem,
+    repeated: !0
+  }]),
+  DeepSearchSubagentReturnValue_ContextItem = proto3.makeMessageType("aiserver.v1.DeepSearchSubagentReturnValue.ContextItem", () => [{
+    no: 1,
+    name: "file",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "line_range",
+    kind: "message",
+    T: LineRange,
+    opt: !0
+  }, {
+    no: 3,
+    name: "explanation",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "DeepSearchSubagentReturnValue_ContextItem"
+  }),
+  FixLintsSubagentParams = proto3.makeMessageType("aiserver.v1.FixLintsSubagentParams", []),
+  FixLintsSubagentReturnValue = proto3.makeMessageType("aiserver.v1.FixLintsSubagentReturnValue", []),
+  TaskSubagentParams = proto3.makeMessageType("aiserver.v1.TaskSubagentParams", () => [{
+    no: 1,
+    name: "task_description",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "allowed_write_directories",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  TaskSubagentReturnValue = proto3.makeMessageType("aiserver.v1.TaskSubagentReturnValue", () => [{
+    no: 1,
+    name: "summary",
+    kind: "scalar",
+    T: 9
+  }]),
+  SpecSubagentParams = proto3.makeMessageType("aiserver.v1.SpecSubagentParams", () => [{
+    no: 1,
+    name: "plan",
+    kind: "scalar",
+    T: 9
+  }]),
+  SpecSubagentReturnValue = proto3.makeMessageType("aiserver.v1.SpecSubagentReturnValue", () => [{
+    no: 1,
+    name: "summary",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "string_replacements",
+    kind: "message",
+    T: StringReplacement,
+    repeated: !0
+  }]),
+  StringReplacement = proto3.makeMessageType("aiserver.v1.StringReplacement", () => [{
+    no: 1,
+    name: "old_string",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "new_string",
+    kind: "scalar",
+    T: 9
+  }]),
+  ProjectLayout = proto3.makeMessageType("aiserver.v1.ProjectLayout", () => [{
+    no: 1,
+    name: "root_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "content",
+    kind: "message",
+    T: ProjectLayoutDirectoryContent
+  }, {
+    no: 3,
+    name: "list_dir_v2_result",
+    kind: "message",
+    T: ListDirV2Result,
+    opt: !0
+  }]),
+  ProjectLayoutDirectoryContent = proto3.makeMessageType("aiserver.v1.ProjectLayoutDirectoryContent", () => [{
+    no: 1,
+    name: "directories",
+    kind: "message",
+    T: ProjectLayoutDirectory,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "files",
+    kind: "message",
+    T: ProjectLayoutFile,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "total_files",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 4,
+    name: "total_subfolders",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 5,
+    name: "hidden_files",
+    kind: "message",
+    T: ProjectLayoutFile,
+    repeated: !0
+  }]),
+  ProjectLayoutDirectory = proto3.makeMessageType("aiserver.v1.ProjectLayoutDirectory", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "content",
+    kind: "message",
+    T: ProjectLayoutDirectoryContent
+  }]),
+  ProjectLayoutFile = proto3.makeMessageType("aiserver.v1.ProjectLayoutFile", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }]),
+  ConvertOALToNALRequest = proto3.makeMessageType("aiserver.v1.ConvertOALToNALRequest", () => [{
+    no: 1,
+    name: "request",
+    kind: "message",
+    T: StreamUnifiedChatRequest
+  }, {
+    no: 2,
+    name: "file_states",
+    kind: "map",
+    K: 9,
+    V: {
+      kind: "message",
+      T: FileState
+    }
+  }]),
+  ConvertOALToNALResponse = proto3.makeMessageType("aiserver.v1.ConvertOALToNALResponse", () => [{
+    no: 1,
+    name: "conversation_state",
+    kind: "message",
+    T: ConversationStateStructure
+  }, {
+    no: 2,
+    name: "blobs",
+    kind: "map",
+    K: 9,
+    V: {
+      kind: "scalar",
+      T: 12
+    }
+  }, {
+    no: 3,
+    name: "bubble_checkpoints",
+    kind: "map",
+    K: 9,
+    V: {
+      kind: "message",
+      T: ConversationStateStructure
+    }
+  }]),
+  ChatService = {
+    typeName: "aiserver.v1.ChatService",
+    methods: {
+      streamUnifiedChat: {
+        name: "StreamUnifiedChat",
+        I: StreamUnifiedChatRequest,
+        O: StreamUnifiedChatResponse,
+        kind: MethodKind.ServerStreaming
+      },
+      streamUnifiedChatWithTools: {
+        name: "StreamUnifiedChatWithTools",
+        I: StreamUnifiedChatRequestWithTools,
+        O: StreamUnifiedChatResponseWithTools,
+        kind: MethodKind.BiDiStreaming
+      },
+      streamUnifiedChatWithToolsSSE: {
+        name: "StreamUnifiedChatWithToolsSSE",
+        I: BidiRequestId,
+        O: StreamUnifiedChatResponseWithTools,
+        kind: MethodKind.ServerStreaming
+      },
+      streamUnifiedChatWithToolsPoll: {
+        name: "StreamUnifiedChatWithToolsPoll",
+        I: BidiPollRequest,
+        O: BidiPollResponse,
+        kind: MethodKind.ServerStreaming
+      },
+      streamUnifiedChatWithToolsIdempotent: {
+        name: "StreamUnifiedChatWithToolsIdempotent",
+        I: StreamUnifiedChatRequestWithToolsIdempotent,
+        O: StreamUnifiedChatResponseWithToolsIdempotent,
+        kind: MethodKind.BiDiStreaming
+      },
+      streamUnifiedChatWithToolsIdempotentSSE: {
+        name: "StreamUnifiedChatWithToolsIdempotentSSE",
+        I: BidiRequestId,
+        O: StreamUnifiedChatResponseWithToolsIdempotent,
+        kind: MethodKind.ServerStreaming
+      },
+      streamUnifiedChatWithToolsIdempotentPoll: {
+        name: "StreamUnifiedChatWithToolsIdempotentPoll",
+        I: BidiPollRequest,
+        O: BidiPollResponse,
+        kind: MethodKind.ServerStreaming
+      },
+      getConversationSummary: {
+        name: "GetConversationSummary",
+        I: StreamUnifiedChatRequest,
+        O: ConversationSummary,
+        kind: MethodKind.Unary
+      },
+      streamSpeculativeSummaries: {
+        name: "StreamSpeculativeSummaries",
+        I: StreamUnifiedChatRequest,
+        O: ConversationSummary,
+        kind: MethodKind.ServerStreaming
+      },
+      warmStreamUnifiedChatWithTools: {
+        name: "WarmStreamUnifiedChatWithTools",
+        I: StreamUnifiedChatRequest,
+        O: WarmStreamUnifiedChatWithToolsResponse,
+        kind: MethodKind.Unary
+      },
+      getPromptDryRun: {
+        name: "GetPromptDryRun",
+        I: StreamUnifiedChatRequest,
+        O: GetPromptDryRunResponse,
+        kind: MethodKind.Unary
+      },
+      streamFullFileCmdK: {
+        name: "StreamFullFileCmdK",
+        I: StreamUnifiedChatRequest,
+        O: StreamUnifiedChatResponseWithTools,
+        kind: MethodKind.ServerStreaming
+      },
+      warmFullFileCmdK: {
+        name: "WarmFullFileCmdK",
+        I: StreamUnifiedChatRequest,
+        O: WarmStreamUnifiedChatWithToolsResponse,
+        kind: MethodKind.Unary
+      },
+      convertOALToNAL: {
+        name: "ConvertOALToNAL",
+        I: ConvertOALToNALRequest,
+        O: ConvertOALToNALResponse,
+        kind: MethodKind.Unary
+      }
+    }
+  },
+  ReplayChatService = {
+    typeName: "aiserver.v1.ReplayChatService",
+    methods: {
+      streamReplayChat: {
+        name: "StreamReplayChat",
+        I: StreamReplayChatRequest,
+        O: StreamUnifiedChatResponseWithTools,
+        kind: MethodKind.ServerStreaming
+      }
+    }
+  }

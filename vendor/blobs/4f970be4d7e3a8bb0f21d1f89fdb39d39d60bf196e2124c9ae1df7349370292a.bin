@@ -1,0 +1,17 @@
+import { switchMap } from './switchMap.js';
+import { Observable, operate } from '../Observable.js';
+export function switchScan(accumulator, seed) {
+    return (source) => new Observable((destination) => {
+        let state = seed;
+        switchMap((value, index) => accumulator(state, value, index))(source).subscribe(operate({
+            destination,
+            next: (innerValue) => {
+                state = innerValue;
+                destination.next(innerValue);
+            },
+        }));
+        return () => {
+            state = null;
+        };
+    });
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/switchScan.js.map

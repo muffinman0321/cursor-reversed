@@ -1,0 +1,14 @@
+"use strict";
+/*
+ * Copyright The OpenTelemetry Authors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.EVENT_EXCEPTION = void 0;
+//-----------------------------------------------------------------------------------------------------------
+// DO NOT EDIT, this is an Auto-generated file from scripts/semconv/templates/registry/ts-stable/events.ts.j2
+//-----------------------------------------------------------------------------------------------------------
+/**
+ * This event describes a single exception.
+ */
+exports.EVENT_EXCEPTION = 'exception';//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@opentelemetry/semantic-conventions/build/src/stable_events.js.map

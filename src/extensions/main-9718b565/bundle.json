@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/grunt/dist/main.js",
+  "entry": "src/extensions/main-9718b565/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "be51d9a8d0070d380eb74cd8e26bf6d7a13213f0927e5379703da54345f47332",
+  "unitCount": 1,
+  "maxUnitBytes": 8411,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/main-9718b565/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

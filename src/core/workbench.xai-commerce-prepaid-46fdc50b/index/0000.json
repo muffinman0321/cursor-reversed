@@ -1,0 +1,621 @@
+[
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000001-ExpressionStatement.js",
+    "bytes": 31700,
+    "kind": "shared-scope-code",
+    "original_start": 182,
+    "original_end": 31882,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000003-qe.js",
+    "bytes": 380,
+    "kind": "shared-scope-code",
+    "original_start": 31887,
+    "original_end": 32267,
+    "hint": "qe"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000005-Identifier.js",
+    "bytes": 2,
+    "kind": "shared-scope-code",
+    "original_start": 32271,
+    "original_end": 32273,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000007-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 32276,
+    "original_end": 32277,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000010-StringLiteral.js",
+    "bytes": 12,
+    "kind": "shared-scope-code",
+    "original_start": 32284,
+    "original_end": 32296,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000014-AssignmentExpression.js",
+    "bytes": 31947,
+    "kind": "shared-scope-code",
+    "original_start": 32307,
+    "original_end": 64254,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000015-AssignmentExpression.js",
+    "bytes": 34674,
+    "kind": "shared-scope-code",
+    "original_start": 64256,
+    "original_end": 98930,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000013-SequenceExpression.js",
+    "bytes": 128,
+    "kind": "structural-container",
+    "original_start": 32307,
+    "original_end": 98930,
+    "hint": "SequenceExpression"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000012-ExpressionStatement.js",
+    "bytes": 62,
+    "kind": "structural-container",
+    "original_start": 32307,
+    "original_end": 98931,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000011-BlockStatement.js",
+    "bytes": 76,
+    "kind": "structural-container",
+    "original_start": 32299,
+    "original_end": 98937,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000009-i18next.js.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 32284,
+    "original_end": 98937,
+    "hint": "i18next.js"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000008-ObjectExpression.js",
+    "bytes": 63,
+    "kind": "structural-container",
+    "original_start": 32278,
+    "original_end": 98941,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000006-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 32276,
+    "original_end": 98942,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000004-ng.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 32271,
+    "original_end": 98942,
+    "hint": "ng"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000002-VariableDeclaration.js",
+    "bytes": 99,
+    "kind": "structural-container",
+    "original_start": 31883,
+    "original_end": 98943,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000016-ag.js",
+    "bytes": 16467,
+    "kind": "shared-scope-code",
+    "original_start": 98944,
+    "original_end": 115411,
+    "hint": "ag"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000017-VariableDeclaration.js",
+    "bytes": 34435,
+    "kind": "shared-scope-code",
+    "original_start": 115412,
+    "original_end": 149847,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000018-VariableDeclaration.js",
+    "bytes": 34937,
+    "kind": "shared-scope-code",
+    "original_start": 149848,
+    "original_end": 184785,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000019-VariableDeclaration.js",
+    "bytes": 29908,
+    "kind": "shared-scope-code",
+    "original_start": 184786,
+    "original_end": 214694,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000021-Xg.js",
+    "bytes": 218,
+    "kind": "shared-scope-code",
+    "original_start": 214699,
+    "original_end": 214917,
+    "hint": "Xg"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000023-Identifier.js",
+    "bytes": 2,
+    "kind": "shared-scope-code",
+    "original_start": 214921,
+    "original_end": 214923,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000025-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 214926,
+    "original_end": 214927,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000028-StringLiteral.js",
+    "bytes": 14,
+    "kind": "shared-scope-code",
+    "original_start": 214934,
+    "original_end": 214948,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000032-Identifier.js",
+    "bytes": 2,
+    "kind": "shared-scope-code",
+    "original_start": 214959,
+    "original_end": 214961,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000035-TemplateElement.literal",
+    "bytes": 49124,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000036-TemplateElement.literal",
+    "bytes": 49111,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000037-TemplateElement.literal",
+    "bytes": 49141,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000038-TemplateElement.literal",
+    "bytes": 49067,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000039-TemplateElement.literal",
+    "bytes": 49108,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000040-TemplateElement.literal",
+    "bytes": 48936,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000041-TemplateElement.literal",
+    "bytes": 49029,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000042-TemplateElement.literal",
+    "bytes": 49123,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000043-TemplateElement.literal",
+    "bytes": 41567,
+    "kind": "raw-continuation",
+    "original_context": "literal/comment/layout continuation"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000034-TemplateElement.js",
+    "bytes": 567,
+    "kind": "continuation-container"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000033-TemplateLiteral.js",
+    "bytes": 60,
+    "kind": "structural-container",
+    "original_start": 214964,
+    "original_end": 649172,
+    "hint": "TemplateLiteral"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000031-AssignmentExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 214959,
+    "original_end": 649172,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000030-ExpressionStatement.js",
+    "bytes": 64,
+    "kind": "structural-container",
+    "original_start": 214959,
+    "original_end": 649173,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000029-BlockStatement.js",
+    "bytes": 76,
+    "kind": "structural-container",
+    "original_start": 214951,
+    "original_end": 649179,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000027-commerce.css.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 214934,
+    "original_end": 649179,
+    "hint": "commerce.css"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000026-ObjectExpression.js",
+    "bytes": 65,
+    "kind": "structural-container",
+    "original_start": 214928,
+    "original_end": 649183,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000024-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 214926,
+    "original_end": 649184,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000022-Dq.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 214921,
+    "original_end": 649184,
+    "hint": "Dq"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000044-FA.js",
+    "bytes": 30405,
+    "kind": "shared-scope-code",
+    "original_start": 649188,
+    "original_end": 679593,
+    "hint": "FA"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000045-Fq.js",
+    "bytes": 14196,
+    "kind": "shared-scope-code",
+    "original_start": 679597,
+    "original_end": 693793,
+    "hint": "Fq"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000020-VariableDeclaration.js",
+    "bytes": 197,
+    "kind": "structural-container",
+    "original_start": 214695,
+    "original_end": 693794,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000046-r0.js",
+    "bytes": 36730,
+    "kind": "shared-scope-code",
+    "original_start": 693795,
+    "original_end": 730525,
+    "hint": "r0"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000047-v5.js",
+    "bytes": 33208,
+    "kind": "shared-scope-code",
+    "original_start": 730526,
+    "original_end": 763734,
+    "hint": "v5"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000048-mp.js",
+    "bytes": 35788,
+    "kind": "shared-scope-code",
+    "original_start": 763735,
+    "original_end": 799523,
+    "hint": "mp"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000049-TM.js",
+    "bytes": 35865,
+    "kind": "shared-scope-code",
+    "original_start": 799524,
+    "original_end": 835389,
+    "hint": "TM"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000050-VariableDeclaration.js",
+    "bytes": 36415,
+    "kind": "shared-scope-code",
+    "original_start": 835390,
+    "original_end": 871805,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000051-uO.js",
+    "bytes": 36842,
+    "kind": "shared-scope-code",
+    "original_start": 871806,
+    "original_end": 908648,
+    "hint": "uO"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000052-VariableDeclaration.js",
+    "bytes": 29469,
+    "kind": "shared-scope-code",
+    "original_start": 908649,
+    "original_end": 938118,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000053-UD.js",
+    "bytes": 36644,
+    "kind": "shared-scope-code",
+    "original_start": 938119,
+    "original_end": 974763,
+    "hint": "UD"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000054-VariableDeclaration.js",
+    "bytes": 36785,
+    "kind": "shared-scope-code",
+    "original_start": 974764,
+    "original_end": 1011549,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000055-VariableDeclaration.js",
+    "bytes": 34794,
+    "kind": "shared-scope-code",
+    "original_start": 1011550,
+    "original_end": 1046344,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000056-VariableDeclaration.js",
+    "bytes": 35022,
+    "kind": "shared-scope-code",
+    "original_start": 1046345,
+    "original_end": 1081367,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000057-OL.js",
+    "bytes": 36457,
+    "kind": "shared-scope-code",
+    "original_start": 1081368,
+    "original_end": 1117825,
+    "hint": "OL"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000058-y4.js",
+    "bytes": 36702,
+    "kind": "shared-scope-code",
+    "original_start": 1117826,
+    "original_end": 1154528,
+    "hint": "y4"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000059-dF.js",
+    "bytes": 36550,
+    "kind": "shared-scope-code",
+    "original_start": 1154529,
+    "original_end": 1191079,
+    "hint": "dF"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000060-VariableDeclaration.js",
+    "bytes": 35381,
+    "kind": "shared-scope-code",
+    "original_start": 1191080,
+    "original_end": 1226461,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000061-VariableDeclaration.js",
+    "bytes": 36160,
+    "kind": "shared-scope-code",
+    "original_start": 1226462,
+    "original_end": 1262622,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000062-VariableDeclaration.js",
+    "bytes": 18217,
+    "kind": "shared-scope-code",
+    "original_start": 1262623,
+    "original_end": 1280840,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000063--2.js",
+    "bytes": 35878,
+    "kind": "shared-scope-code",
+    "original_start": 1280841,
+    "original_end": 1316719,
+    "hint": "-2"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000064-VariableDeclaration.js",
+    "bytes": 35338,
+    "kind": "shared-scope-code",
+    "original_start": 1316720,
+    "original_end": 1352058,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000065-VariableDeclaration.js",
+    "bytes": 31993,
+    "kind": "shared-scope-code",
+    "original_start": 1352059,
+    "original_end": 1384052,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000066-VariableDeclaration.js",
+    "bytes": 34106,
+    "kind": "shared-scope-code",
+    "original_start": 1384053,
+    "original_end": 1418136,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000067-HS.js",
+    "bytes": 36521,
+    "kind": "shared-scope-code",
+    "original_start": 1418137,
+    "original_end": 1454658,
+    "hint": "HS"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000068-VariableDeclaration.js",
+    "bytes": 36631,
+    "kind": "shared-scope-code",
+    "original_start": 1454659,
+    "original_end": 1491290,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000069-VariableDeclaration.js",
+    "bytes": 36149,
+    "kind": "shared-scope-code",
+    "original_start": 1491291,
+    "original_end": 1527440,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000070-G8.js",
+    "bytes": 34766,
+    "kind": "shared-scope-code",
+    "original_start": 1527441,
+    "original_end": 1562207,
+    "hint": "G8"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000071-VariableDeclaration.js",
+    "bytes": 17759,
+    "kind": "shared-scope-code",
+    "original_start": 1562208,
+    "original_end": 1579967,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000072-s9.js",
+    "bytes": 36010,
+    "kind": "shared-scope-code",
+    "original_start": 1579968,
+    "original_end": 1615978,
+    "hint": "s9"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000073-v9.js",
+    "bytes": 36411,
+    "kind": "shared-scope-code",
+    "original_start": 1615979,
+    "original_end": 1652390,
+    "hint": "v9"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000074-q9.js",
+    "bytes": 36706,
+    "kind": "shared-scope-code",
+    "original_start": 1652391,
+    "original_end": 1689097,
+    "hint": "q9"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000075-Hj.js",
+    "bytes": 36402,
+    "kind": "shared-scope-code",
+    "original_start": 1689098,
+    "original_end": 1725500,
+    "hint": "Hj"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000076-VariableDeclaration.js",
+    "bytes": 36783,
+    "kind": "shared-scope-code",
+    "original_start": 1725501,
+    "original_end": 1762284,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000077-ExpressionStatement.js",
+    "bytes": 35911,
+    "kind": "shared-scope-code",
+    "original_start": 1762285,
+    "original_end": 1798196,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000078--z.js",
+    "bytes": 36603,
+    "kind": "shared-scope-code",
+    "original_start": 1798197,
+    "original_end": 1834800,
+    "hint": "-z"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/parts/000079-KE.js",
+    "bytes": 27726,
+    "kind": "shared-scope-code",
+    "original_start": 1834801,
+    "original_end": 1862527,
+    "hint": "KE"
+  },
+  {
+    "path": "src/core/workbench.xai-commerce-prepaid-46fdc50b/index.js",
+    "bytes": 2888,
+    "kind": "structural-container",
+    "original_start": 0,
+    "original_end": 1862728,
+    "hint": "entry"
+  }
+]

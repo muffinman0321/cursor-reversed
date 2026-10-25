@@ -1,0 +1,15 @@
+{
+  "target": "resources/app/out/vs/workbench/api/node/extensionHostProcess.js",
+  "entry": "src/core/extensionHostProcess-9f9e5116/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "8e73d661441647ff0370a4744ac04a9e73896923ea0dbd790163d2d94e8c6962",
+  "unitCount": 265,
+  "maxUnitBytes": 48734,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/extensionHostProcess-9f9e5116/index/0000.json",
+    "src/core/extensionHostProcess-9f9e5116/index/0001.json",
+    "src/core/extensionHostProcess-9f9e5116/index/0002.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

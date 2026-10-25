@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/terminal-suggest/dist/terminalSuggestMain.js",
+  "entry": "src/extensions/terminalSuggestMain-1d350b56/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "e3561187fa893fdd6d24a8396ee6629989319b6b1f43e58f16cbf8744d7fe839",
+  "unitCount": 64,
+  "maxUnitBytes": 43970,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/terminalSuggestMain-1d350b56/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

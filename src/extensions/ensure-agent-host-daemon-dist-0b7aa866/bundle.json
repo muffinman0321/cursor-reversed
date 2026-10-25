@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-agent-host/scripts/ensure-agent-host-daemon-dist.cjs",
+  "entry": "src/extensions/ensure-agent-host-daemon-dist-0b7aa866/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "2600e9024c402872e5b9b2c3531c758aef4e4f0fc9dcc31c1ae6fffc4cece395",
+  "unitCount": 1,
+  "maxUnitBytes": 6865,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/ensure-agent-host-daemon-dist-0b7aa866/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

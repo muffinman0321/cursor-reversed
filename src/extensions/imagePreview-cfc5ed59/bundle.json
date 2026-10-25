@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/media-preview/media/imagePreview.js",
+  "entry": "src/extensions/imagePreview-cfc5ed59/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "bc479303371e6c80e04befee4cb96f3f8afa79c89eef594393d744c85a5f7ecd",
+  "unitCount": 1,
+  "maxUnitBytes": 9280,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/imagePreview-cfc5ed59/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

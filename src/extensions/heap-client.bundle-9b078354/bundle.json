@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ms-vscode.vscode-js-profile-table/out/heap-client.bundle.js",
+  "entry": "src/extensions/heap-client.bundle-9b078354/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "fe898d6eb71cd8618527482eedd263ccd0566b77d499aef303eea4a3a723201b",
+  "unitCount": 14,
+  "maxUnitBytes": 34604,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/heap-client.bundle-9b078354/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

@@ -1,0 +1,9 @@
+tfe = require("events"),
+    ife = require("fs"),
+    mfe = require("node:events"),
+    lfe = require("node:stream"),
+    dfe = require("node:string_decoder"),
+    cfe = require("path"),
+    Tfe = require("assert"),
+    pfe = require("buffer"),
+    _fe = require("zlib")

@@ -1,0 +1,4 @@
+import { distinctUntilChanged } from './distinctUntilChanged.js';
+export function distinctUntilKeyChanged(key, compare) {
+    return distinctUntilChanged((x, y) => (compare ? compare(x[key], y[key]) : x[key] === y[key]));
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/distinctUntilKeyChanged.js.map

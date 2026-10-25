@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ms-vscode.js-debug/src/bootloader.js",
+  "entry": "src/extensions/bootloader-4bc993dd/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "e835ceb8e04c9d46f9020b5961f4b7c47e130e85d8294c23965edab780e3a2d1",
+  "unitCount": 10,
+  "maxUnitBytes": 36570,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/bootloader-4bc993dd/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

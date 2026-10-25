@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.getExtensionMeta = void 0;
+const zip_1 = require("@vscode/vsce/out/zip");
+const getExtensionMeta = async (vsixPath) => {
+    const { manifest } = await (0, zip_1.readVSIXPackage)(vsixPath);
+    return {
+        id: `${manifest.publisher}.${manifest.name}`,
+        version: manifest.version,
+    };
+};
+exports.getExtensionMeta = getExtensionMeta;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/node-ovsx-sign/lib/utils/extension-metadata.js.map

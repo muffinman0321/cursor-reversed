@@ -1,0 +1,13 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+import { agentPolicyName as tspAgentPolicyName, agentPolicy as tspAgentPolicy, } from "@typespec/ts-http-runtime/internal/policies";
+/**
+ * Name of the Agent Policy
+ */
+export const agentPolicyName = tspAgentPolicyName;
+/**
+ * Gets a pipeline policy that sets http.agent
+ */
+export function agentPolicy(agent) {
+    return tspAgentPolicy(agent);
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/agentPolicy.js.map

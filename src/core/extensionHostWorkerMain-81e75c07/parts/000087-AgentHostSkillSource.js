@@ -1,0 +1,1685 @@
+AgentHostSkillSource = proto3.makeEnum("agent.v1.AgentHostSkillSource", [{
+    no: 0,
+    name: "AGENT_HOST_SKILL_SOURCE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_SKILL_SOURCE_USER",
+    localName: "USER"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_SKILL_SOURCE_WORKSPACE",
+    localName: "WORKSPACE"
+  }, {
+    no: 3,
+    name: "AGENT_HOST_SKILL_SOURCE_NESTED_WORKSPACE",
+    localName: "NESTED_WORKSPACE"
+  }, {
+    no: 4,
+    name: "AGENT_HOST_SKILL_SOURCE_TEAM",
+    localName: "TEAM"
+  }, {
+    no: 5,
+    name: "AGENT_HOST_SKILL_SOURCE_BUILT_IN",
+    localName: "BUILT_IN"
+  }, {
+    no: 6,
+    name: "AGENT_HOST_SKILL_SOURCE_PLUGIN",
+    localName: "PLUGIN"
+  }]),
+  AgentHostSendDelivery = proto3.makeEnum("agent.v1.AgentHostSendDelivery", [{
+    no: 0,
+    name: "AGENT_HOST_SEND_DELIVERY_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_SEND_DELIVERY_QUEUE",
+    localName: "QUEUE"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_SEND_DELIVERY_NOW",
+    localName: "NOW"
+  }, {
+    no: 3,
+    name: "AGENT_HOST_SEND_DELIVERY_STEERED",
+    localName: "STEERED"
+  }, {
+    no: 4,
+    name: "AGENT_HOST_SEND_DELIVERY_INTERRUPTED",
+    localName: "INTERRUPTED"
+  }]),
+  AgentHostApprovalBlockReason = proto3.makeEnum("agent.v1.AgentHostApprovalBlockReason", [{
+    no: 0,
+    name: "AGENT_HOST_APPROVAL_BLOCK_REASON_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_APPROVAL_BLOCK_REASON_OUT_OF_WORKSPACE",
+    localName: "OUT_OF_WORKSPACE"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_APPROVAL_BLOCK_REASON_PROTECTED_CONFIG",
+    localName: "PROTECTED_CONFIG"
+  }, {
+    no: 3,
+    name: "AGENT_HOST_APPROVAL_BLOCK_REASON_WORKSPACE_WRITE",
+    localName: "WORKSPACE_WRITE"
+  }]),
+  AgentHostApprovalHookSource = proto3.makeEnum("agent.v1.AgentHostApprovalHookSource", [{
+    no: 0,
+    name: "AGENT_HOST_APPROVAL_HOOK_SOURCE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_APPROVAL_HOOK_SOURCE_USER",
+    localName: "USER"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_APPROVAL_HOOK_SOURCE_PROJECT",
+    localName: "PROJECT"
+  }, {
+    no: 3,
+    name: "AGENT_HOST_APPROVAL_HOOK_SOURCE_ENTERPRISE",
+    localName: "ENTERPRISE"
+  }, {
+    no: 4,
+    name: "AGENT_HOST_APPROVAL_HOOK_SOURCE_TEAM",
+    localName: "TEAM"
+  }]),
+  AgentHostApprovalOperationType = proto3.makeEnum("agent.v1.AgentHostApprovalOperationType", [{
+    no: 0,
+    name: "AGENT_HOST_APPROVAL_OPERATION_TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_APPROVAL_OPERATION_TYPE_WRITE",
+    localName: "WRITE"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_APPROVAL_OPERATION_TYPE_READ",
+    localName: "READ"
+  }, {
+    no: 3,
+    name: "AGENT_HOST_APPROVAL_OPERATION_TYPE_SHELL",
+    localName: "SHELL"
+  }, {
+    no: 4,
+    name: "AGENT_HOST_APPROVAL_OPERATION_TYPE_DELETE",
+    localName: "DELETE"
+  }, {
+    no: 5,
+    name: "AGENT_HOST_APPROVAL_OPERATION_TYPE_MCP",
+    localName: "MCP"
+  }]),
+  AgentHostInteractionResponseStatus = proto3.makeEnum("agent.v1.AgentHostInteractionResponseStatus", [{
+    no: 0,
+    name: "AGENT_HOST_INTERACTION_RESPONSE_STATUS_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_INTERACTION_RESPONSE_STATUS_ACCEPTED",
+    localName: "ACCEPTED"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_INTERACTION_RESPONSE_STATUS_ALREADY_RESOLVED",
+    localName: "ALREADY_RESOLVED"
+  }, {
+    no: 3,
+    name: "AGENT_HOST_INTERACTION_RESPONSE_STATUS_NOT_FOUND",
+    localName: "NOT_FOUND"
+  }]),
+  AgentHostBackgroundWorkKind = proto3.makeEnum("agent.v1.AgentHostBackgroundWorkKind", [{
+    no: 0,
+    name: "AGENT_HOST_BACKGROUND_WORK_KIND_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_BACKGROUND_WORK_KIND_SHELL",
+    localName: "SHELL"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_BACKGROUND_WORK_KIND_SUBAGENT",
+    localName: "SUBAGENT"
+  }]),
+  AgentHostBackgroundWorkState = proto3.makeEnum("agent.v1.AgentHostBackgroundWorkState", [{
+    no: 0,
+    name: "AGENT_HOST_BACKGROUND_WORK_STATE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_BACKGROUND_WORK_STATE_RUNNING",
+    localName: "RUNNING"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_BACKGROUND_WORK_STATE_QUEUED",
+    localName: "QUEUED"
+  }]),
+  AgentHostShellLifecycleState = proto3.makeEnum("agent.v1.AgentHostShellLifecycleState", [{
+    no: 0,
+    name: "AGENT_HOST_SHELL_LIFECYCLE_STATE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_SHELL_LIFECYCLE_STATE_STARTING",
+    localName: "STARTING"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_SHELL_LIFECYCLE_STATE_RUNNING",
+    localName: "RUNNING"
+  }, {
+    no: 3,
+    name: "AGENT_HOST_SHELL_LIFECYCLE_STATE_EXITED",
+    localName: "EXITED"
+  }, {
+    no: 4,
+    name: "AGENT_HOST_SHELL_LIFECYCLE_STATE_ABORTED",
+    localName: "ABORTED"
+  }]),
+  AgentHostGatewayRequestOutcome = proto3.makeEnum("agent.v1.AgentHostGatewayRequestOutcome", [{
+    no: 0,
+    name: "AGENT_HOST_GATEWAY_REQUEST_OUTCOME_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_GATEWAY_REQUEST_OUTCOME_OK",
+    localName: "OK"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_GATEWAY_REQUEST_OUTCOME_HTTP_ERROR",
+    localName: "HTTP_ERROR"
+  }, {
+    no: 3,
+    name: "AGENT_HOST_GATEWAY_REQUEST_OUTCOME_ERROR",
+    localName: "ERROR"
+  }, {
+    no: 4,
+    name: "AGENT_HOST_GATEWAY_REQUEST_OUTCOME_ABORTED",
+    localName: "ABORTED"
+  }]),
+  AgentHostTurnOutcome = proto3.makeEnum("agent.v1.AgentHostTurnOutcome", [{
+    no: 0,
+    name: "AGENT_HOST_TURN_OUTCOME_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_TURN_OUTCOME_COMPLETED",
+    localName: "COMPLETED"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_TURN_OUTCOME_INTERRUPTED",
+    localName: "INTERRUPTED"
+  }, {
+    no: 3,
+    name: "AGENT_HOST_TURN_OUTCOME_FAILED",
+    localName: "FAILED"
+  }]),
+  AgentHostTurnInterruptInitiator = proto3.makeEnum("agent.v1.AgentHostTurnInterruptInitiator", [{
+    no: 0,
+    name: "AGENT_HOST_TURN_INTERRUPT_INITIATOR_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_TURN_INTERRUPT_INITIATOR_USER_STOP",
+    localName: "USER_STOP"
+  }, {
+    no: 2,
+    name: "AGENT_HOST_TURN_INTERRUPT_INITIATOR_FOLLOW_UP",
+    localName: "FOLLOW_UP"
+  }, {
+    no: 3,
+    name: "AGENT_HOST_TURN_INTERRUPT_INITIATOR_CLIENT_ERROR",
+    localName: "CLIENT_ERROR"
+  }, {
+    no: 4,
+    name: "AGENT_HOST_TURN_INTERRUPT_INITIATOR_HOST",
+    localName: "HOST"
+  }]),
+  AgentHostTurnStopReason = proto3.makeEnum("agent.v1.AgentHostTurnStopReason", [{
+    no: 0,
+    name: "AGENT_HOST_TURN_STOP_REASON_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "AGENT_HOST_TURN_STOP_REASON_MAX_STEPS_REACHED",
+    localName: "MAX_STEPS_REACHED"
+  }]),
+  CreateAgentHostSessionRequest = proto3.makeMessageType("agent.v1.CreateAgentHostSessionRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "initial_history",
+    kind: "message",
+    T: ConversationStateStructure,
+    opt: !0
+  }, {
+    no: 3,
+    name: "session_options",
+    kind: "message",
+    T: AgentHostSessionOptions,
+    opt: !0
+  }, {
+    no: 4,
+    name: "client_instance_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  AgentHostSessionOptions = proto3.makeMessageType("agent.v1.AgentHostSessionOptions", () => [{
+    no: 1,
+    name: "workspace_paths",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "worktree_main_path",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "is_glass_root",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 4,
+    name: "interaction_policy",
+    kind: "enum",
+    T: proto3.getEnumType(SubagentInteractionPolicy),
+    opt: !0
+  }, {
+    no: 5,
+    name: "owning_project",
+    kind: "message",
+    T: AgentHostOwningProject,
+    opt: !0
+  }, {
+    no: 6,
+    name: "local_subagent_limits",
+    kind: "message",
+    T: AgentHostLocalSubagentLimits,
+    opt: !0
+  }, {
+    no: 7,
+    name: "hosted_mcp_routing_enabled",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 8,
+    name: "hosted_mcp_local_grant_identifiers",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  AgentHostLocalSubagentLimits = proto3.makeMessageType("agent.v1.AgentHostLocalSubagentLimits", () => [{
+    no: 1,
+    name: "max_running",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }]),
+  AgentHostOwningProject = proto3.makeMessageType("agent.v1.AgentHostOwningProject", () => [{
+    no: 1,
+    name: "project_agent_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "project_name",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  CreateAgentHostSessionResponse = proto3.makeMessageType("agent.v1.CreateAgentHostSessionResponse", []),
+  ForkAgentHostSessionRequest = proto3.makeMessageType("agent.v1.ForkAgentHostSessionRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "through_turn_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "workspace",
+    kind: "message",
+    T: AgentHostWorkspace,
+    opt: !0
+  }]),
+  ForkAgentHostSessionResponse = proto3.makeMessageType("agent.v1.ForkAgentHostSessionResponse", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  ListAgentHostSessionsRequest = proto3.makeMessageType("agent.v1.ListAgentHostSessionsRequest", () => [{
+    no: 1,
+    name: "include_children",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 2,
+    name: "parent_session_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "limit",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }, {
+    no: 4,
+    name: "workspace_paths_filter",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 5,
+    name: "match_any_workspace_root",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 6,
+    name: "owner_client_instance_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 7,
+    name: "include_owner_unrooted_sessions",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }]),
+  ListAgentHostSessionsResponse = proto3.makeMessageType("agent.v1.ListAgentHostSessionsResponse", () => [{
+    no: 1,
+    name: "sessions",
+    kind: "message",
+    T: AgentHostSession,
+    repeated: !0
+  }]),
+  WatchAgentHostSessionsRequest = proto3.makeMessageType("agent.v1.WatchAgentHostSessionsRequest", () => [{
+    no: 1,
+    name: "workspace_paths_filter",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "match_any_workspace_root",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 3,
+    name: "owner_client_instance_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "include_owner_unrooted_sessions",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }]),
+  HasAgentHostSessionRequest = proto3.makeMessageType("agent.v1.HasAgentHostSessionRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  HasAgentHostSessionResponse = proto3.makeMessageType("agent.v1.HasAgentHostSessionResponse", () => [{
+    no: 1,
+    name: "exists",
+    kind: "scalar",
+    T: 8
+  }]),
+  SessionParent = proto3.makeMessageType("agent.v1.SessionParent", () => [{
+    no: 1,
+    name: "parent_session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "parent_tool_call_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "root_session_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  AgentHostSession = proto3.makeMessageType("agent.v1.AgentHostSession", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "status",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostSessionStatus)
+  }, {
+    no: 3,
+    name: "last_event_id",
+    kind: "scalar",
+    T: 4
+  }, {
+    no: 4,
+    name: "forked_from_session_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "parent",
+    kind: "message",
+    T: SessionParent,
+    opt: !0
+  }, {
+    no: 6,
+    name: "title",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 7,
+    name: "updated_at",
+    kind: "message",
+    T: Timestamp,
+    opt: !0
+  }, {
+    no: 8,
+    name: "model_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 11,
+    name: "running_turn_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 12,
+    name: "queued_turn_ids",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 13,
+    name: "workspace",
+    kind: "message",
+    T: AgentHostWorkspace,
+    opt: !0
+  }, {
+    no: 15,
+    name: "requested_model",
+    kind: "message",
+    T: AgentHostRequestedModel,
+    opt: !0
+  }]),
+  WatchAgentHostSessionsEvent = proto3.makeMessageType("agent.v1.WatchAgentHostSessionsEvent", () => [{
+    no: 1,
+    name: "snapshot",
+    kind: "message",
+    T: AgentHostSessionsSnapshot,
+    oneof: "event"
+  }, {
+    no: 2,
+    name: "added",
+    kind: "message",
+    T: AgentHostSessionAdded,
+    oneof: "event"
+  }, {
+    no: 3,
+    name: "updated",
+    kind: "message",
+    T: AgentHostSessionUpdated,
+    oneof: "event"
+  }, {
+    no: 4,
+    name: "deleted",
+    kind: "message",
+    T: AgentHostSessionDeleted,
+    oneof: "event"
+  }, {
+    no: 5,
+    name: "keepalive",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }]),
+  AgentHostSessionsSnapshot = proto3.makeMessageType("agent.v1.AgentHostSessionsSnapshot", () => [{
+    no: 1,
+    name: "sessions",
+    kind: "message",
+    T: AgentHostSession,
+    repeated: !0
+  }]),
+  AgentHostSessionAdded = proto3.makeMessageType("agent.v1.AgentHostSessionAdded", () => [{
+    no: 1,
+    name: "session",
+    kind: "message",
+    T: AgentHostSession
+  }]),
+  AgentHostSessionUpdated = proto3.makeMessageType("agent.v1.AgentHostSessionUpdated", () => [{
+    no: 1,
+    name: "session",
+    kind: "message",
+    T: AgentHostSession
+  }]),
+  AgentHostSessionDeleted = proto3.makeMessageType("agent.v1.AgentHostSessionDeleted", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  ListAgentHostWorkspacesRequest = proto3.makeMessageType("agent.v1.ListAgentHostWorkspacesRequest", []),
+  ListAgentHostWorkspacesResponse = proto3.makeMessageType("agent.v1.ListAgentHostWorkspacesResponse", () => [{
+    no: 1,
+    name: "workspaces",
+    kind: "message",
+    T: AgentHostWorkspace,
+    repeated: !0
+  }]),
+  AgentHostWorkspace = proto3.makeMessageType("agent.v1.AgentHostWorkspace", () => [{
+    no: 1,
+    name: "workspace_paths",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "worktree_main_path",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "display_path",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  ListAgentHostSkillsRequest = proto3.makeMessageType("agent.v1.ListAgentHostSkillsRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "workspace_paths",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "refresh",
+    kind: "scalar",
+    T: 8
+  }]),
+  ListAgentHostSkillsResponse = proto3.makeMessageType("agent.v1.ListAgentHostSkillsResponse", () => [{
+    no: 1,
+    name: "skills",
+    kind: "message",
+    T: AgentHostSkill,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "scan_errors",
+    kind: "message",
+    T: AgentHostSkillScanError,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "workspace_paths",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  AgentHostSkill = proto3.makeMessageType("agent.v1.AgentHostSkill", () => [{
+    no: 1,
+    name: "skill",
+    kind: "message",
+    T: AgentSkillMetadata
+  }, {
+    no: 2,
+    name: "qualified_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "is_default",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 4,
+    name: "source",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostSkillSource)
+  }]),
+  AgentHostSkillScanError = proto3.makeMessageType("agent.v1.AgentHostSkillScanError", () => [{
+    no: 1,
+    name: "path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }]),
+  ListAgentHostModelsRequest = proto3.makeMessageType("agent.v1.ListAgentHostModelsRequest", () => [{
+    no: 1,
+    name: "refresh",
+    kind: "scalar",
+    T: 8
+  }]),
+  ListAgentHostModelsResponse = proto3.makeMessageType("agent.v1.ListAgentHostModelsResponse", () => [{
+    no: 1,
+    name: "models",
+    kind: "message",
+    T: AgentHostModel,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "default_model_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  AgentHostModel = proto3.makeMessageType("agent.v1.AgentHostModel", () => [{
+    no: 1,
+    name: "model_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "display_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "context_token_limit",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }, {
+    no: 4,
+    name: "parameters",
+    kind: "message",
+    T: AgentHostModelParameter,
+    repeated: !0
+  }, {
+    no: 5,
+    name: "variants",
+    kind: "message",
+    T: AgentHostModelVariant,
+    repeated: !0
+  }, {
+    no: 6,
+    name: "max_mode_only",
+    kind: "scalar",
+    T: 8
+  }]),
+  AgentHostModelParameter = proto3.makeMessageType("agent.v1.AgentHostModelParameter", () => [{
+    no: 1,
+    name: "id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "display_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "is_cycleable",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 4,
+    name: "is_boolean",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 5,
+    name: "options",
+    kind: "message",
+    T: AgentHostModelParameterOption,
+    repeated: !0
+  }]),
+  AgentHostModelParameterOption = proto3.makeMessageType("agent.v1.AgentHostModelParameterOption", () => [{
+    no: 1,
+    name: "value",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "display_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "increases_model_cost",
+    kind: "scalar",
+    T: 8
+  }]),
+  AgentHostModelVariant = proto3.makeMessageType("agent.v1.AgentHostModelVariant", () => [{
+    no: 1,
+    name: "parameters",
+    kind: "message",
+    T: RequestedModel_ModelParameterValue,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "is_max_mode",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 3,
+    name: "is_default_non_max",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 4,
+    name: "is_default_max",
+    kind: "scalar",
+    T: 8
+  }]),
+  AgentHostRequestedModel = proto3.makeMessageType("agent.v1.AgentHostRequestedModel", () => [{
+    no: 1,
+    name: "model_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "max_mode",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 3,
+    name: "parameters",
+    kind: "message",
+    T: RequestedModel_ModelParameterValue,
+    repeated: !0
+  }]),
+  ResolveAgentHostModelRequest = proto3.makeMessageType("agent.v1.ResolveAgentHostModelRequest", () => [{
+    no: 1,
+    name: "model_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "current_parameters",
+    kind: "message",
+    T: RequestedModel_ModelParameterValue,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "changed_parameters",
+    kind: "message",
+    T: RequestedModel_ModelParameterValue,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "max_mode",
+    kind: "scalar",
+    T: 8
+  }]),
+  ResolveAgentHostModelResponse = proto3.makeMessageType("agent.v1.ResolveAgentHostModelResponse", () => [{
+    no: 1,
+    name: "requested_model",
+    kind: "message",
+    T: AgentHostRequestedModel
+  }, {
+    no: 2,
+    name: "unapplied_parameter_ids",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  SendAgentHostMessageRequest = proto3.makeMessageType("agent.v1.SendAgentHostMessageRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "model_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails2,
+    opt: !0
+  }, {
+    no: 5,
+    name: "turn_options",
+    kind: "message",
+    T: AgentHostTurnOptions,
+    opt: !0
+  }, {
+    no: 6,
+    name: "requested_model",
+    kind: "message",
+    T: RequestedModel,
+    opt: !0
+  }, {
+    no: 7,
+    name: "message_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 8,
+    name: "client_instance_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  SendAgentHostActionRequest = proto3.makeMessageType("agent.v1.SendAgentHostActionRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "action",
+    kind: "message",
+    T: ConversationAction
+  }, {
+    no: 3,
+    name: "model_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails2,
+    opt: !0
+  }, {
+    no: 5,
+    name: "turn_options",
+    kind: "message",
+    T: AgentHostTurnOptions,
+    opt: !0
+  }, {
+    no: 6,
+    name: "requested_model",
+    kind: "message",
+    T: RequestedModel,
+    opt: !0
+  }, {
+    no: 7,
+    name: "base_history",
+    kind: "message",
+    T: ConversationStateStructure,
+    opt: !0
+  }, {
+    no: 8,
+    name: "request_context_decoration",
+    kind: "message",
+    T: RequestContextDecoration,
+    opt: !0
+  }, {
+    no: 9,
+    name: "delivery",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostSendDelivery),
+    opt: !0
+  }, {
+    no: 10,
+    name: "replace_queued_turn_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 11,
+    name: "client_instance_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  RequestContextDecoration = proto3.makeMessageType("agent.v1.RequestContextDecoration", () => [{
+    no: 1,
+    name: "smart_mode_classifier_auto_mode_enabled",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 2,
+    name: "disabled_team_rules",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "admin_command_denylist",
+    kind: "message",
+    T: StringListOverlay,
+    opt: !0
+  }, {
+    no: 4,
+    name: "commit_attribution_message",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "pr_attribution_message",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "mounted_agent_stores",
+    kind: "message",
+    T: MountedAgentStoreListOverlay,
+    opt: !0
+  }, {
+    no: 7,
+    name: "web_search_enabled",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 8,
+    name: "web_fetch_enabled",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 9,
+    name: "read_lints_enabled",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 10,
+    name: "search_conversations_enabled",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 11,
+    name: "appended_rules",
+    kind: "message",
+    T: CursorRule2,
+    repeated: !0
+  }, {
+    no: 12,
+    name: "filtered_browser_mcp_provider_ids",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 13,
+    name: "git_repo_branch_ancestry",
+    kind: "message",
+    T: GitRepoBranchAncestry,
+    opt: !0
+  }, {
+    no: 14,
+    name: "admin_permissions_auto_run",
+    kind: "message",
+    T: PermissionsAutoRunInstructions,
+    opt: !0
+  }, {
+    no: 15,
+    name: "user_permissions_auto_run",
+    kind: "message",
+    T: PermissionsAutoRunInstructions,
+    opt: !0
+  }, {
+    no: 16,
+    name: "project_permissions_auto_run",
+    kind: "message",
+    T: PermissionsAutoRunInstructions,
+    opt: !0
+  }, {
+    no: 17,
+    name: "hooks_config",
+    kind: "message",
+    T: HooksConfigInfo,
+    opt: !0
+  }, {
+    no: 18,
+    name: "hooks_additional_context",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 19,
+    name: "debug_mode_config",
+    kind: "message",
+    T: DebugModeConfig,
+    opt: !0
+  }, {
+    no: 20,
+    name: "recently_added_plugin",
+    kind: "message",
+    T: RecentlyAddedPlugin,
+    opt: !0
+  }, {
+    no: 21,
+    name: "prefetch_file_uris",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 22,
+    name: "sandbox_enabled",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }]),
+  StringListOverlay = proto3.makeMessageType("agent.v1.StringListOverlay", () => [{
+    no: 1,
+    name: "values",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  MountedAgentStoreListOverlay = proto3.makeMessageType("agent.v1.MountedAgentStoreListOverlay", () => [{
+    no: 1,
+    name: "values",
+    kind: "message",
+    T: MountedAgentStore,
+    repeated: !0
+  }]),
+  GitRepoBranchAncestry = proto3.makeMessageType("agent.v1.GitRepoBranchAncestry", () => [{
+    no: 1,
+    name: "repo_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "current_branch",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "is_ancestor",
+    kind: "scalar",
+    T: 8
+  }]),
+  SendAgentHostMessageResponse = proto3.makeMessageType("agent.v1.SendAgentHostMessageResponse", () => [{
+    no: 1,
+    name: "turn_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "delivered_as",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostSendDelivery),
+    opt: !0
+  }]),
+  SendAgentHostActionResponse = proto3.makeMessageType("agent.v1.SendAgentHostActionResponse", () => [{
+    no: 1,
+    name: "turn_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "delivered_as",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostSendDelivery),
+    opt: !0
+  }]),
+  DeleteAgentHostSessionRequest = proto3.makeMessageType("agent.v1.DeleteAgentHostSessionRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  DeleteAgentHostSessionResponse = proto3.makeMessageType("agent.v1.DeleteAgentHostSessionResponse", []),
+  InterruptAgentHostTurnRequest = proto3.makeMessageType("agent.v1.InterruptAgentHostTurnRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "turn_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "reason",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "session_tree",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 5,
+    name: "initiated_by",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostTurnInterruptInitiator),
+    opt: !0
+  }]),
+  InterruptAgentHostTurnResponse = proto3.makeMessageType("agent.v1.InterruptAgentHostTurnResponse", () => [{
+    no: 1,
+    name: "interrupted",
+    kind: "scalar",
+    T: 8
+  }]),
+  CancelQueuedAgentHostTurnRequest = proto3.makeMessageType("agent.v1.CancelQueuedAgentHostTurnRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "turn_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "reason",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "initiated_by",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostTurnInterruptInitiator),
+    opt: !0
+  }]),
+  CancelQueuedAgentHostTurnResponse = proto3.makeMessageType("agent.v1.CancelQueuedAgentHostTurnResponse", () => [{
+    no: 1,
+    name: "cancelled",
+    kind: "scalar",
+    T: 8
+  }]),
+  ReorderQueuedAgentHostTurnsRequest = proto3.makeMessageType("agent.v1.ReorderQueuedAgentHostTurnsRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "turn_ids",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  ReorderQueuedAgentHostTurnsResponse = proto3.makeMessageType("agent.v1.ReorderQueuedAgentHostTurnsResponse", []),
+  EditQueuedAgentHostTurnRequest = proto3.makeMessageType("agent.v1.EditQueuedAgentHostTurnRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "turn_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "user_message",
+    kind: "message",
+    T: QueuedAgentHostUserMessageEdit,
+    oneof: "edit"
+  }, {
+    no: 4,
+    name: "shell_command",
+    kind: "message",
+    T: QueuedAgentHostShellCommandEdit,
+    oneof: "edit"
+  }]),
+  QueuedAgentHostUserMessageEdit = proto3.makeMessageType("agent.v1.QueuedAgentHostUserMessageEdit", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "images",
+    kind: "message",
+    T: QueuedAgentHostImages,
+    opt: !0
+  }]),
+  QueuedAgentHostImages = proto3.makeMessageType("agent.v1.QueuedAgentHostImages", () => [{
+    no: 1,
+    name: "images",
+    kind: "message",
+    T: SelectedImage,
+    repeated: !0
+  }]),
+  QueuedAgentHostShellCommandEdit = proto3.makeMessageType("agent.v1.QueuedAgentHostShellCommandEdit", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }]),
+  EditQueuedAgentHostTurnResponse = proto3.makeMessageType("agent.v1.EditQueuedAgentHostTurnResponse", () => [{
+    no: 1,
+    name: "edited",
+    kind: "scalar",
+    T: 8
+  }]),
+  AgentHostApprovalWriteDetails = proto3.makeMessageType("agent.v1.AgentHostApprovalWriteDetails", () => [{
+    no: 1,
+    name: "path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "reason",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "is_new_file",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 4,
+    name: "diff_string",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "before",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "after",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 7,
+    name: "block_reason",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostApprovalBlockReason),
+    opt: !0
+  }]),
+  AgentHostApprovalReadDetails = proto3.makeMessageType("agent.v1.AgentHostApprovalReadDetails", () => [{
+    no: 1,
+    name: "path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "reason",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  AgentHostApprovalShellDetails = proto3.makeMessageType("agent.v1.AgentHostApprovalShellDetails", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "timeout",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 4,
+    name: "reason",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "hook_source",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostApprovalHookSource),
+    opt: !0
+  }, {
+    no: 6,
+    name: "is_sandbox_available",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 7,
+    name: "is_sandbox_enabled",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 8,
+    name: "can_allowlist",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 9,
+    name: "not_allowed_commands",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 10,
+    name: "suggested_allowlist_entries",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 11,
+    name: "smart_mode_approval_reason",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 12,
+    name: "smart_mode_approval_request_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  AgentHostApprovalDeleteDetails = proto3.makeMessageType("agent.v1.AgentHostApprovalDeleteDetails", () => [{
+    no: 1,
+    name: "path",
+    kind: "scalar",
+    T: 9
+  }]),
+  AgentHostApprovalMcpDetails = proto3.makeMessageType("agent.v1.AgentHostApprovalMcpDetails", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "tool_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "provider_identifier",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "args",
+    kind: "map",
+    K: 9,
+    V: {
+      kind: "message",
+      T: Value
+    }
+  }, {
+    no: 5,
+    name: "source",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "reason",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 7,
+    name: "hook_source",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostApprovalHookSource),
+    opt: !0
+  }, {
+    no: 8,
+    name: "can_allowlist",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 9,
+    name: "smart_mode_approval_reason",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 10,
+    name: "smart_mode_approval_request_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  AgentHostApprovalOperation = proto3.makeMessageType("agent.v1.AgentHostApprovalOperation", () => [{
+    no: 1,
+    name: "type",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostApprovalOperationType)
+  }, {
+    no: 2,
+    name: "write",
+    kind: "message",
+    T: AgentHostApprovalWriteDetails,
+    oneof: "details"
+  }, {
+    no: 3,
+    name: "read",
+    kind: "message",
+    T: AgentHostApprovalReadDetails,
+    oneof: "details"
+  }, {
+    no: 4,
+    name: "shell",
+    kind: "message",
+    T: AgentHostApprovalShellDetails,
+    oneof: "details"
+  }, {
+    no: 5,
+    name: "delete",
+    kind: "message",
+    T: AgentHostApprovalDeleteDetails,
+    oneof: "details"
+  }, {
+    no: 6,
+    name: "mcp",
+    kind: "message",
+    T: AgentHostApprovalMcpDetails,
+    oneof: "details"
+  }]),
+  AgentHostApprovalRequest = proto3.makeMessageType("agent.v1.AgentHostApprovalRequest", () => [{
+    no: 1,
+    name: "tool_call_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "operation",
+    kind: "message",
+    T: AgentHostApprovalOperation
+  }, {
+    no: 3,
+    name: "offered_allowlist_entries",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  AgentHostApprovalResult = proto3.makeMessageType("agent.v1.AgentHostApprovalResult", () => [{
+    no: 1,
+    name: "approved",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 2,
+    name: "reason",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "allowlist_entries",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  McpElicitationRequest = proto3.makeMessageType("agent.v1.McpElicitationRequest", () => [{
+    no: 1,
+    name: "request_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "requested_schema_json",
+    kind: "scalar",
+    T: 9
+  }]),
+  McpElicitationResponse = proto3.makeMessageType("agent.v1.McpElicitationResponse", () => [{
+    no: 1,
+    name: "action",
+    kind: "enum",
+    T: proto3.getEnumType(McpElicitationResponse_Action)
+  }, {
+    no: 2,
+    name: "content",
+    kind: "message",
+    T: Struct
+  }]),
+  McpElicitationResponse_Action = proto3.makeEnum("agent.v1.McpElicitationResponse.Action", [{
+    no: 0,
+    name: "ACTION_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "ACTION_ACCEPT",
+    localName: "ACCEPT"
+  }, {
+    no: 2,
+    name: "ACTION_DECLINE",
+    localName: "DECLINE"
+  }, {
+    no: 3,
+    name: "ACTION_CANCEL",
+    localName: "CANCEL"
+  }]),
+  AgentHostMcpElicitationRequest = proto3.makeMessageType("agent.v1.AgentHostMcpElicitationRequest", () => [{
+    no: 1,
+    name: "server_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "tool_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "tool_call_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "elicitation",
+    kind: "message",
+    T: McpElicitationRequest
+  }]),
+  RespondToAgentHostInteractionRequest = proto3.makeMessageType("agent.v1.RespondToAgentHostInteractionRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "interaction_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "interaction_response",
+    kind: "message",
+    T: InteractionResponse,
+    oneof: "answer"
+  }, {
+    no: 4,
+    name: "exec_approval",
+    kind: "message",
+    T: AgentHostApprovalResult,
+    oneof: "answer"
+  }, {
+    no: 5,
+    name: "mcp_elicitation",
+    kind: "message",
+    T: McpElicitationResponse,
+    oneof: "answer"
+  }]),
+  RespondToAgentHostInteractionResponse = proto3.makeMessageType("agent.v1.RespondToAgentHostInteractionResponse", () => [{
+    no: 1,
+    name: "status",
+    kind: "enum",
+    T: proto3.getEnumType(AgentHostInteractionResponseStatus)
+  }]),
+  AgentHostPendingInteraction = proto3.makeMessageType("agent.v1.AgentHostPendingInteraction", () => [{
+    no: 1,
+    name: "interaction_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "turn_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "interaction_query",
+    kind: "message",
+    T: InteractionQuery,
+    oneof: "question"
+  }, {
+    no: 4,
+    name: "exec_approval",
+    kind: "message",
+    T: AgentHostApprovalRequest,
+    oneof: "question"
+  }, {
+    no: 5,
+    name: "mcp_elicitation",
+    kind: "message",
+    T: AgentHostMcpElicitationRequest,
+    oneof: "question"
+  }]),
+  WatchAgentHostSessionInteractionsRequest = proto3.makeMessageType("agent.v1.WatchAgentHostSessionInteractionsRequest", () => [{
+    no: 1,
+    name: "session_id",
+    kind: "scalar",
+    T: 9
+  }])

@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ms-vscode.js-debug/src/extension.js",
+  "entry": "src/extensions/extension-740becd2/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "a760ea4f13b323c9d005f85ff70ab919490f5c54e87ef31eccd4d65832c6657f",
+  "unitCount": 39,
+  "maxUnitBytes": 36863,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/extension-740becd2/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

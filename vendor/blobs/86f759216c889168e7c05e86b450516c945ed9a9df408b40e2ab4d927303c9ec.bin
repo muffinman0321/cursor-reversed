@@ -1,0 +1,4 @@
+import { WebSocketSubject } from './WebSocketSubject.js';
+export function webSocket(urlConfigOrSource) {
+    return new WebSocketSubject(urlConfigOrSource);
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/observable/dom/webSocket.js.map

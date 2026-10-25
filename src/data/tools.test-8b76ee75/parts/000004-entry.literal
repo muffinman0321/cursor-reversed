@@ -1,0 +1,726 @@
+			}),
+			"steps.1.tool:"
+		);
+		await expectInvalidArguments(
+			callTool("computer_batch", { steps: [{ tool: "computer_batch", args: { steps: [] } }] }),
+			"steps.0.tool:"
+		);
+		// The lone tool's advertised keys and schema judge the step's args,
+		// worded as the lone tool would word it, at the step's index.
+		await expectInvalidArguments(
+			callTool("computer_batch", { steps: [click(1, 1), { tool: "computer_click", args: { x: 1, y: 2, foo: 3 } }] }),
+			'steps[1] (computer_click): unknown argument "foo"; the arguments of computer_click are "x", "y", "button", "count", "zoom_id".'
+		);
+		await expectInvalidArguments(
+			callTool("computer_batch", { steps: [{ tool: "computer_click", args: { x: 1 } }] }),
+			"steps[0] (computer_click): y:"
+		);
+		await expectInvalidArguments(
+			callTool("computer_batch", { steps: [{ tool: "computer_key", args: { key: "" } }] }),
+			"steps[0] (computer_key): key:"
+		);
+		await expectInvalidArguments(
+			callTool("computer_batch", { steps: [click(1, 1)], allow_destructive: "yes" }),
+			"allow_destructive:"
+		);
+		await expectInvalidArguments(
+			callTool("computer_batch", { steps: [{ tool: "computer_click", args: { x: 1, y: 1 }, expect_change: "yes" }] }),
+			"steps.0.expect_change:"
+		);
+		await expectInvalidArguments(
+			callTool("computer_batch", { steps: [click(1, 1)], extra: true }),
+			'unknown argument "extra"'
+		);
+		expect(sidecar.batch).not.toHaveBeenCalled();
+	});
+
+	// A sidecar refusal — a destructive key without the flag, a step whose
+	// coordinate the cached geometry cannot place — reaches the model with
+	// its code and next step, like any other refusal.
+	it("returns the sidecar's refusal as a structured result", async () => {
+		const tools = await loadAsWin32();
+		// The reloaded Windows module classifies refusals with its own copy of
+		// the error class, so the sidecar it is given has to throw that one.
+		const { ComputerUseRefusalError: WindowsRefusalError } = await import("../backends/types");
+		const sidecar = batchSidecar();
+		sidecar.batch.mockRejectedValue(
+			new WindowsRefusalError({
+				code: "invalid_arguments",
+				message:
+					"steps[1] presses `Ctrl+W`, which deletes, cuts, closes or locks; a batch runs it without a look in between, so pass allow_destructive: true to confirm, or press it as a lone computer_use_press_key.",
+				escalation: {
+					recommended: "retry",
+					reason: "Nothing was actuated. Correct the argument the message names and call again.",
+				},
+			})
+		);
+		const { callTool } = windowsToolset(tools, sidecar);
+
+		const result = await callTool("computer_batch", { steps: [click(1, 1), key("ctrl+w")] });
+		expect(result.isError).toBe(true);
+		expect(result.structuredContent).toMatchObject({
+			code: "invalid_arguments",
+			escalation: { recommended: "retry" },
+		});
+		const text = result.content[0];
+		expect(text.type === "text" ? text.text : "").toContain("steps[1] presses `Ctrl+W`");
+	});
+
+	// The gate is read at each call as it is at each listing, so the batch
+	// runs when and only when it is listed. With the gate off — or unreadable
+	// — a call by name gets what a build without the batch gives it: the
+	// unknown-tool refusal, byte for byte apart from the name, before any
+	// lease is taken and without the sidecar hearing of it. A toolset never
+	// handed the gate is off.
+	it("with the gate off, a call by name is the unknown tool it is on a build without the batch", async () => {
+		const tools = await loadAsWin32();
+		const sidecar = batchSidecar();
+		const gate = vi.fn<() => Promise<boolean>>().mockResolvedValue(false);
+		const { callTool } = windowsToolset(tools, sidecar, gate);
+		const plan = { steps: [click(1, 1), key("Return")] };
+
+		const off = await callTool("computer_batch", plan);
+		const neverExisted = await callTool("computer_fly", plan);
+		expect(gate).toHaveBeenCalledTimes(1);
+		expect(off.isError).toBe(true);
+		expect(off.structuredContent).toMatchObject({
+			code: "unknown_tool",
+			escalation: { recommended: "use_different_tool" },
+		});
+		expect(JSON.stringify(off)).toBe(
+			JSON.stringify(neverExisted).replaceAll("computer_fly", "computer_batch")
+		);
+		expect(sidecar.batch).not.toHaveBeenCalled();
+		expect(sidecar.startControl).not.toHaveBeenCalled();
+
+		// The gate turned on: the same call runs, and takes the lease as an input action.
+		gate.mockResolvedValue(true);
+		const on = await callTool("computer_batch", plan);
+		expect(gate).toHaveBeenCalledTimes(2);
+		expect(on.isError).toBeUndefined();
+		expect(sidecar.batch).toHaveBeenCalledTimes(1);
+		expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+
+		// A read that fails is off, as it is for the listing.
+		gate.mockRejectedValue(new Error("statsig unavailable"));
+		const unreadable = await callTool("computer_batch", plan);
+		expect(JSON.stringify(unreadable)).toBe(JSON.stringify(off));
+		expect(sidecar.batch).toHaveBeenCalledTimes(1);
+
+		// The lone tools never ask the gate.
+		await callTool("computer_click", { x: 1, y: 1 });
+		expect(gate).toHaveBeenCalledTimes(3);
+		expect(sidecar.click).toHaveBeenCalledTimes(1);
+
+		// Not handed the gate at all: off.
+		const ungated = batchSidecar();
+		const withoutGate = await new tools.ComputerUseMcpToolset(ungated).callTool(
+			createContext(),
+			"computer_batch",
+			plan
+		);
+		expect(JSON.stringify(withoutGate)).toBe(JSON.stringify(off));
+		expect(ungated.batch).not.toHaveBeenCalled();
+		expect(ungated.startControl).not.toHaveBeenCalled();
+	});
+
+	it("is an unknown tool on macOS", async () => {
+		const sidecar = mockSidecar();
+		const { callTool } = toolset(sidecar);
+		await expect(callTool("computer_batch", { steps: [click(1, 1)] })).rejects.toThrow(
+			"Unknown computer-use tool: computer_batch"
+		);
+		expect(sidecar.click).not.toHaveBeenCalled();
+	});
+});
+
+// The canvas has to be per-platform in every direction, or a shared consumer
+// silently validates one platform's frame against another's bounds.
+describe("canvas selection", () => {
+	it("gives Windows the raised canvas and leaves the others alone", () => {
+		expect(computerUseCanvasForPlatform("win32")).toEqual({
+			width: 1456,
+			height: 840,
+		});
+		for (const platform of ["darwin", "linux"]) {
+			expect(computerUseCanvasForPlatform(platform)).toEqual({
+				width: 1280,
+				height: 800,
+			});
+		}
+	});
+
+	// The transport cap re-encodes anything it considers oversized, which would
+	// move every pixel out from under the coordinates the model was given.
+	it("lets every platform canvas through the webp transport untouched", () => {
+		for (const canvas of COMPUTER_USE_CANVASES) {
+			expect(
+				WEBP_PASSTHROUGH_DIMENSIONS.some(
+					d => d.width === canvas.width && d.height === canvas.height
+				)
+			).toBe(true);
+		}
+	});
+});
+
+describe("the turn's remote-control lease", () => {
+	/** The Windows toolset: the lease is the toolset's to take and release. */
+	function leased(sidecar: ComputerUseBackend): ComputerUseMcpToolset {
+		return new ComputerUseMcpToolset(sidecar, {
+			companionDefault: false,
+			turnLease: true,
+		});
+	}
+
+	/**
+	 * A call's identity is its leaf conversation: a subagent's own id, the
+	 * root's own for the root. The turn-end notice names that same id.
+	 */
+	function conversation(id: string): Context {
+		return createContext().with(conversationIdKey, id);
+	}
+
+	/** Resolve every continuation queued so far, without advancing timers. */
+	const settle = (): Promise<void> => new Promise(resolve => setImmediate(resolve));
+
+	it("takes control on the turn's first input action, once, and not for a screenshot", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		const ctx = conversation("c1");
+
+		await instance.callTool(ctx, "computer_screenshot", {});
+		expect(sidecar.startControl).not.toHaveBeenCalled();
+
+		await instance.callTool(ctx, "computer_click", { x: 10, y: 10 });
+		await instance.callTool(ctx, "computer_type", { text: "hi" });
+		await instance.callTool(ctx, "computer_key", { key: "Return" });
+		expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+		// The start goes out before the action it enables.
+		expect(sidecar.startControl.mock.invocationCallOrder[0]).toBeLessThan(
+			sidecar.click.mock.invocationCallOrder[0]
+		);
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+	});
+
+	it("releases when the turn that acted ends, once, and the next turn starts afresh", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+
+		await instance.callTool(conversation("c1"), "computer_click", { x: 1, y: 1 });
+		// Another composer's turn ending is not this lease's business.
+		await instance.onTurnEnded(createContext(), "someone-else");
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+		// A second notice for the same turn has nothing left to release.
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+
+		// The next turn takes control again and its end releases again.
+		await instance.callTool(conversation("c2"), "computer_move", { x: 5, y: 5 });
+		expect(sidecar.startControl).toHaveBeenCalledTimes(2);
+		await instance.onTurnEnded(createContext(), "c2");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(2);
+	});
+
+	it("a turn that never touched the desktop releases nothing", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		await instance.callTool(conversation("c1"), "computer_screenshot", {});
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+	});
+
+	it("a subagent's share is the subagent's: the parent's turn ending leaves it the desktop", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		await instance.callTool(conversation("sub"), "computer_click", { x: 1, y: 1 });
+		// A background subagent outlives the parent's turn.
+		await instance.onTurnEnded(createContext(), "parent");
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+		await instance.onTurnEnded(createContext(), "sub");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+	});
+
+	it("the lease follows the last conversation to act; the one before it ending releases nothing", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		// The parent acts first; a background subagent then acts under the
+		// same session, so there is one start.
+		await instance.callTool(conversation("parent"), "computer_click", { x: 1, y: 1 });
+		await instance.callTool(conversation("sub"), "computer_click", { x: 2, y: 2 });
+		expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+
+		// The parent's turn ends while the subagent is still driving.
+		await instance.onTurnEnded(createContext(), "parent");
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+		await instance.callTool(conversation("sub"), "computer_type", { text: "x" });
+		expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+		await instance.onTurnEnded(createContext(), "sub");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+
+		// The other way round: the subagent acts, the parent drives on after
+		// it, and the parent's end is what releases.
+		await instance.callTool(conversation("sub"), "computer_click", { x: 3, y: 3 });
+		await instance.callTool(conversation("parent"), "computer_click", { x: 4, y: 4 });
+		expect(sidecar.startControl).toHaveBeenCalledTimes(2);
+		await instance.onTurnEnded(createContext(), "sub");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+		await instance.onTurnEnded(createContext(), "parent");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(2);
+	});
+
+	it("a conversation whose turn end is never reported cannot hold the lease against the next turn", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		// A turn that did not run through the composer acts and is never
+		// reported over; the next turn to act owns the lease outright.
+		await instance.callTool(conversation("unreported"), "computer_click", { x: 1, y: 1 });
+		await instance.callTool(conversation("c1"), "computer_click", { x: 2, y: 2 });
+		expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+	});
+
+	it("a share taken by a call with no conversation id is released by any turn end", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		await instance.callTool(createContext(), "computer_click", { x: 1, y: 1 });
+		await instance.onTurnEnded(createContext(), "whoever");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+	});
+
+	it("a turn end reported before a newer turn's input leaves the lease to that turn", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		const ctx = conversation("c1");
+		let finishClick: (result: SidecarToolResult) => void = () => undefined;
+		sidecar.click.mockImplementationOnce(
+			() => new Promise<SidecarToolResult>(resolve => { finishClick = resolve; })
+		);
+
+		// Turn 1's click is still finishing when the user's next message
+		// supersedes the turn; its end is reported while the click is in flight.
+		const oldClick = instance.callTool(ctx, "computer_click", { x: 1, y: 1 });
+		await vi.waitFor(() => expect(sidecar.click).toHaveBeenCalled());
+		const ended = instance.onTurnEnded(createContext(), "c1");
+		// Turn 2 of the same conversation acts before that notice is processed.
+		await instance.callTool(ctx, "computer_move", { x: 3, y: 3 });
+		finishClick(ACTION_RESULT);
+		await oldClick;
+		await ended;
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+		expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+
+		// Turn 2's own end releases.
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+	});
+
+	it("the model's own start joins the lease instead of opening a second session", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		const ctx = conversation("c1");
+		await instance.callTool(ctx, "computer_click", { x: 1, y: 1 });
+		const result = await instance.callTool(ctx, "computer_start_control", {});
+		expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+		expect(result.content[0]).toEqual({ type: "text", text: "Remote control is ready." });
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+	});
+
+	it("does not start again after the model's own start, and the turn end releases what it took", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		const ctx = conversation("c1");
+		await instance.callTool(ctx, "computer_start_control", {});
+		await instance.callTool(ctx, "computer_click", { x: 1, y: 1 });
+		expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+	});
+
+	it("after the model's own release the turn end releases nothing, and the next action starts afresh", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		const ctx = conversation("c1");
+		await instance.callTool(ctx, "computer_click", { x: 1, y: 1 });
+		const released = await instance.callTool(ctx, "computer_release_control", {});
+		expect(released.content[0]).toEqual({ type: "text", text: "Released remote control." });
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+
+		// The model acted again after letting go: a new session, and the
+		// turn's end releases that one.
+		await instance.callTool(ctx, "computer_click", { x: 2, y: 2 });
+		expect(sidecar.startControl).toHaveBeenCalledTimes(2);
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(2);
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(2);
+	});
+
+	it("waits for the action in flight before releasing, so an aborted action still finishes first", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		const ctx = conversation("c1");
+		let finishClick: (result: SidecarToolResult) => void = () => undefined;
+		sidecar.click.mockImplementationOnce(
+			() => new Promise<SidecarToolResult>(resolve => { finishClick = resolve; })
+		);
+
+		const click = instance.callTool(ctx, "computer_click", { x: 1, y: 1 });
+		await vi.waitFor(() => expect(sidecar.click).toHaveBeenCalled());
+		const ended = instance.onTurnEnded(createContext(), "c1");
+		await settle();
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+
+		finishClick(ACTION_RESULT);
+		await click;
+		await ended;
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+		expect(sidecar.releaseControl.mock.invocationCallOrder[0]).toBeGreaterThan(
+			sidecar.click.mock.invocationCallOrder[0]
+		);
+	});
+
+	it("does not wait for a call that is not an action, so a stopped computer_wait does not hold the presence up", async () => {
+		const sidecar = mockSidecar();
+		let finishWait: () => void = () => undefined;
+		const instance = new ComputerUseMcpToolset(sidecar, {
+			companionDefault: false,
+			turnLease: true,
+			delay: () => new Promise<void>(resolve => { finishWait = resolve; }),
+		});
+		const ctx = conversation("c1");
+		await instance.callTool(ctx, "computer_click", { x: 1, y: 1 });
+
+		// The user stops the turn 30 s into a computer_wait: the release goes
+		// out now, not when the wait's screenshot comes back.
+		const wait = instance.callTool(ctx, "computer_wait", { ms: 30_000 });
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+		expect(sidecar.screenshot).not.toHaveBeenCalled();
+
+		finishWait();
+		await wait;
+		expect(sidecar.screenshot).toHaveBeenCalledTimes(1);
+		expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+	});
+
+	it("a turn end during the first action's control/start still releases once the start returns", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		const ctx = conversation("c1");
+		let finishStart: () => void = () => undefined;
+		sidecar.startControl.mockImplementationOnce(
+			() => new Promise<void>(resolve => { finishStart = resolve; })
+		);
+
+		const click = instance.callTool(ctx, "computer_click", { x: 1, y: 1 });
+		await vi.waitFor(() => expect(sidecar.startControl).toHaveBeenCalled());
+		// The user stops the turn while control is still being taken.
+		const ended = instance.onTurnEnded(createContext(), "c1");
+		await settle();
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+
+		finishStart();
+		await click;
+		await ended;
+		expect(sidecar.click).toHaveBeenCalledTimes(1);
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+	});
+
+	it("overlapping first actions share one control/start, and a turn end waits for all of them", async () => {
+		const sidecar = mockSidecar();
+		const instance = leased(sidecar);
+		const ctx = conversation("c1");
+		let finishStart: () => void = () => undefined;
+		sidecar.startControl.mockImplementationOnce(
+			() => new Promise<void>(resolve => { finishStart = resolve; })
+		);
+		let finishMove: (result: SidecarToolResult) => void = () => undefined;
+		sidecar.move.mockImplementationOnce(
+			() => new Promise<SidecarToolResult>(resolve => { finishMove = resolve; })
+		);
+
+		const click = instance.callTool(ctx, "computer_click", { x: 1, y: 1 });
+		const move = instance.callTool(ctx, "computer_move", { x: 2, y: 2 });
+		await vi.waitFor(() => expect(sidecar.startControl).toHaveBeenCalled());
+		finishStart();
+		await click;
+		expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+
+		// The move is still on the wire when the turn ends: no release yet.
+		const ended = instance.onTurnEnded(createContext(), "c1");
+		await settle();
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+		finishMove(ACTION_RESULT);
+		await move;
+		await ended;
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+		expect(sidecar.releaseControl.mock.invocationCallOrder[0]).toBeGreaterThan(
+			sidecar.move.mock.invocationCallOrder[0]
+		);
+	});
+
+	it("a failed control/start is the action's failure, leaves no lease, and the next action tries again", async () => {
+		const sidecar = mockSidecar();
+		sidecar.startControl.mockRejectedValueOnce(new Error("sidecar down"));
+		const instance = leased(sidecar);
+		const ctx = conversation("c1");
+		await expect(instance.callTool(ctx, "computer_click", { x: 1, y: 1 })).rejects.toThrow("sidecar down");
+		expect(sidecar.click).not.toHaveBeenCalled();
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+
+		await instance.callTool(ctx, "computer_click", { x: 1, y: 1 });
+		expect(sidecar.startControl).toHaveBeenCalledTimes(2);
+		expect(sidecar.click).toHaveBeenCalledTimes(1);
+	});
+
+	it("a refused control/start reaches the model as the refusal, like a refused action", async () => {
+		const sidecar = mockSidecar();
+		sidecar.startControl.mockRejectedValueOnce(
+			new ComputerUseRefusalError({
+				code: "sidecar_unavailable",
+				message: "The helper could not be started.",
+				escalation: { recommended: "ask_user", reason: "Nothing was actuated." },
+			})
+		);
+		const instance = leased(sidecar);
+		const result = await instance.callTool(conversation("c1"), "computer_click", { x: 1, y: 1 });
+		expect(result.isError).toBe(true);
+		expect(result.structuredContent).toMatchObject({ code: "sidecar_unavailable" });
+		expect(sidecar.click).not.toHaveBeenCalled();
+	});
+
+	it("a failed action keeps the lease releasable", async () => {
+		const sidecar = mockSidecar();
+		sidecar.click.mockRejectedValueOnce(new Error("boom"));
+		const instance = leased(sidecar);
+		const ctx = conversation("c1");
+		await expect(instance.callTool(ctx, "computer_click", { x: 1, y: 1 })).rejects.toThrow("boom");
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+	});
+
+	it("a release the sidecar refuses still forgets the lease, so the next turn starts afresh", async () => {
+		const sidecar = mockSidecar();
+		sidecar.releaseControl.mockRejectedValueOnce(new Error("pipe closed"));
+		const instance = leased(sidecar);
+		await instance.callTool(conversation("c1"), "computer_click", { x: 1, y: 1 });
+		await expect(instance.onTurnEnded(createContext(), "c1")).rejects.toThrow("pipe closed");
+		await instance.callTool(conversation("c2"), "computer_click", { x: 1, y: 1 });
+		expect(sidecar.startControl).toHaveBeenCalledTimes(2);
+	});
+
+	it("dispose forgets the lease", async () => {
+		const sidecar = mockSidecar();
+		const dispose = vi.fn<NonNullable<ComputerUseBackend["dispose"]>>().mockResolvedValue(undefined);
+		const instance = leased({ ...sidecar, dispose });
+		await instance.callTool(conversation("c1"), "computer_click", { x: 1, y: 1 });
+		await instance.dispose(createContext());
+		expect(dispose).toHaveBeenCalledTimes(1);
+		await instance.onTurnEnded(createContext(), "c1");
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+	});
+
+	it("is on by default where the Windows sidecar is, and off by default on macOS", async () => {
+		// This file's module is the macOS toolset; the Windows one is loaded
+		// afresh. A context without a conversation id, since the reloaded
+		// module's context key is not this file's.
+		const realPlatform = process.platform;
+		Object.defineProperty(process, "platform", { value: "win32" });
+		vi.resetModules();
+		try {
+			const windows = await import("./tools");
+			const sidecar = mockSidecar();
+			const instance = new windows.ComputerUseMcpToolset(sidecar);
+			await instance.callTool(createContext(), "computer_click", { x: 1, y: 1 });
+			expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+			await instance.onTurnEnded(createContext(), "c1");
+			expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+		} finally {
+			Object.defineProperty(process, "platform", { value: realPlatform });
+			vi.resetModules();
+		}
+
+		const sidecar = mockSidecar();
+		const mac = new ComputerUseMcpToolset(sidecar, { companionDefault: false });
+		await mac.callTool(createContext(), "computer_click", { x: 1, y: 1 });
+		expect(sidecar.startControl).not.toHaveBeenCalled();
+	});
+
+	describe("without turnLease (macOS), the toolset is as it was", () => {
+		it.each([
+			["remote", { companionDefault: false }],
+			["companion", { companionDefault: true }],
+		])("in %s mode: inputs never take control, the control tools are the model's, a turn end is nothing", async (_mode, options) => {
+			const sidecar = mockSidecar();
+			const instance = new ComputerUseMcpToolset(sidecar, options);
+			const ctx = conversation("c1");
+
+			await instance.callTool(ctx, "computer_move", { x: 1, y: 1 });
+			expect(sidecar.startControl).not.toHaveBeenCalled();
+
+			const started = await instance.callTool(ctx, "computer_start_control", {});
+			expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+			expect(started.content[0]).toEqual({ type: "text", text: "Remote control is ready." });
+			// The model's second start reaches the sidecar too: the toolset
+			// tracks nothing on its behalf.
+			await instance.callTool(ctx, "computer_start_control", {});
+			expect(sidecar.startControl).toHaveBeenCalledTimes(2);
+
+			await instance.onTurnEnded(createContext(), "c1");
+			expect(sidecar.releaseControl).not.toHaveBeenCalled();
+
+			const released = await instance.callTool(ctx, "computer_release_control", {});
+			expect(sidecar.releaseControl).toHaveBeenCalledTimes(1);
+			expect(released.content[0]).toEqual({ type: "text", text: "Released remote control." });
+		});
+	});
+});
+
+// Windows computer_wait asks only "did anything change during the wait?": the
+// sidecar returns the frame when the screen changed and a text-only note when
+// it did not, so a no-op wait costs neither the encode nor the image tokens and
+// the model stays on its last screenshot. The macOS remote wait (in the
+// dispatch describe above) still captures a fresh screenshot every time.
+describe("computer_wait frame-on-demand on Windows", () => {
+	async function loadAsWin32(): Promise<typeof ToolsModule> {
+		const realPlatform = process.platform;
+		Object.defineProperty(process, "platform", { value: "win32" });
+		vi.resetModules();
+		try {
+			return await import("./tools");
+		} finally {
+			Object.defineProperty(process, "platform", { value: realPlatform });
+		}
+	}
+
+	it("returns text only when the sidecar reports no change, and takes no plain screenshot", async () => {
+		const tools = await loadAsWin32();
+		const sidecar = mockSidecar();
+		sidecar.screenshotAfterWait = vi
+			.fn<NonNullable<ComputerUseBackend["screenshotAfterWait"]>>()
+			.mockResolvedValue({
+				message: "No visible change since the last screenshot; it is still current.",
+				isError: false,
+			});
+		const waits: number[] = [];
+		const instance = new tools.ComputerUseMcpToolset(sidecar, {
+			delay: async ms => {
+				waits.push(ms);
+			},
+		});
+
+		const result = await instance.callTool(createContext(), "computer_wait", {
+			ms: 1500,
+		});
+
+		expect(waits).toEqual([1500]);
+		expect(sidecar.screenshotAfterWait).toHaveBeenCalledOnce();
+		expect(sidecar.screenshot).not.toHaveBeenCalled();
+		expect(result.content).toEqual([
+			{ type: "text", text: "Waited 1500ms." },
+			{
+				type: "text",
+				text: "No visible change since the last screenshot; it is still current.",
+			},
+		]);
+		// No image: the model's previous screenshot still stands.
+		expect(result.content.some(part => part.type === "image")).toBe(false);
+	});
+
+	it("returns the frame when the sidecar reports a change", async () => {
+		const tools = await loadAsWin32();
+		const sidecar = mockSidecar();
+		sidecar.screenshotAfterWait = vi
+			.fn<NonNullable<ComputerUseBackend["screenshotAfterWait"]>>()
+			.mockResolvedValue(ACTION_RESULT);
+		const instance = new tools.ComputerUseMcpToolset(sidecar, {
+			delay: async () => { },
+		});
+
+		const result = await instance.callTool(createContext(), "computer_wait", {
+			ms: 1000,
+		});
+
+		expect(sidecar.screenshotAfterWait).toHaveBeenCalledOnce();
+		expect(result.content).toEqual([
+			{ type: "text", text: "Waited 1000ms." },
+			{ type: "text", text: "Performed the action." },
+			{ type: "image", data: "webp:after-bytes", mimeType: "image/webp" },
+		]);
+	});
+});
+
+// `computer_attempt` exists only on the macOS companion path and only for a
+// toolset handed a decider; like the batch it is listed and runnable only while
+// its gate is on, read at each listing and at each call.
+describe("computer_attempt", () => {
+	const TREE = [
+		'OK tool=computer_use_app_state message="Snapshot."',
+		'[1] AXWindow name="TextEdit"',
+		' [2] AXTextArea value="hello" settable',
+	].join("\n");
+	const DONE = {
+		kind: { label: "none", probabilities: { none: 0.9 } },
+		item: { label: "none", probabilities: { none: 1 } },
+		key: { label: "none", probabilities: { none: 1 } },
+		present: 0.1,
+		goalReached: 0.95,
+		unreachable: 0.02,
+	};
+
+	function attemptToolset(enabled: () => Promise<boolean>) {
+		const sidecar = mockSidecar();
+		sidecar.callCompanion.mockResolvedValue({
+			message: TREE,
+			isError: false,
+			structuredContent: { snapshotID: "snap-1" },
+		} as SidecarToolResult);
+		const decide = vi.fn().mockResolvedValue(DONE);
+		const ctx = createContext();
+		const instance = new ComputerUseMcpToolset(sidecar, { attempt: { decide, enabled } });
+		return { sidecar, decide, ctx, callTool: (name: string, args: Record<string, unknown>) => instance.callTool(ctx, name, args) };
+	}
+
+	it("is listed only when the caller's gate read says so", () => {
+		expect(COMPUTER_USE_MCP_TOOLS.map(tool => tool.name)).not.toContain("computer_attempt");
+		expect(computerUseMcpTools({ attempt: true }).map(tool => tool.name)).toContain("computer_attempt");
+		expect(computerUseMcpTools({ attempt: true, companionDefault: false }).map(tool => tool.name)).not.toContain("computer_attempt");
+	});
+
+	it("with the gate off, a call by name is an unknown tool and nothing is asked", async () => {
+		const gate = vi.fn<() => Promise<boolean>>().mockResolvedValue(false);
+		const { callTool, decide, sidecar } = attemptToolset(gate);
+		const args = { target: APP_TARGET, step: "check the text", expect: "the document says hello" };
+
+		await expect(callTool("computer_attempt", args)).rejects.toThrow("Unknown computer-use tool: computer_attempt");
+		expect(decide).not.toHaveBeenCalled();
+		expect(sidecar.callCompanion).not.toHaveBeenCalled();
+
+		gate.mockRejectedValue(new Error("statsig unavailable"));
+		await expect(callTool("computer_attempt", args)).rejects.toThrow("Unknown computer-use tool: computer_attempt");
+
+		gate.mockResolvedValue(true);
+		const on = await callTool("computer_attempt", args);
+		expect(on.isError).toBeUndefined();
+		expect(on.content[0]).toMatchObject({ type: "text", text: expect.stringMatching(/^OK attempt: 1\/1 steps done/) });
+		expect(on.structuredContent).toMatchObject({ code: "attempt", attempt: { steps: [{ status: "done", expect: "the document says hello" }] } });
+		expect(decide).toHaveBeenCalledWith(
+			expect.objectContaining({ goal: "check the text", expect: "the document says hello", iteration: 1 }),
+			expect.any(AbortSignal)
+		);
+		expect(sidecar.callCompanion).toHaveBeenCalledWith(expect.anything(), "computer_use_app_state", { pid: 42, target_id: "target-42" });
+	});
+
+	it("is not registered for a toolset without a decider", async () => {
+		const { callTool } = toolset(mockSidecar());
+		await expect(callTool("computer_attempt", { target: APP_TARGET, step: "s" })).rejects.toThrow(
+			"Unknown computer-use tool: computer_attempt"
+		);
+	});
+});

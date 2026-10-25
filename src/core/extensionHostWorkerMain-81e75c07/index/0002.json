@@ -1,0 +1,554 @@
+[
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000202-AnthropicCacheCreationUsage.js",
+    "bytes": 36731,
+    "kind": "shared-scope-code",
+    "original_start": 5987585,
+    "original_end": 6024316,
+    "hint": "AnthropicCacheCreationUsage"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000203-RetryRelayBackfillRequest.js",
+    "bytes": 36333,
+    "kind": "shared-scope-code",
+    "original_start": 6024320,
+    "original_end": 6060653,
+    "hint": "RetryRelayBackfillRequest"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000204-PendingControllerApproval.js",
+    "bytes": 36826,
+    "kind": "shared-scope-code",
+    "original_start": 6060657,
+    "original_end": 6097483,
+    "hint": "PendingControllerApproval"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000205-DeploymentInfo.js",
+    "bytes": 36729,
+    "kind": "shared-scope-code",
+    "original_start": 6097487,
+    "original_end": 6134216,
+    "hint": "DeploymentInfo"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000206-NewRepoFlowInstallPluginAction.js",
+    "bytes": 36539,
+    "kind": "shared-scope-code",
+    "original_start": 6134220,
+    "original_end": 6170759,
+    "hint": "NewRepoFlowInstallPluginAction"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000207-StartCursorTeamMergeResponse.js",
+    "bytes": 36690,
+    "kind": "shared-scope-code",
+    "original_start": 6170763,
+    "original_end": 6207453,
+    "hint": "StartCursorTeamMergeResponse"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000208-SyntheticXaiBillingMeter.js",
+    "bytes": 36149,
+    "kind": "shared-scope-code",
+    "original_start": 6207457,
+    "original_end": 6243606,
+    "hint": "SyntheticXaiBillingMeter"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000209-MirrorRefComparison.js",
+    "bytes": 36825,
+    "kind": "shared-scope-code",
+    "original_start": 6243610,
+    "original_end": 6280435,
+    "hint": "MirrorRefComparison"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000210-SetNamespaceUserAccessResponse.js",
+    "bytes": 36759,
+    "kind": "shared-scope-code",
+    "original_start": 6280439,
+    "original_end": 6317198,
+    "hint": "SetNamespaceUserAccessResponse"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000211-SubscribeOriginSlackChannelResponse.js",
+    "bytes": 36779,
+    "kind": "shared-scope-code",
+    "original_start": 6317202,
+    "original_end": 6353981,
+    "hint": "SubscribeOriginSlackChannelResponse"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000212-GetCommitClientRequest.js",
+    "bytes": 35959,
+    "kind": "shared-scope-code",
+    "original_start": 6353985,
+    "original_end": 6389944,
+    "hint": "GetCommitClientRequest"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000213-SectionOfChangesReviewStatusState.js",
+    "bytes": 36175,
+    "kind": "shared-scope-code",
+    "original_start": 6389948,
+    "original_end": 6426123,
+    "hint": "SectionOfChangesReviewStatusState"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000214-ChangeMergeQueueSummary.js",
+    "bytes": 36531,
+    "kind": "shared-scope-code",
+    "original_start": 6426127,
+    "original_end": 6462658,
+    "hint": "ChangeMergeQueueSummary"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000215-UploadPullRequestGateTranscriptRequest.js",
+    "bytes": 36816,
+    "kind": "shared-scope-code",
+    "original_start": 6462662,
+    "original_end": 6499478,
+    "hint": "UploadPullRequestGateTranscriptRequest"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000216-UnmarkAllFilesAsViewedResponse.js",
+    "bytes": 36385,
+    "kind": "shared-scope-code",
+    "original_start": 6499482,
+    "original_end": 6535867,
+    "hint": "UnmarkAllFilesAsViewedResponse"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000217-MergeStackRequest.js",
+    "bytes": 36630,
+    "kind": "shared-scope-code",
+    "original_start": 6535871,
+    "original_end": 6572501,
+    "hint": "MergeStackRequest"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000218-ListPublicAppsRequest.js",
+    "bytes": 36714,
+    "kind": "shared-scope-code",
+    "original_start": 6572505,
+    "original_end": 6609219,
+    "hint": "ListPublicAppsRequest"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000219-RemoveLabelFromChangeRequest.js",
+    "bytes": 8312,
+    "kind": "shared-scope-code",
+    "original_start": 6609223,
+    "original_end": 6617535,
+    "hint": "RemoveLabelFromChangeRequest"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000221-Identifier.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 6617539,
+    "original_end": 6617552,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000223-typeName.js",
+    "bytes": 35,
+    "kind": "shared-scope-code",
+    "original_start": 6617561,
+    "original_end": 6617596,
+    "hint": "typeName"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000225-Identifier.js",
+    "bytes": 7,
+    "kind": "shared-scope-code",
+    "original_start": 6617602,
+    "original_end": 6617609,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000227-listHostedRepos.js",
+    "bytes": 36746,
+    "kind": "shared-scope-code",
+    "original_start": 6617619,
+    "original_end": 6654365,
+    "hint": "listHostedRepos"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000228-enqueueForMerge.js",
+    "bytes": 17012,
+    "kind": "shared-scope-code",
+    "original_start": 6654373,
+    "original_end": 6671385,
+    "hint": "enqueueForMerge"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000226-ObjectExpression.js",
+    "bytes": 138,
+    "kind": "structural-container",
+    "original_start": 6617611,
+    "original_end": 6671391,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000224-methods.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 6617602,
+    "original_end": 6671391,
+    "hint": "methods"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000222-ObjectExpression.js",
+    "bytes": 117,
+    "kind": "structural-container",
+    "original_start": 6617555,
+    "original_end": 6671395,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000220-OriginService.js",
+    "bytes": 115,
+    "kind": "structural-container",
+    "original_start": 6617539,
+    "original_end": 6671395,
+    "hint": "OriginService"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000229-GetPrPageBootstrapRequest.js",
+    "bytes": 1104,
+    "kind": "shared-scope-code",
+    "original_start": 6671399,
+    "original_end": 6672503,
+    "hint": "GetPrPageBootstrapRequest"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000078-VariableDeclaration.js",
+    "bytes": 8409,
+    "kind": "structural-container",
+    "original_start": 2352648,
+    "original_end": 6672504,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000230-isAiServerServiceName.js",
+    "bytes": 11327,
+    "kind": "shared-scope-code",
+    "original_start": 6672505,
+    "original_end": 6683832,
+    "hint": "isAiServerServiceName"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000233-Identifier.js",
+    "bytes": 14,
+    "kind": "shared-scope-code",
+    "original_start": 6683837,
+    "original_end": 6683851,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000235-Identifier.js",
+    "bytes": 2,
+    "kind": "shared-scope-code",
+    "original_start": 6683860,
+    "original_end": 6683862,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000237-constructor.js",
+    "bytes": 36490,
+    "kind": "shared-scope-code",
+    "original_start": 6683867,
+    "original_end": 6720357,
+    "hint": "constructor"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000238--callAiConnectTransportProviderUnary.js",
+    "bytes": 36611,
+    "kind": "shared-scope-code",
+    "original_start": 6720360,
+    "original_end": 6756971,
+    "hint": "-callAiConnectTransportProviderUnary"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000239-callMcpLeaseTool.js",
+    "bytes": 26555,
+    "kind": "shared-scope-code",
+    "original_start": 6756974,
+    "original_end": 6783529,
+    "hint": "callMcpLeaseTool"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000236-ClassBody.js",
+    "bytes": 204,
+    "kind": "structural-container",
+    "original_start": 6683863,
+    "original_end": 6783531,
+    "hint": "ClassBody"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000234-Ie.js",
+    "bytes": 112,
+    "kind": "structural-container",
+    "original_start": 6683854,
+    "original_end": 6783531,
+    "hint": "Ie"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000232-_ExtHostCursor.js",
+    "bytes": 101,
+    "kind": "structural-container",
+    "original_start": 6683837,
+    "original_end": 6783531,
+    "hint": "_ExtHostCursor"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000231-VariableDeclaration.js",
+    "bytes": 62,
+    "kind": "structural-container",
+    "original_start": 6683833,
+    "original_end": 6783532,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000240-ExpressionStatement.js",
+    "bytes": 24641,
+    "kind": "shared-scope-code",
+    "original_start": 6783533,
+    "original_end": 6808174,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000241-ExpressionStatement.js",
+    "bytes": 35529,
+    "kind": "shared-scope-code",
+    "original_start": 6808175,
+    "original_end": 6843704,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000242-VariableDeclaration.js",
+    "bytes": 26846,
+    "kind": "shared-scope-code",
+    "original_start": 6843705,
+    "original_end": 6870551,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000243-VariableDeclaration.js",
+    "bytes": 30927,
+    "kind": "shared-scope-code",
+    "original_start": 6870552,
+    "original_end": 6901479,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000244-VariableDeclaration.js",
+    "bytes": 31489,
+    "kind": "shared-scope-code",
+    "original_start": 6901480,
+    "original_end": 6932969,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000245-VariableDeclaration.js",
+    "bytes": 8552,
+    "kind": "shared-scope-code",
+    "original_start": 6932970,
+    "original_end": 6941522,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000247-NewSymbolNamesAdapter.js",
+    "bytes": 30228,
+    "kind": "shared-scope-code",
+    "original_start": 6941527,
+    "original_end": 6971755,
+    "hint": "NewSymbolNamesAdapter"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000248-_ExtHostLanguageFeatures.js",
+    "bytes": 29604,
+    "kind": "shared-scope-code",
+    "original_start": 6971759,
+    "original_end": 7001363,
+    "hint": "_ExtHostLanguageFeatures"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000246-VariableDeclaration.js",
+    "bytes": 140,
+    "kind": "structural-container",
+    "original_start": 6941523,
+    "original_end": 7001364,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000249-ExpressionStatement.js",
+    "bytes": 25949,
+    "kind": "shared-scope-code",
+    "original_start": 7001365,
+    "original_end": 7027314,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000250-VariableDeclaration.js",
+    "bytes": 36496,
+    "kind": "shared-scope-code",
+    "original_start": 7027315,
+    "original_end": 7063811,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000251-VariableDeclaration.js",
+    "bytes": 27693,
+    "kind": "shared-scope-code",
+    "original_start": 7063812,
+    "original_end": 7091505,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000252-VariableDeclaration.js",
+    "bytes": 35806,
+    "kind": "shared-scope-code",
+    "original_start": 7091506,
+    "original_end": 7127312,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000253-VariableDeclaration.js",
+    "bytes": 35826,
+    "kind": "shared-scope-code",
+    "original_start": 7127313,
+    "original_end": 7163139,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000254-VariableDeclaration.js",
+    "bytes": 35401,
+    "kind": "shared-scope-code",
+    "original_start": 7163140,
+    "original_end": 7198541,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000255-VariableDeclaration.js",
+    "bytes": 29098,
+    "kind": "shared-scope-code",
+    "original_start": 7198542,
+    "original_end": 7227640,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000256-VariableDeclaration.js",
+    "bytes": 35534,
+    "kind": "shared-scope-code",
+    "original_start": 7227641,
+    "original_end": 7263175,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000258-Identifier.js",
+    "bytes": 35,
+    "kind": "shared-scope-code",
+    "original_start": 7263185,
+    "original_end": 7263220,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000260-VariableDeclaration.js",
+    "bytes": 7534,
+    "kind": "shared-scope-code",
+    "original_start": 7263226,
+    "original_end": 7270760,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000263-Identifier.js",
+    "bytes": 9,
+    "kind": "shared-scope-code",
+    "original_start": 7270780,
+    "original_end": 7270789,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000265-W.js",
+    "bytes": 28511,
+    "kind": "shared-scope-code",
+    "original_start": 7270797,
+    "original_end": 7299308,
+    "hint": "W"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000266-VariableDeclaration.js",
+    "bytes": 38389,
+    "kind": "shared-scope-code",
+    "original_start": 7299313,
+    "original_end": 7337702,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000267-ReturnStatement.js",
+    "bytes": 8856,
+    "kind": "shared-scope-code",
+    "original_start": 7337707,
+    "original_end": 7346563,
+    "hint": "ReturnStatement"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000264-BlockStatement.js",
+    "bytes": 184,
+    "kind": "structural-container",
+    "original_start": 7270791,
+    "original_end": 7346567,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000262-FunctionExpression.js",
+    "bytes": 122,
+    "kind": "structural-container",
+    "original_start": 7270770,
+    "original_end": 7346567,
+    "hint": "FunctionExpression"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000261-ReturnStatement.js",
+    "bytes": 69,
+    "kind": "structural-container",
+    "original_start": 7270763,
+    "original_end": 7346568,
+    "hint": "ReturnStatement"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000259-BlockStatement.js",
+    "bytes": 129,
+    "kind": "structural-container",
+    "original_start": 7263222,
+    "original_end": 7346570,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000257-createApiFactoryAndRegisterActors.js",
+    "bytes": 121,
+    "kind": "structural-container",
+    "original_start": 7263176,
+    "original_end": 7346570,
+    "hint": "createApiFactoryAndRegisterActors"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/parts/000268-VariableDeclaration.js",
+    "bytes": 16809,
+    "kind": "shared-scope-code",
+    "original_start": 7346571,
+    "original_end": 7363380,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/extensionHostWorkerMain-81e75c07/index.js",
+    "bytes": 6010,
+    "kind": "structural-container",
+    "original_start": 0,
+    "original_end": 7363585,
+    "hint": "entry"
+  }
+]

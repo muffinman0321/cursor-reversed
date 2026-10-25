@@ -1,0 +1,1276 @@
+[
+  {
+    "path": "resources/app/extensions/cursor-local-agent-runtime/dist/node_modules/piscina/dist/task_queue/index.js",
+    "kind": "blob",
+    "chunks": [
+      "4d705a0ad8da7d112f5db9f802df3126cdf895eb37d9083e6b8340eda509541d"
+    ],
+    "sha256": "4d705a0ad8da7d112f5db9f802df3126cdf895eb37d9083e6b8340eda509541d",
+    "bytes": 2050
+  },
+  {
+    "path": "resources/app/extensions/cursor-local-agent-runtime/dist/node_modules/piscina/dist/worker_pool/index.d.ts",
+    "kind": "blob",
+    "chunks": [
+      "8431abb363afb0be0d2db5ece7bd7642b19d1938288970d4453a64610db7cd0b"
+    ],
+    "sha256": "8431abb363afb0be0d2db5ece7bd7642b19d1938288970d4453a64610db7cd0b",
+    "bytes": 1614
+  },
+  {
+    "path": "resources/app/extensions/cursor-local-agent-runtime/dist/node_modules/piscina/dist/worker_pool/index.js",
+    "kind": "blob",
+    "chunks": [
+      "d0a18219b7dc911400780f2770190241f9a736305ee4c4a360cf1182c891586e"
+    ],
+    "sha256": "d0a18219b7dc911400780f2770190241f9a736305ee4c4a360cf1182c891586e",
+    "bytes": 3326
+  },
+  {
+    "path": "resources/app/extensions/cursor-mcp/eslint.config.cjs",
+    "kind": "source",
+    "entry": "src/extensions/eslint.config-8023b2f8/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b22a0695530039ccdb690ce2244b5f17bcdb0d4a67f52999f02caeafee858c57"
+  },
+  {
+    "path": "resources/app/extensions/cursor-mcp/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-mcp/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-mcp/.agentic-owners/policy.yml",
+    "kind": "blob",
+    "chunks": [
+      "82dd3256462e063d513528444069bb715645e6ee0199e196ccc6ee4bbb370772"
+    ],
+    "sha256": "82dd3256462e063d513528444069bb715645e6ee0199e196ccc6ee4bbb370772",
+    "bytes": 195
+  },
+  {
+    "path": "resources/app/extensions/cursor-mcp/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-94876888/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "0f28a2ef29666b580aaf2ad3dd789600408a698d56d90336b3aae3eb05a91b42"
+  },
+  {
+    "path": "resources/app/extensions/cursor-ndjson-ingest/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-ndjson-ingest/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-ndjson-ingest/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-cff4b8d8/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "fdcc5d417b890c4ca938c43eae06e25ceabfb9be7db98f7d8c75f3b803ab2c32"
+  },
+  {
+    "path": "resources/app/extensions/cursor-polyfills-remote/eslint.config.cjs",
+    "kind": "source",
+    "entry": "src/extensions/eslint.config-1723dcc8/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b22a0695530039ccdb690ce2244b5f17bcdb0d4a67f52999f02caeafee858c57"
+  },
+  {
+    "path": "resources/app/extensions/cursor-polyfills-remote/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-polyfills-remote/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-polyfills-remote/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-89c01a99/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "9fe36fbdeb8fc217265e8f26d938a117325d7b3e182c681d400a55ff2e40fda0"
+  },
+  {
+    "path": "resources/app/extensions/cursor-resolver/.gitignore",
+    "kind": "blob",
+    "chunks": [
+      "a888b9df89402a815bdb15d30c5280b090be11655ab4cc2299ce748d44cd6ed4"
+    ],
+    "sha256": "a888b9df89402a815bdb15d30c5280b090be11655ab4cc2299ce748d44cd6ed4",
+    "bytes": 5
+  },
+  {
+    "path": "resources/app/extensions/cursor-resolver/extension-browser.webpack.config.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-browser.webpack.config-fa732da1/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a813d4c7778ea00bf5b9f054358fd37586d063f961b4779041eaa8f0b2b0bcb6"
+  },
+  {
+    "path": "resources/app/extensions/cursor-resolver/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-resolver/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-resolver/rewrite-bufbuild-loader.js",
+    "kind": "source",
+    "entry": "src/extensions/rewrite-bufbuild-loader-0951ad34/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "f495ecfd56667b350e1a4c67d9a1f1341b182816988f0238644ef93d79b0e448"
+  },
+  {
+    "path": "resources/app/extensions/cursor-resolver/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-f8a3eda2/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "56ca57e3c3302214a17bb1cbb1ab3efd66d51283f1399c73ec2c621597a2d8bc"
+  },
+  {
+    "path": "resources/app/extensions/cursor-resolver/dist/browser/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-9c4c9a8d/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "29dcca3e8448ef4b063cf8e61bb23dc7accb1fbff17a4ced0c1ae8218ee1eac9"
+  },
+  {
+    "path": "resources/app/extensions/cursor-resolver-helper/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-resolver-helper/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-resolver-helper/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-7dca7fc7/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "798eda102884507e007b567df22236157daf81b628c57527de0034328c3f7212"
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/.gitignore",
+    "kind": "blob",
+    "chunks": [
+      "d2619b0fdba16d4e7ef97c5423d13d06e29e4ef0270f3cd64b992c5825ae3ff7"
+    ],
+    "sha256": "d2619b0fdba16d4e7ef97c5423d13d06e29e4ef0270f3cd64b992c5825ae3ff7",
+    "bytes": 55
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/eslint.config.cjs",
+    "kind": "source",
+    "entry": "src/extensions/eslint.config-456eac3a/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b22a0695530039ccdb690ce2244b5f17bcdb0d4a67f52999f02caeafee858c57"
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-retrieval/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-retrieval/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-37efbfb8/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "b9f508bcdfd1340160c39db36a3dee9849aa36da17d5d5883a92fc324bc931c6"
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/dist/main.js.LICENSE.txt",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-retrieval/dist/main.js.LICENSE.txt"
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/dist/telemetry/.agentic-owners/policy.yml",
+    "kind": "blob",
+    "chunks": [
+      "24938af5fed52a6759e0c475680077b1e78c7db152d58f5f75724bd75f2d5133"
+    ],
+    "sha256": "24938af5fed52a6759e0c475680077b1e78c7db152d58f5f75724bd75f2d5133",
+    "bytes": 179
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/icons/css.png",
+    "kind": "blob",
+    "chunks": [
+      "9b0ac847f0440c4f04fc25ce73fb0030ac4cc697f95e7b3ca0a179fd8e3048fb"
+    ],
+    "sha256": "9b0ac847f0440c4f04fc25ce73fb0030ac4cc697f95e7b3ca0a179fd8e3048fb",
+    "bytes": 3719
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/node_modules/@anysphere/file-service/file_service.win32-x64-msvc.node",
+    "kind": "blob",
+    "chunks": [
+      "96b49f5f611435429a24d06be9cee227c9dbfeef855ddb906fbd89dc7ba340f1",
+      "28ad42762f020ba1ef5c244714b07ddd17a739ade538ee5964320758484b31ff",
+      "c4cee79ce41541efb8dc574ae1a2599722eb06080ec05fe914bc2029e0d0ca92",
+      "d070e1be5cec8e6349bf4c6aac5ecc4298cf1308b44856ccc67449175a750435",
+      "380aaf32d819c21c58b51c8938a178a65553fb9464c79f841d2e34ba6c1c7123",
+      "4c6445d2f972e18371a9abf96c265561b3729c92a0411858198888b8e8818eb9"
+    ],
+    "sha256": "b566208969d8dcfd286f32fed2fd1dca0f679a11ddbf5b189953d9df2992ff5c",
+    "bytes": 44100392
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/node_modules/@anysphere/file-service/index.js",
+    "kind": "blob",
+    "chunks": [
+      "c6328866367835f1ae9b2c57e9fae4be7644be5dea26be7c3b9ec1a52a43e667"
+    ],
+    "sha256": "c6328866367835f1ae9b2c57e9fae4be7644be5dea26be7c3b9ec1a52a43e667",
+    "bytes": 6963
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/node_modules/@anysphere/file-service/package.json",
+    "kind": "blob",
+    "chunks": [
+      "d932955f9953748b2428f957a7080f790d5d83c8cd6a9c91038f96a7371aa2c0"
+    ],
+    "sha256": "d932955f9953748b2428f957a7080f790d5d83c8cd6a9c91038f96a7371aa2c0",
+    "bytes": 1167
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/schemas/package.schema.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-retrieval/schemas/package.schema.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/worker/tsconfig.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-retrieval/worker/tsconfig.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-retrieval/worker/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-20808f96/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "aaab09df6df743335ca6d9f990a0206250f6f68947c37dd4cf077961197d5c60"
+  },
+  {
+    "path": "resources/app/extensions/cursor-shadow-workspace/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-shadow-workspace/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-shadow-workspace/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-shadow-workspace/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-shadow-workspace/dist/extension.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-7f5fd304/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "554e30003c612d2b85f23ef62ac9f8a9b181b7907df3c8c7df4a89d2ae43ba1f"
+  },
+  {
+    "path": "resources/app/extensions/cursor-shadow-workspace/media/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "75a34e7344b3673937f29ba19320fba14f88b12c87f6f52d349d826cbf8f9152"
+    ],
+    "sha256": "75a34e7344b3673937f29ba19320fba14f88b12c87f6f52d349d826cbf8f9152",
+    "bytes": 1787
+  },
+  {
+    "path": "resources/app/extensions/cursor-socket/extension.webpack.config.js",
+    "kind": "source",
+    "entry": "src/extensions/extension.webpack.config-c0801d9c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "fd40cbc7be72d3eadd47d6490c7940dcd572ead40ad3a5a4e3824085e318d6fc"
+  },
+  {
+    "path": "resources/app/extensions/cursor-socket/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-socket/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-socket/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-3eaca386/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a363cb183245bcaad9d21909025ac886eeeb92969712a43efaa4abe71b141eec"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/package.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-c.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-c.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-cpp.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-cpp.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-css.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-css.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-go.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-go.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-html.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-html.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-java.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-java.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-javascript.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-javascript.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-javascriptreact.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-javascriptreact.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-json.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-json.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-php.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-php.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-protobuf.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-protobuf.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-python.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-python.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-ruby.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-ruby.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-rust.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-rust.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-shellscript.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-shellscript.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-sql.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-sql.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-swift.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-swift.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-deploy.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-deploy.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-mock.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-mock.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-search.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-search.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-stack.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-stack.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-test.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-test.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-vars.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform-vars.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-terraform.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-typescript.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-typescript.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-typescriptreact.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-typescriptreact.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-yaml.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/cursor-worktree-textmate/syntaxes/worktree-yaml.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/dart/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/dart/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/dart/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/dart/package.json"
+  },
+  {
+    "path": "resources/app/extensions/dart/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/dart/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/dart/syntaxes/dart.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/dart/syntaxes/dart.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/debug-auto-launch/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/debug-auto-launch/package.json"
+  },
+  {
+    "path": "resources/app/extensions/debug-auto-launch/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/debug-auto-launch/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/debug-auto-launch/.vscode/launch.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/debug-auto-launch/.vscode/launch.json"
+  },
+  {
+    "path": "resources/app/extensions/debug-auto-launch/dist/extension.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-2b90f7dc/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "93ad125d8855a23cc58421081a8fa0c9640f04dd90ca35a9816d165ba55832fb"
+  },
+  {
+    "path": "resources/app/extensions/debug-auto-launch/media/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "9b71c682362c11e71c8b9dbb48439bb8c95b021f70822cfd4233aef5ae209366"
+    ],
+    "sha256": "9b71c682362c11e71c8b9dbb48439bb8c95b021f70822cfd4233aef5ae209366",
+    "bytes": 7191
+  },
+  {
+    "path": "resources/app/extensions/debug-server-ready/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/debug-server-ready/package.json"
+  },
+  {
+    "path": "resources/app/extensions/debug-server-ready/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/debug-server-ready/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/debug-server-ready/dist/extension.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-a62ec0c6/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e06127412d7455d7164c9cecbb83c12567e70075c656f18d407148530a453259"
+  },
+  {
+    "path": "resources/app/extensions/debug-server-ready/media/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "ae137d8bcfe82e7859da1b58ae7a2c308f670fdcf8b40796def55e01c03867cf"
+    ],
+    "sha256": "ae137d8bcfe82e7859da1b58ae7a2c308f670fdcf8b40796def55e01c03867cf",
+    "bytes": 8309
+  },
+  {
+    "path": "resources/app/extensions/diff/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/diff/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/diff/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/diff/package.json"
+  },
+  {
+    "path": "resources/app/extensions/diff/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/diff/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/diff/syntaxes/diff.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/diff/syntaxes/diff.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/docker/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/docker/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/docker/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/docker/package.json"
+  },
+  {
+    "path": "resources/app/extensions/docker/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/docker/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/docker/syntaxes/docker.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/docker/syntaxes/docker.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/dotenv/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/dotenv/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/dotenv/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/dotenv/package.json"
+  },
+  {
+    "path": "resources/app/extensions/dotenv/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/dotenv/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/dotenv/syntaxes/dotenv.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/dotenv/syntaxes/dotenv.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/emmet/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/emmet/README.md"
+  },
+  {
+    "path": "resources/app/extensions/emmet/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/emmet/package.json"
+  },
+  {
+    "path": "resources/app/extensions/emmet/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/emmet/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/emmet/dist/node/emmetNodeMain.js",
+    "kind": "source",
+    "entry": "src/extensions/emmetNodeMain-7a9633aa/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "8dfb2d9ba5d936ce433f9fa135a5be661516e8f1b5d5c5a9cbca4cab3d1e11f3"
+  },
+  {
+    "path": "resources/app/extensions/emmet/images/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "13ac68b9e6d8ce0baf9c141b2d2ef270cc70f4b51dc40495d7fef5c6e3fa4535"
+    ],
+    "sha256": "13ac68b9e6d8ce0baf9c141b2d2ef270cc70f4b51dc40495d7fef5c6e3fa4535",
+    "bytes": 11294
+  },
+  {
+    "path": "resources/app/extensions/extension-editing/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/extension-editing/package.json"
+  },
+  {
+    "path": "resources/app/extensions/extension-editing/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/extension-editing/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/extension-editing/dist/extensionEditingMain.js",
+    "kind": "source",
+    "entry": "src/extensions/extensionEditingMain-3a5b0027/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "526ca334131057f68fdae5cac7e7d2ae36fdf295361c3f30f4cd932626c89e33"
+  },
+  {
+    "path": "resources/app/extensions/extension-editing/images/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "7f448370800d1691dcef5eb3369760e91bcdaff0adf1cbd553bbd371b9d53f2c"
+    ],
+    "sha256": "7f448370800d1691dcef5eb3369760e91bcdaff0adf1cbd553bbd371b9d53f2c",
+    "bytes": 2007
+  },
+  {
+    "path": "resources/app/extensions/fsharp/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/fsharp/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/fsharp/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/fsharp/package.json"
+  },
+  {
+    "path": "resources/app/extensions/fsharp/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/fsharp/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/fsharp/snippets/fsharp.code-snippets",
+    "kind": "blob",
+    "chunks": [
+      "68dc6baa7f8690201d2a68cc9a3606c0e055dd36dbc69fa3a0da635ec6367788"
+    ],
+    "sha256": "68dc6baa7f8690201d2a68cc9a3606c0e055dd36dbc69fa3a0da635ec6367788",
+    "bytes": 194
+  },
+  {
+    "path": "resources/app/extensions/fsharp/syntaxes/fsharp.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/fsharp/syntaxes/fsharp.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/git/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/README.md"
+  },
+  {
+    "path": "resources/app/extensions/git/package.json",
+    "kind": "source",
+    "entry": "src/data/package-95f6e3d3/index.source",
+    "syntax": "text",
+    "baselineSha256": "90289f6e4a7eb3c758db9d32fd507fca84da4a6b44aac7d7a630535f3705a0e4"
+  },
+  {
+    "path": "resources/app/extensions/git/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/git/dist/askpass-empty.sh",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/dist/askpass-empty.sh"
+  },
+  {
+    "path": "resources/app/extensions/git/dist/askpass-main.js",
+    "kind": "source",
+    "entry": "src/extensions/askpass-main-4bbede0c/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "aad398dec9c60727f7aee97a647d6ce144cf190fa1c2eca7b884dc6f3b2fba83"
+  },
+  {
+    "path": "resources/app/extensions/git/dist/askpass.sh",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/dist/askpass.sh"
+  },
+  {
+    "path": "resources/app/extensions/git/dist/git-editor-empty.sh",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/dist/git-editor-empty.sh"
+  },
+  {
+    "path": "resources/app/extensions/git/dist/git-editor-main.js",
+    "kind": "source",
+    "entry": "src/extensions/git-editor-main-59e0b18f/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "eb10b55835bf99743b7df117d5427f6987f08e712af460a1639c4425229c4003"
+  },
+  {
+    "path": "resources/app/extensions/git/dist/git-editor.sh",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/dist/git-editor.sh"
+  },
+  {
+    "path": "resources/app/extensions/git/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-a96673aa/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "a02ab9c83c3445158dfb48edd6827e6b5370001d11107d678e7ca6c7ffe8b4d6"
+  },
+  {
+    "path": "resources/app/extensions/git/dist/ssh-askpass-empty.sh",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/dist/ssh-askpass-empty.sh"
+  },
+  {
+    "path": "resources/app/extensions/git/dist/ssh-askpass.sh",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/dist/ssh-askpass.sh"
+  },
+  {
+    "path": "resources/app/extensions/git/dist/api/.gitignore",
+    "kind": "blob",
+    "chunks": [
+      "995aa9618a412aae945e531bcd88bea2d6c4f066f72399636d60e6bd3219c1ce"
+    ],
+    "sha256": "995aa9618a412aae945e531bcd88bea2d6c4f066f72399636d60e6bd3219c1ce",
+    "bytes": 6
+  },
+  {
+    "path": "resources/app/extensions/git/resources/emojis.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/emojis.json"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/git.png",
+    "kind": "blob",
+    "chunks": [
+      "a6df2fb8c4b89a8e76c9fbf7b0b9e5d26266c2014a6493f14800d7b4e184bd70"
+    ],
+    "sha256": "a6df2fb8c4b89a8e76c9fbf7b0b9e5d26266c2014a6493f14800d7b4e184bd70",
+    "bytes": 2383
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/dark/status-added.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/dark/status-added.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/dark/status-conflict.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/dark/status-conflict.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/dark/status-copied.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/dark/status-copied.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/dark/status-deleted.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/dark/status-deleted.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/dark/status-ignored.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/dark/status-ignored.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/dark/status-modified.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/dark/status-modified.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/dark/status-renamed.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/dark/status-renamed.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/dark/status-type-changed.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/dark/status-type-changed.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/dark/status-untracked.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/dark/status-untracked.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/light/status-added.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/light/status-added.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/light/status-conflict.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/light/status-conflict.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/light/status-copied.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/light/status-copied.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/light/status-deleted.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/light/status-deleted.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/light/status-ignored.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/light/status-ignored.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/light/status-modified.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/light/status-modified.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/light/status-renamed.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/light/status-renamed.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/light/status-type-changed.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/light/status-type-changed.svg"
+  },
+  {
+    "path": "resources/app/extensions/git/resources/icons/light/status-untracked.svg",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git/resources/icons/light/status-untracked.svg"
+  },
+  {
+    "path": "resources/app/extensions/git-base/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git-base/README.md"
+  },
+  {
+    "path": "resources/app/extensions/git-base/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git-base/package.json"
+  },
+  {
+    "path": "resources/app/extensions/git-base/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git-base/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/git-base/dist/extension.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-40722907/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "e1275d452b459aecd5496e4e03dc60785683642be9683c98441b40d0304ccaaf"
+  },
+  {
+    "path": "resources/app/extensions/git-base/languages/git-commit.language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git-base/languages/git-commit.language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/git-base/languages/git-rebase.language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git-base/languages/git-rebase.language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/git-base/languages/ignore.language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git-base/languages/ignore.language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/git-base/resources/icons/git.png",
+    "kind": "blob",
+    "chunks": [
+      "a6df2fb8c4b89a8e76c9fbf7b0b9e5d26266c2014a6493f14800d7b4e184bd70"
+    ],
+    "sha256": "a6df2fb8c4b89a8e76c9fbf7b0b9e5d26266c2014a6493f14800d7b4e184bd70",
+    "bytes": 2383
+  },
+  {
+    "path": "resources/app/extensions/git-base/syntaxes/git-commit.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git-base/syntaxes/git-commit.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/git-base/syntaxes/git-rebase.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git-base/syntaxes/git-rebase.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/git-base/syntaxes/ignore.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/git-base/syntaxes/ignore.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/github/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/github/README.md"
+  },
+  {
+    "path": "resources/app/extensions/github/markdown.css",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/github/markdown.css"
+  },
+  {
+    "path": "resources/app/extensions/github/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/github/package.json"
+  },
+  {
+    "path": "resources/app/extensions/github/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/github/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/github/dist/extension.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-458ebe69/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "14a602af18410f03483fec91a5921a775fbcb31a40ec6651e68f81c5188e9ab4"
+  },
+  {
+    "path": "resources/app/extensions/github/images/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "33adb9da7bb51b465b57415053eba0553d2b7b8d0918aba60e3a7d73d1e15810"
+    ],
+    "sha256": "33adb9da7bb51b465b57415053eba0553d2b7b8d0918aba60e3a7d73d1e15810",
+    "bytes": 3657
+  },
+  {
+    "path": "resources/app/extensions/github-authentication/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/github-authentication/README.md"
+  },
+  {
+    "path": "resources/app/extensions/github-authentication/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/github-authentication/package.json"
+  },
+  {
+    "path": "resources/app/extensions/github-authentication/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/github-authentication/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/github-authentication/dist/extension.js",
+    "kind": "source",
+    "entry": "src/extensions/extension-6c0b973a/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "3fe80f8407008b6a575913c9c9c8d2565059fae3680aae3cb2ef45e3d216e05a"
+  },
+  {
+    "path": "resources/app/extensions/github-authentication/images/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "bd84e0f049089a822c5d4cc17b8d2522bf6390c22944ebf89dc56bb90a2b43a6"
+    ],
+    "sha256": "bd84e0f049089a822c5d4cc17b8d2522bf6390c22944ebf89dc56bb90a2b43a6",
+    "bytes": 3658
+  },
+  {
+    "path": "resources/app/extensions/github-authentication/media/auth.css",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/github-authentication/media/auth.css"
+  },
+  {
+    "path": "resources/app/extensions/github-authentication/media/favicon.ico",
+    "kind": "blob",
+    "chunks": [
+      "66d800db2c8350179ba1a2d1ec2ab48b0abfcd4fa9e4a761b67fab2865da9e53"
+    ],
+    "sha256": "66d800db2c8350179ba1a2d1ec2ab48b0abfcd4fa9e4a761b67fab2865da9e53",
+    "bytes": 34494
+  },
+  {
+    "path": "resources/app/extensions/github-authentication/media/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "1440772d8ef78c2f031c13df62e721422ec1ce8c1b82a76c5260ad0056dd58db"
+    ],
+    "sha256": "1440772d8ef78c2f031c13df62e721422ec1ce8c1b82a76c5260ad0056dd58db",
+    "bytes": 3818
+  },
+  {
+    "path": "resources/app/extensions/github-authentication/media/index.html",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/github-authentication/media/index.html"
+  },
+  {
+    "path": "resources/app/extensions/go/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/go/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/go/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/go/package.json"
+  },
+  {
+    "path": "resources/app/extensions/go/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/go/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/go/syntaxes/go.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/go.tmLanguage-efd55421/index.source",
+    "syntax": "text",
+    "baselineSha256": "0bc37d9c9d4402fa47254b02c2949ae2b06d143b37b8eda147c3960b2215266d"
+  },
+  {
+    "path": "resources/app/extensions/groovy/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/groovy/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/groovy/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/groovy/package.json"
+  },
+  {
+    "path": "resources/app/extensions/groovy/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/groovy/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/groovy/snippets/groovy.code-snippets",
+    "kind": "blob",
+    "chunks": [
+      "ba027e840c5fb6a7baae1d4a9cccfa1f66decddb26223092b63c9b91a63e73ac"
+    ],
+    "sha256": "ba027e840c5fb6a7baae1d4a9cccfa1f66decddb26223092b63c9b91a63e73ac",
+    "bytes": 3590
+  },
+  {
+    "path": "resources/app/extensions/groovy/syntaxes/groovy.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/groovy/syntaxes/groovy.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/grunt/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/grunt/README.md"
+  },
+  {
+    "path": "resources/app/extensions/grunt/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/grunt/package.json"
+  },
+  {
+    "path": "resources/app/extensions/grunt/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/grunt/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/grunt/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-9718b565/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "be51d9a8d0070d380eb74cd8e26bf6d7a13213f0927e5379703da54345f47332"
+  },
+  {
+    "path": "resources/app/extensions/grunt/images/grunt.png",
+    "kind": "blob",
+    "chunks": [
+      "977a5362ca993885a1f86425c9b8bf325051fa85543cde69dc67f45ff91627df"
+    ],
+    "sha256": "977a5362ca993885a1f86425c9b8bf325051fa85543cde69dc67f45ff91627df",
+    "bytes": 33256
+  },
+  {
+    "path": "resources/app/extensions/gulp/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/gulp/README.md"
+  },
+  {
+    "path": "resources/app/extensions/gulp/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/gulp/package.json"
+  },
+  {
+    "path": "resources/app/extensions/gulp/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/gulp/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/gulp/dist/main.js",
+    "kind": "source",
+    "entry": "src/extensions/main-f80e0dc9/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "cc7fecd01e7129f3c12398f587fc607d63d5e60350b9447c9f5369b5dd75e49e"
+  },
+  {
+    "path": "resources/app/extensions/gulp/images/gulp.png",
+    "kind": "blob",
+    "chunks": [
+      "6bd206c561d90f786cc0743d97039fddba662f92525a77795ff0e1ef02a1df76"
+    ],
+    "sha256": "6bd206c561d90f786cc0743d97039fddba662f92525a77795ff0e1ef02a1df76",
+    "bytes": 6347
+  },
+  {
+    "path": "resources/app/extensions/handlebars/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/handlebars/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/handlebars/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/handlebars/package.json"
+  },
+  {
+    "path": "resources/app/extensions/handlebars/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/handlebars/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/handlebars/syntaxes/Handlebars.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/handlebars/syntaxes/Handlebars.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/hlsl/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/hlsl/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/hlsl/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/hlsl/package.json"
+  },
+  {
+    "path": "resources/app/extensions/hlsl/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/hlsl/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/hlsl/syntaxes/hlsl.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/hlsl/syntaxes/hlsl.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/html/language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/html/language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/html/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/html/package.json"
+  },
+  {
+    "path": "resources/app/extensions/html/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/html/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/html/snippets/html.code-snippets",
+    "kind": "blob",
+    "chunks": [
+      "f2eed9094e45d22847be4117922920e6b06f472ead675f1017476e5bfb73274b"
+    ],
+    "sha256": "f2eed9094e45d22847be4117922920e6b06f472ead675f1017476e5bfb73274b",
+    "bytes": 218
+  },
+  {
+    "path": "resources/app/extensions/html/syntaxes/html-derivative.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/html/syntaxes/html-derivative.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/html/syntaxes/html.tmLanguage.json",
+    "kind": "source",
+    "entry": "src/data/html.tmLanguage-1a86b608/index.source",
+    "syntax": "text",
+    "baselineSha256": "a042290a8410d18c90577111b755caa272b296a432a3b66cf6c6770abb74af7a"
+  },
+  {
+    "path": "resources/app/extensions/html-language-features/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/html-language-features/README.md"
+  },
+  {
+    "path": "resources/app/extensions/html-language-features/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/html-language-features/package.json"
+  },
+  {
+    "path": "resources/app/extensions/html-language-features/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/html-language-features/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/html-language-features/client/dist/node/htmlClientMain.js",
+    "kind": "source",
+    "entry": "src/extensions/htmlClientMain-fba0e336/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "00bcd715e11a5cfbdf25290c6f0fadc63e580783918f1a565b244f2d38afd5a9"
+  },
+  {
+    "path": "resources/app/extensions/html-language-features/icons/html.png",
+    "kind": "blob",
+    "chunks": [
+      "36f673c701547326166c832c8e2dde7d6328ef5d8b3f731fd0c68ab1535fdce2"
+    ],
+    "sha256": "36f673c701547326166c832c8e2dde7d6328ef5d8b3f731fd0c68ab1535fdce2",
+    "bytes": 2336
+  },
+  {
+    "path": "resources/app/extensions/html-language-features/schemas/package.schema.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/html-language-features/schemas/package.schema.json"
+  },
+  {
+    "path": "resources/app/extensions/html-language-features/server/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/html-language-features/server/package.json"
+  },
+  {
+    "path": "resources/app/extensions/html-language-features/server/dist/node/htmlServerMain.js",
+    "kind": "source",
+    "entry": "src/extensions/htmlServerMain-98135afc/index.js",
+    "syntax": "javascript",
+    "baselineSha256": "1f1cbaaa6c11028fc4e5ff5ccb2add1502568a21473b60746f7a1ab7a6085428"
+  },
+  {
+    "path": "resources/app/extensions/html-language-features/server/lib/jquery.d.ts",
+    "kind": "source",
+    "entry": "src/data/jquery.d-377075ea/index.source",
+    "syntax": "text",
+    "baselineSha256": "a7643a906bd7427edcb32bdabd4e5006ab32ea8becb2f2e24e280cbe04e3805e"
+  },
+  {
+    "path": "resources/app/extensions/ini/ini.language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ini/ini.language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/ini/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ini/package.json"
+  },
+  {
+    "path": "resources/app/extensions/ini/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ini/package.nls.json"
+  },
+  {
+    "path": "resources/app/extensions/ini/properties.language-configuration.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ini/properties.language-configuration.json"
+  },
+  {
+    "path": "resources/app/extensions/ini/syntaxes/ini.tmLanguage.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ini/syntaxes/ini.tmLanguage.json"
+  },
+  {
+    "path": "resources/app/extensions/ipynb/README.md",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ipynb/README.md"
+  },
+  {
+    "path": "resources/app/extensions/ipynb/package.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ipynb/package.json"
+  },
+  {
+    "path": "resources/app/extensions/ipynb/package.nls.json",
+    "kind": "asset",
+    "source": "assets/resources/app/extensions/ipynb/package.nls.json"
+  }
+]

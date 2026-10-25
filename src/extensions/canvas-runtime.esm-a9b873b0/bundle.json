@@ -1,0 +1,14 @@
+{
+  "target": "resources/app/extensions/cursor-agent-exec/dist/canvas-runtime/canvas-runtime.esm.js",
+  "entry": "src/extensions/canvas-runtime.esm-a9b873b0/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "e58ea61dc407b04568474118f1b29347de62b0de9b627d3e36180817d0ca2cab",
+  "unitCount": 122,
+  "maxUnitBytes": 49152,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/canvas-runtime.esm-a9b873b0/index/0000.json",
+    "src/extensions/canvas-runtime.esm-a9b873b0/index/0001.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

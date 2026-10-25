@@ -1,0 +1,1 @@
+Kbe.STALL_LOG_TOKEN = "stall-detector", Kbe = Ae([MF(1, yi), MF(2, SR), MF(3, kr), MF(4, Ql), MF(5, nVe), MF(6, Om), MF(7, K4e), MF(8, _n), MF(9, no), MF(10, yd), MF(11, Fh), MF(12, Pr), MF(13, Iw), MF(14, Vr), MF(15, a2i), MF(16, Ni), MF(17, fi), MF(18, cs), MF(19, ts), MF(20, ia), MF(21, Ips), MF(22, $1), MF(23, tg), MF(24, sr), MF(25, WD)], Kbe)

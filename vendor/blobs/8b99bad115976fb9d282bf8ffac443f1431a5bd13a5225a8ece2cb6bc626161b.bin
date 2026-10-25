@@ -1,0 +1,15 @@
+import { context } from '@opentelemetry/api';
+import { getScopesFromContext } from '@sentry/opentelemetry';
+
+/**
+ * Update the active isolation scope.
+ * Should be used with caution!
+ */
+function setIsolationScope(isolationScope) {
+  const scopes = getScopesFromContext(context.active());
+  if (scopes) {
+    scopes.isolationScope = isolationScope;
+  }
+}
+
+export { setIsolationScope };//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/node-core/build/esm/sdk/scope.js.map

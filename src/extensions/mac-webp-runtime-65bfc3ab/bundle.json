@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-agent-exec/dist/mac-webp-runtime.cjs",
+  "entry": "src/extensions/mac-webp-runtime-65bfc3ab/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "8976d804f5dab8824f8f7b2a903d3ce0c5c5ae41420888c7c661cdc327abf07b",
+  "unitCount": 1,
+  "maxUnitBytes": 52,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/mac-webp-runtime-65bfc3ab/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

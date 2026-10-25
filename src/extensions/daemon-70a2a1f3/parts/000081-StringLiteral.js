@@ -1,0 +1,1 @@
+"../proto/dist/generated/agent/v1/coordinator_tools_pb.js"

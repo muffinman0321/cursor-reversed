@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/vs/base/parts/sandbox/electron-sandbox/preload.js",
+  "entry": "src/core/preload-d6a6aadc/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "38b5d1f9a28f979d64b1f86da3cf9fb07d3bdd46410c88683e4d561fdc4a34a4",
+  "unitCount": 1,
+  "maxUnitBytes": 4174,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/preload-d6a6aadc/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

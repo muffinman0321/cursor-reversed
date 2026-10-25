@@ -1,0 +1,5 @@
+// simple node version that imports from node builtin
+// this is built to both ESM and CommonJS on the 'node' import path
+import { tracingChannel, channel } from 'node:diagnostics_channel';
+export const metrics = channel('lru-cache:metrics');
+export const tracing = tracingChannel('lru-cache');//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@xterm/addon-ligatures/node_modules/lru-cache/dist/esm/node/diagnostics-channel-node.js.map

@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/gulp/dist/main.js",
+  "entry": "src/extensions/main-f80e0dc9/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "cc7fecd01e7129f3c12398f587fc607d63d5e60350b9447c9f5369b5dd75e49e",
+  "unitCount": 1,
+  "maxUnitBytes": 8368,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/main-f80e0dc9/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

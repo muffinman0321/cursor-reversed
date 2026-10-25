@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-always-local/dist/gitWorker.js",
+  "entry": "src/extensions/gitWorker-b3fa5c87/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "58d6642763f1ceb7b81dbaa48aad69adc6fc152accb55d967771b31e4d239f3f",
+  "unitCount": 1,
+  "maxUnitBytes": 5913,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/gitWorker-b3fa5c87/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

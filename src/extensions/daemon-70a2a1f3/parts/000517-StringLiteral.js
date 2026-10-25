@@ -1,0 +1,1 @@
+"../../node_modules/.pnpm/utif2@4.1.0/node_modules/utif2/UTIF.js"(exports2, module2

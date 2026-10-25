@@ -1,0 +1,1315 @@
+[
+  {
+    "path": "resources/app/resources/tray-status/spacer.png",
+    "kind": "blob",
+    "chunks": [
+      "232c2eac760eae604f9dd43352c0b272396b7cfaf220081b54583b6d0cbc2320"
+    ],
+    "sha256": "232c2eac760eae604f9dd43352c0b272396b7cfaf220081b54583b6d0cbc2320",
+    "bytes": 76
+  },
+  {
+    "path": "resources/app/resources/tray-status/spacer@2x.png",
+    "kind": "blob",
+    "chunks": [
+      "e71bc25ca8deec98ffa540b18d45d86510e54d8fa1169c1fb8baaba2561404a0"
+    ],
+    "sha256": "e71bc25ca8deec98ffa540b18d45d86510e54d8fa1169c1fb8baaba2561404a0",
+    "bytes": 101
+  },
+  {
+    "path": "resources/app/resources/win32/bower.ico",
+    "kind": "blob",
+    "chunks": [
+      "a808459a2d1b4acd646e9f5ea673c809e5520bc657bb786d048c2361abff6a71"
+    ],
+    "sha256": "a808459a2d1b4acd646e9f5ea673c809e5520bc657bb786d048c2361abff6a71",
+    "bytes": 152604
+  },
+  {
+    "path": "resources/app/resources/win32/c.ico",
+    "kind": "blob",
+    "chunks": [
+      "b6d2ec4623ab33dfb9e9f05c1309080f465987d5e32fc505686b63b09e087df1"
+    ],
+    "sha256": "b6d2ec4623ab33dfb9e9f05c1309080f465987d5e32fc505686b63b09e087df1",
+    "bytes": 150218
+  },
+  {
+    "path": "resources/app/resources/win32/code.ico",
+    "kind": "blob",
+    "chunks": [
+      "7d17628d88b902ea651e8d4801056d91fea587d07ee6e69a7af16cac2b8cca55"
+    ],
+    "sha256": "7d17628d88b902ea651e8d4801056d91fea587d07ee6e69a7af16cac2b8cca55",
+    "bytes": 155580
+  },
+  {
+    "path": "resources/app/resources/win32/code_150x150.png",
+    "kind": "blob",
+    "chunks": [
+      "b3e404b5dda1c27d1f45d3de69b4ff85ea9f8ee0911cdf4d9b3c277d3a7f0111"
+    ],
+    "sha256": "b3e404b5dda1c27d1f45d3de69b4ff85ea9f8ee0911cdf4d9b3c277d3a7f0111",
+    "bytes": 6363
+  },
+  {
+    "path": "resources/app/resources/win32/code_70x70.png",
+    "kind": "blob",
+    "chunks": [
+      "2883a8a762598e448036c5e93b3add5e165498895a6987618f7f4d1d58e5519d"
+    ],
+    "sha256": "2883a8a762598e448036c5e93b3add5e165498895a6987618f7f4d1d58e5519d",
+    "bytes": 2903
+  },
+  {
+    "path": "resources/app/resources/win32/config.ico",
+    "kind": "blob",
+    "chunks": [
+      "325ca69e71032eac2e6c35e724addf92f0b25ce402cfb4c71e7e4551e2611d50"
+    ],
+    "sha256": "325ca69e71032eac2e6c35e724addf92f0b25ce402cfb4c71e7e4551e2611d50",
+    "bytes": 151075
+  },
+  {
+    "path": "resources/app/resources/win32/cpp.ico",
+    "kind": "blob",
+    "chunks": [
+      "df8e0949a091ba6666ec37996c3da2ebc35a6640ace24659fe65275abd6fcb42"
+    ],
+    "sha256": "df8e0949a091ba6666ec37996c3da2ebc35a6640ace24659fe65275abd6fcb42",
+    "bytes": 150461
+  },
+  {
+    "path": "resources/app/resources/win32/csharp.ico",
+    "kind": "blob",
+    "chunks": [
+      "3a47b459beed204f71da2a704bfa4e33376ddea5ac85364285c5839c2eeab3af"
+    ],
+    "sha256": "3a47b459beed204f71da2a704bfa4e33376ddea5ac85364285c5839c2eeab3af",
+    "bytes": 150866
+  },
+  {
+    "path": "resources/app/resources/win32/css.ico",
+    "kind": "blob",
+    "chunks": [
+      "c14eff321c4da1d623423546cf854bc9d290595d11749e1f053a7aba23fd3d78"
+    ],
+    "sha256": "c14eff321c4da1d623423546cf854bc9d290595d11749e1f053a7aba23fd3d78",
+    "bytes": 149281
+  },
+  {
+    "path": "resources/app/resources/win32/default.ico",
+    "kind": "blob",
+    "chunks": [
+      "980dda18260089fc17fcab0e3caaa75c9ac2b31fb01eaba87e22f23765efd3fb"
+    ],
+    "sha256": "980dda18260089fc17fcab0e3caaa75c9ac2b31fb01eaba87e22f23765efd3fb",
+    "bytes": 148217
+  },
+  {
+    "path": "resources/app/resources/win32/go.ico",
+    "kind": "blob",
+    "chunks": [
+      "29d88d4c7511e787e0fe6f1dd94e9659a2fa73aabe2dc6af15f34f9cbd335807"
+    ],
+    "sha256": "29d88d4c7511e787e0fe6f1dd94e9659a2fa73aabe2dc6af15f34f9cbd335807",
+    "bytes": 150500
+  },
+  {
+    "path": "resources/app/resources/win32/html.ico",
+    "kind": "blob",
+    "chunks": [
+      "48910c928bcfb47efd2989389d7798eeef36f171b2b90a95aeecb6ae16552225"
+    ],
+    "sha256": "48910c928bcfb47efd2989389d7798eeef36f171b2b90a95aeecb6ae16552225",
+    "bytes": 150538
+  },
+  {
+    "path": "resources/app/resources/win32/jade.ico",
+    "kind": "blob",
+    "chunks": [
+      "fabd68241ef2d0cacc1fd268f8cf6e339f746192d449488905694df218b59900"
+    ],
+    "sha256": "fabd68241ef2d0cacc1fd268f8cf6e339f746192d449488905694df218b59900",
+    "bytes": 150591
+  },
+  {
+    "path": "resources/app/resources/win32/java.ico",
+    "kind": "blob",
+    "chunks": [
+      "bc0eab49ba1fbe320db05f3654930eeac158419946ddd9a0431ce661938f535d"
+    ],
+    "sha256": "bc0eab49ba1fbe320db05f3654930eeac158419946ddd9a0431ce661938f535d",
+    "bytes": 152128
+  },
+  {
+    "path": "resources/app/resources/win32/javascript.ico",
+    "kind": "blob",
+    "chunks": [
+      "18914bae68960ad217256fecee6941f864a728e70798699823e2e4a875e61acf"
+    ],
+    "sha256": "18914bae68960ad217256fecee6941f864a728e70798699823e2e4a875e61acf",
+    "bytes": 150391
+  },
+  {
+    "path": "resources/app/resources/win32/json.ico",
+    "kind": "blob",
+    "chunks": [
+      "a238fff73930f63e7deb6ec3ce356d68c91ec8a54c04529303bbb106dc905713"
+    ],
+    "sha256": "a238fff73930f63e7deb6ec3ce356d68c91ec8a54c04529303bbb106dc905713",
+    "bytes": 150359
+  },
+  {
+    "path": "resources/app/resources/win32/less.ico",
+    "kind": "blob",
+    "chunks": [
+      "da38391903098dedf3b3f282b5d2acab9608acc36430e5da70971f38f2fde337"
+    ],
+    "sha256": "da38391903098dedf3b3f282b5d2acab9608acc36430e5da70971f38f2fde337",
+    "bytes": 150532
+  },
+  {
+    "path": "resources/app/resources/win32/markdown.ico",
+    "kind": "blob",
+    "chunks": [
+      "1c7179c664ccf9498e73825a898bc301726cc93c2ec3c31aac52d540902dd84f"
+    ],
+    "sha256": "1c7179c664ccf9498e73825a898bc301726cc93c2ec3c31aac52d540902dd84f",
+    "bytes": 149134
+  },
+  {
+    "path": "resources/app/resources/win32/php.ico",
+    "kind": "blob",
+    "chunks": [
+      "5fe3b423379c42b37add062182b4128f9b238ea5d9596d91a5695a2a248aaf0f"
+    ],
+    "sha256": "5fe3b423379c42b37add062182b4128f9b238ea5d9596d91a5695a2a248aaf0f",
+    "bytes": 150861
+  },
+  {
+    "path": "resources/app/resources/win32/powershell.ico",
+    "kind": "blob",
+    "chunks": [
+      "df772133d6e621853e785d94bf4927ecb5b395c67aa073a21d3193eef4505503"
+    ],
+    "sha256": "df772133d6e621853e785d94bf4927ecb5b395c67aa073a21d3193eef4505503",
+    "bytes": 149542
+  },
+  {
+    "path": "resources/app/resources/win32/python.ico",
+    "kind": "blob",
+    "chunks": [
+      "08e4529b55fbbcd9f12a836668a588cf1eca782afe2a559374e9cf87a4365380"
+    ],
+    "sha256": "08e4529b55fbbcd9f12a836668a588cf1eca782afe2a559374e9cf87a4365380",
+    "bytes": 150232
+  },
+  {
+    "path": "resources/app/resources/win32/react.ico",
+    "kind": "blob",
+    "chunks": [
+      "1702507662213595b4520c995a77f9ec8c745e16e4edf20060673f3ab7565ff2"
+    ],
+    "sha256": "1702507662213595b4520c995a77f9ec8c745e16e4edf20060673f3ab7565ff2",
+    "bytes": 153825
+  },
+  {
+    "path": "resources/app/resources/win32/ruby.ico",
+    "kind": "blob",
+    "chunks": [
+      "32e7dc499fa89700c432932fbae7d1fd2de1b6524e772e1160d3dfc84881335e"
+    ],
+    "sha256": "32e7dc499fa89700c432932fbae7d1fd2de1b6524e772e1160d3dfc84881335e",
+    "bytes": 149006
+  },
+  {
+    "path": "resources/app/resources/win32/sass.ico",
+    "kind": "blob",
+    "chunks": [
+      "28f9924a40a70a0c83e532210d48eeebb46b09def3dc4964f028e77da7be5322"
+    ],
+    "sha256": "28f9924a40a70a0c83e532210d48eeebb46b09def3dc4964f028e77da7be5322",
+    "bytes": 151691
+  },
+  {
+    "path": "resources/app/resources/win32/shell.ico",
+    "kind": "blob",
+    "chunks": [
+      "62d5feb4bfc49a9604bbc9e7c1831d66bb87212015e161a5f235f34eba2c9ae5"
+    ],
+    "sha256": "62d5feb4bfc49a9604bbc9e7c1831d66bb87212015e161a5f235f34eba2c9ae5",
+    "bytes": 148002
+  },
+  {
+    "path": "resources/app/resources/win32/sql.ico",
+    "kind": "blob",
+    "chunks": [
+      "aae1f1da777344145af510b1bb6d0bbbbf7eb1be0159695eaf30ace636861801"
+    ],
+    "sha256": "aae1f1da777344145af510b1bb6d0bbbbf7eb1be0159695eaf30ace636861801",
+    "bytes": 149779
+  },
+  {
+    "path": "resources/app/resources/win32/trayNotifyDark.ico",
+    "kind": "blob",
+    "chunks": [
+      "6bb90e265bf13b1f3eaf4aa7ec50cfcefaae46104cb1e1f2279d151c0dd74945"
+    ],
+    "sha256": "6bb90e265bf13b1f3eaf4aa7ec50cfcefaae46104cb1e1f2279d151c0dd74945",
+    "bytes": 17542
+  },
+  {
+    "path": "resources/app/resources/win32/trayNotifyWhite.ico",
+    "kind": "blob",
+    "chunks": [
+      "101faeb487ec2784d262523cc928edd05a6606b8f10979c4ef0cbd9f0722cf5a"
+    ],
+    "sha256": "101faeb487ec2784d262523cc928edd05a6606b8f10979c4ef0cbd9f0722cf5a",
+    "bytes": 17542
+  },
+  {
+    "path": "resources/app/resources/win32/trayTemplate.ico",
+    "kind": "blob",
+    "chunks": [
+      "e28e9ddb695a3299aae7ebd3110bb98386ca791a6ec3bb143b4ea128db71e865"
+    ],
+    "sha256": "e28e9ddb695a3299aae7ebd3110bb98386ca791a6ec3bb143b4ea128db71e865",
+    "bytes": 17542
+  },
+  {
+    "path": "resources/app/resources/win32/trayTemplateDark.ico",
+    "kind": "blob",
+    "chunks": [
+      "b5d13bcbea91cd76d849100206c986ab14683acf019ee9931a3c38e0dacfd950"
+    ],
+    "sha256": "b5d13bcbea91cd76d849100206c986ab14683acf019ee9931a3c38e0dacfd950",
+    "bytes": 17542
+  },
+  {
+    "path": "resources/app/resources/win32/typescript.ico",
+    "kind": "blob",
+    "chunks": [
+      "12e42a6433c24492058791f104753ff48ef2b86411af7e5d6de4b56778780d38"
+    ],
+    "sha256": "12e42a6433c24492058791f104753ff48ef2b86411af7e5d6de4b56778780d38",
+    "bytes": 150331
+  },
+  {
+    "path": "resources/app/resources/win32/vue.ico",
+    "kind": "blob",
+    "chunks": [
+      "221f4d622db669fb94d641d373b9c48661a5043171956b1227f2643bb9b5f8b7"
+    ],
+    "sha256": "221f4d622db669fb94d641d373b9c48661a5043171956b1227f2643bb9b5f8b7",
+    "bytes": 150533
+  },
+  {
+    "path": "resources/app/resources/win32/xml.ico",
+    "kind": "blob",
+    "chunks": [
+      "d40ad39408286b0a0c79db7c4749f79229ee296ba92b60d01d6d724716cc794f"
+    ],
+    "sha256": "d40ad39408286b0a0c79db7c4749f79229ee296ba92b60d01d6d724716cc794f",
+    "bytes": 151296
+  },
+  {
+    "path": "resources/app/resources/win32/yaml.ico",
+    "kind": "blob",
+    "chunks": [
+      "bd9d70393a18928c71445dfed34b1b6fd8ed32776aabbe2cb53c90712f308305"
+    ],
+    "sha256": "bd9d70393a18928c71445dfed34b1b6fd8ed32776aabbe2cb53c90712f308305",
+    "bytes": 149407
+  },
+  {
+    "path": "chrome_100_percent.pak",
+    "kind": "blob",
+    "chunks": [
+      "15a5bcb49a5c02d6a4e736e8dfa11dabb0bac0589641a4e25f0c06472ccaae6d"
+    ],
+    "sha256": "15a5bcb49a5c02d6a4e736e8dfa11dabb0bac0589641a4e25f0c06472ccaae6d",
+    "bytes": 119889
+  },
+  {
+    "path": "chrome_200_percent.pak",
+    "kind": "blob",
+    "chunks": [
+      "b7acfb068fa681f4ecb8f782bd4e3926590076c61fd0de3de4a12dde227cf52b"
+    ],
+    "sha256": "b7acfb068fa681f4ecb8f782bd4e3926590076c61fd0de3de4a12dde227cf52b",
+    "bytes": 197073
+  },
+  {
+    "path": "Cursor.exe",
+    "kind": "blob",
+    "chunks": [
+      "3545ba2e7184d50b90ae624200f164fb38e1df0bd202bd7fed243e92b56c6b38",
+      "97fefc056eced200155b2ea4ff08ec9784e5830153e1e06e2849ba6802765ab7",
+      "27c76fe436eee822d6c81c7d6f7531e7cc43ad3d0047bfaa3bf02f36ffdc3ee5",
+      "7fca6aba77c472205e8c0a5d2ff43cbff121fe46b1450bb5e09fcc9c0d545dae",
+      "481de6f3d64414bc833af37664f4769070e5f44ac070ee6b67050daecd317fdc",
+      "a55d24092cd5c097bbe208645300c182b77846d6a438e5df10f6b4b4c16652a5",
+      "c5492cb3ff284676824a096681af47fb05e0ceda32d7ccdf86d3ca904f12cf43",
+      "2675372839721096a7e398737259b07fc359b665ddacf40066a10dd3b85e0bbb",
+      "95473b25ce27a40b5d39c3634af0703fb52f189ac52f805fffbfeb55c9bde51f",
+      "9263871a882f58a85a9ab2947b925d2674e22b83b347c0a8c2db6362c5834c0c",
+      "6b31203d13146fd3f1c3d79891c3a59b886b84b439306d2f95f1cb276d74d99d",
+      "fb879eb81ada7768ca86185a1400cf6d84af0c7c068a58c546fce0009507f4f6",
+      "3dee89472e06014eb2d52ecb2c88823389e55662556376cea31b917b78b4ad38",
+      "8be02aeab53ce0cb790bdf27ca71c82474cf0cab1ae469e9e3580263128ae489",
+      "cb7623bc2a874be29e85764e3eb74ef41602abd1f9ed4222e580840e1a217bd9",
+      "6ae3047967c154c03d89c308180f1db9e2321c04441efe02a2e17c6c99f26754",
+      "06eb0549fb171126c80531f6ae23956be194a8266e133908ac4b002fefab7321",
+      "bb9a81596c26b83476c259e62653f82ad2d63d92a2ec6c68d16740a7e1372a88",
+      "aec934a3baf3fe7f3a5ac4e66e25f7c800b2277b20bd5cd9c40dc59c23326289",
+      "7df986e128d06851326c62b4121761208d6a2e325635e770677c3b0017b1cb4e",
+      "01788eec14286dd9a8942e1cdfecbd6c0adcac1d29f36aa64edee4e51ee47261",
+      "e1882fdd563c3de3f0b7a9060417d3570704f418bf524b405a15358b48092a2b",
+      "d10aaa534b48082b6e66da4c193cd0c1c4a437ca319f1a62b12cec80f531778b",
+      "af48017405ce59668ec8e377c7da88491b50e8a2048ca511c5918550cdf7516d",
+      "d0d65e28006f5663de0c17bc4a3c6ce4638f9350f828cfb6925edb27d8a337c4",
+      "168acdd2da96c4dd6604b57cfa0fa07d4dbe3e36b8e63c56fb15ec7e8067f59a",
+      "cde306ffd704b3e9e5bfe41541ffbb8d2df2fee7bcfcaaace65f3259299b12c1",
+      "c893a5bb18ef31f805edecc779a2c81b747d0a8505d415ff6220a0ceeb6f79ec",
+      "277d7d3164eaf2425e622642954ecd4f555b028522d30a7110a3700d36442905"
+    ],
+    "sha256": "e4983437e3b76fd9c99e6b8d3cf7c7d4237fed22203de9e97bc3a52804d5e2cb",
+    "bytes": 235082024
+  },
+  {
+    "path": "Cursor.VisualElementsManifest.xml",
+    "kind": "blob",
+    "chunks": [
+      "dcac7bc8952cc8ebc9da642c797527231c33ac88bc958bc59c83b338882ff65b"
+    ],
+    "sha256": "dcac7bc8952cc8ebc9da642c797527231c33ac88bc958bc59c83b338882ff65b",
+    "bytes": 376
+  },
+  {
+    "path": "d3dcompiler_47.dll",
+    "kind": "blob",
+    "chunks": [
+      "00a6a5f018ee130f7285254663f0b52b9c715859e914c72a25c60331b2ff6136"
+    ],
+    "sha256": "00a6a5f018ee130f7285254663f0b52b9c715859e914c72a25c60331b2ff6136",
+    "bytes": 4746536
+  },
+  {
+    "path": "dxcompiler.dll",
+    "kind": "blob",
+    "chunks": [
+      "62e03df2d453b9367a2010f4f386a86f8c3c26178f6bc898e5d50da12c7d31a2",
+      "da4ca076e8cc3a7a29dad46af261994e2c54a14f1ffbd57a573dfcd6e9db4548",
+      "36db124a7305fc3da952bc16c7ee98b4a99cb381bb4bd75ec226a56c1635eb2b",
+      "12d2755c39c71d8fc09d4ed6563cb7e94551c34ee4494c03562c8205bf194028"
+    ],
+    "sha256": "d86949d22c59fcd1f5e37795d43dde165afb125b864cc192f438243e3ab8efa2",
+    "bytes": 25653544
+  },
+  {
+    "path": "dxil.dll",
+    "kind": "blob",
+    "chunks": [
+      "5579da88288c3303cca823d1fe9bc2cf240d842d39b5bd30cbcb98ca4f875af6"
+    ],
+    "sha256": "5579da88288c3303cca823d1fe9bc2cf240d842d39b5bd30cbcb98ca4f875af6",
+    "bytes": 1514792
+  },
+  {
+    "path": "ffmpeg.dll",
+    "kind": "blob",
+    "chunks": [
+      "22a8771d08c322ec8dc9aa55eca18c38fa1707eb86a9cf4dc74bb780ab6a58a0"
+    ],
+    "sha256": "22a8771d08c322ec8dc9aa55eca18c38fa1707eb86a9cf4dc74bb780ab6a58a0",
+    "bytes": 3072808
+  },
+  {
+    "path": "icudtl.dat",
+    "kind": "blob",
+    "chunks": [
+      "2b7cee498cf5688e7e717b1fc88d85a8c3c53dce464ab94926ca106350156653",
+      "19ede748fcf6f3da2cd9fbb10c7d13f23a90f9fd54a26735abebadd70660392a"
+    ],
+    "sha256": "bd8c145abdf3f8383276ce01dfa4ae48709bef9fef1c0711eb7c3fab4f6eb7c2",
+    "bytes": 10876560
+  },
+  {
+    "path": "libEGL.dll",
+    "kind": "blob",
+    "chunks": [
+      "610273ca5b261d32146bf6e52701b5d52816709911694e6e5d522c52e1bc65de"
+    ],
+    "sha256": "610273ca5b261d32146bf6e52701b5d52816709911694e6e5d522c52e1bc65de",
+    "bytes": 493864
+  },
+  {
+    "path": "libGLESv2.dll",
+    "kind": "blob",
+    "chunks": [
+      "5bc03092a67917a20cf6a54c0c9030c49a8127f72cc1fbaad0d32afde3e355c8"
+    ],
+    "sha256": "5bc03092a67917a20cf6a54c0c9030c49a8127f72cc1fbaad0d32afde3e355c8",
+    "bytes": 8023336
+  },
+  {
+    "path": "LICENSES.chromium.html",
+    "kind": "source",
+    "entry": "src/data/LICENSES.chromium-1fb018f7/index.source",
+    "syntax": "text",
+    "baselineSha256": "5d545ce8065079f38a82472ab93bd62fcdf73cd319f0771ef51c45c7e243f1d4"
+  },
+  {
+    "path": "locales/af.pak",
+    "kind": "blob",
+    "chunks": [
+      "d990f4ced39e31a1149d2a1842ce2504706885e6ab05957ee2f338c77d94c16b"
+    ],
+    "sha256": "d990f4ced39e31a1149d2a1842ce2504706885e6ab05957ee2f338c77d94c16b",
+    "bytes": 620482
+  },
+  {
+    "path": "locales/am.pak",
+    "kind": "blob",
+    "chunks": [
+      "8d3d5dfc64acfbb0c35036d74561d09ddf3b22058eeed0f8d26a2e9c0703248e"
+    ],
+    "sha256": "8d3d5dfc64acfbb0c35036d74561d09ddf3b22058eeed0f8d26a2e9c0703248e",
+    "bytes": 1006731
+  },
+  {
+    "path": "locales/ar.pak",
+    "kind": "blob",
+    "chunks": [
+      "c54e67e232852d9b14b2bbf4c1a83f0e13a4970c2a83fd26dfb8d8c9eb40e3d6"
+    ],
+    "sha256": "c54e67e232852d9b14b2bbf4c1a83f0e13a4970c2a83fd26dfb8d8c9eb40e3d6",
+    "bytes": 1109717
+  },
+  {
+    "path": "locales/bg.pak",
+    "kind": "blob",
+    "chunks": [
+      "2789212aac5f2133ed23c1f84623bc64eb4cfbd93aef7af751d1221e27a21daa"
+    ],
+    "sha256": "2789212aac5f2133ed23c1f84623bc64eb4cfbd93aef7af751d1221e27a21daa",
+    "bytes": 1150764
+  },
+  {
+    "path": "locales/bn.pak",
+    "kind": "blob",
+    "chunks": [
+      "e72b72977b40fb10472fe1a3fcffcda8b434bf52e2bb2da2935faa80da224812"
+    ],
+    "sha256": "e72b72977b40fb10472fe1a3fcffcda8b434bf52e2bb2da2935faa80da224812",
+    "bytes": 1479936
+  },
+  {
+    "path": "locales/ca.pak",
+    "kind": "blob",
+    "chunks": [
+      "bc72ff7dd7c4286c1abb52da11c4dfdc42c917cdb267004eb2a906201850bca6"
+    ],
+    "sha256": "bc72ff7dd7c4286c1abb52da11c4dfdc42c917cdb267004eb2a906201850bca6",
+    "bytes": 699615
+  },
+  {
+    "path": "locales/cs.pak",
+    "kind": "blob",
+    "chunks": [
+      "8386f70e830a565d0674014ae4ad385a61eb43d7e7b99d4d373d14388dfd32ce"
+    ],
+    "sha256": "8386f70e830a565d0674014ae4ad385a61eb43d7e7b99d4d373d14388dfd32ce",
+    "bytes": 726069
+  },
+  {
+    "path": "locales/da.pak",
+    "kind": "blob",
+    "chunks": [
+      "ff687bb6dc79bb638bca4f6a9226544a783209645922d323cf777b169690b25a"
+    ],
+    "sha256": "ff687bb6dc79bb638bca4f6a9226544a783209645922d323cf777b169690b25a",
+    "bytes": 652598
+  },
+  {
+    "path": "locales/de.pak",
+    "kind": "blob",
+    "chunks": [
+      "d2dab9943eeb4c4792dc1105d58bceee0e55f5008d87e97708ffde5d725a36b9"
+    ],
+    "sha256": "d2dab9943eeb4c4792dc1105d58bceee0e55f5008d87e97708ffde5d725a36b9",
+    "bytes": 700828
+  },
+  {
+    "path": "locales/el.pak",
+    "kind": "blob",
+    "chunks": [
+      "3ee2e46a5a569e411ccf9d77ee4f356e1833bfccbaefcc5e71b7c1517206ab5f"
+    ],
+    "sha256": "3ee2e46a5a569e411ccf9d77ee4f356e1833bfccbaefcc5e71b7c1517206ab5f",
+    "bytes": 1265039
+  },
+  {
+    "path": "locales/en-GB.pak",
+    "kind": "blob",
+    "chunks": [
+      "aac3b4904d021d58d053bdea2d8056a219ecda1e341d87cb70070aea2cee418f"
+    ],
+    "sha256": "aac3b4904d021d58d053bdea2d8056a219ecda1e341d87cb70070aea2cee418f",
+    "bytes": 565496
+  },
+  {
+    "path": "locales/en-US.pak",
+    "kind": "blob",
+    "chunks": [
+      "bce3ec06227dba2273c4ff12482cba37b709cc8bf5fd29c4380f9a07b92bf821"
+    ],
+    "sha256": "bce3ec06227dba2273c4ff12482cba37b709cc8bf5fd29c4380f9a07b92bf821",
+    "bytes": 571518
+  },
+  {
+    "path": "locales/es-419.pak",
+    "kind": "blob",
+    "chunks": [
+      "385691afee6f73d929007ecceca62afeccaa5411015af04cb02d49b2a757ae35"
+    ],
+    "sha256": "385691afee6f73d929007ecceca62afeccaa5411015af04cb02d49b2a757ae35",
+    "bytes": 690701
+  },
+  {
+    "path": "locales/es.pak",
+    "kind": "blob",
+    "chunks": [
+      "bcffeb2649d529c69ca2c310040f09708208bb76414b1ee6f402c5a9661acafe"
+    ],
+    "sha256": "bcffeb2649d529c69ca2c310040f09708208bb76414b1ee6f402c5a9661acafe",
+    "bytes": 686785
+  },
+  {
+    "path": "locales/et.pak",
+    "kind": "blob",
+    "chunks": [
+      "ecc838878412cc9f28dda9efed2fc60b67315f5fdf64e912db33cee7571a5939"
+    ],
+    "sha256": "ecc838878412cc9f28dda9efed2fc60b67315f5fdf64e912db33cee7571a5939",
+    "bytes": 627098
+  },
+  {
+    "path": "locales/fa.pak",
+    "kind": "blob",
+    "chunks": [
+      "5061cb29280711363d3bf7d8ec1e7e4057393056af5ae2b6e94f31714dfcaac9"
+    ],
+    "sha256": "5061cb29280711363d3bf7d8ec1e7e4057393056af5ae2b6e94f31714dfcaac9",
+    "bytes": 1038215
+  },
+  {
+    "path": "locales/fi.pak",
+    "kind": "blob",
+    "chunks": [
+      "18d904efd7d15a49ef3638c45a40b3aa604e5ec4b68e017ab3f568e6a8202fd4"
+    ],
+    "sha256": "18d904efd7d15a49ef3638c45a40b3aa604e5ec4b68e017ab3f568e6a8202fd4",
+    "bytes": 638637
+  },
+  {
+    "path": "locales/fil.pak",
+    "kind": "blob",
+    "chunks": [
+      "4034bd7ef11f48d7d646aacb7006562f0f9caec888785a13c36e31b9724dd798"
+    ],
+    "sha256": "4034bd7ef11f48d7d646aacb7006562f0f9caec888785a13c36e31b9724dd798",
+    "bytes": 723756
+  },
+  {
+    "path": "locales/fr.pak",
+    "kind": "blob",
+    "chunks": [
+      "1972f718698d83dd9af8ca7c77062dee0cb888de2eb096259c776752322077ae"
+    ],
+    "sha256": "1972f718698d83dd9af8ca7c77062dee0cb888de2eb096259c776752322077ae",
+    "bytes": 746436
+  },
+  {
+    "path": "locales/gu.pak",
+    "kind": "blob",
+    "chunks": [
+      "b207f2046791aa8150015ca78f9f76f2f6509953a00c5e89b155bb40e3a26474"
+    ],
+    "sha256": "b207f2046791aa8150015ca78f9f76f2f6509953a00c5e89b155bb40e3a26474",
+    "bytes": 1462607
+  },
+  {
+    "path": "locales/he.pak",
+    "kind": "blob",
+    "chunks": [
+      "0600c34932b58b18f1d3196567af67de09ecf9eee8ea4378a22aef74fdb0eca2"
+    ],
+    "sha256": "0600c34932b58b18f1d3196567af67de09ecf9eee8ea4378a22aef74fdb0eca2",
+    "bytes": 908716
+  },
+  {
+    "path": "locales/hi.pak",
+    "kind": "blob",
+    "chunks": [
+      "8465aa28c6a2c74d98b2c29ea50c4f8e09aee553f8b01f9bccd1236dab3dc85d"
+    ],
+    "sha256": "8465aa28c6a2c74d98b2c29ea50c4f8e09aee553f8b01f9bccd1236dab3dc85d",
+    "bytes": 1549617
+  },
+  {
+    "path": "locales/hr.pak",
+    "kind": "blob",
+    "chunks": [
+      "6990ba056fcd1cac97ed5b48024be4ab366846a9c517d43a181cbb0eefa095d1"
+    ],
+    "sha256": "6990ba056fcd1cac97ed5b48024be4ab366846a9c517d43a181cbb0eefa095d1",
+    "bytes": 698898
+  },
+  {
+    "path": "locales/hu.pak",
+    "kind": "blob",
+    "chunks": [
+      "b83fc60c6d3ce3a04338ea16ba4627d6dfdf81f4373fe4921ac01c7c9558bcb6"
+    ],
+    "sha256": "b83fc60c6d3ce3a04338ea16ba4627d6dfdf81f4373fe4921ac01c7c9558bcb6",
+    "bytes": 747469
+  },
+  {
+    "path": "locales/id.pak",
+    "kind": "blob",
+    "chunks": [
+      "01f3853d21d4543ecad1ceeeee40fd9cfd4fd31e6822c590618aa965eb9c46c5"
+    ],
+    "sha256": "01f3853d21d4543ecad1ceeeee40fd9cfd4fd31e6822c590618aa965eb9c46c5",
+    "bytes": 618259
+  },
+  {
+    "path": "locales/it.pak",
+    "kind": "blob",
+    "chunks": [
+      "683bc613c4ee53ea46824856a4b56d5b187355d2e2f6e52284c8e7fb9eee4e01"
+    ],
+    "sha256": "683bc613c4ee53ea46824856a4b56d5b187355d2e2f6e52284c8e7fb9eee4e01",
+    "bytes": 675899
+  },
+  {
+    "path": "locales/ja.pak",
+    "kind": "blob",
+    "chunks": [
+      "ba5b0b157956274ed1b8e1af1d858ca9862d59ce3ba5b833f54a613697153825"
+    ],
+    "sha256": "ba5b0b157956274ed1b8e1af1d858ca9862d59ce3ba5b833f54a613697153825",
+    "bytes": 824122
+  },
+  {
+    "path": "locales/kn.pak",
+    "kind": "blob",
+    "chunks": [
+      "d154c50013245a268ba9b4b49639516ab0593922d893bdd551e4aa30ee6a3e2f"
+    ],
+    "sha256": "d154c50013245a268ba9b4b49639516ab0593922d893bdd551e4aa30ee6a3e2f",
+    "bytes": 1681341
+  },
+  {
+    "path": "locales/ko.pak",
+    "kind": "blob",
+    "chunks": [
+      "8a899f9df64736f4f8b295361bcb95f501835350b9320c2396e1d6f03cde5ee8"
+    ],
+    "sha256": "8a899f9df64736f4f8b295361bcb95f501835350b9320c2396e1d6f03cde5ee8",
+    "bytes": 701225
+  },
+  {
+    "path": "locales/lt.pak",
+    "kind": "blob",
+    "chunks": [
+      "0c755ce72d1b71e77d58ab014228458d8ce2b0c51a9b00769635c6609255c9f2"
+    ],
+    "sha256": "0c755ce72d1b71e77d58ab014228458d8ce2b0c51a9b00769635c6609255c9f2",
+    "bytes": 759941
+  },
+  {
+    "path": "locales/lv.pak",
+    "kind": "blob",
+    "chunks": [
+      "911f922f6ab11d04c4913b04088619276994104979b2c5f132182953fabc24a9"
+    ],
+    "sha256": "911f922f6ab11d04c4913b04088619276994104979b2c5f132182953fabc24a9",
+    "bytes": 757295
+  },
+  {
+    "path": "locales/ml.pak",
+    "kind": "blob",
+    "chunks": [
+      "8beb5df27b5a1b88d0f441518a807b2c6acd99a81820cd0249710ea12bc179d0"
+    ],
+    "sha256": "8beb5df27b5a1b88d0f441518a807b2c6acd99a81820cd0249710ea12bc179d0",
+    "bytes": 1728736
+  },
+  {
+    "path": "locales/mr.pak",
+    "kind": "blob",
+    "chunks": [
+      "1971da05e4868841c9d9f78be5e17ab09178af99b86a6c07df385015a0c9d9ef"
+    ],
+    "sha256": "1971da05e4868841c9d9f78be5e17ab09178af99b86a6c07df385015a0c9d9ef",
+    "bytes": 1431694
+  },
+  {
+    "path": "locales/ms.pak",
+    "kind": "blob",
+    "chunks": [
+      "b60c552a9ced5d0e1f4ed408f65a04068acad7d80db7cf88528fbebbcd337e23"
+    ],
+    "sha256": "b60c552a9ced5d0e1f4ed408f65a04068acad7d80db7cf88528fbebbcd337e23",
+    "bytes": 651309
+  },
+  {
+    "path": "locales/nb.pak",
+    "kind": "blob",
+    "chunks": [
+      "cb50908b03c77263297e63ff75d4d3c58fb0cb491c69a8964239e787c762f52d"
+    ],
+    "sha256": "cb50908b03c77263297e63ff75d4d3c58fb0cb491c69a8964239e787c762f52d",
+    "bytes": 623206
+  },
+  {
+    "path": "locales/nl.pak",
+    "kind": "blob",
+    "chunks": [
+      "b6a6cecceeb0097d5fd9628c684d53339f7871948655740e0f625bfedbf526ae"
+    ],
+    "sha256": "b6a6cecceeb0097d5fd9628c684d53339f7871948655740e0f625bfedbf526ae",
+    "bytes": 649223
+  },
+  {
+    "path": "locales/pl.pak",
+    "kind": "blob",
+    "chunks": [
+      "dee5b710ca72425cd4d1236ce260f8d68b41bfdfceaeb2f98c8e89217b24208f"
+    ],
+    "sha256": "dee5b710ca72425cd4d1236ce260f8d68b41bfdfceaeb2f98c8e89217b24208f",
+    "bytes": 725422
+  },
+  {
+    "path": "locales/pt-BR.pak",
+    "kind": "blob",
+    "chunks": [
+      "4ce3dd9bdfe8042134cebe618aadd1d29daa91dc3bd7776a2a42639f97bef101"
+    ],
+    "sha256": "4ce3dd9bdfe8042134cebe618aadd1d29daa91dc3bd7776a2a42639f97bef101",
+    "bytes": 680416
+  },
+  {
+    "path": "locales/pt-PT.pak",
+    "kind": "blob",
+    "chunks": [
+      "266e49a497c6bf9e48502c7eb01aea1fa90260b6fb1609165ff50307a3d81b59"
+    ],
+    "sha256": "266e49a497c6bf9e48502c7eb01aea1fa90260b6fb1609165ff50307a3d81b59",
+    "bytes": 684180
+  },
+  {
+    "path": "locales/ro.pak",
+    "kind": "blob",
+    "chunks": [
+      "16b11fb73ea0c5d0336de453d3e2abd2de69b3e6c66dcd72bae318666525bb18"
+    ],
+    "sha256": "16b11fb73ea0c5d0336de453d3e2abd2de69b3e6c66dcd72bae318666525bb18",
+    "bytes": 710046
+  },
+  {
+    "path": "locales/ru.pak",
+    "kind": "blob",
+    "chunks": [
+      "f3c1d6a7344a98a150d2731f0a7009bcf3adfd0b712dc7dc41f1ba5fcd13eeda"
+    ],
+    "sha256": "f3c1d6a7344a98a150d2731f0a7009bcf3adfd0b712dc7dc41f1ba5fcd13eeda",
+    "bytes": 1177506
+  },
+  {
+    "path": "locales/sk.pak",
+    "kind": "blob",
+    "chunks": [
+      "d9cf65b23dd452e4a42331b32e39b890ab47152b71ea247dff628d7cb1dbda9c"
+    ],
+    "sha256": "d9cf65b23dd452e4a42331b32e39b890ab47152b71ea247dff628d7cb1dbda9c",
+    "bytes": 738140
+  },
+  {
+    "path": "locales/sl.pak",
+    "kind": "blob",
+    "chunks": [
+      "1550f8df161a3484a6c7af9bc5321fae524e10d6853467afcb8749054a73e601"
+    ],
+    "sha256": "1550f8df161a3484a6c7af9bc5321fae524e10d6853467afcb8749054a73e601",
+    "bytes": 706747
+  },
+  {
+    "path": "locales/sr.pak",
+    "kind": "blob",
+    "chunks": [
+      "a76930f2c72e49dc3a2c9be7e7bce0f9da0c93de03b6e275521fa86da0d2d39c"
+    ],
+    "sha256": "a76930f2c72e49dc3a2c9be7e7bce0f9da0c93de03b6e275521fa86da0d2d39c",
+    "bytes": 1088532
+  },
+  {
+    "path": "locales/sv.pak",
+    "kind": "blob",
+    "chunks": [
+      "b101225f190ed1f1738059283058703afb7eb2e0fb245dd076f919d993427b04"
+    ],
+    "sha256": "b101225f190ed1f1738059283058703afb7eb2e0fb245dd076f919d993427b04",
+    "bytes": 630664
+  },
+  {
+    "path": "locales/sw.pak",
+    "kind": "blob",
+    "chunks": [
+      "f4e0e2f5b49d9d767884074cc3ee8d0dd83a986f7c1d2de236885998d7a53460"
+    ],
+    "sha256": "f4e0e2f5b49d9d767884074cc3ee8d0dd83a986f7c1d2de236885998d7a53460",
+    "bytes": 667143
+  },
+  {
+    "path": "locales/ta.pak",
+    "kind": "blob",
+    "chunks": [
+      "9fbc40727cf1143d181fe6b21b63ee0f8ac020360ef23ce76759cbc0e4c009a8"
+    ],
+    "sha256": "9fbc40727cf1143d181fe6b21b63ee0f8ac020360ef23ce76759cbc0e4c009a8",
+    "bytes": 1720220
+  },
+  {
+    "path": "locales/te.pak",
+    "kind": "blob",
+    "chunks": [
+      "8b20dbd1ce97d4bde6273051991c593d74d51e90966dd6291b38b0185f4d0fe7"
+    ],
+    "sha256": "8b20dbd1ce97d4bde6273051991c593d74d51e90966dd6291b38b0185f4d0fe7",
+    "bytes": 1591885
+  },
+  {
+    "path": "locales/th.pak",
+    "kind": "blob",
+    "chunks": [
+      "55cdaecc9ee85290679c7c7331afa321eaa346ea33e77f2f587c0844199df7ec"
+    ],
+    "sha256": "55cdaecc9ee85290679c7c7331afa321eaa346ea33e77f2f587c0844199df7ec",
+    "bytes": 1337498
+  },
+  {
+    "path": "locales/tr.pak",
+    "kind": "blob",
+    "chunks": [
+      "81a2cedd23026b21e617356a057839ef0f94530b51fc325c0f91ddb5b11bc932"
+    ],
+    "sha256": "81a2cedd23026b21e617356a057839ef0f94530b51fc325c0f91ddb5b11bc932",
+    "bytes": 679613
+  },
+  {
+    "path": "locales/uk.pak",
+    "kind": "blob",
+    "chunks": [
+      "39e272f1acb9c0b0bc791efa0347b92cb29e20cfbb5ae14f539628f10f45b0f1"
+    ],
+    "sha256": "39e272f1acb9c0b0bc791efa0347b92cb29e20cfbb5ae14f539628f10f45b0f1",
+    "bytes": 1185537
+  },
+  {
+    "path": "locales/ur.pak",
+    "kind": "blob",
+    "chunks": [
+      "0c1cfa61d9a9be6338b0a160b43ff362a982003053ae5be3b3ec867e78374d7b"
+    ],
+    "sha256": "0c1cfa61d9a9be6338b0a160b43ff362a982003053ae5be3b3ec867e78374d7b",
+    "bytes": 1021689
+  },
+  {
+    "path": "locales/vi.pak",
+    "kind": "blob",
+    "chunks": [
+      "0458ac35755d2b86a116fa4a15de9c3ca7813a12852e43d697dcff2547c323ed"
+    ],
+    "sha256": "0458ac35755d2b86a116fa4a15de9c3ca7813a12852e43d697dcff2547c323ed",
+    "bytes": 808053
+  },
+  {
+    "path": "locales/zh-CN.pak",
+    "kind": "blob",
+    "chunks": [
+      "c2b05a5970bbb02226905b9e74fe44f32cd2796d4efc0669481c25f95a0882bb"
+    ],
+    "sha256": "c2b05a5970bbb02226905b9e74fe44f32cd2796d4efc0669481c25f95a0882bb",
+    "bytes": 577797
+  },
+  {
+    "path": "locales/zh-TW.pak",
+    "kind": "blob",
+    "chunks": [
+      "39e6196432e79380a812d6af2e99fd198a5ca3e81565435af136531a4c9cbf42"
+    ],
+    "sha256": "39e6196432e79380a812d6af2e99fd198a5ca3e81565435af136531a4c9cbf42",
+    "bytes": 570095
+  },
+  {
+    "path": "policies/Cursor.admx",
+    "kind": "blob",
+    "chunks": [
+      "c1c8a41887b758066019146c4b2579268be03b1a6c26b6c16aecebcd09675659"
+    ],
+    "sha256": "c1c8a41887b758066019146c4b2579268be03b1a6c26b6c16aecebcd09675659",
+    "bytes": 10180
+  },
+  {
+    "path": "policies/en-us/Cursor.adml",
+    "kind": "blob",
+    "chunks": [
+      "27f50f5304311c3eab1069b410549f1b27524863c2bcadc950f318fa183628a4"
+    ],
+    "sha256": "27f50f5304311c3eab1069b410549f1b27524863c2bcadc950f318fa183628a4",
+    "bytes": 8420
+  },
+  {
+    "path": "resources.pak",
+    "kind": "blob",
+    "chunks": [
+      "8e1f657469dc7bbf2d8f9df2556b40ccd3ed02298cdd10f11e04a7ed063f98a3"
+    ],
+    "sha256": "8e1f657469dc7bbf2d8f9df2556b40ccd3ed02298cdd10f11e04a7ed063f98a3",
+    "bytes": 6876023
+  },
+  {
+    "path": "snapshot_blob.bin",
+    "kind": "blob",
+    "chunks": [
+      "f192863f20f1e679275d7468e6df2cff3f705975c05008be1a61234f05c96f67"
+    ],
+    "sha256": "f192863f20f1e679275d7468e6df2cff3f705975c05008be1a61234f05c96f67",
+    "bytes": 346432
+  },
+  {
+    "path": "tools/inno_updater.exe",
+    "kind": "blob",
+    "chunks": [
+      "6ca4d00ba8e04e55b88da508c802aa3114a27090302d3f0784b67146372cec2e"
+    ],
+    "sha256": "6ca4d00ba8e04e55b88da508c802aa3114a27090302d3f0784b67146372cec2e",
+    "bytes": 3417896
+  },
+  {
+    "path": "v8_context_snapshot.bin",
+    "kind": "blob",
+    "chunks": [
+      "41b02180410c3e01d5734980d5b9d411b7852f04d0393ceed652ab7a79fe2bf6"
+    ],
+    "sha256": "41b02180410c3e01d5734980d5b9d411b7852f04d0393ceed652ab7a79fe2bf6",
+    "bytes": 721176
+  },
+  {
+    "path": "vk_swiftshader.dll",
+    "kind": "blob",
+    "chunks": [
+      "8d0061b0fdba44d3ac005913c4f091f655b9edb82bfdd0f92d80f7457356d0cb"
+    ],
+    "sha256": "8d0061b0fdba44d3ac005913c4f091f655b9edb82bfdd0f92d80f7457356d0cb",
+    "bytes": 5545256
+  },
+  {
+    "path": "vk_swiftshader_icd.json",
+    "kind": "asset",
+    "source": "assets/vk_swiftshader_icd.json"
+  },
+  {
+    "path": "vulkan-1.dll",
+    "kind": "blob",
+    "chunks": [
+      "3e91ff052ba6facc7382118da5139bd1c6740a489ebc73da0611ff1ad5a8175f"
+    ],
+    "sha256": "3e91ff052ba6facc7382118da5139bd1c6740a489ebc73da0611ff1ad5a8175f",
+    "bytes": 941352
+  },
+  {
+    "path": "resources/completions/bash/code",
+    "kind": "blob",
+    "chunks": [
+      "c88e846403620b3dd27828828e29cd5955188604f7fde56b4db8917b789e9d3d"
+    ],
+    "sha256": "c88e846403620b3dd27828828e29cd5955188604f7fde56b4db8917b789e9d3d",
+    "bytes": 1492
+  },
+  {
+    "path": "resources/completions/bash/cursor",
+    "kind": "blob",
+    "chunks": [
+      "c88e846403620b3dd27828828e29cd5955188604f7fde56b4db8917b789e9d3d"
+    ],
+    "sha256": "c88e846403620b3dd27828828e29cd5955188604f7fde56b4db8917b789e9d3d",
+    "bytes": 1492
+  },
+  {
+    "path": "resources/completions/zsh/_code",
+    "kind": "blob",
+    "chunks": [
+      "983370e9862f0fbc02c7d32bdfe4ff5f03cfb326492682ca6da6106485866a22"
+    ],
+    "sha256": "983370e9862f0fbc02c7d32bdfe4ff5f03cfb326492682ca6da6106485866a22",
+    "bytes": 2588
+  },
+  {
+    "path": "resources/completions/zsh/_cursor",
+    "kind": "blob",
+    "chunks": [
+      "983370e9862f0fbc02c7d32bdfe4ff5f03cfb326492682ca6da6106485866a22"
+    ],
+    "sha256": "983370e9862f0fbc02c7d32bdfe4ff5f03cfb326492682ca6da6106485866a22",
+    "bytes": 2588
+  },
+  {
+    "path": "extensions/anysphere.remote-wsl-1.0.13/.vsixmanifest",
+    "kind": "blob",
+    "chunks": [
+      "1311f1278d5152d04b8e3fc0300d4b4dbac92978e394f741742cc283a141275c"
+    ],
+    "sha256": "1311f1278d5152d04b8e3fc0300d4b4dbac92978e394f741742cc283a141275c",
+    "bytes": 2667
+  },
+  {
+    "path": "extensions/anysphere.remote-wsl-1.0.13/CHANGELOG.md",
+    "kind": "blob",
+    "chunks": [
+      "80dd05524a05dac11b45afbda76a37bfd394e8d8c95836e5aaa6baa68fb58a55"
+    ],
+    "sha256": "80dd05524a05dac11b45afbda76a37bfd394e8d8c95836e5aaa6baa68fb58a55",
+    "bytes": 2666
+  },
+  {
+    "path": "extensions/anysphere.remote-wsl-1.0.13/LICENSE.txt",
+    "kind": "blob",
+    "chunks": [
+      "f2ae90804ff74c993182066e700741521a2ce92c068b3190ed8e4eccfa7c0a31"
+    ],
+    "sha256": "f2ae90804ff74c993182066e700741521a2ce92c068b3190ed8e4eccfa7c0a31",
+    "bytes": 619
+  },
+  {
+    "path": "extensions/anysphere.remote-wsl-1.0.13/README.md",
+    "kind": "blob",
+    "chunks": [
+      "27946238c09747478b2da372c3555ff691170dd88f64e18d3901e78af439e544"
+    ],
+    "sha256": "27946238c09747478b2da372c3555ff691170dd88f64e18d3901e78af439e544",
+    "bytes": 1495
+  },
+  {
+    "path": "extensions/anysphere.remote-wsl-1.0.13/package.json",
+    "kind": "blob",
+    "chunks": [
+      "ac821fb98b1f7b02900873bbc9c2f848a553082ae613a057d6c132802db3d778"
+    ],
+    "sha256": "ac821fb98b1f7b02900873bbc9c2f848a553082ae613a057d6c132802db3d778",
+    "bytes": 9734
+  },
+  {
+    "path": "extensions/anysphere.remote-wsl-1.0.13/dist/main.js",
+    "kind": "blob",
+    "chunks": [
+      "d83af77f863b4e0172811e1bd8378d00cb1ccf00915f65d136f506200f257e75"
+    ],
+    "sha256": "d83af77f863b4e0172811e1bd8378d00cb1ccf00915f65d136f506200f257e75",
+    "bytes": 782060
+  },
+  {
+    "path": "extensions/anysphere.remote-wsl-1.0.13/dist/main.js.LICENSE.txt",
+    "kind": "blob",
+    "chunks": [
+      "61a820909372707238aa36a3c251159fc1630658d7f74382b2ae6bdb56502afd"
+    ],
+    "sha256": "61a820909372707238aa36a3c251159fc1630658d7f74382b2ae6bdb56502afd",
+    "bytes": 157
+  },
+  {
+    "path": "extensions/anysphere.remote-wsl-1.0.13/dist/scripts/wslCursor.sh",
+    "kind": "blob",
+    "chunks": [
+      "933a83ea66072099d4dffa1cc298e27094e01116f745d8975a5b409004d3c0a5"
+    ],
+    "sha256": "933a83ea66072099d4dffa1cc298e27094e01116f745d8975a5b409004d3c0a5",
+    "bytes": 1521
+  },
+  {
+    "path": "extensions/anysphere.remote-wsl-1.0.13/dist/scripts/wslDownload.sh",
+    "kind": "blob",
+    "chunks": [
+      "458933b5da11361eb3bc7686b3769af05f34dda6d8bf5411fc065f256fa1a6a4"
+    ],
+    "sha256": "458933b5da11361eb3bc7686b3769af05f34dda6d8bf5411fc065f256fa1a6a4",
+    "bytes": 6537
+  },
+  {
+    "path": "extensions/anysphere.remote-wsl-1.0.13/resources/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "be4c35e35b9676a702eb233ef4eb9810093858c22f7e4ac8ba0030c7f139fe11"
+    ],
+    "sha256": "be4c35e35b9676a702eb233ef4eb9810093858c22f7e4ac8ba0030c7f139fe11",
+    "bytes": 19335
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/.vsixmanifest",
+    "kind": "blob",
+    "chunks": [
+      "6bdac2f31c194e778378708687fee2048e7553cf93856845514455d427b8d186"
+    ],
+    "sha256": "6bdac2f31c194e778378708687fee2048e7553cf93856845514455d427b8d186",
+    "bytes": 2658
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/CHANGELOG.md",
+    "kind": "blob",
+    "chunks": [
+      "cee34db2ac1f615f3a212c9ab67c6362ebdd9ced7b21631de345927d133d3b18"
+    ],
+    "sha256": "cee34db2ac1f615f3a212c9ab67c6362ebdd9ced7b21631de345927d133d3b18",
+    "bytes": 14279
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/LICENSE.txt",
+    "kind": "blob",
+    "chunks": [
+      "f2ae90804ff74c993182066e700741521a2ce92c068b3190ed8e4eccfa7c0a31"
+    ],
+    "sha256": "f2ae90804ff74c993182066e700741521a2ce92c068b3190ed8e4eccfa7c0a31",
+    "bytes": 619
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/README.md",
+    "kind": "blob",
+    "chunks": [
+      "797f045dac3559004dbe786f1699f2f149f6e8e632aed488a2ca5457600c1aed"
+    ],
+    "sha256": "797f045dac3559004dbe786f1699f2f149f6e8e632aed488a2ca5457600c1aed",
+    "bytes": 7638
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/package.json",
+    "kind": "blob",
+    "chunks": [
+      "931b4cb786dfa5f50005f9c3e66e7d0257981055da668a6bfeb8befe464401e2"
+    ],
+    "sha256": "931b4cb786dfa5f50005f9c3e66e7d0257981055da668a6bfeb8befe464401e2",
+    "bytes": 20707
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/dist/main.js",
+    "kind": "blob",
+    "chunks": [
+      "2d20a150f21db20fcc888811ad0ae0bef3165612b3d62a6c87b31f0a303d4d81"
+    ],
+    "sha256": "2d20a150f21db20fcc888811ad0ae0bef3165612b3d62a6c87b31f0a303d4d81",
+    "bytes": 1184609
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/dist/main.js.LICENSE.txt",
+    "kind": "blob",
+    "chunks": [
+      "61a820909372707238aa36a3c251159fc1630658d7f74382b2ae6bdb56502afd"
+    ],
+    "sha256": "61a820909372707238aa36a3c251159fc1630658d7f74382b2ae6bdb56502afd",
+    "bytes": 157
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/dist/scripts/connectionReport.sh",
+    "kind": "blob",
+    "chunks": [
+      "0c82c10fa85c6085ba9966ef77fa5b81e4edb2e434348795939fe5725938dbe9"
+    ],
+    "sha256": "0c82c10fa85c6085ba9966ef77fa5b81e4edb2e434348795939fe5725938dbe9",
+    "bytes": 3493
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/dist/scripts/launchSSHAskpass.bat",
+    "kind": "blob",
+    "chunks": [
+      "1165658cec3aad2f3e9b16cc63e47c9b44f764a79586fbeff78ba8c80e5f8fce"
+    ],
+    "sha256": "1165658cec3aad2f3e9b16cc63e47c9b44f764a79586fbeff78ba8c80e5f8fce",
+    "bytes": 123
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/dist/scripts/launchSSHAskpass.sh",
+    "kind": "blob",
+    "chunks": [
+      "d27ec501f86584c39b132a026f41d4ec220b2e74d257e36608d66c9a6d7fe259"
+    ],
+    "sha256": "d27ec501f86584c39b132a026f41d4ec220b2e74d257e36608d66c9a6d7fe259",
+    "bytes": 92
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/dist/scripts/remoteServer.js",
+    "kind": "blob",
+    "chunks": [
+      "7830933a776b87d774d68e629944b6beab2b11128488e8348286c8fb69e85182"
+    ],
+    "sha256": "7830933a776b87d774d68e629944b6beab2b11128488e8348286c8fb69e85182",
+    "bytes": 9225
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/dist/scripts/sshAskClient.js",
+    "kind": "blob",
+    "chunks": [
+      "8f315c9a71b206dd1fec88e6fb49e70b78f625bbb6b55a6901b5c5b81324d046"
+    ],
+    "sha256": "8f315c9a71b206dd1fec88e6fb49e70b78f625bbb6b55a6901b5c5b81324d046",
+    "bytes": 1215
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/dist/scripts/terminateProcess.sh",
+    "kind": "blob",
+    "chunks": [
+      "3a059155d6e35d0fc28732681f4420549772411f0117f38cc36efffc787311a5"
+    ],
+    "sha256": "3a059155d6e35d0fc28732681f4420549772411f0117f38cc36efffc787311a5",
+    "bytes": 212
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/media/trafficGraph.css",
+    "kind": "blob",
+    "chunks": [
+      "d8306f7b14a7223b58b730a1bb6dfd65fa064cec04381113b54cad12b91a487c"
+    ],
+    "sha256": "d8306f7b14a7223b58b730a1bb6dfd65fa064cec04381113b54cad12b91a487c",
+    "bytes": 1076
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/media/trafficGraph.html",
+    "kind": "blob",
+    "chunks": [
+      "acc3c14e259a3892f1fa4972dc9b93c870c47eb0f581eb42b2a4ffc2ea982173"
+    ],
+    "sha256": "acc3c14e259a3892f1fa4972dc9b93c870c47eb0f581eb42b2a4ffc2ea982173",
+    "bytes": 1187
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/media/trafficGraph.js",
+    "kind": "blob",
+    "chunks": [
+      "f2520cc09e45527bcf4b9d0797d09c8b0dd68b44b0b5a7cae16b7ab6581b3c14"
+    ],
+    "sha256": "f2520cc09e45527bcf4b9d0797d09c8b0dd68b44b0b5a7cae16b7ab6581b3c14",
+    "bytes": 2835
+  },
+  {
+    "path": "extensions/anysphere.remote-ssh-1.1.16/resources/icon.png",
+    "kind": "blob",
+    "chunks": [
+      "256b003f99571e68bb361537f82a82beb8f66f4f967b540f7c872c5242198991"
+    ],
+    "sha256": "256b003f99571e68bb361537f82a82beb8f66f4f967b540f7c872c5242198991",
+    "bytes": 13725
+  }
+]

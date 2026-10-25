@@ -1,0 +1,8 @@
+{
+  "files.associations": {
+    "*.fragment": "javascript",
+    "*.literal": "plaintext"
+  },
+  "files.exclude": { "**/node_modules": true, ".cache": true },
+  "search.exclude": { "dist": true, "vendor/blobs": true, ".local": true }
+}

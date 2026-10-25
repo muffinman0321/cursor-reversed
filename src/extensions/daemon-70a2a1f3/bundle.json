@@ -1,0 +1,27 @@
+{
+  "target": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/daemon.cjs",
+  "entry": "src/extensions/daemon-70a2a1f3/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "43b063e6c275c268698ce162a0be1d22a3ba38e93b78eb858f6c93c33bafe65e",
+  "unitCount": 1448,
+  "maxUnitBytes": 49152,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/daemon-70a2a1f3/index/0000.json",
+    "src/extensions/daemon-70a2a1f3/index/0001.json",
+    "src/extensions/daemon-70a2a1f3/index/0002.json",
+    "src/extensions/daemon-70a2a1f3/index/0003.json",
+    "src/extensions/daemon-70a2a1f3/index/0004.json",
+    "src/extensions/daemon-70a2a1f3/index/0005.json",
+    "src/extensions/daemon-70a2a1f3/index/0006.json",
+    "src/extensions/daemon-70a2a1f3/index/0007.json",
+    "src/extensions/daemon-70a2a1f3/index/0008.json",
+    "src/extensions/daemon-70a2a1f3/index/0009.json",
+    "src/extensions/daemon-70a2a1f3/index/0010.json",
+    "src/extensions/daemon-70a2a1f3/index/0011.json",
+    "src/extensions/daemon-70a2a1f3/index/0012.json",
+    "src/extensions/daemon-70a2a1f3/index/0013.json",
+    "src/extensions/daemon-70a2a1f3/index/0014.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

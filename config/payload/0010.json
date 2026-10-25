@@ -1,0 +1,1361 @@
+[
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/auxiliaryAuthenticationHeaderPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "2282bf2b3b60b7c1c2565f42a02225ddea0da9a271222529f9c9ef282c6014b6"
+    ],
+    "sha256": "2282bf2b3b60b7c1c2565f42a02225ddea0da9a271222529f9c9ef282c6014b6",
+    "bytes": 3247
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/bearerTokenAuthenticationPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "b0057f9bc344f380aab3101c65ca620dc24625b0465abb8f9323e27500826053"
+    ],
+    "sha256": "b0057f9bc344f380aab3101c65ca620dc24625b0465abb8f9323e27500826053",
+    "bytes": 10852
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/decompressResponsePolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "b23b72d041eb6d801ff52109b9f173d391c4b509fc9cf561bdeea68c629ef9e8"
+    ],
+    "sha256": "b23b72d041eb6d801ff52109b9f173d391c4b509fc9cf561bdeea68c629ef9e8",
+    "bytes": 853
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/defaultRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "c8c5cf1b0c8f1ac2f9bb06a5a1a21b835f0818096fbdf08d8a534e6b7510b168"
+    ],
+    "sha256": "c8c5cf1b0c8f1ac2f9bb06a5a1a21b835f0818096fbdf08d8a534e6b7510b168",
+    "bytes": 955
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/exponentialRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "7b26772dad72b932e714dda8d64690ee011dd1de9d1d4a949c00620b13eb9f6e"
+    ],
+    "sha256": "7b26772dad72b932e714dda8d64690ee011dd1de9d1d4a949c00620b13eb9f6e",
+    "bytes": 847
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/formDataPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "881a787495602ac260a4c41a7a82e2dd9334fb75461587cbe92868eb9e572a4e"
+    ],
+    "sha256": "881a787495602ac260a4c41a7a82e2dd9334fb75461587cbe92868eb9e572a4e",
+    "bytes": 659
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/logPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "55f5fcc42dbb073d7239049ba702ff1158561a0987736c73dc5fb48d1903e1dc"
+    ],
+    "sha256": "55f5fcc42dbb073d7239049ba702ff1158561a0987736c73dc5fb48d1903e1dc",
+    "bytes": 769
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/multipartPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "b75ec87943ef5d8e074656a11d907465de33901a54e7ca06cb7db891a9a7bae2"
+    ],
+    "sha256": "b75ec87943ef5d8e074656a11d907465de33901a54e7ca06cb7db891a9a7bae2",
+    "bytes": 1141
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/ndJsonPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "63a738c635f4622caccf0b0121a5cfc05d598acb395c7c5b49001aa2cd6fc431"
+    ],
+    "sha256": "63a738c635f4622caccf0b0121a5cfc05d598acb395c7c5b49001aa2cd6fc431",
+    "bytes": 941
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/proxyPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "78bd65b124ebd2f4b7c8618c933ff4988a3c5bc9be36c028d0f7fd0df2d44fbb"
+    ],
+    "sha256": "78bd65b124ebd2f4b7c8618c933ff4988a3c5bc9be36c028d0f7fd0df2d44fbb",
+    "bytes": 1499
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/redirectPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "dc6f8b985cd088909812c334fc6515e8f92b73d470c37c4840e4bf6caa79725a"
+    ],
+    "sha256": "dc6f8b985cd088909812c334fc6515e8f92b73d470c37c4840e4bf6caa79725a",
+    "bytes": 817
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/retryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "5c5bc7b776ae03f3d7d43cc603621abc3326f2ec704cee937168f8d1a4f59834"
+    ],
+    "sha256": "5c5bc7b776ae03f3d7d43cc603621abc3326f2ec704cee937168f8d1a4f59834",
+    "bytes": 1071
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/setClientRequestIdPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "b4f7c9e6586fdc49ec78c674b86e0ccc0b5abd2910e6a6a522f2cfde9ec8989f"
+    ],
+    "sha256": "b4f7c9e6586fdc49ec78c674b86e0ccc0b5abd2910e6a6a522f2cfde9ec8989f",
+    "bytes": 1056
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/systemErrorRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "03011ebcadec6e7a313e9315556e04012f25c4bfaaf31e87ad73b9e3573ff193"
+    ],
+    "sha256": "03011ebcadec6e7a313e9315556e04012f25c4bfaaf31e87ad73b9e3573ff193",
+    "bytes": 917
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/throttlingRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "b3e42eb99ff05c9f97eb401ecafe1f10fbb022717cf5de2e303753d2d3553f0d"
+    ],
+    "sha256": "b3e42eb99ff05c9f97eb401ecafe1f10fbb022717cf5de2e303753d2d3553f0d",
+    "bytes": 1125
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/tlsPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "43bca2e3085a812502ddf2e5a5ed57d8f76f5311affabff25bcded2f36b114b5"
+    ],
+    "sha256": "43bca2e3085a812502ddf2e5a5ed57d8f76f5311affabff25bcded2f36b114b5",
+    "bytes": 647
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/tracingPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "78970750255f00ab645fac6a022304cd644797206d1a6fe00409b90b2d58b2bf"
+    ],
+    "sha256": "78970750255f00ab645fac6a022304cd644797206d1a6fe00409b90b2d58b2bf",
+    "bytes": 5114
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/userAgentPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "0f2a647e54d08fd209193c6cd7fb696b2ccbea2d1702d39434e007cc99dd5c22"
+    ],
+    "sha256": "0f2a647e54d08fd209193c6cd7fb696b2ccbea2d1702d39434e007cc99dd5c22",
+    "bytes": 1093
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/policies/wrapAbortSignalLikePolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "5c4b25ee246cc48bf2c358535dac0dbc2e9fb338ad0ebdc510b23aceaf4e30e4"
+    ],
+    "sha256": "5c4b25ee246cc48bf2c358535dac0dbc2e9fb338ad0ebdc510b23aceaf4e30e4",
+    "bytes": 1252
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/util/createFile-browser.mjs",
+    "kind": "blob",
+    "chunks": [
+      "d1386de7c1824e3728e9be492b84c9a3d0360e6051c7415863616cc5f4bbb8e2"
+    ],
+    "sha256": "d1386de7c1824e3728e9be492b84c9a3d0360e6051c7415863616cc5f4bbb8e2",
+    "bytes": 1062
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/util/file.js",
+    "kind": "blob",
+    "chunks": [
+      "1c832f7ba12761ebcede3b02935b2e4b19e8810d4c14371308780054b65d5931"
+    ],
+    "sha256": "1c832f7ba12761ebcede3b02935b2e4b19e8810d4c14371308780054b65d5931",
+    "bytes": 4786
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/util/tokenCycler.js",
+    "kind": "blob",
+    "chunks": [
+      "d4ec4c25fcf75dbd3acf7730e447332f699091bd9bf8f09c69bf64c712490311"
+    ],
+    "sha256": "d4ec4c25fcf75dbd3acf7730e447332f699091bd9bf8f09c69bf64c712490311",
+    "bytes": 6828
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/util/userAgent.js",
+    "kind": "blob",
+    "chunks": [
+      "ca16e81d1371ccbdd83cc3610c6a53c448a04c0f248d07558b6d507a6a152234"
+    ],
+    "sha256": "ca16e81d1371ccbdd83cc3610c6a53c448a04c0f248d07558b6d507a6a152234",
+    "bytes": 1091
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/util/userAgentPlatform-react-native.mjs",
+    "kind": "blob",
+    "chunks": [
+      "3e156662528e5d40928072fd87646cf7b03c7ebd07f59349f132145ab2cd9eba"
+    ],
+    "sha256": "3e156662528e5d40928072fd87646cf7b03c7ebd07f59349f132145ab2cd9eba",
+    "bytes": 572
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-rest-pipeline/dist/react-native/util/wrapAbortSignal-rn.mjs",
+    "kind": "blob",
+    "chunks": [
+      "f0d0c477cec702ebbd7ea5129a7bf85dc424df7bebc31bbf56f5a83e87ca3882"
+    ],
+    "sha256": "f0d0c477cec702ebbd7ea5129a7bf85dc424df7bebc31bbf56f5a83e87ca3882",
+    "bytes": 1403
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "7c77a44a8acd9b41fdc209864a8016b3d430b5d0e09309818d5b7444336df744"
+    ],
+    "sha256": "7c77a44a8acd9b41fdc209864a8016b3d430b5d0e09309818d5b7444336df744",
+    "bytes": 1074
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/package.json",
+    "kind": "blob",
+    "chunks": [
+      "ce5bb14d474e4159c52519e2bc52df809e5d6e0f4be7038acdae90baabeb31cb"
+    ],
+    "sha256": "ce5bb14d474e4159c52519e2bc52df809e5d6e0f4be7038acdae90baabeb31cb",
+    "bytes": 3680
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/browser/index.js",
+    "kind": "blob",
+    "chunks": [
+      "8b23aa4f9c8fff305db345a00d6d0dfe306f9b88de040eb305596362723dcc9f"
+    ],
+    "sha256": "8b23aa4f9c8fff305db345a00d6d0dfe306f9b88de040eb305596362723dcc9f",
+    "bytes": 336
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/browser/instrumenter.js",
+    "kind": "blob",
+    "chunks": [
+      "75517bd3c7b0ec35198ce73304738c54ccdf2cbb060126b920c079392195bde6"
+    ],
+    "sha256": "75517bd3c7b0ec35198ce73304738c54ccdf2cbb060126b920c079392195bde6",
+    "bytes": 1892
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/browser/interfaces.js",
+    "kind": "blob",
+    "chunks": [
+      "aecaf551967d6dd29293101d31b685771a33f799c09c70988bbffc6bf8a92feb"
+    ],
+    "sha256": "aecaf551967d6dd29293101d31b685771a33f799c09c70988bbffc6bf8a92feb",
+    "bytes": 241
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/browser/package.json",
+    "kind": "blob",
+    "chunks": [
+      "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+    ],
+    "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+    "bytes": 23
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/browser/state.js",
+    "kind": "blob",
+    "chunks": [
+      "18961e922281bfef460e1872dd73d0473982c119250fbdea1ebc3355dde4a1d5"
+    ],
+    "sha256": "18961e922281bfef460e1872dd73d0473982c119250fbdea1ebc3355dde4a1d5",
+    "bytes": 473
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/browser/tracingClient.js",
+    "kind": "blob",
+    "chunks": [
+      "4ca9009435eb056b2f5de809980955ece066549fe13eea25255cd320d0bdc0ce"
+    ],
+    "sha256": "4ca9009435eb056b2f5de809980955ece066549fe13eea25255cd320d0bdc0ce",
+    "bytes": 3178
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/browser/tracingContext.js",
+    "kind": "blob",
+    "chunks": [
+      "b10c09ac1f02feed3c037fe4da8c79ed5e9a91876b9b03a2518c4b315252a777"
+    ],
+    "sha256": "b10c09ac1f02feed3c037fe4da8c79ed5e9a91876b9b03a2518c4b315252a777",
+    "bytes": 1651
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/commonjs/index.js",
+    "kind": "blob",
+    "chunks": [
+      "78bec26c10dc1f2fabae20a13e6815620bc4befd615ba31dd46c634a9d4f1705"
+    ],
+    "sha256": "78bec26c10dc1f2fabae20a13e6815620bc4befd615ba31dd46c634a9d4f1705",
+    "bytes": 760
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/commonjs/instrumenter.js",
+    "kind": "blob",
+    "chunks": [
+      "51fed34d4f86c8f28af995e0aba80a930b78b4b04e66303c306dde4d21b1bfde"
+    ],
+    "sha256": "51fed34d4f86c8f28af995e0aba80a930b78b4b04e66303c306dde4d21b1bfde",
+    "bytes": 2227
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/commonjs/interfaces.js",
+    "kind": "blob",
+    "chunks": [
+      "afc47e0593846fa8662c6aa82b3d169aaec11486dbe68ac014d6c40fc0277ef8"
+    ],
+    "sha256": "afc47e0593846fa8662c6aa82b3d169aaec11486dbe68ac014d6c40fc0277ef8",
+    "bytes": 308
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/commonjs/package.json",
+    "kind": "blob",
+    "chunks": [
+      "8005a3491db7d92f36ac66369861589f9c47123d3a7c71e643fc2c06168cd45a"
+    ],
+    "sha256": "8005a3491db7d92f36ac66369861589f9c47123d3a7c71e643fc2c06168cd45a",
+    "bytes": 25
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/commonjs/state.js",
+    "kind": "blob",
+    "chunks": [
+      "1315d2011929c5ad09c16e8784f7a2bf28f93fe29101d375e5bfc7ece48c7155"
+    ],
+    "sha256": "1315d2011929c5ad09c16e8784f7a2bf28f93fe29101d375e5bfc7ece48c7155",
+    "bytes": 498
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/commonjs/tracingClient.js",
+    "kind": "blob",
+    "chunks": [
+      "b72c4c47106bebd52b2b36662e07d28422447e0565db32b6fd801f95e8c6679f"
+    ],
+    "sha256": "b72c4c47106bebd52b2b36662e07d28422447e0565db32b6fd801f95e8c6679f",
+    "bytes": 3459
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/commonjs/tracingContext.js",
+    "kind": "blob",
+    "chunks": [
+      "e4fbab6039a79209928d8dffa83c72bdcec9c25b83cff60d722a2f7ca6bf36c5"
+    ],
+    "sha256": "e4fbab6039a79209928d8dffa83c72bdcec9c25b83cff60d722a2f7ca6bf36c5",
+    "bytes": 1892
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/commonjs/tsdoc-metadata.json",
+    "kind": "blob",
+    "chunks": [
+      "6e14365b19510bda72333a6d02ec163ed08ae23d4d56424f698e7f3862ea6d0e"
+    ],
+    "sha256": "6e14365b19510bda72333a6d02ec163ed08ae23d4d56424f698e7f3862ea6d0e",
+    "bytes": 330
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/esm/index.js",
+    "kind": "blob",
+    "chunks": [
+      "2e858cf5a8bf3c69ad90fc5640fc9c1079bdb483e3005d58cb85fddf437b0b5e"
+    ],
+    "sha256": "2e858cf5a8bf3c69ad90fc5640fc9c1079bdb483e3005d58cb85fddf437b0b5e",
+    "bytes": 332
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/esm/instrumenter.js",
+    "kind": "blob",
+    "chunks": [
+      "c5a89ea64581e3245c0a88c27513821e3cf1cebb64f427e64f9cbd656634fa04"
+    ],
+    "sha256": "c5a89ea64581e3245c0a88c27513821e3cf1cebb64f427e64f9cbd656634fa04",
+    "bytes": 1888
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/esm/interfaces.js",
+    "kind": "blob",
+    "chunks": [
+      "a06de369d3e7fbd799239454324946613f93f8d40c16c18efafab38556a1ca88"
+    ],
+    "sha256": "a06de369d3e7fbd799239454324946613f93f8d40c16c18efafab38556a1ca88",
+    "bytes": 237
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/esm/package.json",
+    "kind": "blob",
+    "chunks": [
+      "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+    ],
+    "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+    "bytes": 23
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/esm/state.js",
+    "kind": "blob",
+    "chunks": [
+      "0edcbd18e4b9b03579d7498d9c2ce9b9806d8f2271fe4f07d1ecd3676d05ae80"
+    ],
+    "sha256": "0edcbd18e4b9b03579d7498d9c2ce9b9806d8f2271fe4f07d1ecd3676d05ae80",
+    "bytes": 592
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/esm/tracingClient.js",
+    "kind": "blob",
+    "chunks": [
+      "411047405aca5880501b5d3c495d871fd79ec54caaab2171f3480e7e302bcf18"
+    ],
+    "sha256": "411047405aca5880501b5d3c495d871fd79ec54caaab2171f3480e7e302bcf18",
+    "bytes": 3174
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/esm/tracingContext.js",
+    "kind": "blob",
+    "chunks": [
+      "4995da532d8fdedcfde65b5104a93046471ddf53d0bcec49b7848ca67ce0feff"
+    ],
+    "sha256": "4995da532d8fdedcfde65b5104a93046471ddf53d0bcec49b7848ca67ce0feff",
+    "bytes": 1647
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/react-native/index.js",
+    "kind": "blob",
+    "chunks": [
+      "bbcd74f8e5f5e410efda99794749486b1137f22fa1ed68a5d954c8986ac73606"
+    ],
+    "sha256": "bbcd74f8e5f5e410efda99794749486b1137f22fa1ed68a5d954c8986ac73606",
+    "bytes": 341
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/react-native/instrumenter.js",
+    "kind": "blob",
+    "chunks": [
+      "04b2da6604dc86c7590519bf0de63c3447538d580eb31ae23fed754ebbc91477"
+    ],
+    "sha256": "04b2da6604dc86c7590519bf0de63c3447538d580eb31ae23fed754ebbc91477",
+    "bytes": 1897
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/react-native/interfaces.js",
+    "kind": "blob",
+    "chunks": [
+      "b689acd29771cebdc5ed7e27b1d817d78f265cae6a2eaea80f90158c6d18c670"
+    ],
+    "sha256": "b689acd29771cebdc5ed7e27b1d817d78f265cae6a2eaea80f90158c6d18c670",
+    "bytes": 246
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/react-native/package.json",
+    "kind": "blob",
+    "chunks": [
+      "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+    ],
+    "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+    "bytes": 23
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/react-native/state.js",
+    "kind": "blob",
+    "chunks": [
+      "9aef899dc6df4133bb5289bb8d28cdfb47e0f96f88026871bf4cc28d0018b255"
+    ],
+    "sha256": "9aef899dc6df4133bb5289bb8d28cdfb47e0f96f88026871bf4cc28d0018b255",
+    "bytes": 601
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/react-native/tracingClient.js",
+    "kind": "blob",
+    "chunks": [
+      "40900ca32a06f3116bfe05512866bf85429ed448a4498f75e22e52d7b7b0025c"
+    ],
+    "sha256": "40900ca32a06f3116bfe05512866bf85429ed448a4498f75e22e52d7b7b0025c",
+    "bytes": 3183
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-tracing/dist/react-native/tracingContext.js",
+    "kind": "blob",
+    "chunks": [
+      "b0e6a746cdc13d4fac61783fc4326e53919be335fb30c00dd908cd2ab00596bc"
+    ],
+    "sha256": "b0e6a746cdc13d4fac61783fc4326e53919be335fb30c00dd908cd2ab00596bc",
+    "bytes": 1656
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "7c77a44a8acd9b41fdc209864a8016b3d430b5d0e09309818d5b7444336df744"
+    ],
+    "sha256": "7c77a44a8acd9b41fdc209864a8016b3d430b5d0e09309818d5b7444336df744",
+    "bytes": 1074
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/package.json",
+    "kind": "blob",
+    "chunks": [
+      "a844f293dd7f0eddb7fe443fb52be5178deaec494ca110617eb6b65b8b56aa48"
+    ],
+    "sha256": "a844f293dd7f0eddb7fe443fb52be5178deaec494ca110617eb6b65b8b56aa48",
+    "bytes": 3580
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/browser/aborterUtils.js",
+    "kind": "blob",
+    "chunks": [
+      "c956db233b00066361065417ae80af9249a689f92b7231a893588a5519233d71"
+    ],
+    "sha256": "c956db233b00066361065417ae80af9249a689f92b7231a893588a5519233d71",
+    "bytes": 827
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/browser/createAbortablePromise.js",
+    "kind": "blob",
+    "chunks": [
+      "abdf316651b4ce1b2d9a78c241a60405942c69c2eac9c22c9e08e4259f776aec"
+    ],
+    "sha256": "abdf316651b4ce1b2d9a78c241a60405942c69c2eac9c22c9e08e4259f776aec",
+    "bytes": 1522
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/browser/delay.js",
+    "kind": "blob",
+    "chunks": [
+      "aeccce3c8e1a260a31349b9dbb01a6e4e2f20c565516b4776ae937c7291ca581"
+    ],
+    "sha256": "aeccce3c8e1a260a31349b9dbb01a6e4e2f20c565516b4776ae937c7291ca581",
+    "bytes": 1945
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/browser/error.js",
+    "kind": "blob",
+    "chunks": [
+      "efcba48ed36b5a70e1faa60948cefafa70d5216d204131d2359e4c362baf96c2"
+    ],
+    "sha256": "efcba48ed36b5a70e1faa60948cefafa70d5216d204131d2359e4c362baf96c2",
+    "bytes": 1032
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/browser/index.js",
+    "kind": "blob",
+    "chunks": [
+      "4856a72512f53b043ac4ea5bbc9e2da49e31b8b089904b6e6db6c55c2c59271f"
+    ],
+    "sha256": "4856a72512f53b043ac4ea5bbc9e2da49e31b8b089904b6e6db6c55c2c59271f",
+    "bytes": 4664
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/browser/package.json",
+    "kind": "blob",
+    "chunks": [
+      "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+    ],
+    "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+    "bytes": 23
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/browser/typeGuards.js",
+    "kind": "blob",
+    "chunks": [
+      "a52a16ddc8c21637fe5c100ddbf2a65a5faaca247aac87af95114a7c59ab09ce"
+    ],
+    "sha256": "a52a16ddc8c21637fe5c100ddbf2a65a5faaca247aac87af95114a7c59ab09ce",
+    "bytes": 1271
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/commonjs/aborterUtils.js",
+    "kind": "blob",
+    "chunks": [
+      "da70c818a92f507be495d42bdbb8407338c64ed11c1697db0ae3ef313d204cae"
+    ],
+    "sha256": "da70c818a92f507be495d42bdbb8407338c64ed11c1697db0ae3ef313d204cae",
+    "bytes": 953
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/commonjs/createAbortablePromise.js",
+    "kind": "blob",
+    "chunks": [
+      "bca6f95c911b119094013f567d17f3b0a317e2cc09ba744091d0ff8c8858c6a7"
+    ],
+    "sha256": "bca6f95c911b119094013f567d17f3b0a317e2cc09ba744091d0ff8c8858c6a7",
+    "bytes": 1678
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/commonjs/delay.js",
+    "kind": "blob",
+    "chunks": [
+      "554fc1960fe36e41f8e7f03143a912126306be7efb81daca11f890b8709b735b"
+    ],
+    "sha256": "554fc1960fe36e41f8e7f03143a912126306be7efb81daca11f890b8709b735b",
+    "bytes": 2116
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/commonjs/error.js",
+    "kind": "blob",
+    "chunks": [
+      "fbc42bc4331acacbd652882b7d0dca0d5bae89ad2b2b7bfc018f0aee86d58ead"
+    ],
+    "sha256": "fbc42bc4331acacbd652882b7d0dca0d5bae89ad2b2b7bfc018f0aee86d58ead",
+    "bytes": 1158
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/commonjs/index.js",
+    "kind": "blob",
+    "chunks": [
+      "8da1059ea60bb267c8556a6ae00f54f89119657d550f717caed8438f85802b3f"
+    ],
+    "sha256": "8da1059ea60bb267c8556a6ae00f54f89119657d550f717caed8438f85802b3f",
+    "bytes": 6365
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/commonjs/package.json",
+    "kind": "blob",
+    "chunks": [
+      "8005a3491db7d92f36ac66369861589f9c47123d3a7c71e643fc2c06168cd45a"
+    ],
+    "sha256": "8005a3491db7d92f36ac66369861589f9c47123d3a7c71e643fc2c06168cd45a",
+    "bytes": 25
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/commonjs/tsdoc-metadata.json",
+    "kind": "blob",
+    "chunks": [
+      "6e14365b19510bda72333a6d02ec163ed08ae23d4d56424f698e7f3862ea6d0e"
+    ],
+    "sha256": "6e14365b19510bda72333a6d02ec163ed08ae23d4d56424f698e7f3862ea6d0e",
+    "bytes": 330
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/commonjs/typeGuards.js",
+    "kind": "blob",
+    "chunks": [
+      "797666dcd4d1ec376aeba9ae062d0a6cff2e8d37bea30569f04879d499253b23"
+    ],
+    "sha256": "797666dcd4d1ec376aeba9ae062d0a6cff2e8d37bea30569f04879d499253b23",
+    "bytes": 1463
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/esm/aborterUtils.js",
+    "kind": "blob",
+    "chunks": [
+      "aeb9b30c97c8b94e5ed8c8b64d8904a2e294fcf9b353c4e021473459c842f2ba"
+    ],
+    "sha256": "aeb9b30c97c8b94e5ed8c8b64d8904a2e294fcf9b353c4e021473459c842f2ba",
+    "bytes": 823
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/esm/createAbortablePromise.js",
+    "kind": "blob",
+    "chunks": [
+      "727387886addf46c1ee21695283303ebb7bbec0cdba2e2e74fdbec0ffaeae515"
+    ],
+    "sha256": "727387886addf46c1ee21695283303ebb7bbec0cdba2e2e74fdbec0ffaeae515",
+    "bytes": 1518
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/esm/delay.js",
+    "kind": "blob",
+    "chunks": [
+      "6a4e026058ef7aee880679f01c7ef3bb750a4dbd829a18864647dd0a3631bc1a"
+    ],
+    "sha256": "6a4e026058ef7aee880679f01c7ef3bb750a4dbd829a18864647dd0a3631bc1a",
+    "bytes": 1941
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/esm/error.js",
+    "kind": "blob",
+    "chunks": [
+      "c5cec89d1306863c3bc58cb7633b9f56e5bed796e2f386c2bf9c1556df716f88"
+    ],
+    "sha256": "c5cec89d1306863c3bc58cb7633b9f56e5bed796e2f386c2bf9c1556df716f88",
+    "bytes": 1028
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/esm/index.js",
+    "kind": "blob",
+    "chunks": [
+      "88669093f22e3bbab6235cd86b011f5eb9ad09aa2de684f58f07399b45793e50"
+    ],
+    "sha256": "88669093f22e3bbab6235cd86b011f5eb9ad09aa2de684f58f07399b45793e50",
+    "bytes": 4660
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/esm/package.json",
+    "kind": "blob",
+    "chunks": [
+      "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+    ],
+    "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+    "bytes": 23
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/esm/typeGuards.js",
+    "kind": "blob",
+    "chunks": [
+      "74f395f4dc4da83125b5d4a422cf6a5e2094642ea8166c58007fcbab1d9037a4"
+    ],
+    "sha256": "74f395f4dc4da83125b5d4a422cf6a5e2094642ea8166c58007fcbab1d9037a4",
+    "bytes": 1267
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/react-native/aborterUtils.js",
+    "kind": "blob",
+    "chunks": [
+      "8866d59d14cdda643fee265b98561209b59ac10a4154fc494a2145ab9c46f79b"
+    ],
+    "sha256": "8866d59d14cdda643fee265b98561209b59ac10a4154fc494a2145ab9c46f79b",
+    "bytes": 832
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/react-native/createAbortablePromise.js",
+    "kind": "blob",
+    "chunks": [
+      "b163b441a97c794b5edd3901528c688a9bc059d783b9178021d8176e8806ec33"
+    ],
+    "sha256": "b163b441a97c794b5edd3901528c688a9bc059d783b9178021d8176e8806ec33",
+    "bytes": 1527
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/react-native/delay.js",
+    "kind": "blob",
+    "chunks": [
+      "0861112cbbbde862fc964f0d8772fa081d1766da16f1f0e7303d20ae7693037b"
+    ],
+    "sha256": "0861112cbbbde862fc964f0d8772fa081d1766da16f1f0e7303d20ae7693037b",
+    "bytes": 1950
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/react-native/error.js",
+    "kind": "blob",
+    "chunks": [
+      "2ca81d15d43ae6775c58c9145d41ca2c25023be2cdc0727d7fb173d67946923f"
+    ],
+    "sha256": "2ca81d15d43ae6775c58c9145d41ca2c25023be2cdc0727d7fb173d67946923f",
+    "bytes": 1037
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/react-native/index.js",
+    "kind": "blob",
+    "chunks": [
+      "228cc95dbf792a9f6ba9e629ff34a0dd37de8df83759e563248acfcfdc595688"
+    ],
+    "sha256": "228cc95dbf792a9f6ba9e629ff34a0dd37de8df83759e563248acfcfdc595688",
+    "bytes": 4669
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/react-native/package.json",
+    "kind": "blob",
+    "chunks": [
+      "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+    ],
+    "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+    "bytes": 23
+  },
+  {
+    "path": "resources/app/node_modules/@azure/core-util/dist/react-native/typeGuards.js",
+    "kind": "blob",
+    "chunks": [
+      "40a8cd6f45c3e17dc38edd98f2701c7d56afa2f53d8d18b212c3d0fe3e4ad27d"
+    ],
+    "sha256": "40a8cd6f45c3e17dc38edd98f2701c7d56afa2f53d8d18b212c3d0fe3e4ad27d",
+    "bytes": 1276
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "7c77a44a8acd9b41fdc209864a8016b3d430b5d0e09309818d5b7444336df744"
+    ],
+    "sha256": "7c77a44a8acd9b41fdc209864a8016b3d430b5d0e09309818d5b7444336df744",
+    "bytes": 1074
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/package.json",
+    "kind": "blob",
+    "chunks": [
+      "70f61fd65648da7d70750d17de2b726d3892d3cfd9637643d4e1c82c649620b9"
+    ],
+    "sha256": "70f61fd65648da7d70750d17de2b726d3892d3cfd9637643d4e1c82c649620b9",
+    "bytes": 5037
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/constants.js",
+    "kind": "blob",
+    "chunks": [
+      "5e574313ad49fba7317e26afc968130635695c5a2bc3af8f6f8cbf3cd1b81b9f"
+    ],
+    "sha256": "5e574313ad49fba7317e26afc968130635695c5a2bc3af8f6f8cbf3cd1b81b9f",
+    "bytes": 2311
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/errors.js",
+    "kind": "blob",
+    "chunks": [
+      "ed4febf1161f5a3540205118333755e2202cfc704bc9eb280bf5d15130540dfa"
+    ],
+    "sha256": "ed4febf1161f5a3540205118333755e2202cfc704bc9eb280bf5d15130540dfa",
+    "bytes": 5303
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/index.js",
+    "kind": "blob",
+    "chunks": [
+      "acff34c6d0982ee4739198bd937f8b28841e52546440ed118e1e245f7cfdf55e"
+    ],
+    "sha256": "acff34c6d0982ee4739198bd937f8b28841e52546440ed118e1e245f7cfdf55e",
+    "bytes": 2571
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/package.json",
+    "kind": "blob",
+    "chunks": [
+      "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+    ],
+    "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+    "bytes": 23
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/regionalAuthority.js",
+    "kind": "blob",
+    "chunks": [
+      "db1906c4e840854791e40b2e6243c82ffc358fbea708d9b73da724fc8da44922"
+    ],
+    "sha256": "db1906c4e840854791e40b2e6243c82ffc358fbea708d9b73da724fc8da44922",
+    "bytes": 8887
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/tokenCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "76e7e3960100bb445280b10f727074c99de117996b778da50c0c6263bfc83444"
+    ],
+    "sha256": "76e7e3960100bb445280b10f727074c99de117996b778da50c0c6263bfc83444",
+    "bytes": 249
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/tokenProvider.js",
+    "kind": "blob",
+    "chunks": [
+      "c7ab34e319686c9f1086802e5997cc812dff940026f46a58c2270f9fea93c694"
+    ],
+    "sha256": "c7ab34e319686c9f1086802e5997cc812dff940026f46a58c2270f9fea93c694",
+    "bytes": 2344
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/client/identityClient.js",
+    "kind": "blob",
+    "chunks": [
+      "6894b8910c722d659c9b9128fe7e2c1183b300108eca4c976480df74792090c6"
+    ],
+    "sha256": "6894b8910c722d659c9b9128fe7e2c1183b300108eca4c976480df74792090c6",
+    "bytes": 11674
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/authorityValidationOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "5161f871194bbf696ee3ccdb1308b8c7e2c6f30796f70c98b420ba69d16fa040"
+    ],
+    "sha256": "5161f871194bbf696ee3ccdb1308b8c7e2c6f30796f70c98b420ba69d16fa040",
+    "bytes": 265
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/authorizationCodeCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "3d989072f5c7418bc0eb55c9c9d3c24a2e0a55dd2fd251ed40f4d0fbabe64b0a"
+    ],
+    "sha256": "3d989072f5c7418bc0eb55c9c9d3c24a2e0a55dd2fd251ed40f4d0fbabe64b0a",
+    "bytes": 883
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/authorizationCodeCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "bc845ce9e8a4c442d80c7c7a9259486ecf98004b31ec339d28963371edadf501"
+    ],
+    "sha256": "bc845ce9e8a4c442d80c7c7a9259486ecf98004b31ec339d28963371edadf501",
+    "bytes": 273
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/azureCliCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "9a40255b781377dd73f71caa92c334447ae0009c1ff3429f983728c6f58c639d"
+    ],
+    "sha256": "9a40255b781377dd73f71caa92c334447ae0009c1ff3429f983728c6f58c639d",
+    "bytes": 957
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/azureCliCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "8d65974581a9fc31ffca1752d4222d1a71feaad230a3f3fe32dabff3052e922c"
+    ],
+    "sha256": "8d65974581a9fc31ffca1752d4222d1a71feaad230a3f3fe32dabff3052e922c",
+    "bytes": 264
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/azureDeveloperCliCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "f0a8567d659a6791db4d9e89183ef0e4d9352a238cf837e9065ed33d8997aaa8"
+    ],
+    "sha256": "f0a8567d659a6791db4d9e89183ef0e4d9352a238cf837e9065ed33d8997aaa8",
+    "bytes": 1004
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/azureDeveloperCliCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "06ff9e2fe1e7c14c7d7f3180fa2102c3ca656a2abc18249bf8a8b3c092af97f0"
+    ],
+    "sha256": "06ff9e2fe1e7c14c7d7f3180fa2102c3ca656a2abc18249bf8a8b3c092af97f0",
+    "bytes": 273
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/azurePipelinesCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "42d8dfe2fc66465ec22b2aac1a246782b4fb27cd985f968de909a8fb02ad781d"
+    ],
+    "sha256": "42d8dfe2fc66465ec22b2aac1a246782b4fb27cd985f968de909a8fb02ad781d",
+    "bytes": 984
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/azurePipelinesCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "0473e58fcb7e4ba8edf6171c65563dec420d9fc45e6d25b911d33aff3f2569e9"
+    ],
+    "sha256": "0473e58fcb7e4ba8edf6171c65563dec420d9fc45e6d25b911d33aff3f2569e9",
+    "bytes": 270
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/azurePowerShellCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "edf191486b0a29fa40077ac06303333d17fd0a47e9e126caff0608c64d778d2a"
+    ],
+    "sha256": "edf191486b0a29fa40077ac06303333d17fd0a47e9e126caff0608c64d778d2a",
+    "bytes": 986
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/azurePowerShellCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "bc9a50a2453b942d65deaa659ae071a5a95627fbfeeea4ce54ffe7e8437ef862"
+    ],
+    "sha256": "bc9a50a2453b942d65deaa659ae071a5a95627fbfeeea4ce54ffe7e8437ef862",
+    "bytes": 271
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/brokerAuthOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "80ec5a6c4db8eb22092b37b412b328c4b64182cf11bd34aa6f2abe6e0b6fb833"
+    ],
+    "sha256": "80ec5a6c4db8eb22092b37b412b328c4b64182cf11bd34aa6f2abe6e0b6fb833",
+    "bytes": 181
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/brokerCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "5b9043584ff5d393147abb9a06c9675a8c7ece7075e62ff12bbd6f036ae50cfc"
+    ],
+    "sha256": "5b9043584ff5d393147abb9a06c9675a8c7ece7075e62ff12bbd6f036ae50cfc",
+    "bytes": 3506
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/browserCustomizationOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "a6d946e7752397830bdc226ac937c602f70f2b98f6bd47e287c5a76fed3e1563"
+    ],
+    "sha256": "a6d946e7752397830bdc226ac937c602f70f2b98f6bd47e287c5a76fed3e1563",
+    "bytes": 266
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/chainedTokenCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "3d171218f5e4bb8760831a26bf6cff5fd64760059ee633b604485cb9245909b9"
+    ],
+    "sha256": "3d171218f5e4bb8760831a26bf6cff5fd64760059ee633b604485cb9245909b9",
+    "bytes": 4293
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/clientAssertionCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "d62eca57e0189ffc499abb5932f93c1908c5a3b3d39aee927249be28028f3f96"
+    ],
+    "sha256": "d62eca57e0189ffc499abb5932f93c1908c5a3b3d39aee927249be28028f3f96",
+    "bytes": 923
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/clientAssertionCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "7486bdb0f6d5ee69f7e52bed62fb31714c43da74a26064b4fccf35798e6d5e75"
+    ],
+    "sha256": "7486bdb0f6d5ee69f7e52bed62fb31714c43da74a26064b4fccf35798e6d5e75",
+    "bytes": 271
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/clientCertificateCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "a660f46cf2583e336cad09f7ecc79c157b68c1af644f6607d62a140612c81893"
+    ],
+    "sha256": "a660f46cf2583e336cad09f7ecc79c157b68c1af644f6607d62a140612c81893",
+    "bytes": 996
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/clientCertificateCredentialModels.js",
+    "kind": "blob",
+    "chunks": [
+      "a4bfd8d0da35d767c81de603a6e8aa0399837e83f84c1a7611742a05b5870dc3"
+    ],
+    "sha256": "a4bfd8d0da35d767c81de603a6e8aa0399837e83f84c1a7611742a05b5870dc3",
+    "bytes": 272
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/clientCertificateCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "263279f70b355bd6814f7358c832885fe2806beca48fd289274470665f97ce59"
+    ],
+    "sha256": "263279f70b355bd6814f7358c832885fe2806beca48fd289274470665f97ce59",
+    "bytes": 273
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/clientSecretCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "52b14a0db326b307c5cc98d18999fd7f90cca194bd4cf4b831299e0bf29eaebf"
+    ],
+    "sha256": "52b14a0db326b307c5cc98d18999fd7f90cca194bd4cf4b831299e0bf29eaebf",
+    "bytes": 4611
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/clientSecretCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "950a8bb561e23d353dfc3443493043e7a9a41f5aa52c3b8f66fe51f2a4fdb3f2"
+    ],
+    "sha256": "950a8bb561e23d353dfc3443493043e7a9a41f5aa52c3b8f66fe51f2a4fdb3f2",
+    "bytes": 268
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/credentialPersistenceOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "fb90331f393c5528370248a80ba55c1feabae863d609e354c571f9d93d021c44"
+    ],
+    "sha256": "fb90331f393c5528370248a80ba55c1feabae863d609e354c571f9d93d021c44",
+    "bytes": 267
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/defaultAzureCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "35a77c4c0af0bdfbb135ed095eafdfe5ded341447ac9e7fd1575dddec96a99ed"
+    ],
+    "sha256": "35a77c4c0af0bdfbb135ed095eafdfe5ded341447ac9e7fd1575dddec96a99ed",
+    "bytes": 1324
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/defaultAzureCredentialFunctions.js",
+    "kind": "blob",
+    "chunks": [
+      "e4afb65ce4d6e98cbcb7e186c89933f7a980bcb7e451b7a7685af2f4f110eab0"
+    ],
+    "sha256": "e4afb65ce4d6e98cbcb7e186c89933f7a980bcb7e451b7a7685af2f4f110eab0",
+    "bytes": 5890
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/defaultAzureCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "6d73f937d92e292ef18b0a4056208a0d5245255ea4f664a736d4319fd9d51a7d"
+    ],
+    "sha256": "6d73f937d92e292ef18b0a4056208a0d5245255ea4f664a736d4319fd9d51a7d",
+    "bytes": 268
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/deviceCodeCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "e10353b6498883c309b88ae875978d609284dab3e79ba8288e277756751be9b8"
+    ],
+    "sha256": "e10353b6498883c309b88ae875978d609284dab3e79ba8288e277756751be9b8",
+    "bytes": 979
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/deviceCodeCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "cf36dad4d00edc275b93a990cdb5abd3e9d4b0bf8b314fc57882e2275ad41d65"
+    ],
+    "sha256": "cf36dad4d00edc275b93a990cdb5abd3e9d4b0bf8b314fc57882e2275ad41d65",
+    "bytes": 266
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/environmentCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "30c00cf387f6ce7037d46b797f5f35b29ff6b4dbdeeb9404b9e3ecfcf7f3c75d"
+    ],
+    "sha256": "30c00cf387f6ce7037d46b797f5f35b29ff6b4dbdeeb9404b9e3ecfcf7f3c75d",
+    "bytes": 963
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/environmentCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "a3a75376292539418ae25dbd9a0a03db4155faad3564fb411919b20169d46d0d"
+    ],
+    "sha256": "a3a75376292539418ae25dbd9a0a03db4155faad3564fb411919b20169d46d0d",
+    "bytes": 267
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/interactiveBrowserCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "b967b77a404e2faddfe0caccdd7e175a04380bc69497cfdb7a82ba00dac1a32b"
+    ],
+    "sha256": "b967b77a404e2faddfe0caccdd7e175a04380bc69497cfdb7a82ba00dac1a32b",
+    "bytes": 5616
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/interactiveBrowserCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "c73737bbda528541284e20a5db1c742084e9116bc35066af508d6741442ccb0e"
+    ],
+    "sha256": "c73737bbda528541284e20a5db1c742084e9116bc35066af508d6741442ccb0e",
+    "bytes": 274
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/interactiveCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "6b4df10755a855b0902b3745e7edaf8d34ab71208e49d467a4dd56a145de74e7"
+    ],
+    "sha256": "6b4df10755a855b0902b3745e7edaf8d34ab71208e49d467a4dd56a145de74e7",
+    "bytes": 267
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/multiTenantTokenCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "040bcef7d6368e10ba89c71c94aee52c36d0eb6d90b4541638656978a97982a7"
+    ],
+    "sha256": "040bcef7d6368e10ba89c71c94aee52c36d0eb6d90b4541638656978a97982a7",
+    "bytes": 272
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/onBehalfOfCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "2fb50f2458cfd0267338e70f81fb6eb71a18447a8233099672852f358c4fc7fe"
+    ],
+    "sha256": "2fb50f2458cfd0267338e70f81fb6eb71a18447a8233099672852f358c4fc7fe",
+    "bytes": 1038
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/onBehalfOfCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "4f996437d69973a815f81ef09a8a6e2b4a7c98feab530936f9491ab4b81ca66f"
+    ],
+    "sha256": "4f996437d69973a815f81ef09a8a6e2b4a7c98feab530936f9491ab4b81ca66f",
+    "bytes": 266
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/usernamePasswordCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "92d50656806f92ec80b3563646a5119f219126baf28dd2329366b3d727be798d"
+    ],
+    "sha256": "92d50656806f92ec80b3563646a5119f219126baf28dd2329366b3d727be798d",
+    "bytes": 4450
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/usernamePasswordCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "6046d17e6abe7f85f1de20744b04926acc75abda334266f60853d97438d327cf"
+    ],
+    "sha256": "6046d17e6abe7f85f1de20744b04926acc75abda334266f60853d97438d327cf",
+    "bytes": 272
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/visualStudioCodeCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "fd7b4cf98ca8ae739772c03a1bf95b0a1b54018a4cb10b8999c0823f2a93aac8"
+    ],
+    "sha256": "fd7b4cf98ca8ae739772c03a1bf95b0a1b54018a4cb10b8999c0823f2a93aac8",
+    "bytes": 1690
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/visualStudioCodeCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "cf92dff1acb844f60d638b73e87c2c1ce989c2ace7237b9f7e3c275ddce84b9a"
+    ],
+    "sha256": "cf92dff1acb844f60d638b73e87c2c1ce989c2ace7237b9f7e3c275ddce84b9a",
+    "bytes": 272
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/visualStudioCodeCredentialPlugin.js",
+    "kind": "blob",
+    "chunks": [
+      "4864b0c28f75978b858525f6f957fabb377e8a67e9f6f0d650ead05b21cfed0d"
+    ],
+    "sha256": "4864b0c28f75978b858525f6f957fabb377e8a67e9f6f0d650ead05b21cfed0d",
+    "bytes": 271
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/workloadIdentityCredential.js",
+    "kind": "blob",
+    "chunks": [
+      "b591a2ff199cec6c3eca61feac2cabaed7fb0091ce58e8233f3123bff81fb291"
+    ],
+    "sha256": "b591a2ff199cec6c3eca61feac2cabaed7fb0091ce58e8233f3123bff81fb291",
+    "bytes": 1158
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/workloadIdentityCredentialOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "e1dfd2ba5746730fdb20d2c52f587c351c445501a714b3573df31a34f612654d"
+    ],
+    "sha256": "e1dfd2ba5746730fdb20d2c52f587c351c445501a714b3573df31a34f612654d",
+    "bytes": 272
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/managedIdentityCredential/imdsMsi.js",
+    "kind": "blob",
+    "chunks": [
+      "ba60d745fda5721a54d0dfd07ff812018e0b2f65bbb580a31b01f52acf6732e5"
+    ],
+    "sha256": "ba60d745fda5721a54d0dfd07ff812018e0b2f65bbb580a31b01f52acf6732e5",
+    "bytes": 5030
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/managedIdentityCredential/imdsRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "5a778faf5c3846d97c00b573501f1060a116f6facbc4c2bc830129d60133bd66"
+    ],
+    "sha256": "5a778faf5c3846d97c00b573501f1060a116f6facbc4c2bc830129d60133bd66",
+    "bytes": 2352
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/managedIdentityCredential/index.js",
+    "kind": "blob",
+    "chunks": [
+      "af53633144318cb420d47611050480221e33628f6523d618bdc2f98149bc7bfe"
+    ],
+    "sha256": "af53633144318cb420d47611050480221e33628f6523d618bdc2f98149bc7bfe",
+    "bytes": 822
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/managedIdentityCredential/models.js",
+    "kind": "blob",
+    "chunks": [
+      "88433e6d099f3c1f6b5fd54896f4d48a1688976fcccf2e52a78d3b091fd3e9fa"
+    ],
+    "sha256": "88433e6d099f3c1f6b5fd54896f4d48a1688976fcccf2e52a78d3b091fd3e9fa",
+    "bytes": 271
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/managedIdentityCredential/options.js",
+    "kind": "blob",
+    "chunks": [
+      "a08ff34a82f3bccc4a7cae49e35e3ee9f0322e97c97f6659a995dbc9d152507d"
+    ],
+    "sha256": "a08ff34a82f3bccc4a7cae49e35e3ee9f0322e97c97f6659a995dbc9d152507d",
+    "bytes": 272
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/managedIdentityCredential/tokenExchangeMsi.js",
+    "kind": "blob",
+    "chunks": [
+      "a90c865b525e4891ef35130618d7bdb8bdcf450a6f60394989acd83f125f3275"
+    ],
+    "sha256": "a90c865b525e4891ef35130618d7bdb8bdcf450a6f60394989acd83f125f3275",
+    "bytes": 1931
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/credentials/managedIdentityCredential/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "ea59ebfa03baadeb3bf41bdbe3f32ac2aaf5175ce69877c882321f11522bf71b"
+    ],
+    "sha256": "ea59ebfa03baadeb3bf41bdbe3f32ac2aaf5175ce69877c882321f11522bf71b",
+    "bytes": 3413
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/msal/credentials.js",
+    "kind": "blob",
+    "chunks": [
+      "b7da82b9c6ddc1433025a433f403499fa1aaf3e09df70aaa271e424d9c1f2083"
+    ],
+    "sha256": "b7da82b9c6ddc1433025a433f403499fa1aaf3e09df70aaa271e424d9c1f2083",
+    "bytes": 243
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/msal/msal.js",
+    "kind": "blob",
+    "chunks": [
+      "30cf928efadb422271685adedec3b1e5fc9183a7b143315283aac1f80167b0a5"
+    ],
+    "sha256": "30cf928efadb422271685adedec3b1e5fc9183a7b143315283aac1f80167b0a5",
+    "bytes": 308
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/msal/types.js",
+    "kind": "blob",
+    "chunks": [
+      "1ed77b265987cc3d45a75edf8b8b16a60c363c9ecb912f14efdfe1effae39ccf"
+    ],
+    "sha256": "1ed77b265987cc3d45a75edf8b8b16a60c363c9ecb912f14efdfe1effae39ccf",
+    "bytes": 237
+  },
+  {
+    "path": "resources/app/node_modules/@azure/identity/dist/browser/msal/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "013c3bad99d22d7f64ca4b462bfcc01a75cfd8862a2022bd88a60f03fd08b9ef"
+    ],
+    "sha256": "013c3bad99d22d7f64ca4b462bfcc01a75cfd8862a2022bd88a60f03fd08b9ef",
+    "bytes": 8053
+  }
+]

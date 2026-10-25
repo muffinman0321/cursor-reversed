@@ -1,0 +1,1 @@
+init_cursor_rules_service

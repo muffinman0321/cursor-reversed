@@ -1,0 +1,12 @@
+'use strict';
+
+Object.defineProperty(exports, '__esModule', { value: true });
+
+var motionDom = require('motion-dom');
+
+
+
+Object.defineProperty(exports, "recordStats", {
+	enumerable: true,
+	get: function () { return motionDom.recordStats; }
+});//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/framer-motion/dist/cjs/debug.js.map

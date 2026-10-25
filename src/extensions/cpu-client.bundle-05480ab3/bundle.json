@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ms-vscode.vscode-js-profile-table/out/cpu-client.bundle.js",
+  "entry": "src/extensions/cpu-client.bundle-05480ab3/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "851a74dbfec3c67ccd34b5d6941fd4f029bcb89ace6916b3c5faa30488a6929e",
+  "unitCount": 14,
+  "maxUnitBytes": 34633,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/cpu-client.bundle-05480ab3/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

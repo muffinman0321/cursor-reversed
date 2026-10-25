@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/nls.keys.json",
+  "entry": "src/data/nls.keys-9b38006f/index.source",
+  "syntax": "text",
+  "baselineSha256": "d0f8795c311e8b878aeac020045b12aef06503c24834617e6a3d07a1b4c16390",
+  "unitCount": 10,
+  "maxUnitBytes": 49152,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/data/nls.keys-9b38006f/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

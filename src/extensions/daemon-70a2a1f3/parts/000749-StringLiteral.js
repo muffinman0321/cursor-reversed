@@ -1,0 +1,1 @@
+"../../node_modules/.pnpm/re2js@1.2.2/node_modules/re2js/build/index.esm.js"

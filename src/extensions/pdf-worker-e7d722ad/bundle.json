@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-agent-host/dist/pdf-worker.js",
+  "entry": "src/extensions/pdf-worker-e7d722ad/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "148ee947c6830f8bb5e50af89bf41e7460129479c30dd7af5f032f7ef7d9d0e9",
+  "unitCount": 34,
+  "maxUnitBytes": 47511,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/pdf-worker-e7d722ad/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

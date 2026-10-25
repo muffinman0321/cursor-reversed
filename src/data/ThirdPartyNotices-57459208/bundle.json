@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/ThirdPartyNotices.txt",
+  "entry": "src/data/ThirdPartyNotices-57459208/index.source",
+  "syntax": "text",
+  "baselineSha256": "90691ba1e8f93781afce838769b0d79640cd687ebd05b8a4baea2fca0aa5cbbb",
+  "unitCount": 7,
+  "maxUnitBytes": 49128,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/data/ThirdPartyNotices-57459208/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

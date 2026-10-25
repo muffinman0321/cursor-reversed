@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ms-vscode.js-debug/src/renameWorker.js",
+  "entry": "src/extensions/renameWorker-ff84af69/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "3a428c3e33bef12cb0c2623080f981360d2526671972fb4504d163d889f28414",
+  "unitCount": 1,
+  "maxUnitBytes": 6176,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/renameWorker-ff84af69/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

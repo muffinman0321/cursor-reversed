@@ -1,0 +1,1 @@
+"../proto/dist/redactionSchema.js"

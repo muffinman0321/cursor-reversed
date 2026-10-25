@@ -1,0 +1,15 @@
+{
+  "target": "resources/app/extensions/cursor-always-local/dist/main.js",
+  "entry": "src/extensions/main-5899be21/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "d71dddfe5ff59e9445b63ff85f83a816340ee492efa614a2fb6cd06da9602904",
+  "unitCount": 233,
+  "maxUnitBytes": 48868,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/main-5899be21/index/0000.json",
+    "src/extensions/main-5899be21/index/0001.json",
+    "src/extensions/main-5899be21/index/0002.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

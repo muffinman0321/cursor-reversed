@@ -1,0 +1,802 @@
+[
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000204-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 3625240,
+    "original_end": 3625241,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000207-StringLiteral.js",
+    "bytes": 17,
+    "kind": "shared-scope-code",
+    "original_start": 3625248,
+    "original_end": 3625265,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000209-Directive.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 3625276,
+    "original_end": 3625289,
+    "hint": "Directive"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000212-CallExpression.js",
+    "bytes": 32197,
+    "kind": "shared-scope-code",
+    "original_start": 3625297,
+    "original_end": 3657494,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000213-AssignmentExpression.js",
+    "bytes": 18263,
+    "kind": "shared-scope-code",
+    "original_start": 3657496,
+    "original_end": 3675759,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000214-AssignmentExpression.js",
+    "bytes": 21404,
+    "kind": "shared-scope-code",
+    "original_start": 3675761,
+    "original_end": 3697165,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000211-SequenceExpression.js",
+    "bytes": 187,
+    "kind": "structural-container",
+    "original_start": 3625297,
+    "original_end": 3697165,
+    "hint": "SequenceExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000210-ExpressionStatement.js",
+    "bytes": 62,
+    "kind": "structural-container",
+    "original_start": 3625297,
+    "original_end": 3697166,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000208-BlockStatement.js",
+    "bytes": 136,
+    "kind": "structural-container",
+    "original_start": 3625268,
+    "original_end": 3697172,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000206-abstractTree.js.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 3625248,
+    "original_end": 3697172,
+    "hint": "abstractTree.js"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000205-ObjectExpression.js",
+    "bytes": 68,
+    "kind": "structural-container",
+    "original_start": 3625242,
+    "original_end": 3697176,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000203-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 3625240,
+    "original_end": 3697177,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000201-Bue.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 3625234,
+    "original_end": 3697177,
+    "hint": "Bue"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000215-bkn.js",
+    "bytes": 6428,
+    "kind": "shared-scope-code",
+    "original_start": 3697181,
+    "original_end": 3703609,
+    "hint": "bkn"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000199-VariableDeclaration.js",
+    "bytes": 151,
+    "kind": "structural-container",
+    "original_start": 3625035,
+    "original_end": 3703610,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000216-tTi.js",
+    "bytes": 21133,
+    "kind": "shared-scope-code",
+    "original_start": 3703611,
+    "original_end": 3724744,
+    "hint": "tTi"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000217-VariableDeclaration.js",
+    "bytes": 36841,
+    "kind": "shared-scope-code",
+    "original_start": 3724745,
+    "original_end": 3761586,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000218-sTi.js",
+    "bytes": 3123,
+    "kind": "shared-scope-code",
+    "original_start": 3761587,
+    "original_end": 3764710,
+    "hint": "sTi"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000219-VariableDeclaration.js",
+    "bytes": 41435,
+    "kind": "shared-scope-code",
+    "original_start": 3764711,
+    "original_end": 3806146,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000220-bYg.js",
+    "bytes": 35720,
+    "kind": "shared-scope-code",
+    "original_start": 3806147,
+    "original_end": 3841867,
+    "hint": "bYg"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000221-VariableDeclaration.js",
+    "bytes": 35759,
+    "kind": "shared-scope-code",
+    "original_start": 3841868,
+    "original_end": 3877627,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000222-VariableDeclaration.js",
+    "bytes": 3827,
+    "kind": "shared-scope-code",
+    "original_start": 3877628,
+    "original_end": 3881455,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000224-Zsl.js",
+    "bytes": 3127,
+    "kind": "shared-scope-code",
+    "original_start": 3881460,
+    "original_end": 3884587,
+    "hint": "Zsl"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000226-Identifier.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 3884591,
+    "original_end": 3884594,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000228-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 3884597,
+    "original_end": 3884598,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000231-StringLiteral.js",
+    "bytes": 18,
+    "kind": "shared-scope-code",
+    "original_start": 3884605,
+    "original_end": 3884623,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000233-Directive.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 3884634,
+    "original_end": 3884647,
+    "hint": "Directive"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000236-CallExpression.js",
+    "bytes": 36727,
+    "kind": "shared-scope-code",
+    "original_start": 3884655,
+    "original_end": 3921382,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000237-AssignmentExpression.js",
+    "bytes": 13880,
+    "kind": "shared-scope-code",
+    "original_start": 3921384,
+    "original_end": 3935264,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000235-SequenceExpression.js",
+    "bytes": 122,
+    "kind": "structural-container",
+    "original_start": 3884655,
+    "original_end": 3935264,
+    "hint": "SequenceExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000234-ExpressionStatement.js",
+    "bytes": 62,
+    "kind": "structural-container",
+    "original_start": 3884655,
+    "original_end": 3935265,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000232-BlockStatement.js",
+    "bytes": 136,
+    "kind": "structural-container",
+    "original_start": 3884626,
+    "original_end": 3935271,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000230-descriptor_pb.js.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 3884605,
+    "original_end": 3935271,
+    "hint": "descriptor_pb.js"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000229-ObjectExpression.js",
+    "bytes": 69,
+    "kind": "structural-container",
+    "original_start": 3884599,
+    "original_end": 3935275,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000227-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 3884597,
+    "original_end": 3935276,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000225-gwn.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 3884591,
+    "original_end": 3935276,
+    "hint": "gwn"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000238-rXg.js",
+    "bytes": 31150,
+    "kind": "shared-scope-code",
+    "original_start": 3935280,
+    "original_end": 3966430,
+    "hint": "rXg"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000223-VariableDeclaration.js",
+    "bytes": 151,
+    "kind": "structural-container",
+    "original_start": 3881456,
+    "original_end": 3966431,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000239-F9t.js",
+    "bytes": 697,
+    "kind": "shared-scope-code",
+    "original_start": 3966432,
+    "original_end": 3967129,
+    "hint": "F9t"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000241-uXg.js",
+    "bytes": 19715,
+    "kind": "shared-scope-code",
+    "original_start": 3967134,
+    "original_end": 3986849,
+    "hint": "uXg"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000243-Identifier.js",
+    "bytes": 2,
+    "kind": "shared-scope-code",
+    "original_start": 3986853,
+    "original_end": 3986855,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000245-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 3986858,
+    "original_end": 3986859,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000248-StringLiteral.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 3986866,
+    "original_end": 3986879,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000250-Directive.js",
+    "bytes": 13,
+    "kind": "shared-scope-code",
+    "original_start": 3986890,
+    "original_end": 3986903,
+    "hint": "Directive"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000253-CallExpression.js",
+    "bytes": 35661,
+    "kind": "shared-scope-code",
+    "original_start": 3986911,
+    "original_end": 4022572,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000254-AssignmentExpression.js",
+    "bytes": 19871,
+    "kind": "shared-scope-code",
+    "original_start": 4022574,
+    "original_end": 4042445,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000252-SequenceExpression.js",
+    "bytes": 122,
+    "kind": "structural-container",
+    "original_start": 3986911,
+    "original_end": 4042445,
+    "hint": "SequenceExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000251-ExpressionStatement.js",
+    "bytes": 62,
+    "kind": "structural-container",
+    "original_start": 3986911,
+    "original_end": 4042446,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000249-BlockStatement.js",
+    "bytes": 136,
+    "kind": "structural-container",
+    "original_start": 3986882,
+    "original_end": 4042452,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000247-utils_pb.js.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 3986866,
+    "original_end": 4042452,
+    "hint": "utils_pb.js"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000246-ObjectExpression.js",
+    "bytes": 64,
+    "kind": "structural-container",
+    "original_start": 3986860,
+    "original_end": 4042456,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000244-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 3986858,
+    "original_end": 4042457,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000242-Su.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 3986853,
+    "original_end": 4042457,
+    "hint": "Su"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000240-VariableDeclaration.js",
+    "bytes": 100,
+    "kind": "structural-container",
+    "original_start": 3967130,
+    "original_end": 4042458,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000255-yR.js",
+    "bytes": 34032,
+    "kind": "shared-scope-code",
+    "original_start": 4042459,
+    "original_end": 4076491,
+    "hint": "yR"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000256-VariableDeclaration.js",
+    "bytes": 36715,
+    "kind": "shared-scope-code",
+    "original_start": 4076492,
+    "original_end": 4113207,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000257-TJg.js",
+    "bytes": 36775,
+    "kind": "shared-scope-code",
+    "original_start": 4113208,
+    "original_end": 4149983,
+    "hint": "TJg"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000258-VEi.js",
+    "bytes": 3427,
+    "kind": "shared-scope-code",
+    "original_start": 4149984,
+    "original_end": 4153411,
+    "hint": "VEi"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000259-VariableDeclaration.js",
+    "bytes": 44100,
+    "kind": "shared-scope-code",
+    "original_start": 4153412,
+    "original_end": 4197512,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000260-sef.js",
+    "bytes": 36316,
+    "kind": "shared-scope-code",
+    "original_start": 4197513,
+    "original_end": 4233829,
+    "hint": "sef"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000261-Mef.js",
+    "bytes": 36388,
+    "kind": "shared-scope-code",
+    "original_start": 4233830,
+    "original_end": 4270218,
+    "hint": "Mef"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000262-VariableDeclaration.js",
+    "bytes": 36031,
+    "kind": "shared-scope-code",
+    "original_start": 4270219,
+    "original_end": 4306250,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000264-jd.js",
+    "bytes": 203,
+    "kind": "shared-scope-code",
+    "original_start": 4306255,
+    "original_end": 4306458,
+    "hint": "jd"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000266-Identifier.js",
+    "bytes": 3,
+    "kind": "shared-scope-code",
+    "original_start": 4306462,
+    "original_end": 4306465,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000268-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 4306468,
+    "original_end": 4306469,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000271-StringLiteral.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 4306476,
+    "original_end": 4306486,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000275-CallExpression.js",
+    "bytes": 35307,
+    "kind": "shared-scope-code",
+    "original_start": 4306497,
+    "original_end": 4341804,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000276-AssignmentExpression.js",
+    "bytes": 18902,
+    "kind": "shared-scope-code",
+    "original_start": 4341806,
+    "original_end": 4360708,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000274-SequenceExpression.js",
+    "bytes": 122,
+    "kind": "structural-container",
+    "original_start": 4306497,
+    "original_end": 4360708,
+    "hint": "SequenceExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000273-ExpressionStatement.js",
+    "bytes": 62,
+    "kind": "structural-container",
+    "original_start": 4306497,
+    "original_end": 4360709,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000272-BlockStatement.js",
+    "bytes": 76,
+    "kind": "structural-container",
+    "original_start": 4306489,
+    "original_end": 4360715,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000270-index.js.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 4306476,
+    "original_end": 4360715,
+    "hint": "index.js"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000269-ObjectExpression.js",
+    "bytes": 61,
+    "kind": "structural-container",
+    "original_start": 4306470,
+    "original_end": 4360719,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000267-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 4306468,
+    "original_end": 4360720,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000265-Kve.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 4306462,
+    "original_end": 4360720,
+    "hint": "Kve"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000263-VariableDeclaration.js",
+    "bytes": 100,
+    "kind": "structural-container",
+    "original_start": 4306251,
+    "original_end": 4360721,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000277-Ltf.js",
+    "bytes": 17084,
+    "kind": "shared-scope-code",
+    "original_start": 4360722,
+    "original_end": 4377806,
+    "hint": "Ltf"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000278-VariableDeclaration.js",
+    "bytes": 31555,
+    "kind": "shared-scope-code",
+    "original_start": 4377807,
+    "original_end": 4409362,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000279-VariableDeclaration.js",
+    "bytes": 34998,
+    "kind": "shared-scope-code",
+    "original_start": 4409363,
+    "original_end": 4444361,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000280-VariableDeclaration.js",
+    "bytes": 36641,
+    "kind": "shared-scope-code",
+    "original_start": 4444362,
+    "original_end": 4481003,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000281-kml.js",
+    "bytes": 33439,
+    "kind": "shared-scope-code",
+    "original_start": 4481004,
+    "original_end": 4514443,
+    "hint": "kml"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000282-Inf.js",
+    "bytes": 28779,
+    "kind": "shared-scope-code",
+    "original_start": 4514444,
+    "original_end": 4543223,
+    "hint": "Inf"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000283-VariableDeclaration.js",
+    "bytes": 17674,
+    "kind": "shared-scope-code",
+    "original_start": 4543224,
+    "original_end": 4560898,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000284-VariableDeclaration.js",
+    "bytes": 33255,
+    "kind": "shared-scope-code",
+    "original_start": 4560899,
+    "original_end": 4594154,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000285-VariableDeclaration.js",
+    "bytes": 36806,
+    "kind": "shared-scope-code",
+    "original_start": 4594155,
+    "original_end": 4630961,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000286-Vgl.js",
+    "bytes": 36309,
+    "kind": "shared-scope-code",
+    "original_start": 4630962,
+    "original_end": 4667271,
+    "hint": "Vgl"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000287-Erf.js",
+    "bytes": 3597,
+    "kind": "shared-scope-code",
+    "original_start": 4667272,
+    "original_end": 4670869,
+    "hint": "Erf"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000289-lG.js",
+    "bytes": 562,
+    "kind": "shared-scope-code",
+    "original_start": 4670874,
+    "original_end": 4671436,
+    "hint": "lG"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000291-Identifier.js",
+    "bytes": 2,
+    "kind": "shared-scope-code",
+    "original_start": 4671440,
+    "original_end": 4671442,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000293-Identifier.js",
+    "bytes": 1,
+    "kind": "shared-scope-code",
+    "original_start": 4671445,
+    "original_end": 4671446,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000296-StringLiteral.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 4671453,
+    "original_end": 4671463,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000298-ExpressionStatement.js",
+    "bytes": 46959,
+    "kind": "shared-scope-code",
+    "original_start": 4671474,
+    "original_end": 4718433,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000299-ForInStatement.js",
+    "bytes": 29166,
+    "kind": "shared-scope-code",
+    "original_start": 4718440,
+    "original_end": 4747606,
+    "hint": "ForInStatement"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000297-BlockStatement.js",
+    "bytes": 140,
+    "kind": "structural-container",
+    "original_start": 4671466,
+    "original_end": 4747612,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000295-index.js.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 4671453,
+    "original_end": 4747612,
+    "hint": "index.js"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000294-ObjectExpression.js",
+    "bytes": 61,
+    "kind": "structural-container",
+    "original_start": 4671447,
+    "original_end": 4747616,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000292-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 4671445,
+    "original_end": 4747617,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000290-JV.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 4671440,
+    "original_end": 4747617,
+    "hint": "JV"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000300-Pee.js",
+    "bytes": 50,
+    "kind": "shared-scope-code",
+    "original_start": 4747621,
+    "original_end": 4747671,
+    "hint": "Pee"
+  },
+  {
+    "path": "src/core/workbench.desktop.main-d86bffc1/parts/000288-VariableDeclaration.js",
+    "bytes": 149,
+    "kind": "structural-container",
+    "original_start": 4670870,
+    "original_end": 4747672,
+    "hint": "VariableDeclaration"
+  }
+]

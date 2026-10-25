@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-commits/worker/dist/main.js",
+  "entry": "src/extensions/main-e003fc90/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "efad2020a0bc61a5fc17b08841ea36cb4e12b807b3aa92dfe695eb53b9361dd8",
+  "unitCount": 25,
+  "maxUnitBytes": 33793,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/main-e003fc90/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

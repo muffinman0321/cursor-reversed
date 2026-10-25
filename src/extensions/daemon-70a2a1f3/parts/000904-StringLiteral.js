@@ -1,0 +1,1 @@
+"../local-exec/dist/mcp-file-system-writer.js"

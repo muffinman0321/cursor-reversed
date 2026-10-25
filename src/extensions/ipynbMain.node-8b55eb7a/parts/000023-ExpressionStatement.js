@@ -1,0 +1,1 @@
+typeof A6 < "u" && typeof A6.exports < "u" && (A6.exports = V1);

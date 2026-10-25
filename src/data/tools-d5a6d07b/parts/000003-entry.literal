@@ -1,0 +1,729 @@
+				"Reported permission state."
+			),
+	});
+}
+
+/** The remote-control lease, where it is the model's to take (see `LEASE_TOOLS`). */
+function leaseToolDefinitions(companionScope: boolean): RegisteredTool[] {
+	return [
+		defineTool({
+			descriptor: {
+				name: "computer_start_control",
+				description:
+					companionScope
+						? "Escalation only: take over the display and move the real cursor. App targets need no session. Do not call this to type or fill a form."
+						: "Start a new remote-control session before sending input.",
+				parameters: JSON.stringify({ type: "object", properties: {} }),
+			},
+			schema: noArguments,
+			run: async (ctx, sidecar) => {
+				await sidecar.startControl(ctx);
+				return {
+					content: [{ type: "text", text: "Remote control is ready." }],
+				};
+			},
+		}),
+		defineTool({
+			descriptor: {
+				name: "computer_release_control",
+				description:
+					"Release remote control after the final " +
+					(companionScope ? "screen-scope" : "computer-use") +
+					" action.",
+				parameters: JSON.stringify({ type: "object", properties: {} }),
+			},
+			schema: noArguments,
+			run: async (ctx, sidecar) => {
+				await sidecar.releaseControl(ctx);
+				return {
+					content: [{ type: "text", text: "Released remote control." }],
+				};
+			},
+		}),
+	];
+}
+
+/**
+ * Windows only. The description is the model's guide to *when* to zoom and
+ * how the two coordinate spaces relate: every rule once, in the fewest words
+ * (`COMPACT_DESCRIPTORS`); the canvas itself is the instructions' to state.
+ */
+function zoomToolDefinition(): RegisteredTool {
+	return defineTool({
+		descriptor: {
+			name: "computer_zoom",
+			description:
+				"Return a region of the latest screenshot as a separate image at native resolution" +
+				` (up to ${COMPUTER_USE_ZOOM_MAX_MAGNIFICATION}×), so small or dense UI becomes legible.` +
+				" (x1, y1) is the top-left corner and (x2, y2) the bottom-right, inclusive;" +
+				` ${ZOOM_PADDING_PERCENT}% padding is added; the region may be up to ${COMPUTER_USE_ZOOM_MAX_REGION_LONG_EDGE_PX} canvas px on its long edge at any aspect, and one under ${COMPUTER_USE_ZOOM_MIN_REGION.width}×${COMPUTER_USE_ZOOM_MIN_REGION.height} is widened to it.` +
+				" The result quotes a zoom_id and the image size: pass that zoom_id with x and y in zoom-image pixels to computer_click, computer_move, computer_scroll, or computer_drag." +
+				" Actions still return a full-canvas screenshot, and a zoom_id describes the screen as it was when taken.",
+			parameters: JSON.stringify({
+				type: "object",
+				properties: { ...zoomCornerProperties },
+				required: ["x1", "y1", "x2", "y2"],
+			}),
+		},
+		schema: zoomArguments,
+		run: async (ctx, sidecar, requested) => {
+			if (sidecar.zoom === undefined) {
+				throw new Error(
+					"Zoom needs the Windows computer-use sidecar. Read the screenshot instead."
+				);
+			}
+			// Widened here as well as in the sidecar (`widened_to_minimum`), so
+			// a sidecar that predates the minimum still shows the target's
+			// surroundings; a sidecar that has it sees a region already wide
+			// enough and adds no note of its own.
+			const { region, widenedFrom } = computerUseZoomRegionWidened(requested, CANVAS);
+			const result = await sidecar.zoom(ctx, region);
+			const mcp = await zoomContent(result, "Zoomed.");
+			const text = mcp.content[0];
+			if (widenedFrom !== undefined && !result.isError && text?.type === "text") {
+				// The text is the one channel the model reads: an ok result's
+				// structured content stays inside the extension
+				// (`ComputerUseMcpResult.structuredContent` carries refusals
+				// only), so the sidecar's `zoom.widenedFrom`, written when the
+				// sidecar itself widened, has no reader here to keep in step.
+				text.text = `${text.text} The requested ${widenedFrom.width}×${widenedFrom.height} canvas px region was widened to the ${COMPUTER_USE_ZOOM_MIN_REGION.width}×${COMPUTER_USE_ZOOM_MIN_REGION.height} minimum around it, so the target has its surroundings in view.`;
+			}
+			return mcp;
+		},
+	});
+}
+
+/** Tools with no screen equivalent; every one takes an app target. */
+function appToolDefinitions(): RegisteredTool[] {
+	return [
+		defineTool({
+			descriptor: {
+				name: "computer_apps",
+				description:
+					"List running macOS apps, frontmost first, with the pid and target_id an app target needs. Regular applications only: Spotlight, Notification Center, and menu extras are unsupported. No permission or screen control is required.",
+				parameters: JSON.stringify({ type: "object", properties: {} }),
+			},
+			schema: noArguments,
+			run: (ctx, sidecar) =>
+				callApp(ctx, sidecar, "computer_use_apps_list", undefined, {}, "Listed apps."),
+		}),
+		defineTool({
+			descriptor: {
+				name: "computer_resolve_app",
+				description:
+					"Resolve one macOS app by exactly one selector, launching it without activating it if it is not running, and return the pid and target_id for its app target.",
+				parameters: JSON.stringify({
+					type: "object",
+					properties: {
+						pid: { type: "integer", minimum: 1 },
+						bundle_id: {
+							type: "string",
+							description: 'Bundle identifier, e.g. "com.apple.calculator".',
+						},
+						app_path: { type: "string", description: "Path to the .app bundle." },
+						app_name: {
+							type: "string",
+							description: 'Localized app name, e.g. "Calculator".',
+						},
+					},
+					oneOf: APP_SELECTORS.map(key => ({ required: [key] })),
+				}),
+			},
+			schema: resolveAppArguments,
+			run: (ctx, sidecar, args) =>
+				callApp(ctx, sidecar, "computer_use_select_app", undefined, args, "Resolved the app."),
+		}),
+		defineTool({
+			descriptor: {
+				name: "computer_app_state",
+				description:
+					'Read the app\'s accessibility tree as text (no image): one element per line, "[id] ROLE name=… value=… settable actions=…", indented by depth; settable means computer_set_value can replace the value. The last line is the snapshot_id that element actions must quote. Call this when you need the tree (first observe, or a screenshot that omitted snapshot_id). Skip it when a screenshot reused a live snapshot_id. Call again when an action reports the snapshot stale. A line ending in "(+N descendants omitted)" was cut to fit: pass that element_id with the current snapshot_id to expand it, and the new ids join the same snapshot.',
+				parameters: JSON.stringify({
+					type: "object",
+					properties: {
+						...appTargetProperty,
+						...elementIdProperty,
+						...snapshotIdProperty,
+					},
+					required: ["target"],
+				}),
+			},
+			schema: appStateArguments,
+			run: (ctx, sidecar, { target, ...args }) =>
+				callApp(ctx, sidecar, "computer_use_app_state", target, args, "Read the app state."),
+		}),
+		defineTool({
+			descriptor: {
+				name: "computer_set_value",
+				description:
+					"Replace the value of a settable element by id through accessibility, without keystrokes. Returns text only; the snapshot_id stays valid while the tree is unchanged, so fill the other elements from the same computer_screenshot or computer_app_state result. If the edit opens a sheet or replaces rows, the result says the snapshot is stale — take a screenshot or read computer_app_state before using element ids.",
+				parameters: JSON.stringify({
+					type: "object",
+					properties: {
+						...appTargetProperty,
+						...elementIdProperty,
+						...snapshotIdProperty,
+						value: { type: "string", description: "The new value." },
+					},
+					required: ["target", "element_id", "snapshot_id", "value"],
+				}),
+			},
+			schema: setValueArguments,
+			run: (ctx, sidecar, { target, ...args }) =>
+				callApp(ctx, sidecar, "computer_use_set_value", target, args, "Set the value."),
+		}),
+		defineTool({
+			descriptor: {
+				name: "computer_app_action",
+				description:
+					'Perform an accessibility action on an element by id: "press" for buttons, links, menu items, checkboxes, and tabs (implied, so not listed), or an entry from the element\'s actions= list such as "show-menu" or "scroll-to-visible". Prefer this over coordinate clicks when the element is in the tree. Returns text only; the snapshot_id stays valid until the tree changes, so act on more elements from the same computer_screenshot or computer_app_state result.',
+				parameters: JSON.stringify({
+					type: "object",
+					properties: {
+						...appTargetProperty,
+						...elementIdProperty,
+						...snapshotIdProperty,
+						action: {
+							type: "string",
+							description:
+								'"press", or an action name from the element\'s actions= list.',
+						},
+					},
+					required: ["target", "element_id", "snapshot_id", "action"],
+				}),
+			},
+			schema: appActionArguments,
+			run: (ctx, sidecar, { target, ...args }) =>
+				callApp(
+					ctx,
+					sidecar,
+					"computer_use_perform_secondary_action",
+					target,
+					args,
+					"Performed the action."
+				),
+		}),
+	];
+}
+
+const attemptStepRequest = z.object({
+	step: z.string().min(1).max(500),
+	expect: z.string().min(1).max(500).optional(),
+});
+const attemptArguments = z
+	.object({
+		target: appTarget,
+		step: z.string().min(1).max(500).optional(),
+		expect: z.string().min(1).max(500).optional(),
+		steps: z.array(attemptStepRequest).min(1).max(24).optional(),
+		max_steps: z.number().int().min(1).max(12).optional(),
+	})
+	.superRefine((args, ctx) => {
+		if ((args.step === undefined) === (args.steps === undefined)) {
+			ctx.addIssue({
+				code: z.ZodIssueCode.custom,
+				path: ["steps"],
+				message: "Pass either step (with optional expect) or steps, not both and not neither.",
+			});
+		}
+	});
+
+/** macOS companion only, behind `computer_use_next_action`: UI steps carried out by the next-action loop in `attempt.ts`. */
+function attemptToolDefinition(): RegisteredTool {
+	return defineTool({
+		descriptor: {
+			name: ATTEMPT_TOOL_NAME,
+			description:
+				`Carry out a list of small UI steps in a macOS app without reading the tree yourself. Prefer it when you know the next few UI steps; for a single action on an element you already know, call the element tool directly. Decompose the task first: each step is ONE control or ONE visible state change (press one button, open one sidebar item, type "text" into one field, confirm one field), with an expect naming what the screen shows once it is done. Never make a step that only focuses or clicks a field: typing into a field focuses it, so put the text in the typing step (type "x" into the search field). Each expect must name a control or value that appears in the tree ("a button named X appears", not "search results are visible" or "the field is focused"). Do not pass a multi-step task as one step (not "enter 1+2+3+4"; pass press 1 / press Add / press 2 ... as separate steps, each with its expected display); the decider inside is fast and accurate at picking one control and checking one outcome, and does not plan sequences. For each step a deterministic loop reads computer_app_state, asks the decider for the next action, acts, and checks the outcome, up to max_steps actions (default ${DEFAULT_MAX_STEPS}); it stops the step as done when the screen shows its result and expect holds, or as failed when its target is absent, disabled, or blocked. Steps run in order and stop at the first that fails. Text to enter goes in quotes inside the step. Returns OK or ERR with one status line per step (done, failed, not run), then changed: (what the call changed on screen), now: (a compact view of the final screen: its controls and values, windows, sheets, and menus), a short trace, and the final snapshot_id. Plan your next steps from that view, and read values from now: before calling computer_app_state, which you need only for element ids or more detail. A failed step with 0 actions was not tried and changed nothing; one that acted may have landed, so check now: before redoing it. On ERR do only the failed step with the element tools, then send the remaining steps back to computer_attempt. Text only, no image.`,
+			parameters: JSON.stringify({
+				type: "object",
+				properties: {
+					...appTargetProperty,
+					step: {
+						type: "string",
+						description:
+							'A single small step: one control or one visible state change, in plain words, with any text to type in quotes (e.g. press the Add key; type "house music" into the search field). Pass this or steps.',
+					},
+					expect: {
+						type: "string",
+						description:
+							"What the screen shows once this step is done, e.g. the display shows 1+. Give it on every step; the loop does not mark a step done until it holds.",
+					},
+					steps: {
+						type: "array",
+						minItems: 1,
+						maxItems: 24,
+						description: "The decomposed task: one {step, expect} per control or state change, in order. Pass this or step.",
+						items: {
+							type: "object",
+							properties: {
+								step: { type: "string", description: "One control or one visible state change." },
+								expect: { type: "string", description: "What the screen shows once this step is done." },
+							},
+							required: ["step"],
+						},
+					},
+					max_steps: {
+						type: "integer",
+						minimum: 1,
+						maximum: 12,
+						description: `Actions to try per step before giving up. Default ${DEFAULT_MAX_STEPS}; a well-decomposed step needs one.`,
+					},
+				},
+				required: ["target"],
+			}),
+		},
+		schema: attemptArguments,
+		run: async (ctx, sidecar, { target, ...args }, options) => {
+			const attempt = options.attempt;
+			if (attempt === undefined || sidecar.callCompanion === undefined) {
+				throw new Error("computer_attempt needs the macOS computer-use helper and a signed-in Cursor account.");
+			}
+			const callCompanion = sidecar.callCompanion.bind(sidecar);
+			const { text, isError, summary } = await attemptSequence({
+				decider: { decide: input => attempt.decide(input, ctx.signal) },
+				call: (name, wireArgs) =>
+					callCompanion(ctx, name, { pid: target.pid, target_id: target.target_id, ...wireArgs }),
+				args: {
+					steps: args.steps ?? [{ step: args.step ?? "", ...(args.expect === undefined ? {} : { expect: args.expect }) }],
+					max_steps: args.max_steps,
+				},
+			});
+			return {
+				content: [{ type: "text", text }],
+				...(isError ? { isError } : {}),
+				structuredContent: { code: "attempt", attempt: summary },
+			};
+		},
+	});
+}
+
+/**
+ * The descriptors the model is shown. `batch` lists `computer_batch` — only
+ * where the Windows sidecar is, and meant to be the Statsig gate's answer at
+ * the moment of listing; off by default so the toolset without the gate is
+ * exactly what it was. `attempt` lists `computer_attempt` on the companion
+ * path, likewise the answer of its gate at the moment of listing.
+ */
+/**
+ * The transcript status lines for every tool, by name across all platform
+ * surfaces. A tool missing here falls back to the generic
+ * "Ran <tool> in <server>" MCP row, which is the regression the map exists to
+ * prevent — `tools.test.ts` checks the advertised surfaces against it.
+ */
+const TRANSCRIPT_DISPLAY: Readonly<
+	Record<string, ComputerUseMcpToolTranscriptDisplay>
+> = {
+	computer_screenshot: {
+		loading: "Taking a screenshot",
+		success: "Took a screenshot",
+		error: "Failed to take a screenshot",
+	},
+	computer_zoom: {
+		loading: "Zooming in on the screenshot",
+		success: "Zoomed in on the screenshot",
+		error: "Failed to zoom in",
+	},
+	computer_click: {
+		loading: "Clicking",
+		success: "Clicked",
+		error: "Failed to click",
+	},
+	computer_move: {
+		loading: "Moving the pointer",
+		success: "Moved the pointer",
+		error: "Failed to move the pointer",
+	},
+	computer_drag: {
+		loading: "Dragging",
+		success: "Dragged",
+		error: "Failed to drag",
+	},
+	computer_type: {
+		loading: "Typing",
+		success: "Typed",
+		error: "Failed to type",
+	},
+	computer_key: {
+		loading: "Pressing keys",
+		success: "Pressed keys",
+		error: "Failed to press keys",
+	},
+	computer_scroll: {
+		loading: "Scrolling",
+		success: "Scrolled",
+		error: "Failed to scroll",
+	},
+	computer_wait: {
+		loading: "Waiting",
+		success: "Waited",
+		error: "Failed to wait",
+	},
+	computer_check_permissions: {
+		loading: "Checking permissions",
+		success: "Checked permissions",
+		error: "Failed to check permissions",
+	},
+	computer_start_control: {
+		loading: "Starting remote control",
+		success: "Started remote control",
+		error: "Failed to start remote control",
+	},
+	computer_release_control: {
+		loading: "Releasing remote control",
+		success: "Released remote control",
+		error: "Failed to release remote control",
+	},
+	computer_apps: {
+		loading: "Listing open apps",
+		success: "Listed open apps",
+		error: "Failed to list open apps",
+	},
+	computer_resolve_app: {
+		loading: "Finding the app",
+		success: "Found the app",
+		error: "Failed to find the app",
+	},
+	computer_app_state: {
+		loading: "Reading the app's UI",
+		success: "Read the app's UI",
+		error: "Failed to read the app's UI",
+	},
+	computer_set_value: {
+		loading: "Setting a value",
+		success: "Set a value",
+		error: "Failed to set a value",
+	},
+	computer_app_action: {
+		loading: "Performing a UI action",
+		success: "Performed a UI action",
+		error: "Failed to perform a UI action",
+	},
+	[BATCH_TOOL_NAME]: {
+		loading: "Running UI actions",
+		success: "Ran UI actions",
+		error: "Failed to run UI actions",
+	},
+	[ATTEMPT_TOOL_NAME]: {
+		loading: "Carrying out UI steps",
+		success: "Carried out UI steps",
+		error: "Failed to carry out UI steps",
+	},
+};
+
+function withTranscriptDisplay(
+	descriptor: ComputerUseMcpToolDescriptor
+): ComputerUseMcpToolDescriptor {
+	const transcriptDisplay = TRANSCRIPT_DISPLAY[descriptor.name];
+	return transcriptDisplay
+		? { ...descriptor, _meta: { transcriptDisplay } }
+		: descriptor;
+}
+
+export function computerUseMcpTools(options?: {
+	companionDefault?: boolean;
+	batch?: boolean;
+	attempt?: boolean;
+}): readonly ComputerUseMcpToolDescriptor[] {
+	const companionScope = APP_SCOPE && (options?.companionDefault ?? true);
+	return toolDefinitions({
+		companionScope,
+		batch: options?.batch ?? false,
+		attempt: options?.attempt ?? false,
+	}).map(
+		definition => withTranscriptDisplay(definition.descriptor)
+	);
+}
+
+export const COMPUTER_USE_MCP_TOOLS: readonly ComputerUseMcpToolDescriptor[] =
+	computerUseMcpTools();
+
+/**
+ * A refusal as the model receives it: the message it has always seen, a
+ * trailer naming the code and next step for a reader of the text alone, and
+ * the full shape in `structuredContent`. Returned rather than thrown, because
+ * a thrown error reaches the model as prose only.
+ */
+export function refusalResult(refusal: ComputerUseRefusal): ComputerUseMcpResult {
+	return {
+		content: [
+			{
+				type: "text",
+				text: `${refusal.message}\n\nRefusal code: ${refusal.code}. Recommended next step: ${refusal.escalation.recommended} — ${refusal.escalation.reason}`,
+			},
+		],
+		isError: true,
+		structuredContent: {
+			code: refusal.code,
+			message: refusal.message,
+			escalation: {
+				recommended: refusal.escalation.recommended,
+				reason: refusal.escalation.reason,
+			},
+		},
+	};
+}
+
+// The toolset holds the remote-control lease for the turn only where the
+// Windows sidecar is: that sidecar keys its on-screen presence to the lease
+// and gates no input on it, so taking it changes what the user sees, never
+// what the model may do. The macOS helper's lease gates input, a
+// `user_aborted` there must not be undone by the next action, and in
+// companion mode taking control is an escalation — so on macOS the control
+// tools stay the model's alone and the toolset stays exactly as it was.
+const TURN_LEASE = process.platform === "win32";
+
+/**
+ * The tools that put input on the desktop; with `turnLease` each takes the
+ * turn's remote-control lease if nothing holds it yet.
+ */
+const INPUT_TOOLS: ReadonlySet<string> = new Set([
+	"computer_click",
+	"computer_move",
+	"computer_drag",
+	"computer_type",
+	"computer_key",
+	"computer_scroll",
+	"computer_batch",
+]);
+
+/**
+ * The holder recorded for a call that carried no conversation id. Nothing
+ * better is known about whose turn it was, so any turn end releases it.
+ */
+const ANY_CONVERSATION = "";
+
+/**
+ * Dispatches generic MCP computer-use tool calls to the sidecar. Stateless
+ * apart from the sidecar client it wraps and, with `turnLease`, who holds
+ * remote control; argument validation failures and sidecar errors throw,
+ * which the MCP layer surfaces as failed tool calls. Structured refusals
+ * (`ComputerUseRefusalError`) are the exception: they are returned as
+ * `isError` results so their code and escalation reach the model.
+ */
+export class ComputerUseMcpToolset {
+	private readonly options: ResolvedToolOptions;
+	private readonly tools: readonly RegisteredTool[];
+	/**
+	 * Who holds remote control, while the toolset holds it for the turn: the
+	 * conversation whose input acted last — a subagent's own id, the root's
+	 * own — and the ordinal of that call. The desktop is one, so there is one
+	 * lease, and it follows the last conversation to act: a parent's turn
+	 * ending does not take the desktop from a background subagent that acted
+	 * after it, and a turn whose end is never reported (one that did not run
+	 * through the composer) cannot hold the lease against the turns after it.
+	 */
+	private lease: { conversation: string; call: number } | undefined;
+	/**
+	 * The lease calls in flight: input actions and the model's own start. A
+	 * turn end releases only after the ones in flight at that moment, so an
+	 * action the user aborted mid-way finishes before the presence goes down
+	 * and a take of control still in progress has joined the lease by the
+	 * time it is read. Tool calls are meant to be sequential, but the MCP
+	 * layer does not enforce that, so this is a set rather than the latest.
+	 */
+	private readonly inflight = new Set<Promise<void>>();
+	/** The `control/start` in flight, so overlapping first actions share one. */
+	private starting: Promise<void> | undefined;
+	/** Lease calls made so far; each is stamped with its ordinal. */
+	private calls = 0;
+
+	constructor(
+		private readonly sidecar: ComputerUseBackend,
+		options?: ComputerUseMcpToolOptions
+	) {
+		this.options = {
+			delay: options?.delay ?? delay,
+			preflight: options?.preflight ?? (() => Promise.resolve()),
+			companionDefault: options?.companionDefault ?? APP_SCOPE,
+			turnLease: options?.turnLease ?? TURN_LEASE,
+			batch: options?.batch ?? (() => Promise.resolve(false)),
+			attempt: options?.attempt,
+			screenshotDirectory:
+				options?.screenshotDirectory ?? path.join(tmpdir(), "cursor", "screenshots"),
+		};
+		// The batch is registered wherever the sidecar has it, and the attempt
+		// wherever the toolset has a decider; whether a call may run either is
+		// its gate's answer at that moment (`offered`).
+		this.tools = toolDefinitions({
+			companionScope: APP_SCOPE && this.options.companionDefault,
+			batch: BATCH_SCOPE,
+			attempt: this.options.attempt !== undefined,
+		});
+	}
+
+	/**
+	 * Whether the model may call this registered tool now: every tool but the
+	 * batch and the attempt, always; those two while their gate is on — the
+	 * same read the listing makes, so each is runnable exactly when it is
+	 * listed, and a gate that is off or cannot be read leaves the call the
+	 * unknown tool it is on a build without it. Read at each call, because the
+	 * gate can turn off between a listing and the call that follows it.
+	 */
+	private async offered(tool: RegisteredTool): Promise<boolean> {
+		const gate =
+			tool.descriptor.name === BATCH_TOOL_NAME
+				? this.options.batch
+				: tool.descriptor.name === ATTEMPT_TOOL_NAME
+					? this.options.attempt?.enabled
+					: undefined;
+		if (gate === undefined) {
+			return true;
+		}
+		try {
+			return await gate();
+		} catch {
+			return false;
+		}
+	}
+
+	/** Tear down the sidecar this toolset was talking to, if it owns one. */
+	async dispose(ctx: Context): Promise<void> {
+		this.lease = undefined;
+		await this.sidecar.dispose?.(ctx);
+	}
+
+	/**
+	 * An agent turn ended: if that conversation holds remote control, it is
+	 * released. A turn that never touched the desktop, a turn that another
+	 * conversation acted after, a turn end after the model's own release, and
+	 * every turn end without `turnLease` are no-ops.
+	 *
+	 * The notice is fire-and-forget and an aborted action may still be
+	 * finishing, so a conversation's next turn can act before its previous
+	 * turn's end is delivered. An input of the same conversation that arrived
+	 * after this notice was reported is that newer turn's, and the lease is
+	 * left to it: the next turn's own end releases.
+	 */
+	async onTurnEnded(ctx: Context, conversationId: string): Promise<void> {
+		const reportedAt = this.calls;
+		await Promise.all([...this.inflight]);
+		const lease = this.lease;
+		if (
+			lease === undefined ||
+			(lease.conversation !== conversationId &&
+				lease.conversation !== ANY_CONVERSATION) ||
+			lease.call > reportedAt
+		) {
+			return;
+		}
+		this.lease = undefined;
+		await this.sidecar.releaseControl(ctx);
+	}
+
+	callTool(
+		ctx: Context,
+		toolName: string,
+		args: Record<string, unknown>
+	): Promise<ComputerUseMcpResult> {
+		if (
+			!this.options.turnLease ||
+			!(INPUT_TOOLS.has(toolName) || toolName === "computer_start_control")
+		) {
+			return this.runTool(ctx, toolName, args, undefined);
+		}
+		const call = this.runTool(ctx, toolName, args, ++this.calls);
+		const settled: Promise<void> = call.then(
+			() => undefined,
+			() => undefined
+		);
+		this.inflight.add(settled);
+		void settled.then(() => this.inflight.delete(settled));
+		return call;
+	}
+
+	/** `leaseCall` is the call's ordinal when it takes the turn's lease. */
+	private async runTool(
+		ctx: Context,
+		toolName: string,
+		args: Record<string, unknown>,
+		leaseCall: number | undefined
+	): Promise<ComputerUseMcpResult> {
+		const tool = this.tools.find(
+			candidate => candidate.descriptor.name === toolName
+		);
+		try {
+			// Before the lease: an unknown tool takes no control and reaches no
+			// sidecar, and a gated-off batch is an unknown tool.
+			if (tool === undefined || !(await this.offered(tool))) {
+				throw localRefusal(
+					"unknown_tool",
+					`Unknown computer-use tool: ${toolName}`
+				);
+			}
+			if (leaseCall !== undefined) {
+				await this.takeControl(ctx, leaseCall);
+				if (toolName === "computer_start_control") {
+					// The model's own start joins the lease rather than opening
+					// a second session on the sidecar.
+					return {
+						content: [{ type: "text", text: "Remote control is ready." }],
+					};
+				}
+			}
+			const result = await tool.validateAndRun(
+				ctx,
+				this.sidecar,
+				args,
+				this.options
+			);
+			if (toolName === "computer_release_control") {
+				// The model let go: the turn's end has nothing left to release,
+				// and its next action takes the lease afresh.
+				this.lease = undefined;
+			}
+			return result;
+		} catch (error) {
+			if (error instanceof ComputerUseRefusalError) {
+				return refusalResult(error.refusal);
+			}
+			if (
+				error instanceof ComputerUseBackendError &&
+				error.code === "user_aborted"
+			) {
+				return {
+					content: [{
+						type: "text",
+						text: "USER_ABORTED: The user stopped the current control session. Do not call input, start-control, or release-control tools again in this turn.",
+					}],
+					isError: true,
+					structuredContent: { code: "user_aborted" },
+				};
+			}
+			throw error;
+		}
+	}
+
+	/**
+	 * Take remote control unless a turn already holds it, then make the
+	 * calling conversation the holder, with this call's ordinal. Overlapping
+	 * first actions share one `control/start`, so the sidecar hands out one
+	 * session. A failed start leaves no lease; the next action tries again.
+	 */
+	private async takeControl(ctx: Context, call: number): Promise<void> {
+		if (this.lease === undefined) {
+			this.starting ??= this.sidecar.startControl(ctx).finally(() => {
+				this.starting = undefined;
+			});
+			await this.starting;
+		}
+		this.lease = {
+			conversation: ctx.get(conversationIdKey) ?? ANY_CONVERSATION,
+			call,
+		};
+	}
+}
+
+// Outside the Statsig-overridable body, so an override cannot drop it.
+export const COMPUTER_ATTEMPT_INSTRUCTIONS: string =
+	"When you roughly know the next few UI steps, send them all in one computer_attempt call, each with an expect that names a specific visible control or value. Skip focus-only steps; typing into a field focuses it. When a step fails, do only that step with the element tools, then send the remaining steps back to computer_attempt. For a single action on an element you already know, call the element tool directly.";
+
+// Assembly: the local text, the computer_attempt section when that tool is
+// listed, then the body (Statsig's or the fallback), separated by blank lines.
+export function composeComputerUseInstructions(parts: {
+	local: string;
+	attempt?: boolean;
+	body: string;
+}): string {
+	return [parts.local, ...(parts.attempt === true ? [COMPUTER_ATTEMPT_INSTRUCTIONS] : []), parts.body].join("\n\n");
+}

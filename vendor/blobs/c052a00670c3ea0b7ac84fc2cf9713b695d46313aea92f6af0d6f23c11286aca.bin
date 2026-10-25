@@ -1,0 +1,8 @@
+"use strict";
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.msalCommon = void 0;
+const tslib_1 = require("tslib");
+const msalCommon = tslib_1.__importStar(require("@azure/msal-node"));
+exports.msalCommon = msalCommon;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@azure/identity/dist/commonjs/msal/msal.js.map

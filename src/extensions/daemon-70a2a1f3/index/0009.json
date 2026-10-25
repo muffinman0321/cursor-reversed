@@ -1,0 +1,802 @@
+[
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000909-Identifier.js",
+    "bytes": 19,
+    "kind": "shared-scope-code",
+    "original_start": 15125316,
+    "original_end": 15125335,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000911-Identifier.js",
+    "bytes": 20,
+    "kind": "shared-scope-code",
+    "original_start": 15125344,
+    "original_end": 15125364,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000913-constructor.js",
+    "bytes": 36846,
+    "kind": "shared-scope-code",
+    "original_start": 15125373,
+    "original_end": 15162219,
+    "hint": "constructor"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000914-getMcpFileSystemOptions.js",
+    "bytes": 14123,
+    "kind": "shared-scope-code",
+    "original_start": 15162226,
+    "original_end": 15176349,
+    "hint": "getMcpFileSystemOptions"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000912-ClassBody.js",
+    "bytes": 141,
+    "kind": "structural-container",
+    "original_start": 15125365,
+    "original_end": 15176355,
+    "hint": "ClassBody"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000910-_McpFileSystemWriter.js",
+    "bytes": 112,
+    "kind": "structural-container",
+    "original_start": 15125338,
+    "original_end": 15176355,
+    "hint": "_McpFileSystemWriter"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000908-AssignmentExpression.js",
+    "bytes": 119,
+    "kind": "structural-container",
+    "original_start": 15125316,
+    "original_end": 15176355,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000907-ExpressionStatement.js",
+    "bytes": 64,
+    "kind": "structural-container",
+    "original_start": 15125316,
+    "original_end": 15176356,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000915-ExpressionStatement.js",
+    "bytes": 55,
+    "kind": "shared-scope-code",
+    "original_start": 15176361,
+    "original_end": 15176416,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000905-BlockStatement.js",
+    "bytes": 196,
+    "kind": "structural-container",
+    "original_start": 15117506,
+    "original_end": 15176420,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000903-..-local-exec-dist-mcp-file-system-writer..js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 15117457,
+    "original_end": 15176420,
+    "hint": "..-local-exec-dist-mcp-file-system-writer."
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000902-ObjectExpression.js",
+    "bytes": 91,
+    "kind": "structural-container",
+    "original_start": 15117453,
+    "original_end": 15176422,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000900-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 15117447,
+    "original_end": 15176423,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000898-init_mcp_file_system_writer.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 15117417,
+    "original_end": 15176423,
+    "hint": "init_mcp_file_system_writer"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000897-VariableDeclaration.js",
+    "bytes": 75,
+    "kind": "structural-container",
+    "original_start": 15117413,
+    "original_end": 15176424,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000916-isPathWithin2.js",
+    "bytes": 36192,
+    "kind": "shared-scope-code",
+    "original_start": 15176425,
+    "original_end": 15212617,
+    "hint": "isPathWithin2"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000917-VariableDeclaration.js",
+    "bytes": 10856,
+    "kind": "shared-scope-code",
+    "original_start": 15212618,
+    "original_end": 15223474,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000918-VariableDeclaration.js",
+    "bytes": 36782,
+    "kind": "shared-scope-code",
+    "original_start": 15223475,
+    "original_end": 15260257,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000919-VariableDeclaration.js",
+    "bytes": 33726,
+    "kind": "shared-scope-code",
+    "original_start": 15260258,
+    "original_end": 15293984,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000920-VariableDeclaration.js",
+    "bytes": 36752,
+    "kind": "shared-scope-code",
+    "original_start": 15293985,
+    "original_end": 15330737,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000921-VariableDeclaration.js",
+    "bytes": 33843,
+    "kind": "shared-scope-code",
+    "original_start": 15330738,
+    "original_end": 15364581,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000922-getLocalGitDiff.js",
+    "bytes": 29761,
+    "kind": "shared-scope-code",
+    "original_start": 15364582,
+    "original_end": 15394343,
+    "hint": "getLocalGitDiff"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000925-Identifier.js",
+    "bytes": 24,
+    "kind": "shared-scope-code",
+    "original_start": 15394348,
+    "original_end": 15394372,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000927-Identifier.js",
+    "bytes": 5,
+    "kind": "shared-scope-code",
+    "original_start": 15394375,
+    "original_end": 15394380,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000930-StringLiteral.js",
+    "bytes": 52,
+    "kind": "shared-scope-code",
+    "original_start": 15394385,
+    "original_end": 15394437,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000932-Directive.js",
+    "bytes": 4583,
+    "kind": "shared-scope-code",
+    "original_start": 15394446,
+    "original_end": 15399029,
+    "hint": "Directive"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000935-Identifier.js",
+    "bytes": 29,
+    "kind": "shared-scope-code",
+    "original_start": 15399034,
+    "original_end": 15399063,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000938-constructor.js",
+    "bytes": 17058,
+    "kind": "shared-scope-code",
+    "original_start": 15399080,
+    "original_end": 15416138,
+    "hint": "constructor"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000939-shouldBlockShellCommand.js",
+    "bytes": 35949,
+    "kind": "shared-scope-code",
+    "original_start": 15416145,
+    "original_end": 15452094,
+    "hint": "shouldBlockShellCommand"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000940-computeRedirectAllowlistSafety.js",
+    "bytes": 24002,
+    "kind": "shared-scope-code",
+    "original_start": 15452101,
+    "original_end": 15476103,
+    "hint": "computeRedirectAllowlistSafety"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000937-ClassBody.js",
+    "bytes": 221,
+    "kind": "structural-container",
+    "original_start": 15399072,
+    "original_end": 15476109,
+    "hint": "ClassBody"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000936-ClassExpression.js",
+    "bytes": 58,
+    "kind": "structural-container",
+    "original_start": 15399066,
+    "original_end": 15476109,
+    "hint": "ClassExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000934-AssignmentExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 15399034,
+    "original_end": 15476109,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000933-ExpressionStatement.js",
+    "bytes": 64,
+    "kind": "structural-container",
+    "original_start": 15399034,
+    "original_end": 15476110,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000931-BlockStatement.js",
+    "bytes": 129,
+    "kind": "structural-container",
+    "original_start": 15394440,
+    "original_end": 15476114,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000929-..-local-exec-dist-services-permissions-se.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 15394385,
+    "original_end": 15476114,
+    "hint": "..-local-exec-dist-services-permissions-se"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000928-ObjectExpression.js",
+    "bytes": 91,
+    "kind": "structural-container",
+    "original_start": 15394381,
+    "original_end": 15476116,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000926-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 15394375,
+    "original_end": 15476117,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000924-init_permissions_service.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 15394348,
+    "original_end": 15476117,
+    "hint": "init_permissions_service"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000923-VariableDeclaration.js",
+    "bytes": 72,
+    "kind": "structural-container",
+    "original_start": 15394344,
+    "original_end": 15476118,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000941-resolveFileReadBlock.js",
+    "bytes": 36526,
+    "kind": "shared-scope-code",
+    "original_start": 15476119,
+    "original_end": 15512645,
+    "hint": "resolveFileReadBlock"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000942-VariableDeclaration.js",
+    "bytes": 40355,
+    "kind": "shared-scope-code",
+    "original_start": 15512646,
+    "original_end": 15553001,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000943-buildTreeStructure.js",
+    "bytes": 15596,
+    "kind": "shared-scope-code",
+    "original_start": 15553002,
+    "original_end": 15568598,
+    "hint": "buildTreeStructure"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000944-VariableDeclaration.js",
+    "bytes": 26754,
+    "kind": "shared-scope-code",
+    "original_start": 15568599,
+    "original_end": 15595353,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000945-VariableDeclaration.js",
+    "bytes": 36323,
+    "kind": "shared-scope-code",
+    "original_start": 15595354,
+    "original_end": 15631677,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000946-fingerprintFile.js",
+    "bytes": 30544,
+    "kind": "shared-scope-code",
+    "original_start": 15631678,
+    "original_end": 15662222,
+    "hint": "fingerprintFile"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000947-VariableDeclaration.js",
+    "bytes": 36833,
+    "kind": "shared-scope-code",
+    "original_start": 15662223,
+    "original_end": 15699056,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000948-tryParseIpAddress3.js",
+    "bytes": 25239,
+    "kind": "shared-scope-code",
+    "original_start": 15699057,
+    "original_end": 15724296,
+    "hint": "tryParseIpAddress3"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000949-MetaParentAgentDescription.js",
+    "bytes": 34430,
+    "kind": "shared-scope-code",
+    "original_start": 15724297,
+    "original_end": 15758727,
+    "hint": "MetaParentAgentDescription"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000950-buildMcpMetaToolInstructions.js",
+    "bytes": 35403,
+    "kind": "shared-scope-code",
+    "original_start": 15758728,
+    "original_end": 15794131,
+    "hint": "buildMcpMetaToolInstructions"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000951-CodeCitationInstructionsSection.js",
+    "bytes": 34548,
+    "kind": "shared-scope-code",
+    "original_start": 15794132,
+    "original_end": 15828680,
+    "hint": "CodeCitationInstructionsSection"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000952-VariableDeclaration.js",
+    "bytes": 34879,
+    "kind": "shared-scope-code",
+    "original_start": 15828681,
+    "original_end": 15863560,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000953-getSlackFinalMessageDeliveryGuidance.js",
+    "bytes": 23493,
+    "kind": "shared-scope-code",
+    "original_start": 15863561,
+    "original_end": 15887054,
+    "hint": "getSlackFinalMessageDeliveryGuidance"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000954-CloudTaskInstructions.js",
+    "bytes": 36278,
+    "kind": "shared-scope-code",
+    "original_start": 15887055,
+    "original_end": 15923333,
+    "hint": "CloudTaskInstructions"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000955-EnvironmentSetupSpecificInstructions.js",
+    "bytes": 35445,
+    "kind": "shared-scope-code",
+    "original_start": 15923334,
+    "original_end": 15958779,
+    "hint": "EnvironmentSetupSpecificInstructions"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000956-McpFileSystemInstructions2.js",
+    "bytes": 34914,
+    "kind": "shared-scope-code",
+    "original_start": 15958780,
+    "original_end": 15993694,
+    "hint": "McpFileSystemInstructions2"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000957-DefiningSuccessStateSection.js",
+    "bytes": 31143,
+    "kind": "shared-scope-code",
+    "original_start": 15993695,
+    "original_end": 16024838,
+    "hint": "DefiningSuccessStateSection"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000958-VariableDeclaration.js",
+    "bytes": 26220,
+    "kind": "shared-scope-code",
+    "original_start": 16024839,
+    "original_end": 16051059,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000959-CodexSystemPromptComponent.js",
+    "bytes": 35381,
+    "kind": "shared-scope-code",
+    "original_start": 16051060,
+    "original_end": 16086441,
+    "hint": "CodexSystemPromptComponent"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000960-CodexSparkSystemPromptComponent.js",
+    "bytes": 36864,
+    "kind": "shared-scope-code",
+    "original_start": 16086442,
+    "original_end": 16123306,
+    "hint": "CodexSparkSystemPromptComponent"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000961-Gpt5GrepOnlyContextUnderstandingSection.js",
+    "bytes": 36544,
+    "kind": "shared-scope-code",
+    "original_start": 16123307,
+    "original_end": 16159851,
+    "hint": "Gpt5GrepOnlyContextUnderstandingSection"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000962-prioritizeCursorBlameLearningTools.js",
+    "bytes": 34321,
+    "kind": "shared-scope-code",
+    "original_start": 16159852,
+    "original_end": 16194173,
+    "hint": "prioritizeCursorBlameLearningTools"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000963-SwarmOverviewShared.js",
+    "bytes": 36253,
+    "kind": "shared-scope-code",
+    "original_start": 16194174,
+    "original_end": 16230427,
+    "hint": "SwarmOverviewShared"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000964-buildSubagentConfigs.js",
+    "bytes": 22786,
+    "kind": "shared-scope-code",
+    "original_start": 16230428,
+    "original_end": 16253214,
+    "hint": "buildSubagentConfigs"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000966-Identifier.js",
+    "bytes": 175,
+    "kind": "shared-scope-code",
+    "original_start": 16253230,
+    "original_end": 16253405,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000968-VariableDeclaration.js",
+    "bytes": 36414,
+    "kind": "shared-scope-code",
+    "original_start": 16253411,
+    "original_end": 16289825,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000969-ForOfStatement.js",
+    "bytes": 23761,
+    "kind": "shared-scope-code",
+    "original_start": 16289828,
+    "original_end": 16313589,
+    "hint": "ForOfStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000967-BlockStatement.js",
+    "bytes": 128,
+    "kind": "structural-container",
+    "original_start": 16253407,
+    "original_end": 16313591,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000965-processSelectedContext.js",
+    "bytes": 127,
+    "kind": "structural-container",
+    "original_start": 16253215,
+    "original_end": 16313591,
+    "hint": "processSelectedContext"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000970-VariableDeclaration.js",
+    "bytes": 32654,
+    "kind": "shared-scope-code",
+    "original_start": 16313592,
+    "original_end": 16346246,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000971-CommittingChangesSection.js",
+    "bytes": 36427,
+    "kind": "shared-scope-code",
+    "original_start": 16346247,
+    "original_end": 16382674,
+    "hint": "CommittingChangesSection"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000972-omitSkillsToFit.js",
+    "bytes": 35431,
+    "kind": "shared-scope-code",
+    "original_start": 16382675,
+    "original_end": 16418106,
+    "hint": "omitSkillsToFit"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000973-AgentSkillsSectionLayout.js",
+    "bytes": 23936,
+    "kind": "shared-scope-code",
+    "original_start": 16418107,
+    "original_end": 16442043,
+    "hint": "AgentSkillsSectionLayout"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000974-UserInfoComponent.js",
+    "bytes": 36551,
+    "kind": "shared-scope-code",
+    "original_start": 16442044,
+    "original_end": 16478595,
+    "hint": "UserInfoComponent"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000975-buildAgentEnvironmentTransitionReminder.js",
+    "bytes": 36724,
+    "kind": "shared-scope-code",
+    "original_start": 16478596,
+    "original_end": 16515320,
+    "hint": "buildAgentEnvironmentTransitionReminder"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000976-VariableDeclaration.js",
+    "bytes": 36770,
+    "kind": "shared-scope-code",
+    "original_start": 16515321,
+    "original_end": 16552091,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000977-parseAgentType.js",
+    "bytes": 8672,
+    "kind": "shared-scope-code",
+    "original_start": 16552092,
+    "original_end": 16560764,
+    "hint": "parseAgentType"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000980-Identifier.js",
+    "bytes": 10,
+    "kind": "shared-scope-code",
+    "original_start": 16560769,
+    "original_end": 16560779,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000982-Identifier.js",
+    "bytes": 5,
+    "kind": "shared-scope-code",
+    "original_start": 16560782,
+    "original_end": 16560787,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000985-StringLiteral.js",
+    "bytes": 24,
+    "kind": "shared-scope-code",
+    "original_start": 16560792,
+    "original_end": 16560816,
+    "hint": "StringLiteral"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000987-Directive.js",
+    "bytes": 26710,
+    "kind": "shared-scope-code",
+    "original_start": 16560825,
+    "original_end": 16587535,
+    "hint": "Directive"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000990-Identifier.js",
+    "bytes": 23,
+    "kind": "shared-scope-code",
+    "original_start": 16587540,
+    "original_end": 16587563,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000992-Identifier.js",
+    "bytes": 24,
+    "kind": "shared-scope-code",
+    "original_start": 16587572,
+    "original_end": 16587596,
+    "hint": "Identifier"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000994-createConversationTurnHandleSerde.js",
+    "bytes": 36572,
+    "kind": "shared-scope-code",
+    "original_start": 16587605,
+    "original_end": 16624177,
+    "hint": "createConversationTurnHandleSerde"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000995-reassignThreadIds.js",
+    "bytes": 34201,
+    "kind": "shared-scope-code",
+    "original_start": 16624184,
+    "original_end": 16658385,
+    "hint": "reassignThreadIds"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000993-ClassBody.js",
+    "bytes": 157,
+    "kind": "structural-container",
+    "original_start": 16587597,
+    "original_end": 16658391,
+    "hint": "ClassBody"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000991-_ConversationStateHandle.js",
+    "bytes": 112,
+    "kind": "structural-container",
+    "original_start": 16587566,
+    "original_end": 16658391,
+    "hint": "_ConversationStateHandle"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000989-AssignmentExpression.js",
+    "bytes": 123,
+    "kind": "structural-container",
+    "original_start": 16587540,
+    "original_end": 16658391,
+    "hint": "AssignmentExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000988-ExpressionStatement.js",
+    "bytes": 64,
+    "kind": "structural-container",
+    "original_start": 16587540,
+    "original_end": 16658392,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000996-ExpressionStatement.js",
+    "bytes": 27340,
+    "kind": "shared-scope-code",
+    "original_start": 16658397,
+    "original_end": 16685737,
+    "hint": "ExpressionStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000986-BlockStatement.js",
+    "bytes": 196,
+    "kind": "structural-container",
+    "original_start": 16560819,
+    "original_end": 16685741,
+    "hint": "BlockStatement"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000984-..-agent-dist-state.js.js",
+    "bytes": 116,
+    "kind": "structural-container",
+    "original_start": 16560792,
+    "original_end": 16685741,
+    "hint": "..-agent-dist-state.js"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000983-ObjectExpression.js",
+    "bytes": 71,
+    "kind": "structural-container",
+    "original_start": 16560788,
+    "original_end": 16685743,
+    "hint": "ObjectExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000981-CallExpression.js",
+    "bytes": 114,
+    "kind": "structural-container",
+    "original_start": 16560782,
+    "original_end": 16685744,
+    "hint": "CallExpression"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000979-init_state.js",
+    "bytes": 113,
+    "kind": "structural-container",
+    "original_start": 16560769,
+    "original_end": 16685744,
+    "hint": "init_state"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000978-VariableDeclaration.js",
+    "bytes": 58,
+    "kind": "structural-container",
+    "original_start": 16560765,
+    "original_end": 16685745,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000997-VariableDeclaration.js",
+    "bytes": 36628,
+    "kind": "shared-scope-code",
+    "original_start": 16685746,
+    "original_end": 16722374,
+    "hint": "VariableDeclaration"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000998-createConflictNoticeOnlyCollector.js",
+    "bytes": 27569,
+    "kind": "shared-scope-code",
+    "original_start": 16722375,
+    "original_end": 16749944,
+    "hint": "createConflictNoticeOnlyCollector"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/000999-streamModelAndCollectToolCalls.js",
+    "bytes": 35735,
+    "kind": "shared-scope-code",
+    "original_start": 16749945,
+    "original_end": 16785680,
+    "hint": "streamModelAndCollectToolCalls"
+  },
+  {
+    "path": "src/extensions/daemon-70a2a1f3/parts/001000-buildPendingToolExecutionContract.js",
+    "bytes": 34662,
+    "kind": "shared-scope-code",
+    "original_start": 16785681,
+    "original_end": 16820343,
+    "hint": "buildPendingToolExecutionContract"
+  }
+]

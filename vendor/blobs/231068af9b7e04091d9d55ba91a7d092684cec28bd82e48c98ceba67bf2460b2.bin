@@ -1,0 +1,6 @@
+import { argsOrArgArray } from '../util/argsOrArgArray.js';
+import { onErrorResumeNext as oERNCreate } from '../observable/onErrorResumeNext.js';
+export function onErrorResumeNextWith(...sources) {
+    const nextSources = argsOrArgArray(sources);
+    return (source) => oERNCreate(source, ...nextSources);
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/onErrorResumeNextWith.js.map

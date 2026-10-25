@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/daemon.js",
+  "entry": "src/extensions/daemon-a4181a68/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "ef0d5882b37d94d22e33bd485cc83fced7e10f695ebcc9aaa6e2c5411662d104",
+  "unitCount": 1,
+  "maxUnitBytes": 321,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/daemon-a4181a68/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

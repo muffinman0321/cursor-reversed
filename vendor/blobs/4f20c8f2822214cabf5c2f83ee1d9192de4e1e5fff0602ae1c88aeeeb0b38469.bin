@@ -1,0 +1,5 @@
+import { readableStreamLikeToAsyncGenerator } from '../Observable.js';
+import { scheduleAsyncIterable } from './scheduleAsyncIterable.js';
+export function scheduleReadableStreamLike(input, scheduler) {
+    return scheduleAsyncIterable(readableStreamLikeToAsyncGenerator(input), scheduler);
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/scheduled/scheduleReadableStreamLike.js.map

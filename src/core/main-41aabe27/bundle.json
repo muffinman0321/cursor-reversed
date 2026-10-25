@@ -1,0 +1,16 @@
+{
+  "target": "resources/app/out/main.js",
+  "entry": "src/core/main-41aabe27/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "ed8653b7d928cc830d5cb15dfaf068d8c53883ede1b2521af93d934a47653c7a",
+  "unitCount": 325,
+  "maxUnitBytes": 49097,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/main-41aabe27/index/0000.json",
+    "src/core/main-41aabe27/index/0001.json",
+    "src/core/main-41aabe27/index/0002.json",
+    "src/core/main-41aabe27/index/0003.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

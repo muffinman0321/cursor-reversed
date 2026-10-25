@@ -1,0 +1,8 @@
+/*
+ * Copyright The OpenTelemetry Authors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+export { BasicTracerProvider } from './BasicTracerProvider-shim';
+export { BatchSpanProcessor } from './BatchSpanProcessor-shim';
+export { SimpleSpanProcessor } from './SimpleSpanProcessor-shim';
+export { ConsoleSpanExporter, RandomIdGenerator, InMemorySpanExporter, NoopSpanProcessor, AlwaysOffSampler, AlwaysOnSampler, ParentBasedSampler, TraceIdRatioBasedSampler, SamplingDecision, } from '@opentelemetry/sdk-trace';//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@opentelemetry/sdk-trace-base/build/esnext/index-shim.js.map

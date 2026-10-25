@@ -1,0 +1,5 @@
+import { not } from '../util/not.js';
+import { filter } from './filter.js';
+export function partition(predicate, thisArg) {
+    return (source) => [filter(predicate, thisArg)(source), filter(not(predicate, thisArg))(source)];
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/partition.js.map

@@ -1,0 +1,3 @@
+SNk = L({
+    "aiFullFilePromptBar.css"() {}
+  })

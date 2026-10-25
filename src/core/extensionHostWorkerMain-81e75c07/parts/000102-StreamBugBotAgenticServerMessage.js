@@ -1,0 +1,1644 @@
+StreamBugBotAgenticServerMessage = proto3.makeMessageType("aiserver.v1.StreamBugBotAgenticServerMessage", () => [{
+    no: 1,
+    name: "bugbot_response",
+    kind: "message",
+    T: StreamBugBotResponse,
+    oneof: "message"
+  }, {
+    no: 2,
+    name: "exec_server_message",
+    kind: "message",
+    T: ExecServerMessage,
+    oneof: "message"
+  }, {
+    no: 3,
+    name: "exec_server_control_message",
+    kind: "message",
+    T: ExecServerControlMessage,
+    oneof: "message"
+  }]),
+  UiBestOfNJudgeCandidate = proto3.makeMessageType("aiserver.v1.UiBestOfNJudgeCandidate", () => [{
+    no: 1,
+    name: "composer_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "diff",
+    kind: "message",
+    T: GitDiff
+  }]),
+  StreamUiBestOfNJudgeStartRequest = proto3.makeMessageType("aiserver.v1.StreamUiBestOfNJudgeStartRequest", () => [{
+    no: 1,
+    name: "task",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "candidates",
+    kind: "message",
+    T: UiBestOfNJudgeCandidate,
+    repeated: !0
+  }]),
+  UiBestOfNJudgeFinalResult = proto3.makeMessageType("aiserver.v1.UiBestOfNJudgeFinalResult", () => [{
+    no: 1,
+    name: "winner_composer_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "reasoning",
+    kind: "scalar",
+    T: 9
+  }]),
+  StreamUiBestOfNJudgeClientMessage = proto3.makeMessageType("aiserver.v1.StreamUiBestOfNJudgeClientMessage", () => [{
+    no: 1,
+    name: "start",
+    kind: "message",
+    T: StreamUiBestOfNJudgeStartRequest,
+    oneof: "message"
+  }, {
+    no: 2,
+    name: "exec_client_message",
+    kind: "message",
+    T: ExecClientMessage,
+    oneof: "message"
+  }, {
+    no: 3,
+    name: "exec_client_control_message",
+    kind: "message",
+    T: ExecClientControlMessage,
+    oneof: "message"
+  }]),
+  StreamUiBestOfNJudgeServerMessage = proto3.makeMessageType("aiserver.v1.StreamUiBestOfNJudgeServerMessage", () => [{
+    no: 1,
+    name: "final_result",
+    kind: "message",
+    T: UiBestOfNJudgeFinalResult,
+    oneof: "message"
+  }, {
+    no: 2,
+    name: "exec_server_message",
+    kind: "message",
+    T: ExecServerMessage,
+    oneof: "message"
+  }, {
+    no: 3,
+    name: "exec_server_control_message",
+    kind: "message",
+    T: ExecServerControlMessage,
+    oneof: "message"
+  }]),
+  ContextRerankingRequest = proto3.makeMessageType("aiserver.v1.ContextRerankingRequest", () => [{
+    no: 1,
+    name: "current_file",
+    kind: "message",
+    T: CurrentFileInfo,
+    opt: !0
+  }, {
+    no: 2,
+    name: "chat_conversation_history",
+    kind: "message",
+    T: ConversationMessage,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "cpp_diff_trajectories",
+    kind: "message",
+    T: CppFileDiffHistory,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "candidate_files",
+    kind: "message",
+    T: ContextRerankingCandidateFile,
+    repeated: !0
+  }]),
+  ContextRerankingResponse = proto3.makeMessageType("aiserver.v1.ContextRerankingResponse", () => [{
+    no: 1,
+    name: "reranking_scores",
+    kind: "scalar",
+    T: 2,
+    repeated: !0
+  }]),
+  NameTabRequest = proto3.makeMessageType("aiserver.v1.NameTabRequest", () => [{
+    no: 1,
+    name: "messages",
+    kind: "message",
+    T: ConversationMessage,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "is_project",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 3,
+    name: "api_key_credentials",
+    kind: "message",
+    T: ApiKeyCredentials,
+    oneof: "credentials"
+  }, {
+    no: 4,
+    name: "azure_credentials",
+    kind: "message",
+    T: AzureCredentials,
+    oneof: "credentials"
+  }, {
+    no: 5,
+    name: "bedrock_credentials",
+    kind: "message",
+    T: BedrockCredentials,
+    oneof: "credentials"
+  }, {
+    no: 6,
+    name: "conversation_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 7,
+    name: "is_side_chat",
+    kind: "scalar",
+    T: 8
+  }]),
+  NameTabResponse = proto3.makeMessageType("aiserver.v1.NameTabResponse", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "reason",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "icon",
+    kind: "scalar",
+    T: 9
+  }]),
+  TaskListItem = proto3.makeMessageType("aiserver.v1.TaskListItem", () => [{
+    no: 1,
+    name: "id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "title",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "state",
+    kind: "enum",
+    T: proto3.getEnumType(TaskListItemState)
+  }, {
+    no: 4,
+    name: "note",
+    kind: "scalar",
+    T: 9
+  }]),
+  KeepTaskListRequest = proto3.makeMessageType("aiserver.v1.KeepTaskListRequest", () => [{
+    no: 1,
+    name: "items",
+    kind: "message",
+    T: TaskListItem,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "messages",
+    kind: "message",
+    T: ConversationMessage,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "conversation_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  TaskListChange = proto3.makeMessageType("aiserver.v1.TaskListChange", () => [{
+    no: 1,
+    name: "id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "title",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "state",
+    kind: "enum",
+    T: proto3.getEnumType(TaskListItemState)
+  }, {
+    no: 4,
+    name: "is_removed",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 5,
+    name: "note",
+    kind: "scalar",
+    T: 9
+  }]),
+  KeepTaskListResponse = proto3.makeMessageType("aiserver.v1.KeepTaskListResponse", () => [{
+    no: 1,
+    name: "changes",
+    kind: "message",
+    T: TaskListChange,
+    repeated: !0
+  }]),
+  TestModelStatusRequest = proto3.makeMessageType("aiserver.v1.TestModelStatusRequest", () => [{
+    no: 1,
+    name: "model_name",
+    kind: "scalar",
+    T: 9
+  }]),
+  TestModelStatusResponse = proto3.makeMessageType("aiserver.v1.TestModelStatusResponse", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "latency",
+    kind: "scalar",
+    T: 2
+  }, {
+    no: 3,
+    name: "ttft",
+    kind: "scalar",
+    T: 2
+  }, {
+    no: 4,
+    name: "max_time_between_chunks",
+    kind: "scalar",
+    T: 2
+  }, {
+    no: 5,
+    name: "server_timing",
+    kind: "scalar",
+    T: 9
+  }]),
+  LlmGatewayModelTestStage = proto3.makeMessageType("aiserver.v1.LlmGatewayModelTestStage", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "status",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "error_class",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  LlmGatewayModelTestInspect = proto3.makeMessageType("aiserver.v1.LlmGatewayModelTestInspect", () => [{
+    no: 1,
+    name: "http_status",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 2,
+    name: "request",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 3,
+    name: "response",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "latency_ms",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }]),
+  LlmGatewayModelTestUsage = proto3.makeMessageType("aiserver.v1.LlmGatewayModelTestUsage", () => [{
+    no: 1,
+    name: "billed",
+    kind: "scalar",
+    T: 8
+  }]),
+  LlmGatewayConnectionTesterRequest = proto3.makeMessageType("aiserver.v1.LlmGatewayConnectionTesterRequest", () => [{
+    no: 1,
+    name: "team_id",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 2,
+    name: "model_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "prompt",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "auth_token_override",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "header_overrides",
+    kind: "map",
+    K: 9,
+    V: {
+      kind: "scalar",
+      T: 9
+    }
+  }]),
+  LlmGatewayConnectionTesterResponse = proto3.makeMessageType("aiserver.v1.LlmGatewayConnectionTesterResponse", () => [{
+    no: 1,
+    name: "stages",
+    kind: "message",
+    T: LlmGatewayModelTestStage,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "inspect",
+    kind: "message",
+    T: LlmGatewayModelTestInspect
+  }, {
+    no: 3,
+    name: "usage",
+    kind: "message",
+    T: LlmGatewayModelTestUsage
+  }]),
+  TestTeamInferenceHookConnectionRequest = proto3.makeMessageType("aiserver.v1.TestTeamInferenceHookConnectionRequest", () => [{
+    no: 1,
+    name: "team_id",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 2,
+    name: "endpoint_url",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "headers",
+    kind: "message",
+    T: TestTeamInferenceHookConnectionRequest_Headers
+  }, {
+    no: 4,
+    name: "verdict_timeout_ms",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }]),
+  TestTeamInferenceHookConnectionRequest_Headers = proto3.makeMessageType("aiserver.v1.TestTeamInferenceHookConnectionRequest.Headers", () => [{
+    no: 1,
+    name: "values",
+    kind: "map",
+    K: 9,
+    V: {
+      kind: "scalar",
+      T: 9
+    }
+  }], {
+    localName: "TestTeamInferenceHookConnectionRequest_Headers"
+  }),
+  TestTeamInferenceHookConnectionResponse = proto3.makeMessageType("aiserver.v1.TestTeamInferenceHookConnectionResponse", () => [{
+    no: 1,
+    name: "ok",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 2,
+    name: "outcome",
+    kind: "enum",
+    T: proto3.getEnumType(InferenceHookTestOutcome)
+  }, {
+    no: 3,
+    name: "status_code",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 4,
+    name: "latency_ms",
+    kind: "scalar",
+    T: 3,
+    opt: !0
+  }, {
+    no: 5,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 6,
+    name: "deny_reason",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 7,
+    name: "reference_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  EvaluatePromptHookRequest = proto3.makeMessageType("aiserver.v1.EvaluatePromptHookRequest", () => [{
+    no: 1,
+    name: "prompt",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "hook_input_json",
+    kind: "message",
+    T: Value
+  }, {
+    no: 3,
+    name: "model_name",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  EvaluatePromptHookResponse = proto3.makeMessageType("aiserver.v1.EvaluatePromptHookResponse", () => [{
+    no: 1,
+    name: "ok",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 2,
+    name: "reason",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  ComputerUseAxElement = proto3.makeMessageType("aiserver.v1.ComputerUseAxElement", () => [{
+    no: 1,
+    name: "id",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 2,
+    name: "role",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "value",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "flags",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 6,
+    name: "actions",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  ComputerUsePastAction = proto3.makeMessageType("aiserver.v1.ComputerUsePastAction", () => [{
+    no: 1,
+    name: "kind",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "element",
+    kind: "message",
+    T: ComputerUseAxElement,
+    opt: !0
+  }, {
+    no: 3,
+    name: "key",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "tree_changed",
+    kind: "scalar",
+    T: 8
+  }]),
+  ComputerUseTreeDiff = proto3.makeMessageType("aiserver.v1.ComputerUseTreeDiff", () => [{
+    no: 1,
+    name: "value_changes",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "added",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "removed",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  ComputerUseDecideNextActionRequest = proto3.makeMessageType("aiserver.v1.ComputerUseDecideNextActionRequest", () => [{
+    no: 1,
+    name: "attempt_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "step_index",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 3,
+    name: "iteration",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 4,
+    name: "goal",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "expect",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "candidates",
+    kind: "message",
+    T: ComputerUseAxElement,
+    repeated: !0
+  }, {
+    no: 7,
+    name: "actions",
+    kind: "message",
+    T: ComputerUsePastAction,
+    repeated: !0
+  }, {
+    no: 8,
+    name: "changed_since_last_action",
+    kind: "message",
+    T: ComputerUseTreeDiff,
+    opt: !0
+  }]),
+  ComputerUseActionChoice = proto3.makeMessageType("aiserver.v1.ComputerUseActionChoice", () => [{
+    no: 1,
+    name: "label",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "probabilities",
+    kind: "map",
+    K: 9,
+    V: {
+      kind: "scalar",
+      T: 1
+    }
+  }]),
+  ComputerUseDecideNextActionResponse = proto3.makeMessageType("aiserver.v1.ComputerUseDecideNextActionResponse", () => [{
+    no: 1,
+    name: "kind",
+    kind: "message",
+    T: ComputerUseActionChoice
+  }, {
+    no: 2,
+    name: "item",
+    kind: "message",
+    T: ComputerUseActionChoice
+  }, {
+    no: 3,
+    name: "key",
+    kind: "message",
+    T: ComputerUseActionChoice
+  }, {
+    no: 4,
+    name: "present",
+    kind: "scalar",
+    T: 1
+  }, {
+    no: 5,
+    name: "goal_reached",
+    kind: "scalar",
+    T: 1
+  }, {
+    no: 6,
+    name: "unreachable",
+    kind: "scalar",
+    T: 1
+  }, {
+    no: 7,
+    name: "last_landed",
+    kind: "scalar",
+    T: 1,
+    opt: !0
+  }, {
+    no: 8,
+    name: "expect",
+    kind: "scalar",
+    T: 1,
+    opt: !0
+  }]),
+  TryParseTypeScriptTreeSitterRequest = proto3.makeMessageType("aiserver.v1.TryParseTypeScriptTreeSitterRequest", () => [{
+    no: 1,
+    name: "workspace_relative_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }]),
+  TryParseTypeScriptTreeSitterResponse = proto3.makeMessageType("aiserver.v1.TryParseTypeScriptTreeSitterResponse", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }]),
+  DevOnlyGetPastRequestIdsRequest = proto3.makeMessageType("aiserver.v1.DevOnlyGetPastRequestIdsRequest", () => [{
+    no: 1,
+    name: "count",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 2,
+    name: "page",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }]),
+  DevOnlyPastRequest = proto3.makeMessageType("aiserver.v1.DevOnlyPastRequest", () => [{
+    no: 1,
+    name: "request_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "date_time",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "model_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "feature_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "s3_uri",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 6,
+    name: "status",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 7,
+    name: "num_prompt_tokens",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 8,
+    name: "num_completion_tokens",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 9,
+    name: "api_call_method",
+    kind: "scalar",
+    T: 9
+  }]),
+  DevOnlyGetPastRequestIdsResponse = proto3.makeMessageType("aiserver.v1.DevOnlyGetPastRequestIdsResponse", () => [{
+    no: 1,
+    name: "past_requests",
+    kind: "message",
+    T: DevOnlyPastRequest,
+    repeated: !0
+  }, {
+    no: 10,
+    name: "total_count",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 11,
+    name: "has_more",
+    kind: "scalar",
+    T: 8
+  }]),
+  GetCodebaseQuestionsResponse = proto3.makeMessageType("aiserver.v1.GetCodebaseQuestionsResponse", () => [{
+    no: 1,
+    name: "questions",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  AtSymbolOption = proto3.makeMessageType("aiserver.v1.AtSymbolOption", () => [{
+    no: 1,
+    name: "index",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 2,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "type",
+    kind: "scalar",
+    T: 9
+  }]),
+  AtSymbolDependencyInformation = proto3.makeMessageType("aiserver.v1.AtSymbolDependencyInformation", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "from_file",
+    kind: "scalar",
+    T: 9
+  }]),
+  GetAtSymbolSuggestionsRequest = proto3.makeMessageType("aiserver.v1.GetAtSymbolSuggestionsRequest", () => [{
+    no: 1,
+    name: "current_file_info",
+    kind: "message",
+    T: CurrentFileInfo
+  }, {
+    no: 2,
+    name: "at_symbol_dependencies",
+    kind: "message",
+    T: AtSymbolDependencyInformation,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "at_symbol_options",
+    kind: "message",
+    T: AtSymbolOption,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "user_query",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }]),
+  GetAtSymbolSuggestionsResponse = proto3.makeMessageType("aiserver.v1.GetAtSymbolSuggestionsResponse", () => [{
+    no: 1,
+    name: "indices",
+    kind: "scalar",
+    T: 5,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "explanation",
+    kind: "scalar",
+    T: 9
+  }]),
+  CurrentFolderFileOrFolder = proto3.makeMessageType("aiserver.v1.CurrentFolderFileOrFolder", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "is_folder",
+    kind: "scalar",
+    T: 8
+  }]),
+  GetTerminalCompletionRequest = proto3.makeMessageType("aiserver.v1.GetTerminalCompletionRequest", () => [{
+    no: 1,
+    name: "current_command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "command_history",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "model_name",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "file_diff_histories",
+    kind: "message",
+    T: CppFileDiffHistory,
+    repeated: !0
+  }, {
+    no: 5,
+    name: "git_diff",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "commit_history",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 7,
+    name: "past_results",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 8,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }, {
+    no: 9,
+    name: "user_platform",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 10,
+    name: "current_folder",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 11,
+    name: "current_folder_structure",
+    kind: "message",
+    T: CurrentFolderFileOrFolder,
+    repeated: !0
+  }, {
+    no: 12,
+    name: "relevant_files",
+    kind: "message",
+    T: File,
+    repeated: !0
+  }]),
+  GetTerminalCompletionResponse = proto3.makeMessageType("aiserver.v1.GetTerminalCompletionResponse", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }]),
+  HeuristicsSelection = proto3.makeMessageType("aiserver.v1.HeuristicsSelection", () => [{
+    no: 1,
+    name: "type",
+    kind: "enum",
+    T: proto3.getEnumType(HeuristicsSelection_HeuristicsSelectionType)
+  }, {
+    no: 2,
+    name: "start_line",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "end_line",
+    kind: "scalar",
+    T: 5
+  }]),
+  HeuristicsSelection_HeuristicsSelectionType = proto3.makeEnum("aiserver.v1.HeuristicsSelection.HeuristicsSelectionType", [{
+    no: 0,
+    name: "HEURISTICS_SELECTION_TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "HEURISTICS_SELECTION_TYPE_GROUP",
+    localName: "GROUP"
+  }, {
+    no: 2,
+    name: "HEURISTICS_SELECTION_TYPE_LINE",
+    localName: "LINE"
+  }, {
+    no: 3,
+    name: "HEURISTICS_SELECTION_TYPE_FOLDING",
+    localName: "FOLDING"
+  }]),
+  CalculateAutoSelectionRequest = proto3.makeMessageType("aiserver.v1.CalculateAutoSelectionRequest", () => [{
+    no: 1,
+    name: "current_file_info",
+    kind: "message",
+    T: CurrentFileInfo
+  }, {
+    no: 2,
+    name: "cursor_position",
+    kind: "message",
+    T: CursorPosition
+  }, {
+    no: 3,
+    name: "selection_range",
+    kind: "message",
+    T: SimpleRange
+  }, {
+    no: 4,
+    name: "model_details",
+    kind: "message",
+    T: ModelDetails
+  }, {
+    no: 5,
+    name: "heuristics_selections",
+    kind: "message",
+    T: HeuristicsSelection,
+    repeated: !0
+  }]),
+  AutoSelectionInstructions = proto3.makeMessageType("aiserver.v1.AutoSelectionInstructions", () => [{
+    no: 1,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "start_line",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "end_line",
+    kind: "scalar",
+    T: 5
+  }]),
+  AutoSelectionResult = proto3.makeMessageType("aiserver.v1.AutoSelectionResult", () => [{
+    no: 1,
+    name: "start_line",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 2,
+    name: "end_line",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "instructions",
+    kind: "message",
+    T: AutoSelectionInstructions,
+    repeated: !0
+  }]),
+  CalculateAutoSelectionResponse = proto3.makeMessageType("aiserver.v1.CalculateAutoSelectionResponse", () => [{
+    no: 1,
+    name: "results",
+    kind: "message",
+    T: AutoSelectionResult,
+    repeated: !0
+  }]),
+  BackgroundCmdKRequest = proto3.makeMessageType("aiserver.v1.BackgroundCmdKRequest", () => [{
+    no: 1,
+    name: "instruction",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "current_file",
+    kind: "message",
+    T: CurrentFileInfo
+  }, {
+    no: 3,
+    name: "selection_range",
+    kind: "message",
+    T: SimpleRange
+  }, {
+    no: 4,
+    name: "type",
+    kind: "enum",
+    T: proto3.getEnumType(BackgroundCmdKRequest_Type)
+  }, {
+    no: 5,
+    name: "proposed_change_history",
+    kind: "message",
+    T: BackgroundCmdKRequest_ProposedChange,
+    repeated: !0
+  }, {
+    no: 6,
+    name: "related_code_blocks",
+    kind: "message",
+    T: CodeBlock,
+    repeated: !0
+  }, {
+    no: 7,
+    name: "diff_history",
+    kind: "message",
+    T: CppFileDiffHistory,
+    repeated: !0
+  }, {
+    no: 8,
+    name: "linter_errors",
+    kind: "message",
+    T: BackgroundCmdKRequest_Lint,
+    repeated: !0
+  }, {
+    no: 9,
+    name: "useful_types",
+    kind: "message",
+    T: BackgroundCmdKRequest_UsefulType,
+    repeated: !0
+  }, {
+    no: 10,
+    name: "recently_viewed_files",
+    kind: "message",
+    T: BackgroundCmdKRequest_RecentlyViewedFile,
+    repeated: !0
+  }, {
+    no: 11,
+    name: "recent_diffs",
+    kind: "message",
+    T: BackgroundCmdKRequest_Diff,
+    repeated: !0
+  }, {
+    no: 12,
+    name: "multiple_completions",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }]),
+  BackgroundCmdKRequest_Type = proto3.makeEnum("aiserver.v1.BackgroundCmdKRequest.Type", [{
+    no: 0,
+    name: "TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "TYPE_REFLECT",
+    localName: "REFLECT"
+  }, {
+    no: 2,
+    name: "TYPE_LOOP_ON_LINTS",
+    localName: "LOOP_ON_LINTS"
+  }, {
+    no: 3,
+    name: "TYPE_CHAT_AND_APPLY",
+    localName: "CHAT_AND_APPLY"
+  }, {
+    no: 4,
+    name: "TYPE_COALESCE_GENERATIONS",
+    localName: "COALESCE_GENERATIONS"
+  }, {
+    no: 5,
+    name: "TYPE_CODEBASE_CHUNKS",
+    localName: "CODEBASE_CHUNKS"
+  }, {
+    no: 6,
+    name: "TYPE_SPEC_AND_APPLY",
+    localName: "SPEC_AND_APPLY"
+  }, {
+    no: 7,
+    name: "TYPE_ASK_CODEBASE",
+    localName: "ASK_CODEBASE"
+  }, {
+    no: 8,
+    name: "TYPE_FINETUNED_INSTRUCTIONS",
+    localName: "FINETUNED_INSTRUCTIONS"
+  }, {
+    no: 9,
+    name: "TYPE_USEFUL_TYPES",
+    localName: "USEFUL_TYPES"
+  }, {
+    no: 10,
+    name: "TYPE_CHAT_AND_APPLY_UNDERSPECIFIED",
+    localName: "CHAT_AND_APPLY_UNDERSPECIFIED"
+  }]),
+  BackgroundCmdKRequest_Lint = proto3.makeMessageType("aiserver.v1.BackgroundCmdKRequest.Lint", () => [{
+    no: 1,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "severity",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "start_line_number_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 5,
+    name: "start_column_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 6,
+    name: "end_line_number_inclusive_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 7,
+    name: "end_column_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 9,
+    name: "quick_fixes",
+    kind: "message",
+    T: BackgroundCmdKRequest_Lint_QuickFix,
+    repeated: !0
+  }], {
+    localName: "BackgroundCmdKRequest_Lint"
+  }),
+  BackgroundCmdKRequest_Lint_QuickFix = proto3.makeMessageType("aiserver.v1.BackgroundCmdKRequest.Lint.QuickFix", () => [{
+    no: 1,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "kind",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "is_preferred",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 4,
+    name: "edits",
+    kind: "message",
+    T: BackgroundCmdKRequest_Lint_QuickFix_Edit,
+    repeated: !0
+  }], {
+    localName: "BackgroundCmdKRequest_Lint_QuickFix"
+  }),
+  BackgroundCmdKRequest_Lint_QuickFix_Edit = proto3.makeMessageType("aiserver.v1.BackgroundCmdKRequest.Lint.QuickFix.Edit", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "start_line_number_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "start_column_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 5,
+    name: "end_line_number_inclusive_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 6,
+    name: "end_column_one_indexed",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "BackgroundCmdKRequest_Lint_QuickFix_Edit"
+  }),
+  BackgroundCmdKRequest_ProposedChange = proto3.makeMessageType("aiserver.v1.BackgroundCmdKRequest.ProposedChange", () => [{
+    no: 1,
+    name: "change",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "linter_errors",
+    kind: "message",
+    T: BackgroundCmdKRequest_Lint,
+    repeated: !0
+  }], {
+    localName: "BackgroundCmdKRequest_ProposedChange"
+  }),
+  BackgroundCmdKRequest_UsefulType = proto3.makeMessageType("aiserver.v1.BackgroundCmdKRequest.UsefulType", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "start_line",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "score",
+    kind: "scalar",
+    T: 1,
+    opt: !0
+  }], {
+    localName: "BackgroundCmdKRequest_UsefulType"
+  }),
+  BackgroundCmdKRequest_RecentlyViewedFile = proto3.makeMessageType("aiserver.v1.BackgroundCmdKRequest.RecentlyViewedFile", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "contents",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "visible_ranges",
+    kind: "message",
+    T: BackgroundCmdKRequest_RecentlyViewedFile_VisibleRange,
+    repeated: !0
+  }], {
+    localName: "BackgroundCmdKRequest_RecentlyViewedFile"
+  }),
+  BackgroundCmdKRequest_RecentlyViewedFile_VisibleRange = proto3.makeMessageType("aiserver.v1.BackgroundCmdKRequest.RecentlyViewedFile.VisibleRange", () => [{
+    no: 1,
+    name: "start_line_number_inclusive",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 2,
+    name: "end_line_number_exclusive",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 3,
+    name: "viewed_at",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 4,
+    name: "global_order_descending",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }], {
+    localName: "BackgroundCmdKRequest_RecentlyViewedFile_VisibleRange"
+  }),
+  BackgroundCmdKRequest_Diff = proto3.makeMessageType("aiserver.v1.BackgroundCmdKRequest.Diff", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "diff",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "BackgroundCmdKRequest_Diff"
+  }),
+  BackgroundCmdKResponse = proto3.makeMessageType("aiserver.v1.BackgroundCmdKResponse", () => [{
+    no: 1,
+    name: "proposed_change",
+    kind: "scalar",
+    T: 9
+  }]),
+  BackgroundCmdKEvalRequest = proto3.makeMessageType("aiserver.v1.BackgroundCmdKEvalRequest", () => [{
+    no: 1,
+    name: "instruction",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "current_file",
+    kind: "message",
+    T: CurrentFileInfo
+  }, {
+    no: 3,
+    name: "selection_range",
+    kind: "message",
+    T: SimpleRange
+  }, {
+    no: 4,
+    name: "ground_truth",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "experiment",
+    kind: "enum",
+    T: proto3.getEnumType(BackgroundCmdKEvalRequest_Experiment)
+  }, {
+    no: 6,
+    name: "run_automated_eval",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 7,
+    name: "proposed_change_history",
+    kind: "message",
+    T: BackgroundCmdKEvalRequest_ProposedChange,
+    repeated: !0
+  }, {
+    no: 8,
+    name: "commit_notes",
+    kind: "message",
+    T: CommitNote,
+    repeated: !0
+  }, {
+    no: 9,
+    name: "related_code_blocks",
+    kind: "message",
+    T: CodeBlock,
+    repeated: !0
+  }]),
+  BackgroundCmdKEvalRequest_Experiment = proto3.makeEnum("aiserver.v1.BackgroundCmdKEvalRequest.Experiment", [{
+    no: 0,
+    name: "EXPERIMENT_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "EXPERIMENT_REFLECT",
+    localName: "REFLECT"
+  }, {
+    no: 2,
+    name: "EXPERIMENT_CMD_K_ORIGINAL_RADIUS",
+    localName: "CMD_K_ORIGINAL_RADIUS"
+  }, {
+    no: 3,
+    name: "EXPERIMENT_LOOP_ON_LINTS",
+    localName: "LOOP_ON_LINTS"
+  }, {
+    no: 4,
+    name: "EXPERIMENT_CHAT_AND_APPLY",
+    localName: "CHAT_AND_APPLY"
+  }, {
+    no: 5,
+    name: "EXPERIMENT_COMMIT_NOTES",
+    localName: "COMMIT_NOTES"
+  }, {
+    no: 6,
+    name: "EXPERIMENT_COALESCE_GENERATIONS",
+    localName: "COALESCE_GENERATIONS"
+  }, {
+    no: 7,
+    name: "EXPERIMENT_REWORD_INSTRUCTIONS",
+    localName: "REWORD_INSTRUCTIONS"
+  }, {
+    no: 8,
+    name: "EXPERIMENT_CODEBASE_CHUNKS",
+    localName: "CODEBASE_CHUNKS"
+  }, {
+    no: 9,
+    name: "EXPERIMENT_SPEC_AND_APPLY",
+    localName: "SPEC_AND_APPLY"
+  }, {
+    no: 10,
+    name: "EXPERIMENT_ASK_CODEBASE",
+    localName: "ASK_CODEBASE"
+  }]),
+  BackgroundCmdKEvalRequest_Lint = proto3.makeMessageType("aiserver.v1.BackgroundCmdKEvalRequest.Lint", () => [{
+    no: 1,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "severity",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "start_line_number_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 5,
+    name: "start_column_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 6,
+    name: "end_line_number_inclusive_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 7,
+    name: "end_column_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 9,
+    name: "quick_fixes",
+    kind: "message",
+    T: BackgroundCmdKEvalRequest_Lint_QuickFix,
+    repeated: !0
+  }], {
+    localName: "BackgroundCmdKEvalRequest_Lint"
+  }),
+  BackgroundCmdKEvalRequest_Lint_QuickFix = proto3.makeMessageType("aiserver.v1.BackgroundCmdKEvalRequest.Lint.QuickFix", () => [{
+    no: 1,
+    name: "message",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "kind",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "is_preferred",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 4,
+    name: "edits",
+    kind: "message",
+    T: BackgroundCmdKEvalRequest_Lint_QuickFix_Edit,
+    repeated: !0
+  }], {
+    localName: "BackgroundCmdKEvalRequest_Lint_QuickFix"
+  }),
+  BackgroundCmdKEvalRequest_Lint_QuickFix_Edit = proto3.makeMessageType("aiserver.v1.BackgroundCmdKEvalRequest.Lint.QuickFix.Edit", () => [{
+    no: 1,
+    name: "relative_workspace_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "start_line_number_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "start_column_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 5,
+    name: "end_line_number_inclusive_one_indexed",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 6,
+    name: "end_column_one_indexed",
+    kind: "scalar",
+    T: 5
+  }], {
+    localName: "BackgroundCmdKEvalRequest_Lint_QuickFix_Edit"
+  }),
+  BackgroundCmdKEvalRequest_ProposedChange = proto3.makeMessageType("aiserver.v1.BackgroundCmdKEvalRequest.ProposedChange", () => [{
+    no: 1,
+    name: "change",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "linter_errors",
+    kind: "message",
+    T: BackgroundCmdKEvalRequest_Lint,
+    repeated: !0
+  }], {
+    localName: "BackgroundCmdKEvalRequest_ProposedChange"
+  }),
+  BackgroundCmdKEvalResponse = proto3.makeMessageType("aiserver.v1.BackgroundCmdKEvalResponse", () => [{
+    no: 1,
+    name: "proposed_change",
+    kind: "scalar",
+    T: 9
+  }]),
+  GetThoughtAnnotationRequest = proto3.makeMessageType("aiserver.v1.GetThoughtAnnotationRequest", () => [{
+    no: 1,
+    name: "request_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  UpdateVscodeProfileRequest = proto3.makeMessageType("aiserver.v1.UpdateVscodeProfileRequest", () => [{
+    no: 1,
+    name: "machine_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "workspace_extensions",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "extensions",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  UpdateVscodeProfileResponse = proto3.makeMessageType("aiserver.v1.UpdateVscodeProfileResponse", []),
+  GetThoughtAnnotationResponse = proto3.makeMessageType("aiserver.v1.GetThoughtAnnotationResponse", () => [{
+    no: 1,
+    name: "thought_annotation",
+    kind: "message",
+    T: AiThoughtAnnotation
+  }]),
+  AiThoughtAnnotation = proto3.makeMessageType("aiserver.v1.AiThoughtAnnotation", () => [{
+    no: 1,
+    name: "request_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "auth_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "debug_info",
+    kind: "message",
+    T: CmdKDebugInfo
+  }, {
+    no: 4,
+    name: "thought",
+    kind: "scalar",
+    T: 9
+  }]),
+  BulkEmbedRequest = proto3.makeMessageType("aiserver.v1.BulkEmbedRequest", () => [{
+    no: 1,
+    name: "texts",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }]),
+  BulkEmbedResponse = proto3.makeMessageType("aiserver.v1.BulkEmbedResponse", () => [{
+    no: 1,
+    name: "embeddings",
+    kind: "message",
+    T: EmbeddingResponse,
+    repeated: !0
+  }]),
+  EmbeddingResponse = proto3.makeMessageType("aiserver.v1.EmbeddingResponse", () => [{
+    no: 1,
+    name: "embedding",
+    kind: "scalar",
+    T: 1,
+    repeated: !0
+  }]),
+  TakeNotesOnCommitDiffRequest = proto3.makeMessageType("aiserver.v1.TakeNotesOnCommitDiffRequest", () => [{
+    no: 1,
+    name: "diff",
+    kind: "message",
+    T: CommitDiffString
+  }, {
+    no: 2,
+    name: "commit_hash",
+    kind: "scalar",
+    T: 9
+  }]),
+  TakeNotesOnCommitDiffResponse = proto3.makeMessageType("aiserver.v1.TakeNotesOnCommitDiffResponse", () => [{
+    no: 1,
+    name: "notes",
+    kind: "message",
+    T: CommitNoteWithEmbeddings,
+    repeated: !0
+  }]),
+  IsCursorPredictionEnabledRequest = proto3.makeMessageType("aiserver.v1.IsCursorPredictionEnabledRequest", []),
+  IsCursorPredictionEnabledResponse = proto3.makeMessageType("aiserver.v1.IsCursorPredictionEnabledResponse", () => [{
+    no: 1,
+    name: "enabled",
+    kind: "scalar",
+    T: 8
+  }])

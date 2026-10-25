@@ -1,0 +1,1388 @@
+[
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/main/integrations/sentry-minidump/index.js",
+    "kind": "blob",
+    "chunks": [
+      "a9ebc8d98bbbe49070919f80dcbc3bbc6d795855b669b176cb772c245680557d"
+    ],
+    "sha256": "a9ebc8d98bbbe49070919f80dcbc3bbc6d795855b669b176cb772c245680557d",
+    "bytes": 10169
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/main/integrations/sentry-minidump/minidump-loader.js",
+    "kind": "blob",
+    "chunks": [
+      "3bbd985bc05cf4e6537580e0abc22e88e13d83e05f94acd910fc0a6c995b419e"
+    ],
+    "sha256": "3bbd985bc05cf4e6537580e0abc22e88e13d83e05f94acd910fc0a6c995b419e",
+    "bytes": 6098
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/main/integrations/sentry-minidump/minidump-parser.js",
+    "kind": "blob",
+    "chunks": [
+      "bd45adeeb7da4950e542f83b68fbfc0afbceadf752096af605c015e5de0308aa"
+    ],
+    "sha256": "bd45adeeb7da4950e542f83b68fbfc0afbceadf752096af605c015e5de0308aa",
+    "bytes": 7788
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/main/transports/electron-net.js",
+    "kind": "blob",
+    "chunks": [
+      "2aec390bf75a16877c1f25df79cf1bdb5712280e4b7ef14ea7f3ebd0302279e0"
+    ],
+    "sha256": "2aec390bf75a16877c1f25df79cf1bdb5712280e4b7ef14ea7f3ebd0302279e0",
+    "bytes": 3330
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/main/transports/electron-offline-net.js",
+    "kind": "blob",
+    "chunks": [
+      "cf9534e0c2a3d655dd95f1e7cc81815985b701e806b16c72b3b4d1d2e756beb7"
+    ],
+    "sha256": "cf9534e0c2a3d655dd95f1e7cc81815985b701e806b16c72b3b4d1d2e756beb7",
+    "bytes": 1082
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/main/transports/offline-store.js",
+    "kind": "blob",
+    "chunks": [
+      "ae1cf3bc3ace5c74cc07bbdebee85ad6c54351ea1572a0d2924b0df2107634f5"
+    ],
+    "sha256": "ae1cf3bc3ace5c74cc07bbdebee85ad6c54351ea1572a0d2924b0df2107634f5",
+    "bytes": 3643
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/native/event-loop-blocked-integration.js",
+    "kind": "blob",
+    "chunks": [
+      "f6b7631f29a097ee9ee793832c4b20586d76f231b61ba7931d4b7fe885e40b2a"
+    ],
+    "sha256": "f6b7631f29a097ee9ee793832c4b20586d76f231b61ba7931d4b7fe885e40b2a",
+    "bytes": 2245
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/native/index.js",
+    "kind": "blob",
+    "chunks": [
+      "7d5a92bcc06ff3294b37934d166df8b21f89be368a6a8f5afa2e0ed117536665"
+    ],
+    "sha256": "7d5a92bcc06ff3294b37934d166df8b21f89be368a6a8f5afa2e0ed117536665",
+    "bytes": 361
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/preload/default.js",
+    "kind": "blob",
+    "chunks": [
+      "9b4a452fd8dfcb73feabb06df242c1d26caa30cfb387d4fb83013a37a5bff315"
+    ],
+    "sha256": "9b4a452fd8dfcb73feabb06df242c1d26caa30cfb387d4fb83013a37a5bff315",
+    "bytes": 3171
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/preload/index.js",
+    "kind": "blob",
+    "chunks": [
+      "db2427ec7468f44cfd907f55af6a6c6eb4c787dc5dc2732e7f779912fbda8c2a"
+    ],
+    "sha256": "db2427ec7468f44cfd907f55af6a6c6eb4c787dc5dc2732e7f779912fbda8c2a",
+    "bytes": 2037
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/renderer/index.js",
+    "kind": "blob",
+    "chunks": [
+      "8fb448b21a9af8e9b690820da151de5103bf932d999b9968284e425eaf3384c3"
+    ],
+    "sha256": "8fb448b21a9af8e9b690820da151de5103bf932d999b9968284e425eaf3384c3",
+    "bytes": 2881
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/renderer/ipc.js",
+    "kind": "blob",
+    "chunks": [
+      "be7870aa59008999e829dc4c214b2368c556c89bd8b06061743ae3f4bb77f096"
+    ],
+    "sha256": "be7870aa59008999e829dc4c214b2368c556c89bd8b06061743ae3f4bb77f096",
+    "bytes": 3493
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/renderer/log.js",
+    "kind": "blob",
+    "chunks": [
+      "5da2b7a4e845481af34bf81de38ea7a73cfbe522540ca989a97c428d620d5633"
+    ],
+    "sha256": "5da2b7a4e845481af34bf81de38ea7a73cfbe522540ca989a97c428d620d5633",
+    "bytes": 5442
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/renderer/sdk.js",
+    "kind": "blob",
+    "chunks": [
+      "53793d939511eba225c3c1e17ece3ab25b6d0c891c6ba0a8864a097ada078862"
+    ],
+    "sha256": "53793d939511eba225c3c1e17ece3ab25b6d0c891c6ba0a8864a097ada078862",
+    "bytes": 2603
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/renderer/stack-parse.js",
+    "kind": "blob",
+    "chunks": [
+      "5fb8d5bf897cc1d0e5ec8681b507a09b0cbec3c11ecc0bfe1db332ac0c580217"
+    ],
+    "sha256": "5fb8d5bf897cc1d0e5ec8681b507a09b0cbec3c11ecc0bfe1db332ac0c580217",
+    "bytes": 1294
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/renderer/transport.js",
+    "kind": "blob",
+    "chunks": [
+      "19047ad9970b7dd09de463ee307f90a76f12ff6e62b61d261d9c7112a490c056"
+    ],
+    "sha256": "19047ad9970b7dd09de463ee307f90a76f12ff6e62b61d261d9c7112a490c056",
+    "bytes": 852
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/renderer/integrations/event-loop-block.js",
+    "kind": "blob",
+    "chunks": [
+      "7d321dd44f2ca170ae89332f1ebfaf56d5749feff6b407226cf2915c7f9dae94"
+    ],
+    "sha256": "7d321dd44f2ca170ae89332f1ebfaf56d5749feff6b407226cf2915c7f9dae94",
+    "bytes": 1064
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/renderer/integrations/scope-to-main.js",
+    "kind": "blob",
+    "chunks": [
+      "e2083c034e9655a6003189aae0e0638460ed25f82a718f6b26e27bbc417b8ff8"
+    ],
+    "sha256": "e2083c034e9655a6003189aae0e0638460ed25f82a718f6b26e27bbc417b8ff8",
+    "bytes": 831
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/utility/index.js",
+    "kind": "blob",
+    "chunks": [
+      "b93c85409cace30cbe772dad167b7fa7f73b75ef6382f2e199ac52e96ae7242b"
+    ],
+    "sha256": "b93c85409cace30cbe772dad167b7fa7f73b75ef6382f2e199ac52e96ae7242b",
+    "bytes": 3135
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/utility/sdk.js",
+    "kind": "blob",
+    "chunks": [
+      "a9b18929c906074ca0a95dd4ce60054916a1114f64de261a9fe66426f8908455"
+    ],
+    "sha256": "a9b18929c906074ca0a95dd4ce60054916a1114f64de261a9fe66426f8908455",
+    "bytes": 2466
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/esm/utility/transport.js",
+    "kind": "blob",
+    "chunks": [
+      "04e44e2ae8663ace72a98a203050172033625e065f498b41ace5d1cabe09c53d"
+    ],
+    "sha256": "04e44e2ae8663ace72a98a203050172033625e065f498b41ace5d1cabe09c53d",
+    "bytes": 2542
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/context.js",
+    "kind": "blob",
+    "chunks": [
+      "1e6bc94e5f3b1f88f6a9051ba10b82636412c6ebb6de7964b3607e0cf8111869"
+    ],
+    "sha256": "1e6bc94e5f3b1f88f6a9051ba10b82636412c6ebb6de7964b3607e0cf8111869",
+    "bytes": 1597
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/electron-normalize.js",
+    "kind": "blob",
+    "chunks": [
+      "86ebb4c26cd85b71fca9a42b1d50b0586dc42336d4aa6dab1ab15773b392d1d1"
+    ],
+    "sha256": "86ebb4c26cd85b71fca9a42b1d50b0586dc42336d4aa6dab1ab15773b392d1d1",
+    "bytes": 2623
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/header-injection.js",
+    "kind": "blob",
+    "chunks": [
+      "0e7b27bf0b6e1c62aab5e3307d1973717b5fddb601c44e2ed588391b18238341"
+    ],
+    "sha256": "0e7b27bf0b6e1c62aab5e3307d1973717b5fddb601c44e2ed588391b18238341",
+    "bytes": 842
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/index.js",
+    "kind": "blob",
+    "chunks": [
+      "401c22023effc05cc504aba1ed0d67350d29abad008ba8c08fe7f1bc71af5429"
+    ],
+    "sha256": "401c22023effc05cc504aba1ed0d67350d29abad008ba8c08fe7f1bc71af5429",
+    "bytes": 10739
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/ipc.js",
+    "kind": "blob",
+    "chunks": [
+      "07fa1397263c1dc99e9b103744ab8365ed27d0fd408646cd7a777efe8eb45292"
+    ],
+    "sha256": "07fa1397263c1dc99e9b103744ab8365ed27d0fd408646cd7a777efe8eb45292",
+    "bytes": 11014
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/log.js",
+    "kind": "blob",
+    "chunks": [
+      "c4ef4e77971aabf4895e2210365c746b495f05957431ae263cde80fff0c9d405"
+    ],
+    "sha256": "c4ef4e77971aabf4895e2210365c746b495f05957431ae263cde80fff0c9d405",
+    "bytes": 1954
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/merge.js",
+    "kind": "blob",
+    "chunks": [
+      "505768e2520f2bdaf241787bf1a9e5d5a8574005b0a9db782e411550b33f5c3a"
+    ],
+    "sha256": "505768e2520f2bdaf241787bf1a9e5d5a8574005b0a9db782e411550b33f5c3a",
+    "bytes": 1498
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/mutex.js",
+    "kind": "blob",
+    "chunks": [
+      "15cf5c7ece0f4abf94122b55f395b972e60a19e4004c320a3c6f1d02dcd4dce4"
+    ],
+    "sha256": "15cf5c7ece0f4abf94122b55f395b972e60a19e4004c320a3c6f1d02dcd4dce4",
+    "bytes": 2120
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/normalize.js",
+    "kind": "blob",
+    "chunks": [
+      "25dc46cf9bd824049894fa90b4e051ca2b2c1e8d7273a3380ad6d7fd4fb9f48b"
+    ],
+    "sha256": "25dc46cf9bd824049894fa90b4e051ca2b2c1e8d7273a3380ad6d7fd4fb9f48b",
+    "bytes": 4020
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/renderers.js",
+    "kind": "blob",
+    "chunks": [
+      "def48dc4da77a7f760e39028597f1fd8f2e668e8eebc33ca0bc998caa6eb7153"
+    ],
+    "sha256": "def48dc4da77a7f760e39028597f1fd8f2e668e8eebc33ca0bc998caa6eb7153",
+    "bytes": 1727
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/sdk.js",
+    "kind": "blob",
+    "chunks": [
+      "30e089545873de7862cdff96067021d6dc1d5bd82ded6928fee61a4d77198c64"
+    ],
+    "sha256": "30e089545873de7862cdff96067021d6dc1d5bd82ded6928fee61a4d77198c64",
+    "bytes": 6114
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/sessions.js",
+    "kind": "blob",
+    "chunks": [
+      "4facc5c57586b0c21e7900c4af9ddc5a606d9bb52bbe296a522a54f93efb2ac5"
+    ],
+    "sha256": "4facc5c57586b0c21e7900c4af9ddc5a606d9bb52bbe296a522a54f93efb2ac5",
+    "bytes": 8556
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/stack-parse.js",
+    "kind": "blob",
+    "chunks": [
+      "291b61ea614c574b9262bc934690bdd25463b95a66392ed4b20926dc004b2809"
+    ],
+    "sha256": "291b61ea614c574b9262bc934690bdd25463b95a66392ed4b20926dc004b2809",
+    "bytes": 1736
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/store.js",
+    "kind": "blob",
+    "chunks": [
+      "74a10d6932c002dba5902215b388ced233c9d54a5387be3f61daba87b28e5c4b"
+    ],
+    "sha256": "74a10d6932c002dba5902215b388ced233c9d54a5387be3f61daba87b28e5c4b",
+    "bytes": 4851
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/utility-processes.js",
+    "kind": "blob",
+    "chunks": [
+      "aa58a52f738a6a8b77c477fbe814e30f8aad5457c1a7d9cfdfcd0d18c8a1d313"
+    ],
+    "sha256": "aa58a52f738a6a8b77c477fbe814e30f8aad5457c1a7d9cfdfcd0d18c8a1d313",
+    "bytes": 4364
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/version.js",
+    "kind": "blob",
+    "chunks": [
+      "d3f9df4f6f98f57169a33c90d673550e6a2301295b780fab11c050bdeb6f0a91"
+    ],
+    "sha256": "d3f9df4f6f98f57169a33c90d673550e6a2301295b780fab11c050bdeb6f0a91",
+    "bytes": 207
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/additional-context.js",
+    "kind": "blob",
+    "chunks": [
+      "6a23dc663859f22d564ea821790984eea2facdeaffeb87f594becc1acf4f2aeb"
+    ],
+    "sha256": "6a23dc663859f22d564ea821790984eea2facdeaffeb87f594becc1acf4f2aeb",
+    "bytes": 4491
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/browser-window-session.js",
+    "kind": "blob",
+    "chunks": [
+      "4a27e92dce50d5d46bfb9a76a09e0209c5d9e91466f66b1c756a80a9fb516a49"
+    ],
+    "sha256": "4a27e92dce50d5d46bfb9a76a09e0209c5d9e91466f66b1c756a80a9fb516a49",
+    "bytes": 3354
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/child-process.js",
+    "kind": "blob",
+    "chunks": [
+      "0cddf379b2f2cb0b3342b9149acc61ae6c1d4e16f0946d232b7655c669216bc5"
+    ],
+    "sha256": "0cddf379b2f2cb0b3342b9149acc61ae6c1d4e16f0946d232b7655c669216bc5",
+    "bytes": 4936
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/electron-breadcrumbs.js",
+    "kind": "blob",
+    "chunks": [
+      "46101bdba0ac8c411261d3190b32ca8d884b280596dbc6bf5434552712e3eda4"
+    ],
+    "sha256": "46101bdba0ac8c411261d3190b32ca8d884b280596dbc6bf5434552712e3eda4",
+    "bytes": 5418
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/electron-context.js",
+    "kind": "blob",
+    "chunks": [
+      "075051cde3be4454235bda2237e85c120759b32a0ad9ef7efee3ef4d048211a8"
+    ],
+    "sha256": "075051cde3be4454235bda2237e85c120759b32a0ad9ef7efee3ef4d048211a8",
+    "bytes": 2941
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/electron-minidump.js",
+    "kind": "blob",
+    "chunks": [
+      "0c86a44558a5186cfad305b871d09b58c055cf23e5e8d3617100231e30c7326e"
+    ],
+    "sha256": "0c86a44558a5186cfad305b871d09b58c055cf23e5e8d3617100231e30c7326e",
+    "bytes": 7261
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/gpu-context.js",
+    "kind": "blob",
+    "chunks": [
+      "024af285b72fc669a7fd93d86a6dbeec9304518493a6f2237f3b37f38a0f85c0"
+    ],
+    "sha256": "024af285b72fc669a7fd93d86a6dbeec9304518493a6f2237f3b37f38a0f85c0",
+    "bytes": 1654
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/main-process-session.js",
+    "kind": "blob",
+    "chunks": [
+      "2f6762cf55bbdd850379fb80c7e8c5a7760c7eec89d0e256eb7355ac255e2de0"
+    ],
+    "sha256": "2f6762cf55bbdd850379fb80c7e8c5a7760c7eec89d0e256eb7355ac255e2de0",
+    "bytes": 646
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/net-breadcrumbs.js",
+    "kind": "blob",
+    "chunks": [
+      "47045120747aa2664099463405b95d48b82bbe70fee82ce3984f40a4c2afb9d3"
+    ],
+    "sha256": "47045120747aa2664099463405b95d48b82bbe70fee82ce3984f40a4c2afb9d3",
+    "bytes": 7579
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/normalize-paths.js",
+    "kind": "blob",
+    "chunks": [
+      "91f0d67ff3c598bd570837aa5572e588329ec146ebae29c893822b03c2256999"
+    ],
+    "sha256": "91f0d67ff3c598bd570837aa5572e588329ec146ebae29c893822b03c2256999",
+    "bytes": 1177
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/onuncaughtexception.js",
+    "kind": "blob",
+    "chunks": [
+      "316556968011562b6646411935cad5db082923d0fedb778aa15f39259d062130"
+    ],
+    "sha256": "316556968011562b6646411935cad5db082923d0fedb778aa15f39259d062130",
+    "bytes": 2188
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/preload-injection.js",
+    "kind": "blob",
+    "chunks": [
+      "c5f411630b5d1072d031d0d9cd43a4b3110af98dd70b6265a9c664b4cdf66ac0"
+    ],
+    "sha256": "c5f411630b5d1072d031d0d9cd43a4b3110af98dd70b6265a9c664b4cdf66ac0",
+    "bytes": 2617
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/renderer-anr.js",
+    "kind": "blob",
+    "chunks": [
+      "6789cf4516a745133bc2b1a35f3118bba45fc644fdc7da235164cb428514d5e0"
+    ],
+    "sha256": "6789cf4516a745133bc2b1a35f3118bba45fc644fdc7da235164cb428514d5e0",
+    "bytes": 8427
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/renderer-profiling.js",
+    "kind": "blob",
+    "chunks": [
+      "dff0a382d6b14f8e5393015f84a04b344a49c00b211ec5ab07b06753f10a8de7"
+    ],
+    "sha256": "dff0a382d6b14f8e5393015f84a04b344a49c00b211ec5ab07b06753f10a8de7",
+    "bytes": 3266
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/screenshots.js",
+    "kind": "blob",
+    "chunks": [
+      "5aa9c61d61279d2858c6941189f0fdee53f2ce28493730125ac709932e1e872f"
+    ],
+    "sha256": "5aa9c61d61279d2858c6941189f0fdee53f2ce28493730125ac709932e1e872f",
+    "bytes": 1821
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/sentry-minidump/index.js",
+    "kind": "blob",
+    "chunks": [
+      "c4db7b13dbef501f263f52e277723fd019a9e911534fc2ce5603ee40f76e51c7"
+    ],
+    "sha256": "c4db7b13dbef501f263f52e277723fd019a9e911534fc2ce5603ee40f76e51c7",
+    "bytes": 10195
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/sentry-minidump/minidump-loader.js",
+    "kind": "blob",
+    "chunks": [
+      "bca20b4b19602e058bfa22f5b97127cc3794ba700f99e9bfec5df48245af98d7"
+    ],
+    "sha256": "bca20b4b19602e058bfa22f5b97127cc3794ba700f99e9bfec5df48245af98d7",
+    "bytes": 6286
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/integrations/sentry-minidump/minidump-parser.js",
+    "kind": "blob",
+    "chunks": [
+      "3d92748cb665f08160a4f225353df514e149caa0c7c674b67b42d5b2af527bf9"
+    ],
+    "sha256": "3d92748cb665f08160a4f225353df514e149caa0c7c674b67b42d5b2af527bf9",
+    "bytes": 7832
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/transports/electron-net.js",
+    "kind": "blob",
+    "chunks": [
+      "1316c39245ee8b35358e944baef673933aa0d0c3a6b1b32519c550c7df39f61b"
+    ],
+    "sha256": "1316c39245ee8b35358e944baef673933aa0d0c3a6b1b32519c550c7df39f61b",
+    "bytes": 3427
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/transports/electron-offline-net.js",
+    "kind": "blob",
+    "chunks": [
+      "fb46f3b7022474af37c6ae31d0cafb99537fb6474faca4ff1066398906ba1e56"
+    ],
+    "sha256": "fb46f3b7022474af37c6ae31d0cafb99537fb6474faca4ff1066398906ba1e56",
+    "bytes": 1107
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/main/transports/offline-store.js",
+    "kind": "blob",
+    "chunks": [
+      "fc18597d9d2f4ffdd34e2f2cb68d8001b0930622745493da8e3e695079e9106a"
+    ],
+    "sha256": "fc18597d9d2f4ffdd34e2f2cb68d8001b0930622745493da8e3e695079e9106a",
+    "bytes": 3689
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/native/event-loop-blocked-integration.js",
+    "kind": "blob",
+    "chunks": [
+      "c30cd0a01f26b842594fd4b30b632c8fa8f6b7d19ec1103d17b1d4aa21270de5"
+    ],
+    "sha256": "c30cd0a01f26b842594fd4b30b632c8fa8f6b7d19ec1103d17b1d4aa21270de5",
+    "bytes": 2378
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/native/index.js",
+    "kind": "blob",
+    "chunks": [
+      "627b01d13a9b419f4f828057bc12ede164ff98733336379dbe3953a502586cda"
+    ],
+    "sha256": "627b01d13a9b419f4f828057bc12ede164ff98733336379dbe3953a502586cda",
+    "bytes": 623
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/preload/default.js",
+    "kind": "blob",
+    "chunks": [
+      "2684ed4ab52fce7361bb6e64867ce3ddb2c8e5e8bffafb9c2174958b78c7b963"
+    ],
+    "sha256": "2684ed4ab52fce7361bb6e64867ce3ddb2c8e5e8bffafb9c2174958b78c7b963",
+    "bytes": 3213
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/preload/index.js",
+    "kind": "blob",
+    "chunks": [
+      "c40658433da963395d83deed48065286bae38e2e4525a8e07989e4c25f9cb1d2"
+    ],
+    "sha256": "c40658433da963395d83deed48065286bae38e2e4525a8e07989e4c25f9cb1d2",
+    "bytes": 2081
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/renderer/index.js",
+    "kind": "blob",
+    "chunks": [
+      "3627976731cb7d11a1343fef1f0bd2a41b5a7ec07d0a0bf2a0d1c912dfe437c4"
+    ],
+    "sha256": "3627976731cb7d11a1343fef1f0bd2a41b5a7ec07d0a0bf2a0d1c912dfe437c4",
+    "bytes": 7334
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/renderer/ipc.js",
+    "kind": "blob",
+    "chunks": [
+      "760d188b7440101f3a7234f714c32630a9a7a540d1a14deaf47103ee9bf8b57b"
+    ],
+    "sha256": "760d188b7440101f3a7234f714c32630a9a7a540d1a14deaf47103ee9bf8b57b",
+    "bytes": 3469
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/renderer/log.js",
+    "kind": "blob",
+    "chunks": [
+      "e2a3d9aa698f136a5cf3706ee398a29548c3233c917780decef5937a9cbe6a6d"
+    ],
+    "sha256": "e2a3d9aa698f136a5cf3706ee398a29548c3233c917780decef5937a9cbe6a6d",
+    "bytes": 5483
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/renderer/sdk.js",
+    "kind": "blob",
+    "chunks": [
+      "dd096362093b2e4a45939c5f185ad51c802467c53c069875b213e182848f2fcc"
+    ],
+    "sha256": "dd096362093b2e4a45939c5f185ad51c802467c53c069875b213e182848f2fcc",
+    "bytes": 2591
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/renderer/stack-parse.js",
+    "kind": "blob",
+    "chunks": [
+      "8759a7a10cbc520e6bcf4382e06ed6946dbfd7f5351eed4aae16730a27bacb8d"
+    ],
+    "sha256": "8759a7a10cbc520e6bcf4382e06ed6946dbfd7f5351eed4aae16730a27bacb8d",
+    "bytes": 1279
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/renderer/transport.js",
+    "kind": "blob",
+    "chunks": [
+      "b0c9f3cb54d080f53f2286b32fe561f0b93c4fe48e5566300c4af720fed798c8"
+    ],
+    "sha256": "b0c9f3cb54d080f53f2286b32fe561f0b93c4fe48e5566300c4af720fed798c8",
+    "bytes": 874
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/renderer/integrations/event-loop-block.js",
+    "kind": "blob",
+    "chunks": [
+      "686bd99cc36adb9edcbde8d6fbf75482e8af316b3c99ae991217f1af45ef33eb"
+    ],
+    "sha256": "686bd99cc36adb9edcbde8d6fbf75482e8af316b3c99ae991217f1af45ef33eb",
+    "bytes": 1086
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/renderer/integrations/scope-to-main.js",
+    "kind": "blob",
+    "chunks": [
+      "9b7ddcaf4d49f0bca88aa3fb87c95843400b7f05209de07e6750d4fc956cee0c"
+    ],
+    "sha256": "9b7ddcaf4d49f0bca88aa3fb87c95843400b7f05209de07e6750d4fc956cee0c",
+    "bytes": 838
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/utility/index.js",
+    "kind": "blob",
+    "chunks": [
+      "33f6f06795794ebddb63162d26787716d1ae7b1356514c0aefb837deeee500ff"
+    ],
+    "sha256": "33f6f06795794ebddb63162d26787716d1ae7b1356514c0aefb837deeee500ff",
+    "bytes": 8088
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/utility/sdk.js",
+    "kind": "blob",
+    "chunks": [
+      "3324c6c9f2bc8e64afa2277c267456654342a47c493a3816b34918d2604715e0"
+    ],
+    "sha256": "3324c6c9f2bc8e64afa2277c267456654342a47c493a3816b34918d2604715e0",
+    "bytes": 2216
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/electron/utility/transport.js",
+    "kind": "blob",
+    "chunks": [
+      "f65c876eb9563e9831f1579220c74975c1bf739728f8d72d1316a252496d62b4"
+    ],
+    "sha256": "f65c876eb9563e9831f1579220c74975c1bf739728f8d72d1316a252496d62b4",
+    "bytes": 2545
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "e580c7d30024b7e9a41f4386d359d56ab2397a1aeadee2588ffbe7d03d21506b"
+    ],
+    "sha256": "e580c7d30024b7e9a41f4386d359d56ab2397a1aeadee2588ffbe7d03d21506b",
+    "bytes": 1093
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/package.json",
+    "kind": "blob",
+    "chunks": [
+      "a4c6afd15f9dab2ddaf1ad8da4a37adfe76cda4034f8fe208042622fdba5f024"
+    ],
+    "sha256": "a4c6afd15f9dab2ddaf1ad8da4a37adfe76cda4034f8fe208042622fdba5f024",
+    "bytes": 4530
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/import-hook.mjs",
+    "kind": "blob",
+    "chunks": [
+      "48aa26b773f32e07affb1148ae0f615b645e5b1b78603d76dbd69830934decb7"
+    ],
+    "sha256": "48aa26b773f32e07affb1148ae0f615b645e5b1b78603d76dbd69830934decb7",
+    "bytes": 157
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/loader-hook.mjs",
+    "kind": "blob",
+    "chunks": [
+      "72b5733bdc0b86394ec46f759faa615bb13caef1c45f530d3176fe38e76380bf"
+    ],
+    "sha256": "72b5733bdc0b86394ec46f759faa615bb13caef1c45f530d3176fe38e76380bf",
+    "bytes": 95
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/debug-build.js",
+    "kind": "blob",
+    "chunks": [
+      "cb1f74094411e906b46345e08a1b2db7b7d74ab6fff6c63c2c1ea85d4283b81f"
+    ],
+    "sha256": "cb1f74094411e906b46345e08a1b2db7b7d74ab6fff6c63c2c1ea85d4283b81f",
+    "bytes": 645
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/index.js",
+    "kind": "blob",
+    "chunks": [
+      "88a4372f8b595a30c2ce77829bca600429dc8feb82942f917503a40f6a1aa15a"
+    ],
+    "sha256": "88a4372f8b595a30c2ce77829bca600429dc8feb82942f917503a40f6a1aa15a",
+    "bytes": 11788
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/init.js",
+    "kind": "blob",
+    "chunks": [
+      "20bf1a3db429a71b86677d13071bf0f2c721e7056918084ea38a7d4875e7eb84"
+    ],
+    "sha256": "20bf1a3db429a71b86677d13071bf0f2c721e7056918084ea38a7d4875e7eb84",
+    "bytes": 487
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/preload.js",
+    "kind": "blob",
+    "chunks": [
+      "aabb190009436214a050149e5cc8a3a3c828a565ad6ec8deabaf51c730b5fa22"
+    ],
+    "sha256": "aabb190009436214a050149e5cc8a3a3c828a565ad6ec8deabaf51c730b5fa22",
+    "bytes": 1116
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/fs.js",
+    "kind": "blob",
+    "chunks": [
+      "4afa3118a5a0f0f9ee62458d7d139496c8ea35d3869ee742bc40a0298b6f8bfd"
+    ],
+    "sha256": "4afa3118a5a0f0f9ee62458d7d139496c8ea35d3869ee742bc40a0298b6f8bfd",
+    "bytes": 4740
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/http.js",
+    "kind": "blob",
+    "chunks": [
+      "6295c33258c6cbfe584a4fef0d463a3fa523816bba64fe1c1959bc4cf980d014"
+    ],
+    "sha256": "6295c33258c6cbfe584a4fef0d463a3fa523816bba64fe1c1959bc4cf980d014",
+    "bytes": 5904
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/node-fetch.js",
+    "kind": "blob",
+    "chunks": [
+      "751695a14455e24a0279fe1e7019f5d5a884cb85d86b2036f62365354b5ff8e7"
+    ],
+    "sha256": "751695a14455e24a0279fe1e7019f5d5a884cb85d86b2036f62365354b5ff8e7",
+    "bytes": 3070
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/featureFlagShims/growthbook.js",
+    "kind": "blob",
+    "chunks": [
+      "9dbd6b1ea2df7174060ad2154b6c7ee1407bbebc6d43e9f1c1904258d8ba5388"
+    ],
+    "sha256": "9dbd6b1ea2df7174060ad2154b6c7ee1407bbebc6d43e9f1c1904258d8ba5388",
+    "bytes": 580
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/featureFlagShims/launchDarkly.js",
+    "kind": "blob",
+    "chunks": [
+      "e847bb7ae9d23a674eba135c84b33fc572f077fc5cf877611bb77c1cda28ae55"
+    ],
+    "sha256": "e847bb7ae9d23a674eba135c84b33fc572f077fc5cf877611bb77c1cda28ae55",
+    "bytes": 1417
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/featureFlagShims/openFeature.js",
+    "kind": "blob",
+    "chunks": [
+      "8c1cf1b185382960e5c3a6cd5732c868e55cf11a68e4ebe3e0a0d6b156b58962"
+    ],
+    "sha256": "8c1cf1b185382960e5c3a6cd5732c868e55cf11a68e4ebe3e0a0d6b156b58962",
+    "bytes": 1405
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/featureFlagShims/statsig.js",
+    "kind": "blob",
+    "chunks": [
+      "5a35eddf2bcc7ee67b67d10bf2bf47de40a34160c350e9f512a045f263902af0"
+    ],
+    "sha256": "5a35eddf2bcc7ee67b67d10bf2bf47de40a34160c350e9f512a045f263902af0",
+    "bytes": 847
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/featureFlagShims/unleash.js",
+    "kind": "blob",
+    "chunks": [
+      "e163aef88a4586f41e9ca6c1ccd428c65ff64278dfb05b8a4f8b1c6c3832c1d9"
+    ],
+    "sha256": "e163aef88a4586f41e9ca6c1ccd428c65ff64278dfb05b8a4f8b1c6c3832c1d9",
+    "bytes": 847
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/amqplib.js",
+    "kind": "blob",
+    "chunks": [
+      "cfc34440eccbaa89f7b5d76c5f585f37ab859e31664cb3baadb953b5648e269d"
+    ],
+    "sha256": "cfc34440eccbaa89f7b5d76c5f585f37ab859e31664cb3baadb953b5648e269d",
+    "bytes": 1553
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/connect.js",
+    "kind": "blob",
+    "chunks": [
+      "dd6c248b269e64c99a6b985d176fb3c3d45132a156536f646fe7cd4e3224a310"
+    ],
+    "sha256": "dd6c248b269e64c99a6b985d176fb3c3d45132a156536f646fe7cd4e3224a310",
+    "bytes": 3325
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/dataloader.js",
+    "kind": "blob",
+    "chunks": [
+      "5f0f2545466b614a474e1ee4e87059fa8b82aff2c283979d2b5bcca0b0775937"
+    ],
+    "sha256": "5f0f2545466b614a474e1ee4e87059fa8b82aff2c283979d2b5bcca0b0775937",
+    "bytes": 2677
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/express.js",
+    "kind": "blob",
+    "chunks": [
+      "60341f722b8ab7131095de9b443c1df38fa92f6ea615aa2a121aec362eea4663"
+    ],
+    "sha256": "60341f722b8ab7131095de9b443c1df38fa92f6ea615aa2a121aec362eea4663",
+    "bytes": 5190
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/genericPool.js",
+    "kind": "blob",
+    "chunks": [
+      "cdf70ce43b595da880a326ee2ebc561e989c99931706f19082661a1627b80465"
+    ],
+    "sha256": "cdf70ce43b595da880a326ee2ebc561e989c99931706f19082661a1627b80465",
+    "bytes": 2192
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/graphql.js",
+    "kind": "blob",
+    "chunks": [
+      "98d0cb039eb54c85899acbaad196287629d92aabfa80784646e0e3bb3220c519"
+    ],
+    "sha256": "98d0cb039eb54c85899acbaad196287629d92aabfa80784646e0e3bb3220c519",
+    "bytes": 4952
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/index.js",
+    "kind": "blob",
+    "chunks": [
+      "ed06c97d10f676c3e025051865111e9978bb2e6793f8a2e756870aa7eef51ea2"
+    ],
+    "sha256": "ed06c97d10f676c3e025051865111e9978bb2e6793f8a2e756870aa7eef51ea2",
+    "bytes": 3775
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/kafka.js",
+    "kind": "blob",
+    "chunks": [
+      "377132471da606c48bf9aee59b0d741af80c6d50e083fed5458efeb17e7ed7d6"
+    ],
+    "sha256": "377132471da606c48bf9aee59b0d741af80c6d50e083fed5458efeb17e7ed7d6",
+    "bytes": 1521
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/knex.js",
+    "kind": "blob",
+    "chunks": [
+      "14b0ca48815f357cc4c152c959fbd5ec221db01f2f72dd73e28656134f5dd5b4"
+    ],
+    "sha256": "14b0ca48815f357cc4c152c959fbd5ec221db01f2f72dd73e28656134f5dd5b4",
+    "bytes": 1850
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/koa.js",
+    "kind": "blob",
+    "chunks": [
+      "ec2feef7f34336705add2460a47e5b7648c50347d672e9ce7bd3c2ffe783561a"
+    ],
+    "sha256": "ec2feef7f34336705add2460a47e5b7648c50347d672e9ce7bd3c2ffe783561a",
+    "bytes": 4111
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/lrumemoizer.js",
+    "kind": "blob",
+    "chunks": [
+      "602074d3f528183f8309634608fdc956b1d738973066ca17bffdaf2da3cf2c4b"
+    ],
+    "sha256": "602074d3f528183f8309634608fdc956b1d738973066ca17bffdaf2da3cf2c4b",
+    "bytes": 1402
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/mongo.js",
+    "kind": "blob",
+    "chunks": [
+      "31e1b19a30a2e686e31a567cf4bcdfd8ebeeb9fc8a489587657988cb99cbebe9"
+    ],
+    "sha256": "31e1b19a30a2e686e31a567cf4bcdfd8ebeeb9fc8a489587657988cb99cbebe9",
+    "bytes": 2631
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/mongoose.js",
+    "kind": "blob",
+    "chunks": [
+      "6c0d6c640244d5f6914558796122ba2cfb0b7aa54cb5aa3a58df2756031e0c77"
+    ],
+    "sha256": "6c0d6c640244d5f6914558796122ba2cfb0b7aa54cb5aa3a58df2756031e0c77",
+    "bytes": 1465
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/mysql.js",
+    "kind": "blob",
+    "chunks": [
+      "267b28abc9f7a3949a3e4b2cd3325c04755ed25e48871ee0856029a888934fa5"
+    ],
+    "sha256": "267b28abc9f7a3949a3e4b2cd3325c04755ed25e48871ee0856029a888934fa5",
+    "bytes": 1288
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/mysql2.js",
+    "kind": "blob",
+    "chunks": [
+      "83c961dace69b619b484c2b4ade5a3f6f3c2d3947da839009e438b7a707bce0c"
+    ],
+    "sha256": "83c961dace69b619b484c2b4ade5a3f6f3c2d3947da839009e438b7a707bce0c",
+    "bytes": 1422
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/postgres.js",
+    "kind": "blob",
+    "chunks": [
+      "e9b03966906fc8284fc2c8cb05d983ee3eef0f8abe6b5fab849fc00841049d02"
+    ],
+    "sha256": "e9b03966906fc8284fc2c8cb05d983ee3eef0f8abe6b5fab849fc00841049d02",
+    "bytes": 1459
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/postgresjs.js",
+    "kind": "blob",
+    "chunks": [
+      "5fd2d645747e13d6e5900841eca07742119952a4fbb3d9335d5b5c55de0899f5"
+    ],
+    "sha256": "5fd2d645747e13d6e5900841eca07742119952a4fbb3d9335d5b5c55de0899f5",
+    "bytes": 9826
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/prisma.js",
+    "kind": "blob",
+    "chunks": [
+      "889a104795e577f6da44880bf07692af570c88d207d6cf93564ef6ffbab9fc4c"
+    ],
+    "sha256": "889a104795e577f6da44880bf07692af570c88d207d6cf93564ef6ffbab9fc4c",
+    "bytes": 8183
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/redis.js",
+    "kind": "blob",
+    "chunks": [
+      "bde7f18185f00b606c54b5b56e6d1ffc207628cab417e6d74d45f677b9c105cc"
+    ],
+    "sha256": "bde7f18185f00b606c54b5b56e6d1ffc207628cab417e6d74d45f677b9c105cc",
+    "bytes": 4244
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/tedious.js",
+    "kind": "blob",
+    "chunks": [
+      "41321d28c3bb9120ba023b9713e218cc3458057a95b86ebbafeb5217585c1ce0"
+    ],
+    "sha256": "41321d28c3bb9120ba023b9713e218cc3458057a95b86ebbafeb5217585c1ce0",
+    "bytes": 2238
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/anthropic-ai/index.js",
+    "kind": "blob",
+    "chunks": [
+      "e551cc98f50cdc2c22c13d83289405dc889137246489bc06755057fec49d37aa"
+    ],
+    "sha256": "e551cc98f50cdc2c22c13d83289405dc889137246489bc06755057fec49d37aa",
+    "bytes": 2435
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/anthropic-ai/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "69c2268867d987fb545a00dd7ee070bee061ff3b9755fb02000e86ccb777452b"
+    ],
+    "sha256": "69c2268867d987fb545a00dd7ee070bee061ff3b9755fb02000e86ccb777452b",
+    "bytes": 3296
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/fastify/index.js",
+    "kind": "blob",
+    "chunks": [
+      "ce28cfab9583461c9f4e3077477059ae8aff1a8bbef47026ef2230df07fe4fc8"
+    ],
+    "sha256": "ce28cfab9583461c9f4e3077477059ae8aff1a8bbef47026ef2230df07fe4fc8",
+    "bytes": 8436
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/fastify/fastify-otel/index.js",
+    "kind": "blob",
+    "chunks": [
+      "1d20b2a59447d0f7e0fbd47980e3a2c2fda2634b13cba0738f4a9afaa7dc12d9"
+    ],
+    "sha256": "1d20b2a59447d0f7e0fbd47980e3a2c2fda2634b13cba0738f4a9afaa7dc12d9",
+    "bytes": 18085
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/fastify/v3/constants.js",
+    "kind": "blob",
+    "chunks": [
+      "58098b7fd2fbd61f2f10521822b0a1d580577314efaa82b7542ec00c3f264d8d"
+    ],
+    "sha256": "58098b7fd2fbd61f2f10521822b0a1d580577314efaa82b7542ec00c3f264d8d",
+    "bytes": 1191
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/fastify/v3/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "146d2e62aa2c2ba3bcc3f98f065fdad5326bb1b197c52cd06e3d5cce93c1b88d"
+    ],
+    "sha256": "146d2e62aa2c2ba3bcc3f98f065fdad5326bb1b197c52cd06e3d5cce93c1b88d",
+    "bytes": 9801
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/fastify/v3/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "cd0d2f3060d3f71644a15128b7459f621099a80fc0d2f95001c66224e2491edb"
+    ],
+    "sha256": "cd0d2f3060d3f71644a15128b7459f621099a80fc0d2f95001c66224e2491edb",
+    "bytes": 3966
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/fastify/v3/enums/AttributeNames.js",
+    "kind": "blob",
+    "chunks": [
+      "c3463e1e30d218e6a3df01883e7c290b5ff759e6fc66825416aa0eff5dda9833"
+    ],
+    "sha256": "c3463e1e30d218e6a3df01883e7c290b5ff759e6fc66825416aa0eff5dda9833",
+    "bytes": 2100
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/firebase/firebase.js",
+    "kind": "blob",
+    "chunks": [
+      "2b6a58f50590fa4ce38a8dae5df1c6a81d08530b34ab6f730980708b0a879870"
+    ],
+    "sha256": "2b6a58f50590fa4ce38a8dae5df1c6a81d08530b34ab6f730980708b0a879870",
+    "bytes": 1585
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/firebase/otel/firebaseInstrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "eabbf55f6a79dd9d97f60c156f1fc6a4e699aa8475bdd4b33b69eaccfdf73291"
+    ],
+    "sha256": "eabbf55f6a79dd9d97f60c156f1fc6a4e699aa8475bdd4b33b69eaccfdf73291",
+    "bytes": 1605
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/firebase/otel/patches/firestore.js",
+    "kind": "blob",
+    "chunks": [
+      "7238f1b9d6b8f899b0dc77831627db64b576e85eb4a4ac09b0c434ca2a7dfd32"
+    ],
+    "sha256": "7238f1b9d6b8f899b0dc77831627db64b576e85eb4a4ac09b0c434ca2a7dfd32",
+    "bytes": 8932
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/firebase/otel/patches/functions.js",
+    "kind": "blob",
+    "chunks": [
+      "b5ca2cee3e1657590b593f5b423ed29700fc9b132fa285e8439fe2f91f41ef3c"
+    ],
+    "sha256": "b5ca2cee3e1657590b593f5b423ed29700fc9b132fa285e8439fe2f91f41ef3c",
+    "bytes": 8367
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/google-genai/index.js",
+    "kind": "blob",
+    "chunks": [
+      "bbbba37a896a8d88e124ec15898b077ac015848f25df99456fb778afb8100e7f"
+    ],
+    "sha256": "bbbba37a896a8d88e124ec15898b077ac015848f25df99456fb778afb8100e7f",
+    "bytes": 2430
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/google-genai/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "3372b1bef62b90adab462e444e53b595c2aeff0997e23ebf51221d84bb834c94"
+    ],
+    "sha256": "3372b1bef62b90adab462e444e53b595c2aeff0997e23ebf51221d84bb834c94",
+    "bytes": 3285
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/hapi/index.js",
+    "kind": "blob",
+    "chunks": [
+      "bb5edf3d90a036e6ef844bab75f0669c97df73b3111b8a37d45b9200c7974079"
+    ],
+    "sha256": "bb5edf3d90a036e6ef844bab75f0669c97df73b3111b8a37d45b9200c7974079",
+    "bytes": 4120
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/hono/constants.js",
+    "kind": "blob",
+    "chunks": [
+      "2cd39ef24aa0a05fdcfdf9b839704a701b94c4124675fcd97d5582dec9016919"
+    ],
+    "sha256": "2cd39ef24aa0a05fdcfdf9b839704a701b94c4124675fcd97d5582dec9016919",
+    "bytes": 490
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/hono/index.js",
+    "kind": "blob",
+    "chunks": [
+      "950d8adb6e0959f40a383b4ef3460529ea3e21e0bb429890d8cf6d643c753886"
+    ],
+    "sha256": "950d8adb6e0959f40a383b4ef3460529ea3e21e0bb429890d8cf6d643c753886",
+    "bytes": 4014
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/hono/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "57a7c46034120bfa009880137340f438355e209c55d7c104dd23b82c2026f927"
+    ],
+    "sha256": "57a7c46034120bfa009880137340f438355e209c55d7c104dd23b82c2026f927",
+    "bytes": 7221
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/langchain/index.js",
+    "kind": "blob",
+    "chunks": [
+      "2c487fe37c00faf700fed41c10ebf171a1cce90dfc60b160fd3c603a5b4e9419"
+    ],
+    "sha256": "2c487fe37c00faf700fed41c10ebf171a1cce90dfc60b160fd3c603a5b4e9419",
+    "bytes": 3373
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/langchain/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "96a241899c95a99674e74976dee59e261d391193d6634eeadebb697b01be3c7b"
+    ],
+    "sha256": "96a241899c95a99674e74976dee59e261d391193d6634eeadebb697b01be3c7b",
+    "bytes": 6561
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/openai/index.js",
+    "kind": "blob",
+    "chunks": [
+      "1b6a2c38de2d021da191d7686763825099f0b83c7374037528ae141c9a02e911"
+    ],
+    "sha256": "1b6a2c38de2d021da191d7686763825099f0b83c7374037528ae141c9a02e911",
+    "bytes": 2323
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/openai/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "2b93ddb1ac4947bc410646a1da5ed2134073a4ad731d2f82895be23b332a6353"
+    ],
+    "sha256": "2b93ddb1ac4947bc410646a1da5ed2134073a4ad731d2f82895be23b332a6353",
+    "bytes": 3579
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/vercelai/constants.js",
+    "kind": "blob",
+    "chunks": [
+      "643d9792776e68c025e4fc735d2913224e0c472f451b292ffd0198abe81adee8"
+    ],
+    "sha256": "643d9792776e68c025e4fc735d2913224e0c472f451b292ffd0198abe81adee8",
+    "bytes": 332
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/vercelai/index.js",
+    "kind": "blob",
+    "chunks": [
+      "deaaeafd6618b83e8d7337a1957dbd344702f6ae4e830d6caa9171ee9a02267d"
+    ],
+    "sha256": "deaaeafd6618b83e8d7337a1957dbd344702f6ae4e830d6caa9171ee9a02267d",
+    "bytes": 3045
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/integrations/tracing/vercelai/instrumentation.js",
+    "kind": "blob",
+    "chunks": [
+      "9cb11eeec559a11b1a46b6fc6b14fb4c23e6ef6b1feef846cc3409593f37c4d5"
+    ],
+    "sha256": "9cb11eeec559a11b1a46b6fc6b14fb4c23e6ef6b1feef846cc3409593f37c4d5",
+    "bytes": 8606
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/sdk/index.js",
+    "kind": "blob",
+    "chunks": [
+      "2453536124b97415e9fd769ef13e5e966741e6ba407677cee37ea8b7ddb6e1d3"
+    ],
+    "sha256": "2453536124b97415e9fd769ef13e5e966741e6ba407677cee37ea8b7ddb6e1d3",
+    "bytes": 2767
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/sdk/initOtel.js",
+    "kind": "blob",
+    "chunks": [
+      "35b5ec10c01ad177a8378d25d5daaabf58fc9935231ef6b103974d56e8714dfa"
+    ],
+    "sha256": "35b5ec10c01ad177a8378d25d5daaabf58fc9935231ef6b103974d56e8714dfa",
+    "bytes": 4320
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/cjs/utils/redisCache.js",
+    "kind": "blob",
+    "chunks": [
+      "fa85848f8f119deacee1b308caa7e84c55ff2428068d71bf08f5415a4adca2c8"
+    ],
+    "sha256": "fa85848f8f119deacee1b308caa7e84c55ff2428068d71bf08f5415a4adca2c8",
+    "bytes": 3637
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/debug-build.js",
+    "kind": "blob",
+    "chunks": [
+      "fdfd6b7bc4a1a90ddf03632adaffafaa9b5a976faeb713901fa71b72d0d9a280"
+    ],
+    "sha256": "fdfd6b7bc4a1a90ddf03632adaffafaa9b5a976faeb713901fa71b72d0d9a280",
+    "bytes": 560
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/index.js",
+    "kind": "blob",
+    "chunks": [
+      "17132436111858f553d1a01e29b067ccef3cab55541a1b377a0481e58250724d"
+    ],
+    "sha256": "17132436111858f553d1a01e29b067ccef3cab55541a1b377a0481e58250724d",
+    "bytes": 5793
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/init.js",
+    "kind": "blob",
+    "chunks": [
+      "8adf6436f60bf2d0602e2be7a63b6590d8889685b71a071c26056efc28e9c27e"
+    ],
+    "sha256": "8adf6436f60bf2d0602e2be7a63b6590d8889685b71a071c26056efc28e9c27e",
+    "bytes": 479
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/package.json",
+    "kind": "blob",
+    "chunks": [
+      "049191cfff194fe5a1e837a8d6061daf45daafa5c197624772093c7a5817aadd"
+    ],
+    "sha256": "049191cfff194fe5a1e837a8d6061daf45daafa5c197624772093c7a5817aadd",
+    "bytes": 57
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/preload.js",
+    "kind": "blob",
+    "chunks": [
+      "caaf233bbb9a1938bd7fe12e10342465a73fba1175601cafd43cac84841ca66a"
+    ],
+    "sha256": "caaf233bbb9a1938bd7fe12e10342465a73fba1175601cafd43cac84841ca66a",
+    "bytes": 1109
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/fs.js",
+    "kind": "blob",
+    "chunks": [
+      "516aab6e8f65ce57e86d28a75ff14b6648bb4111ecf609f60aa80ae997d6e5a4"
+    ],
+    "sha256": "516aab6e8f65ce57e86d28a75ff14b6648bb4111ecf609f60aa80ae997d6e5a4",
+    "bytes": 4699
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/http.js",
+    "kind": "blob",
+    "chunks": [
+      "74242dcd784ac379243e10336591bbb471b7d13a02838a1f519411e071df8fec"
+    ],
+    "sha256": "74242dcd784ac379243e10336591bbb471b7d13a02838a1f519411e071df8fec",
+    "bytes": 5771
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/node-fetch.js",
+    "kind": "blob",
+    "chunks": [
+      "ab3e0418d1344f75133d12f3e469712acdbf96d049a1d849901242b260a41170"
+    ],
+    "sha256": "ab3e0418d1344f75133d12f3e469712acdbf96d049a1d849901242b260a41170",
+    "bytes": 3019
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/featureFlagShims/growthbook.js",
+    "kind": "blob",
+    "chunks": [
+      "a500ee3ecba5c2eb7073bb805e611c26f2d02af142bc73efa009831c9e1efefd"
+    ],
+    "sha256": "a500ee3ecba5c2eb7073bb805e611c26f2d02af142bc73efa009831c9e1efefd",
+    "bytes": 492
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/featureFlagShims/launchDarkly.js",
+    "kind": "blob",
+    "chunks": [
+      "992bd079db3c99da95f866aa3af3d2c35893f760fd6f4387e9fc0451b911357a"
+    ],
+    "sha256": "992bd079db3c99da95f866aa3af3d2c35893f760fd6f4387e9fc0451b911357a",
+    "bytes": 1283
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/featureFlagShims/openFeature.js",
+    "kind": "blob",
+    "chunks": [
+      "e40f4c618ca165412950754720ad27b37fc701b86cc5a3d066753293c28ad73c"
+    ],
+    "sha256": "e40f4c618ca165412950754720ad27b37fc701b86cc5a3d066753293c28ad73c",
+    "bytes": 1278
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/featureFlagShims/statsig.js",
+    "kind": "blob",
+    "chunks": [
+      "398444a5016a2131e2e77050dc58d9fd6b51ede8e70ca4d948e4ead17d227de4"
+    ],
+    "sha256": "398444a5016a2131e2e77050dc58d9fd6b51ede8e70ca4d948e4ead17d227de4",
+    "bytes": 775
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/featureFlagShims/unleash.js",
+    "kind": "blob",
+    "chunks": [
+      "269cadc18fcad9f47efda5603a07921a66b9016f683a65adba8e4be4ae739f00"
+    ],
+    "sha256": "269cadc18fcad9f47efda5603a07921a66b9016f683a65adba8e4be4ae739f00",
+    "bytes": 775
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/tracing/amqplib.js",
+    "kind": "blob",
+    "chunks": [
+      "edc479d3ed1fb5316c545a218c6825778479ad8d3f5999b2d74be01efadd1fef"
+    ],
+    "sha256": "edc479d3ed1fb5316c545a218c6825778479ad8d3f5999b2d74be01efadd1fef",
+    "bytes": 1419
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/tracing/connect.js",
+    "kind": "blob",
+    "chunks": [
+      "293a2cb80ba75ed2314a223c7623df1365f79ca8fdd6c2d16174ec65dc2921a2"
+    ],
+    "sha256": "293a2cb80ba75ed2314a223c7623df1365f79ca8fdd6c2d16174ec65dc2921a2",
+    "bytes": 3240
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/tracing/dataloader.js",
+    "kind": "blob",
+    "chunks": [
+      "889ccc91843e430eb2865a33a90ca81b72f957d2056b8e4ae570cde9b14f893e"
+    ],
+    "sha256": "889ccc91843e430eb2865a33a90ca81b72f957d2056b8e4ae570cde9b14f893e",
+    "bytes": 2610
+  },
+  {
+    "path": "resources/app/node_modules/@sentry/node/build/esm/integrations/tracing/express.js",
+    "kind": "blob",
+    "chunks": [
+      "57613ef3ffe36ad79e2f43e0488c60030f1e249f4a778fb521feecafecaa6556"
+    ],
+    "sha256": "57613ef3ffe36ad79e2f43e0488c60030f1e249f4a778fb521feecafecaa6556",
+    "bytes": 5080
+  }
+]

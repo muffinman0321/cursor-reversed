@@ -1,0 +1,22 @@
+/*
+ * Copyright The OpenTelemetry Authors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+import { ATTR_SERVICE_INSTANCE_ID } from '../../../semconv';
+import { randomUUID } from 'crypto';
+/**
+ * ServiceInstanceIdDetector detects the resources related to the service instance ID.
+ */
+class ServiceInstanceIdDetector {
+    detect(_config) {
+        return {
+            attributes: {
+                [ATTR_SERVICE_INSTANCE_ID]: randomUUID(),
+            },
+        };
+    }
+}
+/**
+ * @experimental
+ */
+export const serviceInstanceIdDetector = new ServiceInstanceIdDetector();//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/node/node_modules/@opentelemetry/resources/build/esm/detectors/platform/node/ServiceInstanceIdDetector.js.map

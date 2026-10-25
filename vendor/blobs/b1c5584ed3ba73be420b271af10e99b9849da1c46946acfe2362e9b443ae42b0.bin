@@ -1,0 +1,6 @@
+import { Observable } from '../Observable.js';
+import { mergeInternals } from './mergeInternals.js';
+export function expand(project, concurrent = Infinity, scheduler) {
+    concurrent = (concurrent || 0) < 1 ? Infinity : concurrent;
+    return (source) => new Observable((subscriber) => mergeInternals(source, subscriber, project, concurrent, undefined, true, scheduler));
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/expand.js.map

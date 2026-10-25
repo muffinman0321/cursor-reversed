@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-agent-host/dist/agent-host-daemon/dist/bin/unified-diff-worker.js",
+  "entry": "src/extensions/unified-diff-worker-5ca2a386/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "7e69560fd4fe9a2734fa34be9b3ae862e5a3f94e3af5a1fc8fca95ee64d98973",
+  "unitCount": 1,
+  "maxUnitBytes": 17316,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/unified-diff-worker-5ca2a386/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

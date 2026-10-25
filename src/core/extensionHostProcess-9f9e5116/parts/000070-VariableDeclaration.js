@@ -1,0 +1,1994 @@
+var KT = t.makeMessageType("agent.v1.HookAdditionalContext", () => [{
+    no: 1,
+    name: "hook_event_name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "content",
+    kind: "scalar",
+    T: 9
+  }]),
+  u4e = t.makeEnum("agent.v1.TimeoutBehavior", [{
+    no: 0,
+    name: "TIMEOUT_BEHAVIOR_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "TIMEOUT_BEHAVIOR_CANCEL",
+    localName: "CANCEL"
+  }, {
+    no: 2,
+    name: "TIMEOUT_BEHAVIOR_BACKGROUND",
+    localName: "BACKGROUND"
+  }]),
+  U$ = t.makeEnum("agent.v1.ShellBackgroundReason", [{
+    no: 0,
+    name: "SHELL_BACKGROUND_REASON_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "SHELL_BACKGROUND_REASON_TIMEOUT",
+    localName: "TIMEOUT"
+  }, {
+    no: 2,
+    name: "SHELL_BACKGROUND_REASON_USER_REQUEST",
+    localName: "USER_REQUEST"
+  }]),
+  p4e = t.makeEnum("agent.v1.ForceBackgroundShellStatus", [{
+    no: 0,
+    name: "FORCE_BACKGROUND_SHELL_STATUS_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "FORCE_BACKGROUND_SHELL_STATUS_ACCEPTED",
+    localName: "ACCEPTED"
+  }, {
+    no: 2,
+    name: "FORCE_BACKGROUND_SHELL_STATUS_NOT_FOUND",
+    localName: "NOT_FOUND"
+  }]),
+  w$ = t.makeEnum("agent.v1.ShellAbortReason", [{
+    no: 0,
+    name: "SHELL_ABORT_REASON_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "SHELL_ABORT_REASON_USER_ABORT",
+    localName: "USER_ABORT"
+  }, {
+    no: 2,
+    name: "SHELL_ABORT_REASON_TIMEOUT",
+    localName: "TIMEOUT"
+  }]),
+  Z9 = t.makeMessageType("agent.v1.ShellCommandParsingResult", () => [{
+    no: 1,
+    name: "parsing_failed",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 2,
+    name: "executable_commands",
+    kind: "message",
+    T: T4e,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "has_redirects",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 4,
+    name: "has_command_substitution",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 5,
+    name: "all_redirects_are_dev_null",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 6,
+    name: "redirects",
+    kind: "message",
+    T: g4e,
+    repeated: !0
+  }]),
+  _4e = t.makeMessageType("agent.v1.ShellCommandParsingResult.ExecutableCommandArg", () => [{
+    no: 1,
+    name: "type",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "value",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "ShellCommandParsingResult_ExecutableCommandArg"
+  }),
+  T4e = t.makeMessageType("agent.v1.ShellCommandParsingResult.ExecutableCommand", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "args",
+    kind: "message",
+    T: _4e,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "full_text",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "ShellCommandParsingResult_ExecutableCommand"
+  }),
+  g4e = t.makeMessageType("agent.v1.ShellCommandParsingResult.Redirect", () => [{
+    no: 1,
+    name: "operator",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "destination_fds",
+    kind: "scalar",
+    T: 13,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "target_node_type",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "target_text",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }], {
+    localName: "ShellCommandParsingResult_Redirect"
+  }),
+  J1 = t.makeMessageType("agent.v1.CommandClassifierResult", () => [{
+    no: 1,
+    name: "commands",
+    kind: "message",
+    T: v4e,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "suggested_sandbox_mode",
+    kind: "enum",
+    T: t.getEnumType(k4e)
+  }, {
+    no: 3,
+    name: "classification_failed",
+    kind: "scalar",
+    T: 8
+  }]),
+  k4e = t.makeEnum("agent.v1.CommandClassifierResult.SuggestedSandboxMode", [{
+    no: 0,
+    name: "SUGGESTED_SANDBOX_MODE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "SUGGESTED_SANDBOX_MODE_SANDBOX",
+    localName: "SANDBOX"
+  }, {
+    no: 2,
+    name: "SUGGESTED_SANDBOX_MODE_NO_SANDBOX",
+    localName: "NO_SANDBOX"
+  }, {
+    no: 3,
+    name: "SUGGESTED_SANDBOX_MODE_UNDETERMINED",
+    localName: "UNDETERMINED"
+  }]),
+  v4e = t.makeMessageType("agent.v1.CommandClassifierResult.ClassifiedCommand", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "arguments",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "suggested_allowlist_entry",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "subcommand_tokens",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }], {
+    localName: "CommandClassifierResult_ClassifiedCommand"
+  }),
+  L$ = t.makeMessageType("agent.v1.ShellOutputNotificationConfig", () => [{
+    no: 1,
+    name: "pattern",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "reason",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "debounce",
+    kind: "scalar",
+    T: 1,
+    opt: !0
+  }, {
+    no: 4,
+    name: "notification_limit",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }]),
+  h4e = t.makeMessageType("agent.v1.ForceBackgroundShellArgs", () => [{
+    no: 1,
+    name: "tool_call_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  f4e = t.makeMessageType("agent.v1.ForceBackgroundShellResult", () => [{
+    no: 1,
+    name: "status",
+    kind: "enum",
+    T: t.getEnumType(p4e)
+  }, {
+    no: 2,
+    name: "shell_result",
+    kind: "message",
+    T: $T,
+    opt: !0
+  }]),
+  G$ = t.makeMessageType("agent.v1.ShellHookApprovalRequirement", () => [{
+    no: 1,
+    name: "kind",
+    kind: "enum",
+    T: t.getEnumType(E4e)
+  }, {
+    no: 2,
+    name: "reason",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  E4e = t.makeEnum("agent.v1.ShellHookApprovalRequirement.Kind", [{
+    no: 0,
+    name: "KIND_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "KIND_FORCE_PROMPT",
+    localName: "FORCE_PROMPT"
+  }]),
+  Q1 = t.makeMessageType("agent.v1.ShellArgs", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "timeout",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "tool_call_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "simple_commands",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 6,
+    name: "has_input_redirect",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 7,
+    name: "has_output_redirect",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 8,
+    name: "parsing_result",
+    kind: "message",
+    T: Z9
+  }, {
+    no: 9,
+    name: "requested_sandbox_policy",
+    kind: "message",
+    T: Qs,
+    opt: !0
+  }, {
+    no: 10,
+    name: "file_output_threshold_bytes",
+    kind: "scalar",
+    T: 4,
+    opt: !0
+  }, {
+    no: 11,
+    name: "is_background",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 12,
+    name: "skip_approval",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 13,
+    name: "timeout_behavior",
+    kind: "enum",
+    T: t.getEnumType(u4e)
+  }, {
+    no: 14,
+    name: "hard_timeout",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 15,
+    name: "description",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 16,
+    name: "classifier_result",
+    kind: "message",
+    T: J1,
+    opt: !0
+  }, {
+    no: 17,
+    name: "close_stdin",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 18,
+    name: "output_notification",
+    kind: "message",
+    T: L$,
+    opt: !0
+  }, {
+    no: 19,
+    name: "smart_mode_approval",
+    kind: "message",
+    T: WT,
+    opt: !0
+  }, {
+    no: 20,
+    name: "hook_approval_requirement",
+    kind: "message",
+    T: G$,
+    opt: !0
+  }, {
+    no: 21,
+    name: "conversation_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 22,
+    name: "admin_command_denylist",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 23,
+    name: "request_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 24,
+    name: "secret_scope_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  $T = t.makeMessageType("agent.v1.ShellResult", () => [{
+    no: 1,
+    name: "success",
+    kind: "message",
+    T: I4e,
+    oneof: "result"
+  }, {
+    no: 2,
+    name: "failure",
+    kind: "message",
+    T: A4e,
+    oneof: "result"
+  }, {
+    no: 3,
+    name: "timeout",
+    kind: "message",
+    T: N4e,
+    oneof: "result"
+  }, {
+    no: 4,
+    name: "rejected",
+    kind: "message",
+    T: eU,
+    oneof: "result"
+  }, {
+    no: 5,
+    name: "spawn_error",
+    kind: "message",
+    T: M4e,
+    oneof: "result"
+  }, {
+    no: 7,
+    name: "permission_denied",
+    kind: "message",
+    T: nU,
+    oneof: "result"
+  }, {
+    no: 101,
+    name: "sandbox_policy",
+    kind: "message",
+    T: Qs,
+    opt: !0
+  }, {
+    no: 102,
+    name: "is_background",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }, {
+    no: 103,
+    name: "terminals_folder",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 104,
+    name: "pid",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }]),
+  x$ = t.makeMessageType("agent.v1.ShellOomKill", () => [{
+    no: 1,
+    name: "kind",
+    kind: "enum",
+    T: t.getEnumType(R4e)
+  }, {
+    no: 2,
+    name: "memory_limit_bytes",
+    kind: "scalar",
+    T: 4
+  }]),
+  R4e = t.makeEnum("agent.v1.ShellOomKill.Kind", [{
+    no: 0,
+    name: "KIND_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "KIND_COMMAND_KILLED",
+    localName: "COMMAND_KILLED"
+  }, {
+    no: 2,
+    name: "KIND_COMMAND_FAILED",
+    localName: "COMMAND_FAILED"
+  }, {
+    no: 3,
+    name: "KIND_UNCONFIRMED",
+    localName: "UNCONFIRMED"
+  }]),
+  B$ = t.makeMessageType("agent.v1.ShellStreamStdout", () => [{
+    no: 1,
+    name: "data",
+    kind: "scalar",
+    T: 9
+  }]),
+  F$ = t.makeMessageType("agent.v1.ShellStreamStderr", () => [{
+    no: 1,
+    name: "data",
+    kind: "scalar",
+    T: 9
+  }]),
+  q$ = t.makeMessageType("agent.v1.ShellStreamExit", () => [{
+    no: 1,
+    name: "code",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 2,
+    name: "cwd",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "output_location",
+    kind: "message",
+    T: Dm,
+    opt: !0
+  }, {
+    no: 4,
+    name: "aborted",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 5,
+    name: "abort_reason",
+    kind: "enum",
+    T: t.getEnumType(w$),
+    opt: !0
+  }, {
+    no: 6,
+    name: "local_execution_time_ms",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 7,
+    name: "oom_kill",
+    kind: "message",
+    T: x$,
+    opt: !0
+  }]),
+  H$ = t.makeMessageType("agent.v1.ShellStreamStart", () => [{
+    no: 1,
+    name: "sandbox_policy",
+    kind: "message",
+    T: Qs,
+    opt: !0
+  }, {
+    no: 2,
+    name: "command",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  S4e = t.makeMessageType("agent.v1.ShellStreamBackgrounded", () => [{
+    no: 1,
+    name: "shell_id",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 2,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "pid",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }, {
+    no: 5,
+    name: "ms_to_wait",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 6,
+    name: "reason",
+    kind: "enum",
+    T: t.getEnumType(U$),
+    opt: !0
+  }]),
+  y4e = t.makeMessageType("agent.v1.ShellStreamHookContext", () => [{
+    no: 1,
+    name: "hook_additional_contexts",
+    kind: "message",
+    T: KT,
+    repeated: !0
+  }]),
+  V$ = t.makeMessageType("agent.v1.ShellSandboxUnsupported", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "sandbox_policy_type",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "reason",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "is_readonly",
+    kind: "scalar",
+    T: 8
+  }]),
+  C4e = t.makeMessageType("agent.v1.ShellStream", () => [{
+    no: 1,
+    name: "stdout",
+    kind: "message",
+    T: B$,
+    oneof: "event"
+  }, {
+    no: 2,
+    name: "stderr",
+    kind: "message",
+    T: F$,
+    oneof: "event"
+  }, {
+    no: 3,
+    name: "exit",
+    kind: "message",
+    T: q$,
+    oneof: "event"
+  }, {
+    no: 4,
+    name: "start",
+    kind: "message",
+    T: H$,
+    oneof: "event"
+  }, {
+    no: 5,
+    name: "rejected",
+    kind: "message",
+    T: eU,
+    oneof: "event"
+  }, {
+    no: 6,
+    name: "permission_denied",
+    kind: "message",
+    T: nU,
+    oneof: "event"
+  }, {
+    no: 7,
+    name: "backgrounded",
+    kind: "message",
+    T: S4e,
+    oneof: "event"
+  }, {
+    no: 8,
+    name: "hook_context",
+    kind: "message",
+    T: y4e,
+    oneof: "event"
+  }, {
+    no: 9,
+    name: "sandbox_unsupported",
+    kind: "message",
+    T: V$,
+    oneof: "event"
+  }]),
+  I4e = t.makeMessageType("agent.v1.ShellSuccess", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "exit_code",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "signal",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "stdout",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 6,
+    name: "stderr",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 7,
+    name: "execution_time",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 8,
+    name: "output_location",
+    kind: "message",
+    T: Dm,
+    opt: !0
+  }, {
+    no: 9,
+    name: "shell_id",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }, {
+    no: 10,
+    name: "interleaved_output",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 11,
+    name: "pid",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }, {
+    no: 12,
+    name: "ms_to_wait",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 13,
+    name: "local_execution_time_ms",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 14,
+    name: "background_reason",
+    kind: "enum",
+    T: t.getEnumType(U$),
+    opt: !0
+  }, {
+    no: 15,
+    name: "output_head",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 16,
+    name: "output_tail",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 17,
+    name: "elided_chars",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }]),
+  A4e = t.makeMessageType("agent.v1.ShellFailure", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "exit_code",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 4,
+    name: "signal",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 5,
+    name: "stdout",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 6,
+    name: "stderr",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 7,
+    name: "execution_time",
+    kind: "scalar",
+    T: 5
+  }, {
+    no: 8,
+    name: "output_location",
+    kind: "message",
+    T: Dm,
+    opt: !0
+  }, {
+    no: 9,
+    name: "interleaved_output",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 10,
+    name: "abort_reason",
+    kind: "enum",
+    T: t.getEnumType(w$),
+    opt: !0
+  }, {
+    no: 11,
+    name: "aborted",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 12,
+    name: "local_execution_time_ms",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 13,
+    name: "output_head",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 14,
+    name: "output_tail",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 15,
+    name: "elided_chars",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }, {
+    no: 16,
+    name: "oom_kill",
+    kind: "message",
+    T: x$,
+    opt: !0
+  }]),
+  N4e = t.makeMessageType("agent.v1.ShellTimeout", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "timeout_ms",
+    kind: "scalar",
+    T: 5
+  }]),
+  eU = t.makeMessageType("agent.v1.ShellRejected", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "reason",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "is_readonly",
+    kind: "scalar",
+    T: 8
+  }]),
+  nU = t.makeMessageType("agent.v1.ShellPermissionDenied", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "error",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "is_readonly",
+    kind: "scalar",
+    T: 8
+  }]),
+  M4e = t.makeMessageType("agent.v1.ShellSpawnError", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "error",
+    kind: "scalar",
+    T: 9
+  }]),
+  O4e = t.makeMessageType("agent.v1.BackgroundShellSpawnArgs", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "tool_call_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "parsing_result",
+    kind: "message",
+    T: Z9
+  }, {
+    no: 5,
+    name: "sandbox_policy",
+    kind: "message",
+    T: Qs,
+    opt: !0
+  }, {
+    no: 6,
+    name: "enable_write_shell_stdin_tool",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 7,
+    name: "description",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 8,
+    name: "classifier_result",
+    kind: "message",
+    T: J1,
+    opt: !0
+  }, {
+    no: 9,
+    name: "output_notification",
+    kind: "message",
+    T: L$,
+    opt: !0
+  }, {
+    no: 10,
+    name: "smart_mode_approval",
+    kind: "message",
+    T: WT,
+    opt: !0
+  }, {
+    no: 11,
+    name: "hook_approval_requirement",
+    kind: "message",
+    T: G$,
+    opt: !0
+  }, {
+    no: 12,
+    name: "skip_approval",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 13,
+    name: "conversation_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 14,
+    name: "admin_command_denylist",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 15,
+    name: "request_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 16,
+    name: "suppress_stdin_logging",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 17,
+    name: "secret_scope_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  P4e = t.makeMessageType("agent.v1.BackgroundShellSpawnResult", () => [{
+    no: 1,
+    name: "success",
+    kind: "message",
+    T: b4e,
+    oneof: "result"
+  }, {
+    no: 2,
+    name: "error",
+    kind: "message",
+    T: D4e,
+    oneof: "result"
+  }, {
+    no: 3,
+    name: "rejected",
+    kind: "message",
+    T: eU,
+    oneof: "result"
+  }, {
+    no: 4,
+    name: "permission_denied",
+    kind: "message",
+    T: nU,
+    oneof: "result"
+  }, {
+    no: 5,
+    name: "sandbox_unsupported",
+    kind: "message",
+    T: V$,
+    oneof: "result"
+  }]),
+  b4e = t.makeMessageType("agent.v1.BackgroundShellSpawnSuccess", () => [{
+    no: 1,
+    name: "shell_id",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 2,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "pid",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }]),
+  D4e = t.makeMessageType("agent.v1.BackgroundShellSpawnError", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "working_directory",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "error",
+    kind: "scalar",
+    T: 9
+  }]),
+  zT = t.makeMessageType("agent.v1.WriteShellStdinArgs", () => [{
+    no: 1,
+    name: "shell_id",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 2,
+    name: "chars",
+    kind: "scalar",
+    T: 9
+  }]),
+  aU = t.makeMessageType("agent.v1.WriteShellStdinResult", () => [{
+    no: 1,
+    name: "success",
+    kind: "message",
+    T: U4e,
+    oneof: "result"
+  }, {
+    no: 2,
+    name: "error",
+    kind: "message",
+    T: w4e,
+    oneof: "result"
+  }]),
+  U4e = t.makeMessageType("agent.v1.WriteShellStdinSuccess", () => [{
+    no: 1,
+    name: "shell_id",
+    kind: "scalar",
+    T: 13
+  }, {
+    no: 2,
+    name: "terminal_file_length_before_input_written",
+    kind: "scalar",
+    T: 13
+  }]),
+  w4e = t.makeMessageType("agent.v1.WriteShellStdinError", () => [{
+    no: 1,
+    name: "error",
+    kind: "scalar",
+    T: 9
+  }]);
+T();
+var L4e = t.makeEnum("agent.v1.RecordingMode", [{
+    no: 0,
+    name: "RECORDING_MODE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "RECORDING_MODE_START_RECORDING",
+    localName: "START_RECORDING"
+  }, {
+    no: 2,
+    name: "RECORDING_MODE_SAVE_RECORDING",
+    localName: "SAVE_RECORDING"
+  }, {
+    no: 3,
+    name: "RECORDING_MODE_DISCARD_RECORDING",
+    localName: "DISCARD_RECORDING"
+  }]),
+  G4e = t.makeEnum("agent.v1.RequestedFilePathRejectedReason", [{
+    no: 0,
+    name: "REQUESTED_FILE_PATH_REJECTED_REASON_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "REQUESTED_FILE_PATH_REJECTED_REASON_SLASHES_NOT_ALLOWED",
+    localName: "SLASHES_NOT_ALLOWED"
+  }]),
+  Z1 = t.makeMessageType("agent.v1.RecordScreenArgs", () => [{
+    no: 1,
+    name: "mode",
+    kind: "enum",
+    T: t.getEnumType(L4e)
+  }, {
+    no: 2,
+    name: "tool_call_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "save_as_filename",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  tU = t.makeMessageType("agent.v1.RecordScreenResult", () => [{
+    no: 1,
+    name: "start_success",
+    kind: "message",
+    T: x4e,
+    oneof: "result"
+  }, {
+    no: 2,
+    name: "save_success",
+    kind: "message",
+    T: B4e,
+    oneof: "result"
+  }, {
+    no: 3,
+    name: "discard_success",
+    kind: "message",
+    T: F4e,
+    oneof: "result"
+  }, {
+    no: 4,
+    name: "failure",
+    kind: "message",
+    T: q4e,
+    oneof: "result"
+  }]),
+  x4e = t.makeMessageType("agent.v1.RecordScreenStartSuccess", () => [{
+    no: 1,
+    name: "was_prior_recording_cancelled",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 2,
+    name: "was_save_as_filename_ignored",
+    kind: "scalar",
+    T: 8
+  }]),
+  B4e = t.makeMessageType("agent.v1.RecordScreenSaveSuccess", () => [{
+    no: 1,
+    name: "path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "recording_duration_ms",
+    kind: "scalar",
+    T: 3
+  }, {
+    no: 3,
+    name: "requested_file_path_rejected_reason",
+    kind: "enum",
+    T: t.getEnumType(G4e),
+    opt: !0
+  }]),
+  F4e = t.makeMessageType("agent.v1.RecordScreenDiscardSuccess", []),
+  q4e = t.makeMessageType("agent.v1.RecordScreenFailure", () => [{
+    no: 1,
+    name: "error",
+    kind: "scalar",
+    T: 9
+  }]);
+T();
+var H4e = t.makeMessageType("agent.v1.ApplyAgentDiffToolCall", () => [{
+    no: 1,
+    name: "args",
+    kind: "message",
+    T: V4e
+  }, {
+    no: 2,
+    name: "result",
+    kind: "message",
+    T: W$
+  }]),
+  V4e = t.makeMessageType("agent.v1.ApplyAgentDiffArgs", () => [{
+    no: 1,
+    name: "agent_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  W$ = t.makeMessageType("agent.v1.ApplyAgentDiffResult", () => [{
+    no: 1,
+    name: "success",
+    kind: "message",
+    T: W4e,
+    oneof: "result"
+  }, {
+    no: 2,
+    name: "error",
+    kind: "message",
+    T: $4e,
+    oneof: "result"
+  }]),
+  W4e = t.makeMessageType("agent.v1.ApplyAgentDiffSuccess", () => [{
+    no: 1,
+    name: "applied_changes",
+    kind: "message",
+    T: K$,
+    repeated: !0
+  }]),
+  K$ = t.makeMessageType("agent.v1.AppliedAgentChange", () => [{
+    no: 1,
+    name: "path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "change_type",
+    kind: "enum",
+    T: t.getEnumType(K4e)
+  }, {
+    no: 3,
+    name: "before_content",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 4,
+    name: "after_content",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "error",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 6,
+    name: "message_for_model",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  K4e = t.makeEnum("agent.v1.AppliedAgentChange.ChangeType", [{
+    no: 0,
+    name: "CHANGE_TYPE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "CHANGE_TYPE_CREATED",
+    localName: "CREATED"
+  }, {
+    no: 2,
+    name: "CHANGE_TYPE_MODIFIED",
+    localName: "MODIFIED"
+  }, {
+    no: 3,
+    name: "CHANGE_TYPE_DELETED",
+    localName: "DELETED"
+  }]),
+  $4e = t.makeMessageType("agent.v1.ApplyAgentDiffError", () => [{
+    no: 1,
+    name: "error",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "applied_changes",
+    kind: "message",
+    T: K$,
+    repeated: !0
+  }]);
+T();
+var $$ = t.makeMessageType("agent.v1.GenerateImageArgs", () => [{
+    no: 1,
+    name: "description",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "file_path",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 5,
+    name: "reference_image_paths",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 6,
+    name: "aspect_ratio",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]),
+  z$ = t.makeMessageType("agent.v1.GenerateImageResult", () => [{
+    no: 1,
+    name: "success",
+    kind: "message",
+    T: z4e,
+    oneof: "result"
+  }, {
+    no: 2,
+    name: "error",
+    kind: "message",
+    T: Y4e,
+    oneof: "result"
+  }]),
+  z4e = t.makeMessageType("agent.v1.GenerateImageSuccess", () => [{
+    no: 1,
+    name: "file_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "image_data",
+    kind: "scalar",
+    T: 9
+  }]),
+  Y4e = t.makeMessageType("agent.v1.GenerateImageError", () => [{
+    no: 1,
+    name: "error",
+    kind: "scalar",
+    T: 9
+  }]),
+  j4e = t.makeMessageType("agent.v1.GenerateImageToolCall", () => [{
+    no: 1,
+    name: "args",
+    kind: "message",
+    T: $$
+  }, {
+    no: 2,
+    name: "result",
+    kind: "message",
+    T: z$
+  }]),
+  X4e = t.makeMessageType("agent.v1.GenerateImageRequestQuery", () => [{
+    no: 1,
+    name: "args",
+    kind: "message",
+    T: $$
+  }, {
+    no: 2,
+    name: "tool_call_id",
+    kind: "scalar",
+    T: 9
+  }]),
+  J4e = t.makeMessageType("agent.v1.GenerateImageRequestResponse", () => [{
+    no: 1,
+    name: "approved",
+    kind: "message",
+    T: Q4e,
+    oneof: "result"
+  }, {
+    no: 2,
+    name: "rejected",
+    kind: "message",
+    T: Z4e,
+    oneof: "result"
+  }]),
+  Q4e = t.makeMessageType("agent.v1.GenerateImageRequestResponse.Approved", () => [{
+    no: 1,
+    name: "description",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "GenerateImageRequestResponse_Approved"
+  }),
+  Z4e = t.makeMessageType("agent.v1.GenerateImageRequestResponse.Rejected", () => [{
+    no: 1,
+    name: "reason",
+    kind: "scalar",
+    T: 9
+  }], {
+    localName: "GenerateImageRequestResponse_Rejected"
+  });
+T();
+var e8e = t.makeMessageType("agent.v1.AiAttributionArgs", () => [{
+    no: 5,
+    name: "file_paths",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 2,
+    name: "start_line",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 3,
+    name: "end_line",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 6,
+    name: "commit_hashes",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 7,
+    name: "output_mode",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 9,
+    name: "max_commits",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 10,
+    name: "include_line_ranges",
+    kind: "scalar",
+    T: 8,
+    opt: !0
+  }]),
+  Y$ = t.makeMessageType("agent.v1.AiAttributionResult", () => [{
+    no: 1,
+    name: "success",
+    kind: "message",
+    T: n8e,
+    oneof: "result"
+  }, {
+    no: 2,
+    name: "error",
+    kind: "message",
+    T: a8e,
+    oneof: "result"
+  }]),
+  n8e = t.makeMessageType("agent.v1.AiAttributionSuccess", () => [{
+    no: 1,
+    name: "attribution_text",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "output_location",
+    kind: "message",
+    T: Dm,
+    opt: !0
+  }]),
+  a8e = t.makeMessageType("agent.v1.AiAttributionError", () => [{
+    no: 1,
+    name: "error",
+    kind: "scalar",
+    T: 9
+  }]),
+  t8e = t.makeMessageType("agent.v1.AiAttributionToolCall", () => [{
+    no: 1,
+    name: "args",
+    kind: "message",
+    T: e8e
+  }, {
+    no: 2,
+    name: "result",
+    kind: "message",
+    T: Y$
+  }]);
+T();
+var r8e = t.makeEnum("agent.v1.CustomSubagentPermissionMode", [{
+    no: 0,
+    name: "CUSTOM_SUBAGENT_PERMISSION_MODE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "CUSTOM_SUBAGENT_PERMISSION_MODE_DEFAULT",
+    localName: "DEFAULT"
+  }, {
+    no: 2,
+    name: "CUSTOM_SUBAGENT_PERMISSION_MODE_READONLY",
+    localName: "READONLY"
+  }, {
+    no: 3,
+    name: "CUSTOM_SUBAGENT_PERMISSION_MODE_AGENT_ONLY",
+    localName: "AGENT_ONLY"
+  }]),
+  ey = t.makeEnum("agent.v1.SubagentExecutionEnvironment", [{
+    no: 0,
+    name: "SUBAGENT_EXECUTION_ENVIRONMENT_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "SUBAGENT_EXECUTION_ENVIRONMENT_LOCAL",
+    localName: "LOCAL"
+  }, {
+    no: 2,
+    name: "SUBAGENT_EXECUTION_ENVIRONMENT_CLOUD",
+    localName: "CLOUD"
+  }]),
+  rU = t.makeEnum("agent.v1.SubagentBackgroundReason", [{
+    no: 0,
+    name: "SUBAGENT_BACKGROUND_REASON_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "SUBAGENT_BACKGROUND_REASON_AGENT_REQUEST",
+    localName: "AGENT_REQUEST"
+  }, {
+    no: 2,
+    name: "SUBAGENT_BACKGROUND_REASON_USER_REQUEST",
+    localName: "USER_REQUEST"
+  }, {
+    no: 3,
+    name: "SUBAGENT_BACKGROUND_REASON_QUEUED_FOLLOW_UP",
+    localName: "QUEUED_FOLLOW_UP"
+  }]),
+  j$ = t.makeEnum("agent.v1.BackgroundTaskCompletionReason", [{
+    no: 0,
+    name: "BACKGROUND_TASK_COMPLETION_REASON_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "BACKGROUND_TASK_COMPLETION_REASON_TASK_FINISHED",
+    localName: "TASK_FINISHED"
+  }, {
+    no: 2,
+    name: "BACKGROUND_TASK_COMPLETION_REASON_TASK_PROGRESS",
+    localName: "TASK_PROGRESS"
+  }, {
+    no: 3,
+    name: "BACKGROUND_TASK_COMPLETION_REASON_WORKER_REPARENTED",
+    localName: "WORKER_REPARENTED"
+  }, {
+    no: 4,
+    name: "BACKGROUND_TASK_COMPLETION_REASON_WORKER_MESSAGE",
+    localName: "WORKER_MESSAGE"
+  }, {
+    no: 5,
+    name: "BACKGROUND_TASK_COMPLETION_REASON_WORKER_NEEDS_ATTENTION",
+    localName: "WORKER_NEEDS_ATTENTION"
+  }]),
+  sU = t.makeEnum("agent.v1.TaskMode", [{
+    no: 0,
+    name: "TASK_MODE_UNSPECIFIED",
+    localName: "UNSPECIFIED"
+  }, {
+    no: 1,
+    name: "TASK_MODE_AGENT",
+    localName: "AGENT"
+  }, {
+    no: 2,
+    name: "TASK_MODE_PLAN",
+    localName: "PLAN"
+  }]),
+  X$ = t.makeMessageType("agent.v1.SubagentType", () => [{
+    no: 1,
+    name: "unspecified",
+    kind: "message",
+    T: s8e,
+    oneof: "type"
+  }, {
+    no: 2,
+    name: "computer_use",
+    kind: "message",
+    T: o8e,
+    oneof: "type"
+  }, {
+    no: 3,
+    name: "custom",
+    kind: "message",
+    T: g8e,
+    oneof: "type"
+  }, {
+    no: 4,
+    name: "explore",
+    kind: "message",
+    T: i8e,
+    oneof: "type"
+  }, {
+    no: 5,
+    name: "media_review",
+    kind: "message",
+    T: l8e,
+    oneof: "type"
+  }, {
+    no: 6,
+    name: "bash",
+    kind: "message",
+    T: m8e,
+    oneof: "type"
+  }, {
+    no: 7,
+    name: "browser_use",
+    kind: "message",
+    T: d8e,
+    oneof: "type"
+  }, {
+    no: 8,
+    name: "shell",
+    kind: "message",
+    T: c8e,
+    oneof: "type"
+  }, {
+    no: 9,
+    name: "vm_setup_helper",
+    kind: "message",
+    T: u8e,
+    oneof: "type"
+  }, {
+    no: 10,
+    name: "debug",
+    kind: "message",
+    T: p8e,
+    oneof: "type"
+  }, {
+    no: 11,
+    name: "cursor_guide",
+    kind: "message",
+    T: _8e,
+    oneof: "type"
+  }, {
+    no: 12,
+    name: "watch_video",
+    kind: "message",
+    T: T8e,
+    oneof: "type"
+  }]),
+  s8e = t.makeMessageType("agent.v1.SubagentTypeUnspecified", []),
+  o8e = t.makeMessageType("agent.v1.SubagentTypeComputerUse", []),
+  i8e = t.makeMessageType("agent.v1.SubagentTypeExplore", []),
+  l8e = t.makeMessageType("agent.v1.SubagentTypeMediaReview", []),
+  m8e = t.makeMessageType("agent.v1.SubagentTypeBash", []),
+  c8e = t.makeMessageType("agent.v1.SubagentTypeShell", []),
+  d8e = t.makeMessageType("agent.v1.SubagentTypeBrowserUse", []),
+  u8e = t.makeMessageType("agent.v1.SubagentTypeVmSetupHelper", []),
+  p8e = t.makeMessageType("agent.v1.SubagentTypeDebug", []),
+  _8e = t.makeMessageType("agent.v1.SubagentTypeCursorGuide", []),
+  T8e = t.makeMessageType("agent.v1.SubagentTypeWatchVideo", []),
+  g8e = t.makeMessageType("agent.v1.SubagentTypeCustom", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }]),
+  J$ = t.makeMessageType("agent.v1.CustomSubagent", () => [{
+    no: 1,
+    name: "full_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 3,
+    name: "description",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "tools",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 5,
+    name: "model",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 6,
+    name: "prompt",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 7,
+    name: "permission_mode",
+    kind: "enum",
+    T: t.getEnumType(r8e)
+  }, {
+    no: 8,
+    name: "is_background",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 9,
+    name: "plugin",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 10,
+    name: "marketplace",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 11,
+    name: "plugin_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 12,
+    name: "marketplace_id",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 13,
+    name: "force_default_model",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 14,
+    name: "source",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }]);
+T();
+var Q$ = t.makeMessageType("agent.v1.LsArgs", () => [{
+    no: 1,
+    name: "path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "ignore",
+    kind: "scalar",
+    T: 9,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "tool_call_id",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 4,
+    name: "sandbox_policy",
+    kind: "message",
+    T: Qs,
+    opt: !0
+  }, {
+    no: 5,
+    name: "timeout_ms",
+    kind: "scalar",
+    T: 13,
+    opt: !0
+  }]),
+  Z$ = t.makeMessageType("agent.v1.LsResult", () => [{
+    no: 1,
+    name: "success",
+    kind: "message",
+    T: k8e,
+    oneof: "result"
+  }, {
+    no: 2,
+    name: "error",
+    kind: "message",
+    T: h8e,
+    oneof: "result"
+  }, {
+    no: 3,
+    name: "rejected",
+    kind: "message",
+    T: f8e,
+    oneof: "result"
+  }, {
+    no: 4,
+    name: "timeout",
+    kind: "message",
+    T: E8e,
+    oneof: "result"
+  }]),
+  k8e = t.makeMessageType("agent.v1.LsSuccess", () => [{
+    no: 1,
+    name: "directory_tree_root",
+    kind: "message",
+    T: YT
+  }]),
+  YT = t.makeMessageType("agent.v1.LsDirectoryTreeNode", () => [{
+    no: 1,
+    name: "abs_path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "children_dirs",
+    kind: "message",
+    T: YT,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "children_files",
+    kind: "message",
+    T: v8e,
+    repeated: !0
+  }, {
+    no: 4,
+    name: "children_were_processed",
+    kind: "scalar",
+    T: 8
+  }, {
+    no: 5,
+    name: "full_subtree_extension_counts",
+    kind: "map",
+    K: 9,
+    V: {
+      kind: "scalar",
+      T: 5
+    }
+  }, {
+    no: 6,
+    name: "num_files",
+    kind: "scalar",
+    T: 5
+  }]),
+  v8e = t.makeMessageType("agent.v1.LsDirectoryTreeNode.File", () => [{
+    no: 1,
+    name: "name",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "terminal_metadata",
+    kind: "message",
+    T: ez,
+    opt: !0
+  }], {
+    localName: "LsDirectoryTreeNode_File"
+  }),
+  h8e = t.makeMessageType("agent.v1.LsError", () => [{
+    no: 1,
+    name: "path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "error",
+    kind: "scalar",
+    T: 9
+  }]),
+  f8e = t.makeMessageType("agent.v1.LsRejected", () => [{
+    no: 1,
+    name: "path",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "reason",
+    kind: "scalar",
+    T: 9
+  }]),
+  E8e = t.makeMessageType("agent.v1.LsTimeout", () => [{
+    no: 1,
+    name: "directory_tree_root",
+    kind: "message",
+    T: YT
+  }]),
+  ez = t.makeMessageType("agent.v1.TerminalMetadata", () => [{
+    no: 1,
+    name: "cwd",
+    kind: "scalar",
+    T: 9,
+    opt: !0
+  }, {
+    no: 2,
+    name: "last_commands",
+    kind: "message",
+    T: nz,
+    repeated: !0
+  }, {
+    no: 3,
+    name: "last_modified_ms",
+    kind: "scalar",
+    T: 3,
+    opt: !0
+  }, {
+    no: 4,
+    name: "current_command",
+    kind: "message",
+    T: nz,
+    opt: !0
+  }]),
+  nz = t.makeMessageType("agent.v1.TerminalMetadata.Command", () => [{
+    no: 1,
+    name: "command",
+    kind: "scalar",
+    T: 9
+  }, {
+    no: 2,
+    name: "exit_code",
+    kind: "scalar",
+    T: 5,
+    opt: !0
+  }, {
+    no: 3,
+    name: "timestamp_ms",
+    kind: "scalar",
+    T: 3,
+    opt: !0
+  }, {
+    no: 4,
+    name: "duration_ms",
+    kind: "scalar",
+    T: 3,
+    opt: !0
+  }], {
+    localName: "TerminalMetadata_Command"
+  });
+T();

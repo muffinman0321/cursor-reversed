@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/debug-auto-launch/dist/extension.js",
+  "entry": "src/extensions/extension-2b90f7dc/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "93ad125d8855a23cc58421081a8fa0c9640f04dd90ca35a9816d165ba55832fb",
+  "unitCount": 1,
+  "maxUnitBytes": 7206,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/extension-2b90f7dc/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

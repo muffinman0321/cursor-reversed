@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/out/vs/workbench/contrib/debug/node/telemetryApp.js",
+  "entry": "src/core/telemetryApp-9b42e887/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "eceadea71ccaf9ab588e498b5f82e5c24c77157d25886930a80ad9461367ec01",
+  "unitCount": 7,
+  "maxUnitBytes": 36666,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/core/telemetryApp-9b42e887/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

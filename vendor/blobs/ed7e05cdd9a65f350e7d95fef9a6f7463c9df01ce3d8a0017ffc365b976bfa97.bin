@@ -1,0 +1,7 @@
+/*
+ * Copyright The OpenTelemetry Authors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+import * as child_process from 'child_process';
+import * as util from 'util';
+export const execAsync = util.promisify(child_process.exec);//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@opentelemetry/resources/build/esm/detectors/platform/node/machine-id/execAsync.js.map

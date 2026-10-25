@@ -1,0 +1,7 @@
+import { Observable, operate } from '../Observable.js';
+export function filter(predicate, thisArg) {
+    return (source) => new Observable((destination) => {
+        let index = 0;
+        source.subscribe(operate({ destination, next: (value) => predicate.call(thisArg, value, index++) && destination.next(value) }));
+    });
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/filter.js.map

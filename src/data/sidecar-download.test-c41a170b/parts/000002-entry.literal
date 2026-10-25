@@ -1,0 +1,294 @@
+			releases: [{ ...broken, manifest: { ...broken.manifest, protocolMajor: SIDECAR_PROTOCOL_MAJOR + 1 } }],
+		});
+		await expectFailure(testHarness, "manifest_invalid", false);
+		expect(testHarness.fetches).toHaveLength(1);
+	});
+
+	it("classifies bytes that do not match the manifest as download_corrupt", async () => {
+		const artifact = fakeExecutable();
+		const good = release(artifact);
+		const corrupted = Buffer.from(artifact);
+		corrupted[0x100] ^= 1;
+		const testHarness = harness({ releases: [{ ...good, artifact: corrupted }] });
+
+		await expectFailure(testHarness, "download_corrupt", true);
+		expect(await exists(livePath)).toBe(false);
+		expect(hasCommittedWindowsSidecarInstall(homeDir)).toBe(false);
+	});
+
+	it("classifies a size that disagrees with the manifest as download_corrupt", async () => {
+		const artifact = fakeExecutable();
+		const good = release(artifact);
+		const testHarness = harness({
+			fetch: async url =>
+				url === good.url
+					? response(JSON.stringify(good.manifest))
+					: response(Buffer.concat([artifact, Buffer.from("extra")])),
+		});
+		await expectFailure(testHarness, "download_corrupt", true);
+	});
+
+	it("classifies an image signed by somebody else as signature_mismatch and installs nothing", async () => {
+		const testHarness = harness({
+			releases: [release(fakeExecutable())],
+			verdict: { kind: "untrusted-signer", subject: "Contoso Ltd." },
+		});
+		const message = await expectFailure(testHarness, "signature_mismatch", false);
+		expect(message).toContain("Contoso Ltd.");
+		expect(await exists(livePath)).toBe(false);
+		expect((await readdir(installRoot)).filter(name => name.startsWith(".staged-"))).toEqual([]);
+	});
+
+	it("classifies an unsigned image as signature_mismatch", async () => {
+		const testHarness = harness({
+			releases: [release(fakeExecutable())],
+			verdict: { kind: "unsigned", detail: "NotSigned" },
+		});
+		await expectFailure(testHarness, "signature_mismatch", false);
+	});
+
+	it("never lets CURSOR_CUA_ALLOW_UNSIGNED_SIDECAR=1 install or keep an unsigned release", async () => {
+		// The developer escape hatch is for the dev-install/CUA_SERVICE_EXE
+		// slots at launch time only; a downloaded release is verified the same
+		// way with or without it, both when it is first installed and when a
+		// cached copy is re-checked.
+		const hatch = { CURSOR_CUA_ALLOW_UNSIGNED_SIDECAR: "1" };
+		const artifact = fakeExecutable();
+		const fresh = harness({
+			releases: [release(artifact)],
+			verdict: { kind: "unsigned", detail: "NotSigned" },
+			installer: { env: hatch },
+		});
+		await expectFailure(fresh, "signature_mismatch", false);
+		expect(await exists(livePath)).toBe(false);
+		expect(hasCommittedWindowsSidecarInstall(homeDir)).toBe(false);
+
+		await harness({ releases: [release(artifact)] }).installer.prepare();
+		expect(hasCommittedWindowsSidecarInstall(homeDir)).toBe(true);
+		const cachedNowUnsigned = harness({
+			releases: [release(artifact)],
+			verdict: { kind: "unsigned", detail: "NotSigned" },
+			installer: { env: hatch },
+		});
+		await expect(cachedNowUnsigned.installer.prepare()).resolves.toMatchObject({
+			ok: false,
+			failure: { code: "signature_mismatch" },
+		});
+		await expect(cachedNowUnsigned.installer.resolveForLaunch()).rejects.toThrow(
+			"[signature_mismatch]"
+		);
+		expect(cachedNowUnsigned.signerChecks.length).toBeGreaterThan(0);
+	});
+
+	it("classifies a build for the other architecture as signature_mismatch before Authenticode", async () => {
+		const artifact = fakeExecutable("arm64");
+		// Manifest says x64; the bytes say arm64.
+		const testHarness = harness({ releases: [release(artifact)] });
+		await expectFailure(testHarness, "signature_mismatch", false);
+		expect(testHarness.signerChecks).toEqual([]);
+	});
+
+	it("reports a live lock held by another window as install_locked and does not slide to the dev slot", async () => {
+		await place(...WINDOWS_SIDECAR_INSTALL_PATH_SEGMENTS, WINDOWS_SIDECAR_EXECUTABLE_NAME);
+		await mkdir(path.join(installRoot, SIDECAR_INSTALL_LOCK_NAME), { recursive: true });
+		await writeFile(
+			path.join(installRoot, SIDECAR_INSTALL_LOCK_NAME, SIDECAR_INSTALL_LOCK_OWNER_NAME),
+			JSON.stringify({ pid: 77, createdAt: 1_000_000 - 1_000 })
+		);
+		const testHarness = harness({ releases: [release(fakeExecutable())], pidAlive: true });
+
+		await expectFailure(testHarness, "install_locked", true);
+		expect(testHarness.fetches).toEqual([]);
+	});
+
+	it("reports install_locked for a held lock while the release config is unreadable, and serves the cache once it is free", async () => {
+		await harness({ releases: [release(fakeExecutable())] }).installer.prepare();
+		await place(...WINDOWS_SIDECAR_INSTALL_PATH_SEGMENTS, WINDOWS_SIDECAR_EXECUTABLE_NAME);
+		await mkdir(path.join(installRoot, SIDECAR_INSTALL_LOCK_NAME), { recursive: true });
+		await writeFile(
+			path.join(installRoot, SIDECAR_INSTALL_LOCK_NAME, SIDECAR_INSTALL_LOCK_OWNER_NAME),
+			JSON.stringify({ pid: 77, createdAt: 1_000_000 - 1_000 })
+		);
+		const testHarness = harness({
+			installer: { manifestUrl: undefined, manifestConfigUnreadable: true },
+			pidAlive: true,
+		});
+
+		// Neither the dev slot nor non-retryable `unavailable`: the other window
+		// is finishing with the cache this one will use.
+		await expectFailure(testHarness, "install_locked", true);
+		expect(testHarness.fetches).toEqual([]);
+
+		await rm(path.join(installRoot, SIDECAR_INSTALL_LOCK_NAME), { recursive: true, force: true });
+		testHarness.clock.now += WINDOWS_SIDECAR_RETRY_INTERVAL_MS + 1;
+		await expect(testHarness.installer.resolveForLaunch()).resolves.toEqual({
+			executablePath: livePath,
+			source: "download-cache",
+		});
+	});
+
+	it("reports install_locked while a peer's first install holds the lock and the config is unreadable", async () => {
+		// Nothing committed yet: the peer writes installed.json last.
+		await place(...WINDOWS_SIDECAR_INSTALL_PATH_SEGMENTS, WINDOWS_SIDECAR_EXECUTABLE_NAME);
+		await mkdir(path.join(installRoot, SIDECAR_INSTALL_LOCK_NAME), { recursive: true });
+		await writeFile(
+			path.join(installRoot, SIDECAR_INSTALL_LOCK_NAME, SIDECAR_INSTALL_LOCK_OWNER_NAME),
+			JSON.stringify({ pid: 77, createdAt: 1_000_000 - 1_000 })
+		);
+		expect(hasCommittedWindowsSidecarInstall(homeDir)).toBe(false);
+		const testHarness = harness({
+			installer: { manifestUrl: undefined, manifestConfigUnreadable: true },
+			pidAlive: true,
+		});
+
+		await expectFailure(testHarness, "install_locked", true);
+		expect(testHarness.fetches).toEqual([]);
+	});
+
+	it("falls through without touching a lock when no install root exists and the config is unreadable", async () => {
+		const devInstall = await place(...WINDOWS_SIDECAR_INSTALL_PATH_SEGMENTS, WINDOWS_SIDECAR_EXECUTABLE_NAME);
+		expect(await exists(installRoot)).toBe(false);
+		const testHarness = harness({
+			installer: { manifestUrl: undefined, manifestConfigUnreadable: true },
+		});
+
+		await expect(testHarness.installer.prepare()).resolves.toEqual({
+			ok: true,
+			resolved: { executablePath: devInstall, source: "dev-install" },
+		});
+		expect(await exists(installRoot)).toBe(false);
+	});
+
+	it("recovers a lock whose owner died mid-install", async () => {
+		await mkdir(path.join(installRoot, SIDECAR_INSTALL_LOCK_NAME), { recursive: true });
+		await writeFile(
+			path.join(installRoot, SIDECAR_INSTALL_LOCK_NAME, SIDECAR_INSTALL_LOCK_OWNER_NAME),
+			JSON.stringify({ pid: 77, createdAt: 1_000_000 - 1_000 })
+		);
+		const testHarness = harness({ releases: [release(fakeExecutable())], pidAlive: false });
+
+		await expect(testHarness.installer.prepare()).resolves.toMatchObject({ ok: true });
+		expect(await exists(path.join(installRoot, SIDECAR_INSTALL_LOCK_NAME))).toBe(false);
+	});
+
+	it("classifies an install root that cannot be written as install_failed", async () => {
+		await mkdir(path.dirname(installRoot), { recursive: true });
+		await writeFile(installRoot, "a file where the directory should be");
+		const testHarness = harness({ releases: [release(fakeExecutable())] });
+		await expectFailure(testHarness, "install_failed", true);
+	});
+});
+
+describe("resolveForLaunch", () => {
+	it("throws a coded ComputerUseRPCError the tool call can relay", async () => {
+		const testHarness = harness({
+			fetch: async () => {
+				throw offlineError();
+			},
+		});
+		const error = await testHarness.installer.resolveForLaunch().catch((caught: unknown) => caught);
+
+		expect(error).toBeInstanceOf(WindowsSidecarUnavailableError);
+		expect(error).toBeInstanceOf(ComputerUseRPCError);
+		expect((error as WindowsSidecarUnavailableError).failure.code).toBe("offline");
+		expect((error as Error).message).toMatch(/^Cursor Computer Use is unavailable \[offline\]: /);
+		expect((error as Error).message).toContain("ENOTFOUND");
+	});
+
+	it("reuses a recent failure instead of hammering the CDN, then retries after the interval", async () => {
+		const testHarness = harness({
+			fetch: async () => {
+				throw offlineError();
+			},
+		});
+		await expect(testHarness.installer.resolveForLaunch()).rejects.toThrow("[offline]");
+		const attempts = testHarness.fetches.length;
+
+		await expect(testHarness.installer.resolveForLaunch()).rejects.toThrow("[offline]");
+		expect(testHarness.fetches).toHaveLength(attempts);
+
+		testHarness.clock.now += WINDOWS_SIDECAR_RETRY_INTERVAL_MS;
+		await expect(testHarness.installer.resolveForLaunch()).rejects.toThrow("[offline]");
+		expect(testHarness.fetches.length).toBeGreaterThan(attempts);
+	});
+
+	it("returns the installed sidecar and clears the failure once the CDN is back", async () => {
+		const artifact = fakeExecutable();
+		let online = false;
+		const good = release(artifact);
+		const testHarness = harness({
+			fetch: async url => {
+				if (!online) {
+					throw offlineError();
+				}
+				return url === good.url ? response(JSON.stringify(good.manifest)) : response(artifact);
+			},
+		});
+		await expect(testHarness.installer.resolveForLaunch()).rejects.toThrow("[offline]");
+		online = true;
+		testHarness.clock.now += WINDOWS_SIDECAR_RETRY_INTERVAL_MS;
+
+		await expect(testHarness.installer.resolveForLaunch()).resolves.toEqual({
+			executablePath: livePath,
+			source: "download-cache",
+		});
+	});
+});
+
+describe("host version comparison", () => {
+	it.each([
+		["3.20.0-pre.7", "3.20.0-pre.7", 0],
+		["3.20.0-pre.28", "3.20.0-pre.7", 1],
+		["3.20.0-pre.7", "3.20.0-pre.28", -1],
+		["3.20.0", "3.20.0-pre.28", 1],
+		["3.19.0-pre.25", "3.20.0-pre.7", -1],
+		["3.21.0", "3.20.0", 1],
+		["3.20.1", "3.20.0", 1],
+		["4.0.0-pre.1", "3.99.99", 1],
+		["3.20.0-pre.7.1", "3.20.0-pre.7", 1],
+		["v3.20.0", "3.20.0", 0],
+	])("compares %s to %s as %i", (left, right, expected) => {
+		expect(Math.sign(compareCursorVersions(left, right) ?? Number.NaN)).toBe(expected);
+	});
+
+	it("treats a version it cannot parse as meeting the floor", () => {
+		expect(compareCursorVersions("dev", "3.20.0-pre.7")).toBeUndefined();
+		expect(hostVersionMeetsWindowsFloor("dev")).toBe(true);
+		expect(hostVersionMeetsWindowsFloor("")).toBe(true);
+	});
+
+	it("applies the floor", () => {
+		expect(hostVersionMeetsWindowsFloor("3.19.0-pre.25")).toBe(false);
+		expect(hostVersionMeetsWindowsFloor("3.20.0-pre.6")).toBe(false);
+		expect(hostVersionMeetsWindowsFloor("3.20.0-pre.7")).toBe(true);
+		expect(hostVersionMeetsWindowsFloor("3.20.0-pre.28")).toBe(true);
+	});
+});
+
+describe("verifyWindowsExecutableImage", () => {
+	it("accepts a PE32+ image for the requested architecture", () => {
+		expect(() => verifyWindowsExecutableImage(fakeExecutable("x64"), "x64")).not.toThrow();
+		expect(() => verifyWindowsExecutableImage(fakeExecutable("arm64"), "arm64")).not.toThrow();
+	});
+
+	it("rejects the other architecture, a 32-bit image, and non-PE bytes", () => {
+		expect(() => verifyWindowsExecutableImage(fakeExecutable("arm64"), "x64")).toThrow("not x64");
+		const pe32 = fakeExecutable("x64");
+		pe32.writeUInt16LE(0x10b, 0x80 + 24);
+		expect(() => verifyWindowsExecutableImage(pe32, "x64")).toThrow("PE32+");
+		expect(() => verifyWindowsExecutableImage(Buffer.from("#!/bin/sh"), "x64")).toThrow("MZ");
+		const noPe = fakeExecutable("x64");
+		noPe.writeUInt32LE(0x1000, 0x3c);
+		expect(() => verifyWindowsExecutableImage(noPe, "x64")).toThrow("PE signature");
+	});
+});
+
+/** What undici throws for a DNS failure: a TypeError whose cause carries the code. */
+function offlineError(): Error {
+	return fetchFailed("ENOTFOUND", "getaddrinfo ENOTFOUND downloads.cursor.com");
+}
+
+function fetchFailed(code: string, causeMessage: string): Error {
+	const cause = Object.assign(new Error(causeMessage), { code });
+	return Object.assign(new TypeError("fetch failed"), { cause });
+}

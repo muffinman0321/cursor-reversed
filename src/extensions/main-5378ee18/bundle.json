@@ -1,0 +1,17 @@
+{
+  "target": "resources/app/extensions/cursor-local-agent-runtime/dist/main.js",
+  "entry": "src/extensions/main-5378ee18/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "0d0547b97af1d34a08f15abbcd4e6b8be8a12d21c86f06b40c73391838b80b2c",
+  "unitCount": 446,
+  "maxUnitBytes": 49152,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/main-5378ee18/index/0000.json",
+    "src/extensions/main-5378ee18/index/0001.json",
+    "src/extensions/main-5378ee18/index/0002.json",
+    "src/extensions/main-5378ee18/index/0003.json",
+    "src/extensions/main-5378ee18/index/0004.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

@@ -1,0 +1,18 @@
+import { ReplaySubject } from '../ReplaySubject.js';
+import { share } from './share.js';
+export function shareReplay(configOrBufferSize, windowTime, scheduler) {
+    let bufferSize;
+    let refCount = false;
+    if (configOrBufferSize && typeof configOrBufferSize === 'object') {
+        ({ bufferSize = Infinity, windowTime = Infinity, refCount = false, scheduler } = configOrBufferSize);
+    }
+    else {
+        bufferSize = (configOrBufferSize ?? Infinity);
+    }
+    return share({
+        connector: () => new ReplaySubject(bufferSize, windowTime, scheduler),
+        resetOnError: true,
+        resetOnComplete: false,
+        resetOnRefCountZero: refCount,
+    });
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/operators/shareReplay.js.map

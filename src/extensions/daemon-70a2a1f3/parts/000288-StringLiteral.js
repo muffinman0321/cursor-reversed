@@ -1,0 +1,1 @@
+"../proto/dist/generated/agent/v1/agent_service_pb.js"

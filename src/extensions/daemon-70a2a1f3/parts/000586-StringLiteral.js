@@ -1,0 +1,1 @@
+"../proto/dist/generated/agent/v1/agent_host_surface_pb.js"

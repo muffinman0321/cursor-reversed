@@ -1,0 +1,5 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.fromFetch = void 0;
+var fetch_js_1 = require("../internal/observable/dom/fetch.js");
+Object.defineProperty(exports, "fromFetch", { enumerable: true, get: function () { return fetch_js_1.fromFetch; } });//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/cjs/fetch/index.js.map

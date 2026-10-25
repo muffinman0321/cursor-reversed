@@ -1,0 +1,891 @@
+/**
+ * Generic, model-agnostic MCP toolset for local computer use.
+ *
+ * Every tool executes by calling the computer-use sidecar for the host
+ * platform (packages/computer-use) over its local RPC; this layer never
+ * synthesizes input or captures the screen itself, and it is unaware of which
+ * platform answered. The descriptors match the workbench MCPTool shape
+ * ({ name, description, parameters-as-JSON-string }) so a first-party MCP
+ * provider can expose them directly.
+ */
+
+import {
+	COMPUTER_USE_BATCH_MAX_KEYBOARD_STEPS,
+	COMPUTER_USE_BATCH_MAX_STEPS,
+	COMPUTER_USE_DRAG_PATH_MAX_POINTS,
+	COMPUTER_USE_DRAG_PATH_MIN_POINTS,
+	COMPUTER_USE_ESCALATIONS,
+	COMPUTER_USE_REFUSAL_CODES,
+	COMPUTER_USE_REFUSAL_ESCALATIONS,
+	COMPUTER_USE_ZOOM_MAX_EDGE_PX,
+	COMPUTER_USE_ZOOM_MAX_MAGNIFICATION,
+	COMPUTER_USE_ZOOM_MAX_REGION_LONG_EDGE_PX,
+	COMPUTER_USE_ZOOM_MIN_REGION,
+	COMPUTER_USE_ZOOM_PADDING,
+	COMPUTER_USE_VISION_TOKEN_BUDGET,
+	computerUseBatchStepsAllowed,
+	computerUseCanvasForPlatform,
+	computerUseRefusal,
+	computerUseZoomRegionFitsOutput,
+	computerUseZoomRegionWidened,
+	type CompanionSidecarToolName,
+	type ComputerUseBatchStepTool,
+	type ComputerUseEscalation,
+	type ComputerUseRefusal,
+	type SidecarToolImage,
+	type SidecarToolResult,
+} from "@anysphere/computer-use/protocol";
+import {
+	DARWIN_COMPANION_INSTRUCTIONS,
+	DARWIN_REMOTE_INSTRUCTIONS,
+} from "./mac-mode";
+import type { Context } from "@anysphere/context";
+import { delay } from "@anysphere/utils";
+import { randomBytes } from "node:crypto";
+import { mkdir, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import * as path from "node:path";
+import { z } from "zod";
+import {
+	ComputerUseBackendError,
+	ComputerUseRefusalError,
+	conversationIdKey,
+	type ComputerUseBackend,
+	type ComputerUseBatchStep,
+} from "../backends/types";
+import { encodeModelScreenshot, encodeZoomImage } from "./screenshot-codec";
+import {
+	attemptSequence,
+	DEFAULT_MAX_STEPS,
+	type AttemptSummary,
+	type DecideInput,
+	type NextActionAnswers,
+} from "./attempt";
+
+/**
+ * Per-phase transcript status lines for one tool. The host renders the line
+ * matching the call's phase as a single muted status line instead of the
+ * generic "Ran <tool> in <server>" MCP row. Matches the host's
+ * `McpToolTranscriptDisplay`, which is honored only for in-process providers
+ * such as this server.
+ */
+export interface ComputerUseMcpToolTranscriptDisplay {
+	readonly loading: string;
+	readonly success: string;
+	readonly error: string;
+}
+
+export interface ComputerUseMcpToolDescriptor {
+	name: string;
+	description: string;
+	/** JSON Schema for the tool's arguments, serialized as a string. */
+	parameters: string;
+	/** MCP `Tool._meta`, carrying the transcript display strings. */
+	_meta?: { transcriptDisplay: ComputerUseMcpToolTranscriptDisplay };
+}
+
+export type ComputerUseMcpContent =
+	| { type: "text"; text: string }
+	| { type: "image"; data: string; mimeType: string };
+
+export interface ComputerUseMcpResult {
+	content: ComputerUseMcpContent[];
+	isError?: boolean;
+	/**
+	 * Machine-readable outcome the model receives alongside the text. A
+	 * refusal is the full `{ code, message, escalation }` shape; the macOS
+	 * lease's `user_aborted` keeps its original code-only shape.
+	 */
+	structuredContent?:
+	| { code: "user_aborted" }
+	| ComputerUseRefusal
+	/** `computer_attempt`: the machine-readable twin of its result text. */
+	| { code: "attempt"; attempt: AttemptSummary };
+}
+
+export const COMPUTER_USE_MCP_SERVER_ID = "cursor-computer-use";
+
+// The sidecar runs on this machine, so the coordinate space advertised to the
+// model is this platform's canvas.
+const CANVAS = computerUseCanvasForPlatform(process.platform);
+const CANVAS_DESCRIPTION = `${CANVAS.width}×${CANVAS.height}`;
+// App-scoped (companion) tools exist only where the macOS sidecar does. Every
+// app-target word in a descriptor is gated on this, so other platforms see the
+// toolset exactly as it was before app targets existed.
+const APP_SCOPE = process.platform === "darwin";
+// Zoom exists only where the Windows sidecar does (`computer_use_zoom` and the
+// `zoom_id` argument, `windows/src/zoom.rs`). Gated the same way, so macOS sees
+// the toolset exactly as it was before zoom existed.
+const ZOOM_SCOPE = process.platform === "win32";
+const ZOOM_PADDING_PERCENT = Math.round(COMPUTER_USE_ZOOM_PADDING * 100);
+// The action-result inset exists only where the Windows sidecar does
+// (`windows/src/inset.rs`): a click, drag, typing or key-press result may
+// carry a 2x look around what the action did, registered as a zoom context
+// so the model can act in its pixels. In an audited Paint session 19 of 20
+// zooms followed an action to read what the action frame should have shown;
+// the inset is that look, without the round trip. Gated like zoom, so macOS
+// results are exactly what they were.
+const INSET_SCOPE = process.platform === "win32";
+// The batch exists only where the Windows sidecar does (`computer_use_batch`,
+// `windows/src/batch.rs`), and it is advertised and runnable only while the
+// `windows_computer_use_batch` Statsig gate is on, so it can ship dark: the
+// extension reads the gate at each listing (`computerUseMcpTools({ batch })`)
+// and hands the toolset the same read for each call
+// (`ComputerUseMcpToolOptions.batch`), so with the gate off a call by name is
+// the unknown tool it is on a build without the batch — same refusal, no
+// lease taken, nothing sent to the sidecar. macOS sees the toolset exactly as
+// it was.
+const BATCH_SCOPE = process.platform === "win32";
+const BATCH_TOOL_NAME = "computer_batch";
+// `computer_attempt` exists only on the macOS companion path, where the
+// toolset is handed a decider (`ComputerUseMcpToolOptions.attempt`). Like the
+// batch it is listed and runnable only while its Statsig gate
+// (`computer_use_next_action`) is on: read at each listing and at each call.
+const ATTEMPT_TOOL_NAME = "computer_attempt";
+// Multi-point drag paths exist only where the Windows sidecar does
+// (`windows/src/drag_path.rs`): `computer_drag` there takes a `path` of 2–64
+// points as an alternative to `from`/`to`, so one call draws a whole polyline
+// instead of one round trip per leg (an audited Paint session spent 17 drags
+// on four to six shapes). The sidecar confines a path of more than two
+// points to the window it starts in and refuses one that leaves it. Gated
+// the same way as zoom, so macOS sees the drag tool exactly as it was.
+const DRAG_PATHS = process.platform === "win32";
+// Structured refusals are produced by the shared RPC client over the Windows
+// sidecar. The contract is documented to the model only where it is honoured,
+// so the macOS instructions stay exactly as they were.
+const STRUCTURED_REFUSALS = process.platform === "win32";
+// The Windows sidecar names the Windows key `win` and presses it on its own
+// (`keymap.rs`); the macOS one maps the same spellings to Command. The key
+// tool's description says which keyboard it is on only where the sidecar
+// honours it, so the macOS descriptor stays exactly as it was.
+const WINDOWS_KEYBOARD = process.platform === "win32";
+// The remote-control lease is the model's to take and give back only on macOS,
+// where `computer_start_control` takes the exclusive lease (the Stop overlay,
+// the real cursor) and input without it is refused. On Windows the lease gates
+// nothing: it only times the on-screen presence, and the sidecar shows that
+// presence on the first input and hides it once the client has gone quiet
+// (`presence/lifecycle.rs`), so the two tools would buy the model nothing —
+// while a live session paid a model turn plus the tool hooks for each of them
+// (about 13 s of a 208 s session). They are not advertised there; the macOS
+// toolset stays exactly as it was.
+const LEASE_TOOLS = process.platform !== "win32";
+// The permission probe is the model's to run only on macOS, where the sidecar
+// needs Accessibility and Screen Recording and a denied grant is the answer.
+// The Windows sidecar needs no per-app permission and always answers granted,
+// so there the probe's only effect was to host the sidecar's cold launch —
+// which the first real call, the screenshot, hosts through the same transport
+// with the same refusal surface — while a live session called it three times,
+// each a model turn plus the tool hooks. It is not advertised there; the macOS
+// toolset stays exactly as it was.
+const PERMISSION_TOOL = process.platform !== "win32";
+// The agent runtime answers a GetDynamicTools namespace lookup inline only
+// while the pretty-printed JSON — the namespace's instructions plus every
+// descriptor with its schema — stays under `FILE_OUTPUT_THRESHOLD_BYTES`
+// (12 000 bytes, `packages/agent/src/tools/mcp/get-mcp-tools.ts`); past that
+// it is written to a file the model has to read back. In live Windows
+// sessions the spilled listing cost 13.7 s (the model mistyped the path
+// twice) and fetching the schemas one at a time instead cost 48 s. So the
+// Windows descriptors say each thing once: what the instructions already
+// state — the canvas, the zoom_id rule, that every action returns a
+// screenshot, what the Windows key does — is not repeated per tool or per
+// argument, and the long-form guidance is condensed. `tools.test.ts` holds
+// the listing under the limit with margin. macOS keeps its wording exactly
+// as it was.
+const COMPACT_DESCRIPTORS = process.platform === "win32";
+// A scroll with no amount. The Windows instructions ask for one scroll of
+// 10–15 ticks to read down a page; in a live session the model followed that
+// until a context summary dropped the schemas, then sent amounts of 3–6 (or
+// none) and read pages a third at a time. The default is the page-reading
+// amount on Windows, so a forgotten argument still reads a page; macOS keeps
+// the three it always had.
+const SCROLL_DEFAULT_TICKS = process.platform === "win32" ? 10 : 3;
+// A Windows computer_wait returns the frame only when the screen changed during
+// the wait; when nothing changed, the model's last screenshot still stands, so
+// the sidecar answers text-only and the wait costs neither the encode nor the
+// image tokens (a no-op wait is common — the model waits for a load that has
+// already finished). Only where the sidecar compares frames; macOS keeps
+// returning a fresh screenshot from every remote wait.
+const WAIT_FRAME_ON_DEMAND = process.platform === "win32";
+// The names are the sidecar's own vocabulary (`keymap.rs`, `NAMED_KEYS`); its
+// refusal repeats them, but a model that reads them here does not pay a
+// refused call to learn them — two refusals cost 11.8 s in a live session.
+// What the Windows key does is the instructions' bullet; the descriptor keeps
+// the syntax and the vocabulary. It describes the deployed sidecar: the text
+// and the sidecar ship on independent schedules (Cursor builds against the
+// Statsig manifest), so a sentence about a capability the deployed sidecar
+// lacks would send the model into refusals. The bare-modifier sentence is
+// exactly such a sentence — it describes the sidecar with bare modifier taps
+// (alt, shift, ctrl and their right-hand forms; win was always a tap), and an
+// older sidecar refuses a bare "alt" as invalid_arguments — so it merges only
+// once that sidecar release is in the published manifest. It earns its place:
+// Office KeyTips (Alt, then the tab letter) is the fastest ribbon route, and
+// a live session burned 17 calls after a refused bare alt.
+const WINDOWS_KEY_DESCRIPTION =
+	'Press a key or chord on the Windows keyboard, e.g. "Return", "Escape", "Tab", "ctrl+l", "win+r". Join modifiers with "+" (ctrl, alt, shift, win; cmd, super and meta also mean win). A modifier alone taps that key: "alt" taps Alt (Office KeyTips and the classic menu bar; follow with the tab letter, "alt h", or a second call); "shift" and "ctrl" tap those keys. Key names: space, backspace, delete (forward), insert, left, right, up, down, home, end, pageup, pagedown, f1–f12, apps (context menu), printscreen, capslock, numlock, scrolllock, pause, volumeup, volumedown, volumemute, mediaplaypause, medianext, mediaprev, mediastop, or any single character. Separate independent presses with a space ("win r" taps Win, then r).';
+
+/** What the model should do for each escalation, in the words it is given. */
+const ESCALATION_GUIDANCE: Readonly<Record<ComputerUseEscalation, string>> = {
+	retry:
+		"call the same tool again, correcting any argument the message names; nothing was actuated",
+	ask_user:
+		"stop and tell the user what the message says; only the person at the machine can clear it",
+	use_different_tool:
+		"run the tool the reason names first (usually computer_screenshot), then repeat the action",
+	stop: "end computer use for this turn; call no more input or control tools",
+};
+
+/**
+ * The refusal contract, spelled out for the model from the same tables the
+ * code runs on. Codes are listed under the escalation they carry by default so
+ * the model can route on the code alone when a hint is missing.
+ */
+export function describeRefusalContract(): string {
+	const byEscalation = COMPUTER_USE_ESCALATIONS.map(escalation => {
+		const codes = COMPUTER_USE_REFUSAL_CODES.filter(
+			code => COMPUTER_USE_REFUSAL_ESCALATIONS[code] === escalation
+		);
+		return `${escalation} (${ESCALATION_GUIDANCE[escalation]}): ${codes.join(", ")}`;
+	});
+	return [
+		"A refused call returns isError=true with structuredContent {code, message, escalation: {recommended, reason}}; act on escalation.recommended and read the reason for the next step.",
+		`Escalations, with the codes that carry them by default — ${byEscalation.join("; ")}.`,
+	].join(" ");
+}
+
+// Local instructions: always injected; derived from code; Statsig cannot provide these.
+export const COMPUTER_USE_LOCAL_INSTRUCTIONS: string =
+	`Screenshots use a fixed ${CANVAS_DESCRIPTION} canvas. Coordinates are pixels in the most recent computer_screenshot image, with (0, 0) at the top-left; x grows rightward and y grows downward. Valid coordinates are x=0..${CANVAS.width - 1} and y=0..${CANVAS.height - 1}.` +
+	(ZOOM_SCOPE
+		? ` When something is too small to read or to aim at, call computer_zoom on that region; with the zoom_id it returns, an action's x and y are pixels of that zoom image, whose size the zoom result quotes (an edge can reach ${COMPUTER_USE_ZOOM_MAX_EDGE_PX} pixels, so a zoom y may exceed the canvas height).`
+		: "") +
+	(STRUCTURED_REFUSALS ? `\n\n${describeRefusalContract()}` : "");
+
+// Fallback instructions: used only when Statsig has no per-mode darwin row.
+// Darwin Glass uses companion copy. Remote workers use
+// `DARWIN_REMOTE_INSTRUCTIONS` via `selectDarwinMcpInstructions`.
+export { DARWIN_COMPANION_INSTRUCTIONS, DARWIN_REMOTE_INSTRUCTIONS };
+
+// The Windows body. Its bullets come from live-session audits. 2026-09-12: a
+// taskbar click that launched Edge returned a frame showing only the icon
+// highlight and the model spent 30 s reopening an app that was already open;
+// two refused `win` key presses cost 11.8 s; three small scrolls did one
+// larger scroll's work. 2026-09-13 (73 min, 5120×2756 at 3.5× downscale): 29
+// "did not visibly change" results, 21 of them clicks on close buttons and
+// menu items a few canvas pixels wide, each cluster ending in the zoom that
+// worked; three Save As dialogs that opened 2–4 s after the menu item, each
+// re-clicked; seven clicks hunting the Save As name field that was already
+// selected; two scripts that could not bring a window to the front; ten calls
+// under a consent overlay; twenty PageDowns to review a deck. It names no
+// lease tool and no permission probe: Windows does not advertise them
+// (`LEASE_TOOLS`, `PERMISSION_TOOL`). This text is also the draft for the
+// Statsig `computer_use_mcp_instructions.win32` value, which is empty today.
+const WINDOWS_FALLBACK_INSTRUCTIONS: string = [
+	"These tools control the local Windows desktop: they read the real screen and send real mouse and keyboard input. No permission has to be checked or granted first; begin with computer_screenshot.",
+	"",
+	"- Do not call Computer Use tools in parallel; they act on one machine and run one at a time.",
+	"- Look before you click: screenshot before your first coordinate action, rely on the fresh screenshot every input action returns, and take another before retrying anything unexpected.",
+	"- Windows cannot confirm an injected event was delivered: a changed screen is evidence something happened, not proof it was this action, and no visible change is not failure.",
+	"- Anything under about 15 canvas pixels (a close X, a menu item, a checkbox, a taskbar icon) needs computer_zoom first; aim with its zoom_id, and never retry a missed click by nudging the coordinates.",
+	"- App launches, page loads and dialogs outlast the screenshot an action returns. If little changed after a click or key meant to launch, navigate or open a dialog (a taskbar icon, a Start tile, Return in an address bar, a context-menu item such as Save As or Print), call computer_wait with 1000–3000 ms and read that screenshot before repeating the action or trying another route.",
+	'- "win" is the Windows key: "win" opens Start, "win+r" opens Run, and ctrl+esc opens Start too; cmd, super and meta also mean the Windows key here, so "cmd+l" is Win+L and locks the workstation.',
+	"- To read down a page, use one computer_scroll of 10–15 ticks (one wheel notch each) rather than several small scrolls.",
+	"- Save As dialogs open with the file name selected: type the new name, then press alt+s.",
+	"- Switch apps with the app's taskbar button (bottom of the canvas) or alt+tab; a script cannot bring a window to the front.",
+	"- Escape closes most consent and notification overlays; if one survives two attempts, read or scroll the page behind it instead.",
+	"- PowerPoint: review many slides with View → Slide Sorter rather than PageDown per slide; select an object and press Delete to remove it; to edit notes, click the notes pane, ctrl+a, then type.",
+].join("\n");
+
+export const COMPUTER_USE_FALLBACK_INSTRUCTIONS: string = APP_SCOPE
+	? DARWIN_COMPANION_INSTRUCTIONS
+	: WINDOWS_FALLBACK_INSTRUCTIONS;
+
+const COORDINATE_SPACE_NOTE =
+	`Coordinates are pixels in the fixed ${CANVAS_DESCRIPTION} screenshot canvas, origin (0, 0) at the top-left.`;
+
+/**
+ * A screen action's description: its lead sentence, the canvas sentence, the
+ * detail, and the returned-screenshot sentence — or, where the instructions
+ * already carry the canvas and the screenshot rule (`COMPACT_DESCRIPTORS`),
+ * the lead and the detail alone.
+ */
+/**
+ * A per-tool "look first" reminder. The Windows instructions say it once for
+ * every action ("Look before you click"), so the compact descriptors omit
+ * it; the macOS descriptors keep saying it per tool, as they always have.
+ */
+function lookFirst(sentence: string): string | undefined {
+	return COMPACT_DESCRIPTORS ? undefined : sentence;
+}
+
+function screenActionDescription(parts: {
+	/** The action, as its own sentence. */
+	lead: string;
+	/** Guidance specific to the action, as a sentence; omitted where there is none. */
+	detail?: string;
+	/** What "Returns a screenshot taken after …" names, e.g. "the click". */
+	returns: string;
+}): string {
+	return (
+		COMPACT_DESCRIPTORS
+			? [parts.lead, parts.detail]
+			: [
+				parts.lead,
+				COORDINATE_SPACE_NOTE,
+				parts.detail,
+				`Returns a screenshot taken after ${parts.returns}.`,
+			]
+	)
+		.filter((part): part is string => part !== undefined && part.length > 0)
+		.join(" ");
+}
+
+// An integer that cannot be negative. The bound is validated either way; it
+// is spelled out to the model only where the descriptor is not compacted,
+// since a wait cannot be negative.
+const nonNegativeInteger = COMPACT_DESCRIPTORS
+	? ({ type: "integer" } as const)
+	: ({ type: "integer", minimum: 0 } as const);
+
+// An aim's advertised range. Where zoom exists it is the union of two spaces
+// (the canvas, the largest zoom image), exact for neither; the instructions
+// state each range and `requireAimInItsSpace` refuses with the space named.
+// So it is spelled out only where the descriptor is not compacted; the zoom
+// region's corners, which are exactly canvas pixels, keep theirs regardless.
+function aimRange(maximum: number): { minimum: 0; maximum: number } | Record<never, never> {
+	return COMPACT_DESCRIPTORS ? {} : { minimum: 0, maximum };
+}
+
+const xPixel = z.number().int().min(0).max(CANVAS.width - 1);
+const yPixel = z.number().int().min(0).max(CANVAS.height - 1);
+const noArguments = z.object({});
+
+// A zoom image is never larger than this on either edge (`fit_output` in
+// `windows/src/zoom.rs`, mirrored by `zoomOutputFits`), so with a zoom_id an
+// action's coordinates range over at most a square of this size.
+const ZOOM_IMAGE_BOUND = {
+	width: COMPUTER_USE_ZOOM_MAX_EDGE_PX,
+	height: COMPUTER_USE_ZOOM_MAX_EDGE_PX,
+};
+// Where zoom exists, an action's x and y are pixels of the screenshot canvas
+// or, with a zoom_id, of a zoom image — and the two bounds differ: a portrait
+// zoom is taller than the canvas. The advertised maximum admits both spaces
+// and `requireAimInItsSpace` applies the exact bound of the space the call
+// names. Elsewhere the canvas bound stays the type, exactly as before zoom.
+const AIM_MAX = ZOOM_SCOPE
+	? {
+		x: Math.max(CANVAS.width, ZOOM_IMAGE_BOUND.width) - 1,
+		y: Math.max(CANVAS.height, ZOOM_IMAGE_BOUND.height) - 1,
+	}
+	: { x: CANVAS.width - 1, y: CANVAS.height - 1 };
+const aimX = ZOOM_SCOPE ? z.number().int().min(0) : xPixel;
+const aimY = ZOOM_SCOPE ? z.number().int().min(0) : yPixel;
+const point = z.object({ x: aimX, y: aimY });
+
+interface Aim {
+	x: number;
+	y: number;
+}
+
+/**
+ * Refuse a coordinate outside the space the call names: the canvas without a
+ * zoom_id, the largest possible zoom image with one (the sidecar then checks
+ * the actual image's size and refuses with it named). Only where zoom exists;
+ * elsewhere `xPixel`/`yPixel` already carry the canvas bound.
+ */
+function requireAimInItsSpace(
+	args: { zoom_id?: string } & (
+		| { x: number; y: number }
+		| { from?: Aim; to?: Aim; path?: readonly Aim[] }
+	),
+	ctx: z.RefinementCtx
+): void {
+	if (!ZOOM_SCOPE) {
+		return;
+	}
+	const zoomed = args.zoom_id !== undefined;
+	const bound = zoomed ? ZOOM_IMAGE_BOUND : CANVAS;
+	const aims: Array<[Aim, (string | number)[]]> = [];
+	if ("x" in args) {
+		aims.push([args, []]);
+	} else {
+		if (args.from !== undefined) {
+			aims.push([args.from, ["from"]]);
+		}
+		if (args.to !== undefined) {
+			aims.push([args.to, ["to"]]);
+		}
+		// A path is one aim per point, each named by its index so the
+		// refusal says which point to correct.
+		for (const [index, point] of (args.path ?? []).entries()) {
+			aims.push([point, ["path", index]]);
+		}
+	}
+	for (const [aim, path] of aims) {
+		for (const axis of ["x", "y"] as const) {
+			const limit = (axis === "x" ? bound.width : bound.height) - 1;
+			if (aim[axis] > limit) {
+				ctx.addIssue({
+					code: z.ZodIssueCode.custom,
+					path: [...path, axis],
+					message: zoomed
+						? `${axis} is ${aim[axis]}, but with zoom_id coordinates are pixels of that zoom image, which is at most ${ZOOM_IMAGE_BOUND.width}×${ZOOM_IMAGE_BOUND.height} (${axis}=0..${limit}). The computer_zoom result quotes its actual size.`
+						: `${axis} is ${aim[axis]}, but without zoom_id coordinates are pixels of the ${CANVAS_DESCRIPTION} screenshot canvas (${axis}=0..${limit}). To aim in a zoom image, pass its zoom_id.`,
+				});
+			}
+		}
+	}
+}
+
+const appTarget = z.object({
+	scope: z.literal("app"),
+	pid: z.number().int().positive(),
+	target_id: z.string().min(1),
+});
+type AppTarget = z.infer<typeof appTarget>;
+/** Omitted means the screen, so remote-only callers are unchanged. */
+const target = z
+	.discriminatedUnion("scope", [
+		z.object({ scope: z.literal("screen") }),
+		appTarget,
+	])
+	.optional();
+// Per-observation handles the sidecar hands out in app scope. The wire
+// contract's rules for them are checked here too, so a call the sidecar would
+// reject fails at validation with the argument named.
+const coordinateToken = z.string().min(1).optional();
+const snapshotId = z.string().min(1).optional();
+const elementId = z.number().int().positive().optional();
+// Off Windows the argument is never advertised, and whatever a model sends for
+// it is dropped exactly as an unknown key would have been before zoom existed.
+const zoomId: z.ZodType<string | undefined, z.ZodTypeDef, unknown> = ZOOM_SCOPE
+	? z.string().min(1).max(64).optional()
+	: z.unknown().transform((): string | undefined => undefined);
+
+const zoomArguments = z
+	.object({ x1: xPixel, y1: yPixel, x2: xPixel, y2: yPixel })
+	.superRefine((region, ctx) => {
+		if (region.x2 <= region.x1 || region.y2 <= region.y1) {
+			ctx.addIssue({
+				code: z.ZodIssueCode.custom,
+				path: [region.x2 <= region.x1 ? "x2" : "y2"],
+				message:
+					"(x1, y1) must be the top-left corner and (x2, y2) the bottom-right: x2 > x1 and y2 > y1.",
+			});
+		}
+		// The same rule as the sidecar's `region_fits_output`: padded 20%, the
+		// region has to fit the output at the screenshot's own resolution.
+		// The per-axis half-canvas cap this replaces refused an 801×71 text
+		// line the output carries with room to spare.
+		const width = region.x2 - region.x1 + 1;
+		const height = region.y2 - region.y1 + 1;
+		if (!computerUseZoomRegionFitsOutput({ width, height })) {
+			ctx.addIssue({
+				code: z.ZodIssueCode.custom,
+				path: [width >= height ? "x2" : "y2"],
+				message: `The region is ${width}×${height}; with ${ZOOM_PADDING_PERCENT}% padding it does not fit the ${COMPUTER_USE_ZOOM_MAX_EDGE_PX} px output edge and the ${COMPUTER_USE_VISION_TOKEN_BUDGET}-patch budget at the screenshot's own resolution, so it would come back no sharper than the screenshot. The long edge may be up to ${COMPUTER_USE_ZOOM_MAX_REGION_LONG_EDGE_PX} canvas pixels at any aspect when the other edge is modest; zoom into a smaller area, or read the screenshot directly.`,
+			});
+		}
+	});
+
+function requireCoordinateTokenForApp(
+	args: { target?: z.infer<typeof target>; coordinate_token?: string },
+	ctx: z.RefinementCtx
+): void {
+	if (args.target?.scope === "app" && args.coordinate_token === undefined) {
+		ctx.addIssue({
+			code: z.ZodIssueCode.custom,
+			path: ["coordinate_token"],
+			message:
+				"Required with an app target; pass the coordinate_token from the latest computer_screenshot of this app.",
+		});
+	}
+}
+
+function requireElementPair(
+	args: { element_id?: number; snapshot_id?: string },
+	ctx: z.RefinementCtx
+): void {
+	if ((args.element_id === undefined) !== (args.snapshot_id === undefined)) {
+		ctx.addIssue({
+			code: z.ZodIssueCode.custom,
+			path: [args.element_id === undefined ? "element_id" : "snapshot_id"],
+			message:
+				"element_id and snapshot_id go together; pass both from the same computer_app_state result, or neither.",
+		});
+	}
+}
+
+const clickArguments = z
+	.object({
+		target,
+		x: aimX,
+		y: aimY,
+		button: z.enum(["left", "right", "middle"]).optional(),
+		count: z.number().int().min(1).max(3).optional(),
+		coordinate_token: coordinateToken,
+		zoom_id: zoomId,
+	})
+	.superRefine(requireCoordinateTokenForApp)
+	.superRefine(requireAimInItsSpace);
+
+const moveArguments = z
+	.object({
+		target,
+		x: aimX,
+		y: aimY,
+		coordinate_token: coordinateToken,
+		zoom_id: zoomId,
+	})
+	.superRefine(requireCoordinateTokenForApp)
+	.superRefine(requireAimInItsSpace);
+
+interface DragArguments {
+	target?: z.infer<typeof target>;
+	from?: Aim;
+	to?: Aim;
+	path?: readonly Aim[];
+	button?: "left" | "right" | "middle";
+	coordinate_token?: string;
+	zoom_id?: string;
+}
+
+// The two-point drag every platform has always had. Kept as its own schema,
+// not a relaxation of one shared with the path form, so its parse — and its
+// messages for a malformed call — are exactly what they were.
+const twoPointDragArguments: z.ZodType<DragArguments, z.ZodTypeDef, unknown> = z
+	.object({
+		target,
+		from: point,
+		to: point,
+		button: z.enum(["left", "right", "middle"]).optional(),
+		coordinate_token: coordinateToken,
+		zoom_id: zoomId,
+	})
+	.superRefine(requireCoordinateTokenForApp)
+	.superRefine(requireAimInItsSpace);
+
+// Where the sidecar takes a path: `from`/`to` as before, or a `path` of
+// 2–64 points, and exactly one of the two forms. The bound is the sidecar's
+// (`drag_path::path_argument`), applied here first so an over-long path is
+// refused before the RPC with the rule named.
+const pathDragArguments: z.ZodType<DragArguments, z.ZodTypeDef, unknown> = z
+	.object({
+		target,
+		from: point.optional(),
+		to: point.optional(),
+		path: z
+			.array(point)
+			.min(COMPUTER_USE_DRAG_PATH_MIN_POINTS)
+			.max(COMPUTER_USE_DRAG_PATH_MAX_POINTS)
+			.optional(),
+		button: z.enum(["left", "right", "middle"]).optional(),
+		coordinate_token: coordinateToken,
+		zoom_id: zoomId,
+	})
+	.superRefine((args, ctx) => {
+		const ends = args.from !== undefined || args.to !== undefined;
+		if (args.path !== undefined && ends) {
+			ctx.addIssue({
+				code: z.ZodIssueCode.custom,
+				path: ["path"],
+				message: "Pass either from and to, or path — not both.",
+			});
+		} else if (args.path === undefined && (args.from === undefined || args.to === undefined)) {
+			ctx.addIssue({
+				code: z.ZodIssueCode.custom,
+				path: [args.from === undefined ? "from" : "to"],
+				message: `Required unless path is given: pass from and to, or a path of ${COMPUTER_USE_DRAG_PATH_MIN_POINTS}–${COMPUTER_USE_DRAG_PATH_MAX_POINTS} points.`,
+			});
+		}
+	})
+	.superRefine(requireCoordinateTokenForApp)
+	.superRefine(requireAimInItsSpace);
+
+const dragArguments: z.ZodType<DragArguments, z.ZodTypeDef, unknown> = DRAG_PATHS
+	? pathDragArguments
+	: twoPointDragArguments;
+
+/** The points a drag travels, in order: the path, or the two ends. */
+function dragPath(args: DragArguments): Aim[] {
+	if (args.path !== undefined) {
+		return [...args.path];
+	}
+	// Both are present here: the schemas require the ends when there is no path.
+	return [args.from as Aim, args.to as Aim];
+}
+
+/**
+ * The drag arguments a companion call forwards beside the path — the button
+ * and the coordinate token — exactly as the parse left them: a key the model
+ * set is forwarded, a key it did not is absent.
+ */
+function companionDragArguments(args: DragArguments): Record<string, unknown> {
+	const forwarded: Record<string, unknown> = {};
+	if ("button" in args) {
+		forwarded.button = args.button;
+	}
+	if ("coordinate_token" in args) {
+		forwarded.coordinate_token = args.coordinate_token;
+	}
+	return forwarded;
+}
+
+const typeArguments = z
+	.object({
+		target,
+		text: z.string().min(1).max(4000),
+		element_id: elementId,
+		snapshot_id: snapshotId,
+		coordinate_token: coordinateToken,
+	})
+	.superRefine((args, ctx) => {
+		requireElementPair(args, ctx);
+		if (args.element_id !== undefined && args.coordinate_token !== undefined) {
+			ctx.addIssue({
+				code: z.ZodIssueCode.custom,
+				path: ["coordinate_token"],
+				message:
+					"Typing into an element by element_id takes no coordinate_token.",
+			});
+		}
+	});
+
+const keyArguments = z.object({ target, key: z.string().min(1).max(100) });
+
+const scrollArguments = z
+	.object({
+		target,
+		x: aimX,
+		y: aimY,
+		direction: z.enum(["up", "down", "left", "right"]).optional(),
+		// The wire contract (and the sidecar) cap scroll at 20 ticks; advertising
+		// more would under-scroll silently.
+		amount: z.number().int().min(1).max(20).optional(),
+		coordinate_token: coordinateToken,
+		zoom_id: zoomId,
+	})
+	.superRefine(requireCoordinateTokenForApp)
+	.superRefine(requireAimInItsSpace);
+
+const waitArguments = z.object({
+	ms: z.number().int().min(0).max(30_000).optional(),
+});
+
+// The tools a batch step may name, by the names the model knows them by, and
+// the sidecar's wire name for each. Observations (`computer_screenshot`,
+// `computer_zoom`, `computer_wait`) return their own frame and have no place
+// in a batch that returns one; a batch cannot nest.
+const BATCH_STEP_TOOLS = {
+	computer_click: "computer_use_click",
+	computer_drag: "computer_use_drag",
+	computer_key: "computer_use_press_key",
+	computer_type: "computer_use_typing",
+	computer_scroll: "computer_use_scroll",
+	computer_move: "computer_use_mouse_move",
+} as const satisfies Record<string, ComputerUseBatchStepTool>;
+type BatchStepToolName = keyof typeof BATCH_STEP_TOOLS;
+const BATCH_STEP_TOOL_NAMES = [
+	"computer_click",
+	"computer_drag",
+	"computer_key",
+	"computer_type",
+	"computer_scroll",
+	"computer_move",
+] as const satisfies readonly BatchStepToolName[];
+
+// A step's `args` are the lone tool's, checked with that tool's own schema and
+// advertised keys once the tool is known (`wireBatchStep`), so a refusal is
+// worded as the lone tool would word it, at the step's index.
+const batchStepArguments = z.object({
+	tool: z.enum(BATCH_STEP_TOOL_NAMES),
+	args: z.record(z.unknown()),
+	expect_change: z.boolean().optional(),
+});
+
+const batchArguments = z
+	.object({
+		steps: z
+			.array(batchStepArguments)
+			.min(1)
+			.max(COMPUTER_USE_BATCH_MAX_KEYBOARD_STEPS),
+		allow_destructive: z.boolean().optional(),
+	})
+	.superRefine((batch, ctx) => {
+		// The mix-dependent cap: the wire schema's maximum is the keyboard
+		// cap, and the shared predicate (the sidecar applies the same one)
+		// brings it down to the pointer cap when any step aims.
+		const names = batch.steps.map(step => BATCH_STEP_TOOLS[step.tool]);
+		if (!computerUseBatchStepsAllowed(names)) {
+			ctx.addIssue({
+				code: z.ZodIssueCode.custom,
+				path: ["steps"],
+				message: `${batch.steps.length} steps; a batch may have at most ${COMPUTER_USE_BATCH_MAX_STEPS} when any step is computer_click, computer_drag, computer_scroll or computer_move (${COMPUTER_USE_BATCH_MAX_KEYBOARD_STEPS} when every step is computer_key or computer_type). Split it into several batches and look at the screen between them.`,
+			});
+		}
+	});
+
+const APP_SELECTORS = ["pid", "bundle_id", "app_path", "app_name"] as const;
+
+const resolveAppArguments = z
+	.object({
+		pid: z.number().int().positive().optional(),
+		bundle_id: z.string().min(1).optional(),
+		app_path: z.string().min(1).optional(),
+		app_name: z.string().min(1).optional(),
+	})
+	.refine(
+		args => APP_SELECTORS.filter(key => args[key] !== undefined).length === 1,
+		"Pass exactly one of pid, bundle_id, app_path, or app_name."
+	);
+
+const appStateArguments = z
+	.object({
+		target: appTarget,
+		element_id: elementId,
+		snapshot_id: snapshotId,
+	})
+	.superRefine(requireElementPair);
+
+const elementArguments = z.object({
+	target: appTarget,
+	element_id: z.number().int().positive(),
+	snapshot_id: z.string().min(1),
+});
+
+const setValueArguments = elementArguments.extend({ value: z.string() });
+
+const appActionArguments = elementArguments.extend({
+	action: z.string().min(1).max(100),
+});
+
+// With a zoom_id the same x and y are pixels of the zoom image, whose bound
+// differs from the canvas; the model needs both ranges spelled out.
+const ZOOM_AIM_NOTE = ZOOM_SCOPE
+	? ` With zoom_id, a pixel of that zoom image instead (its size is quoted in the computer_zoom result; never more than ${COMPUTER_USE_ZOOM_MAX_EDGE_PX}).`
+	: "";
+
+// Where the descriptors are compacted the instructions state the canvas and
+// the zoom_id argument states the switch to zoom-image pixels, so an axis
+// carries its type and nothing more.
+function coordinateDescription(axis: "X" | "Y"): { description: string } | Record<never, never> {
+	return COMPACT_DESCRIPTORS
+		? {}
+		: {
+			description:
+				`${axis} pixel coordinate in the ${CANVAS_DESCRIPTION} screenshot canvas.` + ZOOM_AIM_NOTE,
+		};
+}
+
+const coordinateProperties = {
+	x: {
+		type: "integer",
+		...aimRange(AIM_MAX.x),
+		...coordinateDescription("X"),
+	},
+	y: {
+		type: "integer",
+		...aimRange(AIM_MAX.y),
+		...coordinateDescription("Y"),
+	},
+} as const;
+
+const pointSchemaJson = {
+	type: "object",
+	properties: {
+		x: { type: "integer", ...aimRange(AIM_MAX.x) },
+		y: { type: "integer", ...aimRange(AIM_MAX.y) },
+	},
+	// Both axes are validated (`point`); the requirement is advertised only
+	// where the descriptor is not compacted.
+	...(COMPACT_DESCRIPTORS ? {} : { required: ["x", "y"] }),
+} as const;
+
+// A drag end's description; the zoom_id rule is the zoom_id argument's and
+// the instructions' where the descriptors are compacted.
+function dragPointDescription(end: "start" | "end"): string {
+	return COMPACT_DESCRIPTORS
+		? `Drag ${end} point.`
+		: `Drag ${end} point in latest-screenshot pixels.` + ZOOM_AIM_NOTE;
+}
+
+// A drag end's schema. Where the tool also takes a path, `from` and `to`
+// carry no description: the names say it, the lead sentence says it, and the
+// bytes pay for the path form inside the listing budget.
+function dragEndSchemaJson(end: "start" | "end"): Record<string, unknown> {
+	return DRAG_PATHS
+		? pointSchemaJson
+		: { ...pointSchemaJson, description: dragPointDescription(end) };
+}
+
+// The drag tool's detail where paths exist: the one sentence that tells the
+// model a polyline is one call, and the rule the sidecar holds it to. Every
+// word here and in the `path` property below is paid for out of the listing
+// budget (`tools.test.ts`), which is why the property carries no `items`
+// schema (the two ends above show the point shape) and the tool no longer
+// lists `required` (either form is complete on its own).
+const DRAG_PATH_DETAIL = `Or pass path (${COMPUTER_USE_DRAG_PATH_MIN_POINTS}–${COMPUTER_USE_DRAG_PATH_MAX_POINTS} points) to drag through them in order in one call (a whole outline); a path of over two points must stay inside the window it starts in.`;
+
+/** Advertised only where the sidecar takes a path; the model never sees it on macOS. */
+const dragPathProperty = DRAG_PATHS
+	? {
+		path: {
+			type: "array",
+			minItems: COMPUTER_USE_DRAG_PATH_MIN_POINTS,
+			maxItems: COMPUTER_USE_DRAG_PATH_MAX_POINTS,
+			description: "{x, y} points, in order; replaces from and to.",
+		},
+	}
+	: {};
+
+const appTargetSchemaJson = {
+	type: "object",
+	properties: {
+		scope: { type: "string", const: "app" },
+		pid: {
+			type: "integer",
+			minimum: 1,
+			description: "pid from computer_apps or computer_resolve_app.",
+		},
+		target_id: {
+			type: "string",
+			minLength: 1,
+			description: "target_id from computer_apps or computer_resolve_app.",
+		},
+	},
+	required: ["scope", "pid", "target_id"],
+} as const;
+
+/** Advertised only where app targets exist; the model never sees them on Windows. */
+function appScopeOnly<Properties extends Record<string, unknown>>(
+	properties: Properties
+): Properties | Record<never, never> {
+	return APP_SCOPE ? properties : {};
+}
+
+const targetProperty = appScopeOnly({
+	target: {
+		description:
+			'Default: {"scope":"app","pid":…,"target_id":…} from computer_apps or computer_resolve_app. That drives one macOS app without taking screen control or moving the real cursor (a cursor overlay is still shown), and needs no computer_start_control. Omit (or {"scope":"screen"}) only to escalate to full-display remote control.',
+		oneOf: [
+			{
+				type: "object",
+				properties: { scope: { type: "string", const: "screen" } },
+				required: ["scope"],
+			},
+			appTargetSchemaJson,
+		],
+	},
+});
+
+const appTargetProperty = {
+	target: {
+		...appTargetSchemaJson,
+		description: "The app to act on.",
+	},
+} as const;
+
+const coordinateTokenProperty = appScopeOnly({
+	coordinate_token: {
+		type: "string",
+		minLength: 1,
+		description:

@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ms-vscode.js-debug/ThirdPartyNotices.txt",
+  "entry": "src/data/ThirdPartyNotices-8b75022f/index.source",
+  "syntax": "text",
+  "baselineSha256": "93342f98e130e9c79394c36000457e888f9ccf98993012e3db88163d33070e84",
+  "unitCount": 10,
+  "maxUnitBytes": 49136,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/data/ThirdPartyNotices-8b75022f/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

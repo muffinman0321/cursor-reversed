@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/typescript-language-features/dist/extension.js",
+  "entry": "src/extensions/extension-afd18115/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "3435a3ffbd4a76317f2e19b9b39e120a868e2df05583051657ba02a597c5c1ca",
+  "unitCount": 15,
+  "maxUnitBytes": 36861,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/extension-afd18115/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

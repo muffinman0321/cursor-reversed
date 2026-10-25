@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/jake/dist/main.js",
+  "entry": "src/extensions/main-d2bb3283/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "a417a9a2e2f00dc875b87e7b446218f75844d03eef98ea9fc59034fe65faa15e",
+  "unitCount": 1,
+  "maxUnitBytes": 7890,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/main-d2bb3283/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

@@ -1,0 +1,3 @@
+Qr(Wvr, {
+  default: () => Vvr
+});

@@ -1,0 +1,1 @@
+"../proto/dist/generated/aiserver/v1/tools_pb.js"

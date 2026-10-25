@@ -1,0 +1,1 @@
+require_cp936

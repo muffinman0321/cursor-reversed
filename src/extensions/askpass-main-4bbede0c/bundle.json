@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/git/dist/askpass-main.js",
+  "entry": "src/extensions/askpass-main-4bbede0c/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "aad398dec9c60727f7aee97a647d6ce144cf190fa1c2eca7b884dc6f3b2fba83",
+  "unitCount": 1,
+  "maxUnitBytes": 2805,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/askpass-main-4bbede0c/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

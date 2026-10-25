@@ -1,0 +1,13 @@
+import { Immediate } from '../util/Immediate.js';
+const { setImmediate, clearImmediate } = Immediate;
+export const immediateProvider = {
+    setImmediate(...args) {
+        const { delegate } = immediateProvider;
+        return (delegate?.setImmediate || setImmediate)(...args);
+    },
+    clearImmediate(handle) {
+        const { delegate } = immediateProvider;
+        return (delegate?.clearImmediate || clearImmediate)(handle);
+    },
+    delegate: undefined,
+};//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/rxjs/dist/esm/internal/scheduler/immediateProvider.js.map

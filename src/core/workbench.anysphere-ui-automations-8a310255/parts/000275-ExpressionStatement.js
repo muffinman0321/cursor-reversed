@@ -1,0 +1,3 @@
+Qr(Twr, {
+  default: () => NC
+});

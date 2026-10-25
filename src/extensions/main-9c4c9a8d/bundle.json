@@ -1,0 +1,15 @@
+{
+  "target": "resources/app/extensions/cursor-resolver/dist/browser/main.js",
+  "entry": "src/extensions/main-9c4c9a8d/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "29dcca3e8448ef4b063cf8e61bb23dc7accb1fbff17a4ced0c1ae8218ee1eac9",
+  "unitCount": 260,
+  "maxUnitBytes": 46414,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/main-9c4c9a8d/index/0000.json",
+    "src/extensions/main-9c4c9a8d/index/0001.json",
+    "src/extensions/main-9c4c9a8d/index/0002.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

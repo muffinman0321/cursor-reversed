@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/media-preview/media/videoPreview.js",
+  "entry": "src/extensions/videoPreview-fef40038/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "5cad6554687e87583734fc152781b5e568b344a1e33742d558fce4848a162966",
+  "unitCount": 1,
+  "maxUnitBytes": 1836,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/videoPreview-fef40038/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

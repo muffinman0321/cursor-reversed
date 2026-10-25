@@ -1,0 +1,1 @@
+"../../node_modules/.pnpm/@ai-sdk+openai@1.3.23_patch_01d5943f66852ace4ec871d51dc139c5/node_modules/@ai-sdk/openai/dist/index.mjs"

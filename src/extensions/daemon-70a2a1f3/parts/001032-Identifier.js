@@ -1,0 +1,1 @@
+require_llhttp_simd_wasm

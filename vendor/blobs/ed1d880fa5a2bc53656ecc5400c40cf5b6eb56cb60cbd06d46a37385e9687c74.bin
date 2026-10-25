@@ -1,0 +1,16 @@
+/*
+ * Copyright The OpenTelemetry Authors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+export function getStringFromEnv(_) {
+    return undefined;
+}
+export function getBooleanFromEnv(_) {
+    return undefined;
+}
+export function getNumberFromEnv(_) {
+    return undefined;
+}
+export function getStringListFromEnv(_) {
+    return undefined;
+}//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@opentelemetry/core/build/esm/platform/browser/environment.js.map

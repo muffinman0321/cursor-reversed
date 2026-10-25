@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/cursor-computer-use/dist/backends/windows/fixtures/fake-sidecar.cjs",
+  "entry": "src/extensions/fake-sidecar-3c27c072/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "9d17ea30cc7df2a499c043c5968241d474264cfc3e63e20aa85bbf63e77fb09f",
+  "unitCount": 1,
+  "maxUnitBytes": 4935,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/fake-sidecar-3c27c072/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

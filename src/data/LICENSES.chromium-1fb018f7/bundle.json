@@ -1,0 +1,17 @@
+{
+  "target": "LICENSES.chromium.html",
+  "entry": "src/data/LICENSES.chromium-1fb018f7/index.source",
+  "syntax": "text",
+  "baselineSha256": "5d545ce8065079f38a82472ab93bd62fcdf73cd319f0771ef51c45c7e243f1d4",
+  "unitCount": 439,
+  "maxUnitBytes": 49152,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/data/LICENSES.chromium-1fb018f7/index/0000.json",
+    "src/data/LICENSES.chromium-1fb018f7/index/0001.json",
+    "src/data/LICENSES.chromium-1fb018f7/index/0002.json",
+    "src/data/LICENSES.chromium-1fb018f7/index/0003.json",
+    "src/data/LICENSES.chromium-1fb018f7/index/0004.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

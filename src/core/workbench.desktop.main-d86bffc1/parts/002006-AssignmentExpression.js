@@ -1,0 +1,1 @@
+kor = re([gae(0, Qs), gae(1, ju), gae(2, Jy), gae(3, wt), gae(4, Yh), gae(5, yp), gae(6, ei), gae(7, ql), gae(8, Zq), gae(9, zr), gae(10, Mi), gae(11, c9n), gae(12, mTt)], kor), un(Zit, kor, 1)

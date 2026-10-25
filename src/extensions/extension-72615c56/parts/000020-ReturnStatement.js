@@ -1,0 +1,1 @@
+return Object.assign(t, e), Object.assign(t, n), Object.assign(t, r), Object.assign(t, s), Object.assign(t, i), t;

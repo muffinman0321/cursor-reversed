@@ -1,0 +1,18 @@
+/**
+ * @param { Promise } promise
+ * @param { Object= } errorExt - Additional Information you can pass to the err object
+ * @return { Promise }
+ */
+function to(promise, errorExt) {
+    return promise
+        .then(function (data) { return [null, data]; })
+        .catch(function (err) {
+        if (errorExt) {
+            Object.assign(err, errorExt);
+        }
+        return [err, undefined];
+    });
+}
+
+export { to };
+export default to;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/await-to-js/dist/await-to-js.es5.js.map

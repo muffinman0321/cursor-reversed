@@ -1,0 +1,1 @@
+class /* @cursor-reversed:include "002479-ClassBody.js" */

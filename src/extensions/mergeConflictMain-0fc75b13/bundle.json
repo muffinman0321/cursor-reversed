@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/merge-conflict/dist/mergeConflictMain.js",
+  "entry": "src/extensions/mergeConflictMain-0fc75b13/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "98d0f88dfc6ad4be8cc49881f9152b759078ce6b1fac9fa2868ca8dea72f0572",
+  "unitCount": 1,
+  "maxUnitBytes": 27648,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/mergeConflictMain-0fc75b13/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

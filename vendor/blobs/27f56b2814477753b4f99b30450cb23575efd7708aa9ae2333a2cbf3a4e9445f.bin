@@ -1,0 +1,7 @@
+import { GLOBAL_OBJ } from '@sentry/core';
+
+const WINDOW = GLOBAL_OBJ
+
+;
+
+export { WINDOW };//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry-internal/browser-utils/build/esm/types.js.map

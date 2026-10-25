@@ -1,0 +1,13 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+import { SDK_VERSION } from "../constants.js";
+import { createTracingClient } from "@azure/core-tracing";
+/**
+ * Creates a span using the global tracer.
+ * @internal
+ */
+export const tracingClient = createTracingClient({
+    namespace: "Microsoft.AAD",
+    packageName: "@azure/identity",
+    packageVersion: SDK_VERSION,
+});//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@azure/identity/dist/esm/util/tracing.js.map

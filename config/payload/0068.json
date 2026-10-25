@@ -1,0 +1,1352 @@
+[
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/retryStrategies/throttlingRetryStrategy.js",
+    "kind": "blob",
+    "chunks": [
+      "6a400bc848914b8f7da8259a5750b83051349c17c5015183b051a3c1662ea7df"
+    ],
+    "sha256": "6a400bc848914b8f7da8259a5750b83051349c17c5015183b051a3c1662ea7df",
+    "bytes": 3214
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/arrayBuffer.js",
+    "kind": "blob",
+    "chunks": [
+      "204b28d808463e976ef1eb4e89dbaf10fe2a77cd153497ec8ce1975dfb727cf6"
+    ],
+    "sha256": "204b28d808463e976ef1eb4e89dbaf10fe2a77cd153497ec8ce1975dfb727cf6",
+    "bytes": 864
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/bytesEncoding.common.js",
+    "kind": "blob",
+    "chunks": [
+      "d20aa45879b28ce724a2413d8e6430277bccb5751a2d93c18060de88ae2f802a"
+    ],
+    "sha256": "d20aa45879b28ce724a2413d8e6430277bccb5751a2d93c18060de88ae2f802a",
+    "bytes": 3586
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/bytesEncoding.js",
+    "kind": "blob",
+    "chunks": [
+      "593bdf3d365f15c9ffae8ad33cd336e31d6ca78d6643696a64a00af53fdc7528"
+    ],
+    "sha256": "593bdf3d365f15c9ffae8ad33cd336e31d6ca78d6643696a64a00af53fdc7528",
+    "bytes": 877
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/checkEnvironment.js",
+    "kind": "blob",
+    "chunks": [
+      "20aab27dc99d54afd72be24f61994980d1959b77478b1b8e409653a99dcc03d7"
+    ],
+    "sha256": "20aab27dc99d54afd72be24f61994980d1959b77478b1b8e409653a99dcc03d7",
+    "bytes": 2051
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/concat.js",
+    "kind": "blob",
+    "chunks": [
+      "cfacfbf61a9fa1b516c0b553820e38e4e6b7857edff1875df74a4e7656a1a292"
+    ],
+    "sha256": "cfacfbf61a9fa1b516c0b553820e38e4e6b7857edff1875df74a4e7656a1a292",
+    "bytes": 2149
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/delay.js",
+    "kind": "blob",
+    "chunks": [
+      "44264f9b6a042f9b69b6cbbea0745e5c8a5c7eaa05b4196afab89d833762950e"
+    ],
+    "sha256": "44264f9b6a042f9b69b6cbbea0745e5c8a5c7eaa05b4196afab89d833762950e",
+    "bytes": 1161
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/error.js",
+    "kind": "blob",
+    "chunks": [
+      "5f72fcd5627c417410f4ee66bcacc3760a66d79b89f95976e6a3cb71e69bcb35"
+    ],
+    "sha256": "5f72fcd5627c417410f4ee66bcacc3760a66d79b89f95976e6a3cb71e69bcb35",
+    "bytes": 618
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/helpers.js",
+    "kind": "blob",
+    "chunks": [
+      "7678d1675569df952a5c3bbc764752309eedcc0bf3ca4fb81f2c2199ce1143ee"
+    ],
+    "sha256": "7678d1675569df952a5c3bbc764752309eedcc0bf3ca4fb81f2c2199ce1143ee",
+    "bytes": 2298
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/inspect.common.js",
+    "kind": "blob",
+    "chunks": [
+      "4f67b09e9de334d59b4275fead6c0bcb3e1eb259e606bbf7a9817dee978b3e0c"
+    ],
+    "sha256": "4f67b09e9de334d59b4275fead6c0bcb3e1eb259e606bbf7a9817dee978b3e0c",
+    "bytes": 273
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/inspect.js",
+    "kind": "blob",
+    "chunks": [
+      "a75ff933283d6ec650aca6e9d6ee20a055c1cd6877356c757e4de1dd9e4a8a0d"
+    ],
+    "sha256": "a75ff933283d6ec650aca6e9d6ee20a055c1cd6877356c757e4de1dd9e4a8a0d",
+    "bytes": 309
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/internal.js",
+    "kind": "blob",
+    "chunks": [
+      "3409a9b2eba73185688ac40adec03c0c09ceb817ba32e19801d40b0f83ac3a2f"
+    ],
+    "sha256": "3409a9b2eba73185688ac40adec03c0c09ceb817ba32e19801d40b0f83ac3a2f",
+    "bytes": 776
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/object.js",
+    "kind": "blob",
+    "chunks": [
+      "28703c17587cbdf8be811c3a06b94ab3414f39e377b1390077979f00468e7a03"
+    ],
+    "sha256": "28703c17587cbdf8be811c3a06b94ab3414f39e377b1390077979f00468e7a03",
+    "bytes": 599
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/random.js",
+    "kind": "blob",
+    "chunks": [
+      "7877123c5b101fe8187b84030f361ce730e2be1a6e8440c9de3fa175832fbe4e"
+    ],
+    "sha256": "7877123c5b101fe8187b84030f361ce730e2be1a6e8440c9de3fa175832fbe4e",
+    "bytes": 1048
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/sanitizer.js",
+    "kind": "blob",
+    "chunks": [
+      "b5a295a30a6af0e4a03219e8047fc126caef94793aa9432b1cfd3ee2f289232c"
+    ],
+    "sha256": "b5a295a30a6af0e4a03219e8047fc126caef94793aa9432b1cfd3ee2f289232c",
+    "bytes": 5187
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/sha256.common.js",
+    "kind": "blob",
+    "chunks": [
+      "448de5940b318938bc91e30334ab6f6a5c3fb93e1af771ec1a95ed730cd212c0"
+    ],
+    "sha256": "448de5940b318938bc91e30334ab6f6a5c3fb93e1af771ec1a95ed730cd212c0",
+    "bytes": 2021
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/sha256.js",
+    "kind": "blob",
+    "chunks": [
+      "5b602f929339f704849be6b54f03d9804b4c4a5cc7d6449afb7f1e57535eef2d"
+    ],
+    "sha256": "5b602f929339f704849be6b54f03d9804b4c4a5cc7d6449afb7f1e57535eef2d",
+    "bytes": 1070
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/typeGuards.js",
+    "kind": "blob",
+    "chunks": [
+      "8b230ab3de22b732542c420b597c2cd7f8504b28ff1a22875bc4427ee4a01358"
+    ],
+    "sha256": "8b230ab3de22b732542c420b597c2cd7f8504b28ff1a22875bc4427ee4a01358",
+    "bytes": 943
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/userAgent.js",
+    "kind": "blob",
+    "chunks": [
+      "4fefa0b09cee254e9bc10b12f5fb365f91564ddb6a317d10f2d0df515fdb130e"
+    ],
+    "sha256": "4fefa0b09cee254e9bc10b12f5fb365f91564ddb6a317d10f2d0df515fdb130e",
+    "bytes": 1065
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/userAgentPlatform.js",
+    "kind": "blob",
+    "chunks": [
+      "ae03763be62a35abf2b63f2481ce6ed3985c4fdbb7619c15e2042268ceaa712e"
+    ],
+    "sha256": "ae03763be62a35abf2b63f2481ce6ed3985c4fdbb7619c15e2042268ceaa712e",
+    "bytes": 933
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/uuidUtils.common.js",
+    "kind": "blob",
+    "chunks": [
+      "847863142fb309a908469bd3c29740f3a438d1e0369ddf18c83eb9ee13c99f5f"
+    ],
+    "sha256": "847863142fb309a908469bd3c29740f3a438d1e0369ddf18c83eb9ee13c99f5f",
+    "bytes": 1281
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/esm/util/uuidUtils.js",
+    "kind": "blob",
+    "chunks": [
+      "9e55a20244f00ebc8a9e7310231170b79e3d49feff24917b9a6aba22d21a2a58"
+    ],
+    "sha256": "9e55a20244f00ebc8a9e7310231170b79e3d49feff24917b9a6aba22d21a2a58",
+    "bytes": 384
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/constants.js",
+    "kind": "blob",
+    "chunks": [
+      "6cf556b2a7736212af74a90c7dadd9646851db2ae7698c4d4afaeb922be9f7bb"
+    ],
+    "sha256": "6cf556b2a7736212af74a90c7dadd9646851db2ae7698c4d4afaeb922be9f7bb",
+    "bytes": 321
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/createPipelineFromOptions.js",
+    "kind": "blob",
+    "chunks": [
+      "fde1998bed400a2d8fe8fa5c33e9d0fce453985d0af1710df762b4c838d03fa5"
+    ],
+    "sha256": "fde1998bed400a2d8fe8fa5c33e9d0fce453985d0af1710df762b4c838d03fa5",
+    "bytes": 2494
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/defaultHttpClient.js",
+    "kind": "blob",
+    "chunks": [
+      "29b5302f09294759fc9b679df01e3b85fd3d1f8b080e7b409f49c4c1bbbe968d"
+    ],
+    "sha256": "29b5302f09294759fc9b679df01e3b85fd3d1f8b080e7b409f49c4c1bbbe968d",
+    "bytes": 456
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/fetchHttpClient.js",
+    "kind": "blob",
+    "chunks": [
+      "4decf9c5a91d0234a1ec077912962ef3ba4383e4b0fc2cd955f71587b4275803"
+    ],
+    "sha256": "4decf9c5a91d0234a1ec077912962ef3ba4383e4b0fc2cd955f71587b4275803",
+    "bytes": 10070
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/httpHeaders.js",
+    "kind": "blob",
+    "chunks": [
+      "124070a76eca3370d3952b19ca06ce75441decdb736e48f8b1afccf080263297"
+    ],
+    "sha256": "124070a76eca3370d3952b19ca06ce75441decdb736e48f8b1afccf080263297",
+    "bytes": 2985
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/index.js",
+    "kind": "blob",
+    "chunks": [
+      "6c1ef6875af22be18afabdbe1a0e70d27cc9479bc8e262a306069ce54934a0f0"
+    ],
+    "sha256": "6c1ef6875af22be18afabdbe1a0e70d27cc9479bc8e262a306069ce54934a0f0",
+    "bytes": 979
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/interfaces.js",
+    "kind": "blob",
+    "chunks": [
+      "7766b546d9aa04e4a80b0c8c614eeb80c02e8a9450d98692685fc661b885de82"
+    ],
+    "sha256": "7766b546d9aa04e4a80b0c8c614eeb80c02e8a9450d98692685fc661b885de82",
+    "bytes": 252
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/log.js",
+    "kind": "blob",
+    "chunks": [
+      "f443727e4f359310087011d7c407ff3d5564d8ebb291cb815d93605cd4720ece"
+    ],
+    "sha256": "f443727e4f359310087011d7c407ff3d5564d8ebb291cb815d93605cd4720ece",
+    "bytes": 352
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/nodeHttpClient.js",
+    "kind": "blob",
+    "chunks": [
+      "3d6546c9662148c2c9c8c04e2ca57762ef7e23cc9dd655675cfb4aa5ba548746"
+    ],
+    "sha256": "3d6546c9662148c2c9c8c04e2ca57762ef7e23cc9dd655675cfb4aa5ba548746",
+    "bytes": 13256
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/package.json",
+    "kind": "blob",
+    "chunks": [
+      "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+    ],
+    "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+    "bytes": 23
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/pipeline.js",
+    "kind": "blob",
+    "chunks": [
+      "500da7c7cdf2139007a63d7ef4b501fee56ae61ea392ae19a740f5838e226e2a"
+    ],
+    "sha256": "500da7c7cdf2139007a63d7ef4b501fee56ae61ea392ae19a740f5838e226e2a",
+    "bytes": 10543
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/pipelineRequest.js",
+    "kind": "blob",
+    "chunks": [
+      "a7a89c63b631d845ba7e1bb5fb1b0daff13a89adade2ce20e6ca853468a53340"
+    ],
+    "sha256": "a7a89c63b631d845ba7e1bb5fb1b0daff13a89adade2ce20e6ca853468a53340",
+    "bytes": 2139
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/restError.js",
+    "kind": "blob",
+    "chunks": [
+      "f88e7823df58a39a4cffca761cfd86961fa8543cc3fb9aa13572cb01ca5a1592"
+    ],
+    "sha256": "f88e7823df58a39a4cffca761cfd86961fa8543cc3fb9aa13572cb01ca5a1592",
+    "bytes": 3356
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/xhrHttpClient.js",
+    "kind": "blob",
+    "chunks": [
+      "6b43dc76896f39ea313077407b6e99221143891051d9caec32b5c479d807e6ec"
+    ],
+    "sha256": "6b43dc76896f39ea313077407b6e99221143891051d9caec32b5c479d807e6ec",
+    "bytes": 7034
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/abort-controller/AbortError.js",
+    "kind": "blob",
+    "chunks": [
+      "43d766bbd7c91d5b147b7682c5d46579551b066dcc3698ad742ab9c49c691e40"
+    ],
+    "sha256": "43d766bbd7c91d5b147b7682c5d46579551b066dcc3698ad742ab9c49c691e40",
+    "bytes": 1158
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/auth/credentials.js",
+    "kind": "blob",
+    "chunks": [
+      "02eeea4e77217839155c3c9755abc040631383ea431fcca4a98a62078ea9334b"
+    ],
+    "sha256": "02eeea4e77217839155c3c9755abc040631383ea431fcca4a98a62078ea9334b",
+    "bytes": 946
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/auth/oauth2Flows.js",
+    "kind": "blob",
+    "chunks": [
+      "9fd34aa0a9591c5b5849f45f809ca00f8d17afc14c3ba7444a801f8bca7f542b"
+    ],
+    "sha256": "9fd34aa0a9591c5b5849f45f809ca00f8d17afc14c3ba7444a801f8bca7f542b",
+    "bytes": 258
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/auth/schemes.js",
+    "kind": "blob",
+    "chunks": [
+      "80fe5b0f860c74fa3a29c0bd4429d3f63082c62c1ec3e51804853871f341eee8"
+    ],
+    "sha256": "80fe5b0f860c74fa3a29c0bd4429d3f63082c62c1ec3e51804853871f341eee8",
+    "bytes": 254
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/client/apiVersionPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "08ea6d09a4831b89866223e20a928f4a6f5bb76dca51dd3090d81a4b86780476"
+    ],
+    "sha256": "08ea6d09a4831b89866223e20a928f4a6f5bb76dca51dd3090d81a4b86780476",
+    "bytes": 1126
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/client/clientHelpers.js",
+    "kind": "blob",
+    "chunks": [
+      "f92b6bd98789533681019917ab71c9bb24123239d500065bd3ac5919ef7c9dbd"
+    ],
+    "sha256": "f92b6bd98789533681019917ab71c9bb24123239d500065bd3ac5919ef7c9dbd",
+    "bytes": 2214
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/client/common.js",
+    "kind": "blob",
+    "chunks": [
+      "e83a71d623ed73f49b4deb75b80b80272a71b7547e6b82323eed7d7d23027f8c"
+    ],
+    "sha256": "e83a71d623ed73f49b4deb75b80b80272a71b7547e6b82323eed7d7d23027f8c",
+    "bytes": 255
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/client/getClient.js",
+    "kind": "blob",
+    "chunks": [
+      "484419f46790060926885cb8b3656452afb7f38f4a4ca3191535136c430561d8"
+    ],
+    "sha256": "484419f46790060926885cb8b3656452afb7f38f4a4ca3191535136c430561d8",
+    "bytes": 4593
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/client/multipart.js",
+    "kind": "blob",
+    "chunks": [
+      "213992ee6533a9c61485abe50ebeda5c6eccf26ccd7b35a11874d65ae79f9968"
+    ],
+    "sha256": "213992ee6533a9c61485abe50ebeda5c6eccf26ccd7b35a11874d65ae79f9968",
+    "bytes": 4591
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/client/operationOptionHelpers.js",
+    "kind": "blob",
+    "chunks": [
+      "db07b935878131b00ecd2e16aebded6ec74ec34b4e9ba400cbe39d0ff2f42423"
+    ],
+    "sha256": "db07b935878131b00ecd2e16aebded6ec74ec34b4e9ba400cbe39d0ff2f42423",
+    "bytes": 1056
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/client/restError.js",
+    "kind": "blob",
+    "chunks": [
+      "09686ba9c20a9ff9e54aafae3416ea5ef32c8efa8bd493c8df39eac5fa56565d"
+    ],
+    "sha256": "09686ba9c20a9ff9e54aafae3416ea5ef32c8efa8bd493c8df39eac5fa56565d",
+    "bytes": 1285
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/client/sendRequest.js",
+    "kind": "blob",
+    "chunks": [
+      "00f3039a739bb01e9aae3290fe8c6a8aa96cd5e31f29403147d66501059a988c"
+    ],
+    "sha256": "00f3039a739bb01e9aae3290fe8c6a8aa96cd5e31f29403147d66501059a988c",
+    "bytes": 6992
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/client/urlHelpers.js",
+    "kind": "blob",
+    "chunks": [
+      "679699af472e9a592c370211cc8920e41ec3b0dc99f4cf5e4f0071b98e1fefc7"
+    ],
+    "sha256": "679699af472e9a592c370211cc8920e41ec3b0dc99f4cf5e4f0071b98e1fefc7",
+    "bytes": 10822
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/logger/debug.js",
+    "kind": "blob",
+    "chunks": [
+      "7d475dd86289e68e1619516430f6e0812757d7335a7fcc333c361ad70cb3e809"
+    ],
+    "sha256": "7d475dd86289e68e1619516430f6e0812757d7335a7fcc333c361ad70cb3e809",
+    "bytes": 6411
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/logger/internal.js",
+    "kind": "blob",
+    "chunks": [
+      "c161d0aa68c9788ef8f032cea29a480d5cb96aec10c782514c2c4dd1024a4fa8"
+    ],
+    "sha256": "c161d0aa68c9788ef8f032cea29a480d5cb96aec10c782514c2c4dd1024a4fa8",
+    "bytes": 298
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/logger/log.common.js",
+    "kind": "blob",
+    "chunks": [
+      "15f616656fc19505c04423bb96784638c34c61af7f5fb0434345087a1d40a255"
+    ],
+    "sha256": "15f616656fc19505c04423bb96784638c34c61af7f5fb0434345087a1d40a255",
+    "bytes": 789
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/logger/log.js",
+    "kind": "blob",
+    "chunks": [
+      "05229e6ff29d51a93047de217ad01f111f1352945a4abf335308c4eb9b43c483"
+    ],
+    "sha256": "05229e6ff29d51a93047de217ad01f111f1352945a4abf335308c4eb9b43c483",
+    "bytes": 280
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/logger/logger.js",
+    "kind": "blob",
+    "chunks": [
+      "d2cf176b4fe27548516461d1e02a4b166df02129c46ad8ddba78167ba1907c6d"
+    ],
+    "sha256": "d2cf176b4fe27548516461d1e02a4b166df02129c46ad8ddba78167ba1907c6d",
+    "bytes": 4445
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/agentPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "647b27dfa9efbd9e1d3455dc448132bc32771baf46f271e7f12bc563b9b52a46"
+    ],
+    "sha256": "647b27dfa9efbd9e1d3455dc448132bc32771baf46f271e7f12bc563b9b52a46",
+    "bytes": 734
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/decompressResponsePolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "5875b2c081b904c2d9a810f8747dc6d521ed4044048b315f4110f90d3ef662ca"
+    ],
+    "sha256": "5875b2c081b904c2d9a810f8747dc6d521ed4044048b315f4110f90d3ef662ca",
+    "bytes": 946
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/defaultRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "a9e47c9621dfe20fa6e00c76d1976e3e9f13ad8ce4254ec7c7cb35efea20acca"
+    ],
+    "sha256": "a9e47c9621dfe20fa6e00c76d1976e3e9f13ad8ce4254ec7c7cb35efea20acca",
+    "bytes": 1291
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/exponentialRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "9d55fa01f7191ca424435c9038679e751a7b6b6859bfc8ddc5a23576ccf3599d"
+    ],
+    "sha256": "9d55fa01f7191ca424435c9038679e751a7b6b6859bfc8ddc5a23576ccf3599d",
+    "bytes": 1040
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/formDataPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "413bc7ff6392ed80dc42ab1ce64d72f455621a0e415fcb7e22dcd2c432283025"
+    ],
+    "sha256": "413bc7ff6392ed80dc42ab1ce64d72f455621a0e415fcb7e22dcd2c432283025",
+    "bytes": 4080
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/internal.js",
+    "kind": "blob",
+    "chunks": [
+      "795d9f441b20d7800cc064e0fb44328b5e805a6392cfe14e03d62ee0b1d986b5"
+    ],
+    "sha256": "795d9f441b20d7800cc064e0fb44328b5e805a6392cfe14e03d62ee0b1d986b5",
+    "bytes": 1357
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/logPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "90a7ff9ad3f5a4b3c6b0cc3c49172022da4c2c72ec902139a0f739da88b03441"
+    ],
+    "sha256": "90a7ff9ad3f5a4b3c6b0cc3c49172022da4c2c72ec902139a0f739da88b03441",
+    "bytes": 1330
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/multipartPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "41adc4ce1693fb2ad446ff1fb7e248fd84e25668224b933fa9a01c1fcfe87a0a"
+    ],
+    "sha256": "41adc4ce1693fb2ad446ff1fb7e248fd84e25668224b933fa9a01c1fcfe87a0a",
+    "bytes": 4269
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/proxyPolicy.common.js",
+    "kind": "blob",
+    "chunks": [
+      "b79c4ef4a41028bb14d5dbbe43dda7df3b9572982091e03ec16c13b34bbd4c92"
+    ],
+    "sha256": "b79c4ef4a41028bb14d5dbbe43dda7df3b9572982091e03ec16c13b34bbd4c92",
+    "bytes": 906
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/proxyPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "6f3f84e29eeffb953625d2ff0af070fe687d27bf004e7b743936bbc36f2591cd"
+    ],
+    "sha256": "6f3f84e29eeffb953625d2ff0af070fe687d27bf004e7b743936bbc36f2591cd",
+    "bytes": 292
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/redirectPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "5e8bd158f7b36b06941e5f1c7030cb75bba0c01ee893f5b60086dd1ef02e0810"
+    ],
+    "sha256": "5e8bd158f7b36b06941e5f1c7030cb75bba0c01ee893f5b60086dd1ef02e0810",
+    "bytes": 2663
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/retryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "a5412ba1aaae6b7c20403d66f3256bfc3d045df500048f51e3c375df27710877"
+    ],
+    "sha256": "a5412ba1aaae6b7c20403d66f3256bfc3d045df500048f51e3c375df27710877",
+    "bytes": 5457
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/systemErrorRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "e8839233b5b62976caca75c44206ca0ae024c2d22e942da19ca59e6ecc3476c9"
+    ],
+    "sha256": "e8839233b5b62976caca75c44206ca0ae024c2d22e942da19ca59e6ecc3476c9",
+    "bytes": 1225
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/throttlingRetryPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "73d82da4b82024a0ce0f708ab2acc7cf70392eb9fc09994c082c51ea03a8c1e1"
+    ],
+    "sha256": "73d82da4b82024a0ce0f708ab2acc7cf70392eb9fc09994c082c51ea03a8c1e1",
+    "bytes": 1323
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/tlsPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "4ab47d98bd24a39db3fa503aaedceaef800f26fc4666eedf0c1f0467df1c5d9c"
+    ],
+    "sha256": "4ab47d98bd24a39db3fa503aaedceaef800f26fc4666eedf0c1f0467df1c5d9c",
+    "bytes": 803
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/userAgentPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "bb9203bf94628bdafba20119e80ef29cca012bd064e0bfaa121f18ce59fe3200"
+    ],
+    "sha256": "bb9203bf94628bdafba20119e80ef29cca012bd064e0bfaa121f18ce59fe3200",
+    "bytes": 1093
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/auth/apiKeyAuthenticationPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "4ad7fa8723fc200995f75eea675ffc8859a65835a38eabbb7ffb65c47297eb1d"
+    ],
+    "sha256": "4ad7fa8723fc200995f75eea675ffc8859a65835a38eabbb7ffb65c47297eb1d",
+    "bytes": 1426
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/auth/basicAuthenticationPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "07e4a9bbd7c6ea70e75de995f72be67bb69d1362f59e6e5b8967757ac674f514"
+    ],
+    "sha256": "07e4a9bbd7c6ea70e75de995f72be67bb69d1362f59e6e5b8967757ac674f514",
+    "bytes": 1550
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/auth/bearerAuthenticationPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "cfb9740a49f86aa8ab9e8a2a25020dfb8212e715ece94d8a9bb0d742fe37fa3a"
+    ],
+    "sha256": "cfb9740a49f86aa8ab9e8a2a25020dfb8212e715ece94d8a9bb0d742fe37fa3a",
+    "bytes": 1426
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/auth/checkInsecureConnection.js",
+    "kind": "blob",
+    "chunks": [
+      "11b10077365a0b389f8e243e54badec1e9a749baa50242a9bf080e8374b4ce92"
+    ],
+    "sha256": "11b10077365a0b389f8e243e54badec1e9a749baa50242a9bf080e8374b4ce92",
+    "bytes": 2161
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/policies/auth/oauth2AuthenticationPolicy.js",
+    "kind": "blob",
+    "chunks": [
+      "277e3e546ccea15adc156b4bcabf29f2650403f9e5e167ffc3beb9fba9d61bc4"
+    ],
+    "sha256": "277e3e546ccea15adc156b4bcabf29f2650403f9e5e167ffc3beb9fba9d61bc4",
+    "bytes": 1418
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/retryStrategies/exponentialRetryStrategy.js",
+    "kind": "blob",
+    "chunks": [
+      "649f701683b907703e9043dd55cb2be054142dc54c8c0e437465d234d94ed2dd"
+    ],
+    "sha256": "649f701683b907703e9043dd55cb2be054142dc54c8c0e437465d234d94ed2dd",
+    "bytes": 2885
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/retryStrategies/retryStrategy.js",
+    "kind": "blob",
+    "chunks": [
+      "836b78b88e2d62c12cadfcd5803cfeec39dff485a91dc05854eef822e4426f78"
+    ],
+    "sha256": "836b78b88e2d62c12cadfcd5803cfeec39dff485a91dc05854eef822e4426f78",
+    "bytes": 271
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/retryStrategies/throttlingRetryStrategy.js",
+    "kind": "blob",
+    "chunks": [
+      "34f4cdde5022675fb171a250309e8c3b73b3c371a3154a04372e73127f39c6d6"
+    ],
+    "sha256": "34f4cdde5022675fb171a250309e8c3b73b3c371a3154a04372e73127f39c6d6",
+    "bytes": 3223
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/arrayBuffer.js",
+    "kind": "blob",
+    "chunks": [
+      "43d35160b07e2c9bcde0e1b9a80ba0e55645907dac45e87f5374df3b0e8cc687"
+    ],
+    "sha256": "43d35160b07e2c9bcde0e1b9a80ba0e55645907dac45e87f5374df3b0e8cc687",
+    "bytes": 873
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/bytesEncoding.common.js",
+    "kind": "blob",
+    "chunks": [
+      "42761408c421db140c0c39bc3f86baa267fcde9a7de19b5de11f1088deb64bb0"
+    ],
+    "sha256": "42761408c421db140c0c39bc3f86baa267fcde9a7de19b5de11f1088deb64bb0",
+    "bytes": 3595
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/bytesEncoding.js",
+    "kind": "blob",
+    "chunks": [
+      "dc91ac8920b63ff3bfa4f240e78490a6b020358fdc1442cd2c71e8421e36af32"
+    ],
+    "sha256": "dc91ac8920b63ff3bfa4f240e78490a6b020358fdc1442cd2c71e8421e36af32",
+    "bytes": 292
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/checkEnvironment.js",
+    "kind": "blob",
+    "chunks": [
+      "027f49ddd53a9c09b66e57fe06e26fa551a5b53ddcc5d1df77d9274188ddc116"
+    ],
+    "sha256": "027f49ddd53a9c09b66e57fe06e26fa551a5b53ddcc5d1df77d9274188ddc116",
+    "bytes": 2060
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/concat.js",
+    "kind": "blob",
+    "chunks": [
+      "40bc7d8a25621f2352443f65b62f573f9532163aab0a0706d2856180d2faeb83"
+    ],
+    "sha256": "40bc7d8a25621f2352443f65b62f573f9532163aab0a0706d2856180d2faeb83",
+    "bytes": 2313
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/delay.js",
+    "kind": "blob",
+    "chunks": [
+      "9c13e84a1e7f49926bb85291d3b0738e9a675ade3a1952718d676da7700d9bce"
+    ],
+    "sha256": "9c13e84a1e7f49926bb85291d3b0738e9a675ade3a1952718d676da7700d9bce",
+    "bytes": 1170
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/error.js",
+    "kind": "blob",
+    "chunks": [
+      "b064a98e643336b2719c19afa839ff36b0c2ca587755126ddcff8fcc035d20a8"
+    ],
+    "sha256": "b064a98e643336b2719c19afa839ff36b0c2ca587755126ddcff8fcc035d20a8",
+    "bytes": 627
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/helpers.js",
+    "kind": "blob",
+    "chunks": [
+      "932dffed92767c66bd2994ead6088f223ce20760eb2ead78aded1b21d2a35721"
+    ],
+    "sha256": "932dffed92767c66bd2994ead6088f223ce20760eb2ead78aded1b21d2a35721",
+    "bytes": 2307
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/inspect.common.js",
+    "kind": "blob",
+    "chunks": [
+      "9c86aaaf5da857fcb4030ebc6cc4cdf2477544591e8217276f253b1d1674081c"
+    ],
+    "sha256": "9c86aaaf5da857fcb4030ebc6cc4cdf2477544591e8217276f253b1d1674081c",
+    "bytes": 282
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/inspect.js",
+    "kind": "blob",
+    "chunks": [
+      "a887f4884e3e587ad906f328c4a9612ac5ffce5e6bf38d605c5807955bf86663"
+    ],
+    "sha256": "a887f4884e3e587ad906f328c4a9612ac5ffce5e6bf38d605c5807955bf86663",
+    "bytes": 280
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/internal.js",
+    "kind": "blob",
+    "chunks": [
+      "90c7d67d5ec552526814dc1188e080dac116ff81da0d39d231db59a93a887ba4"
+    ],
+    "sha256": "90c7d67d5ec552526814dc1188e080dac116ff81da0d39d231db59a93a887ba4",
+    "bytes": 785
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/object.js",
+    "kind": "blob",
+    "chunks": [
+      "4a46cf586bb9e4182a3fa02a2b77283ba1fd2cb2eec416d70d2a0687411d0378"
+    ],
+    "sha256": "4a46cf586bb9e4182a3fa02a2b77283ba1fd2cb2eec416d70d2a0687411d0378",
+    "bytes": 608
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/random.js",
+    "kind": "blob",
+    "chunks": [
+      "81712719432b6fe5aeee872bd8d6376d3f2b09c1d0e939350bf5175e85751522"
+    ],
+    "sha256": "81712719432b6fe5aeee872bd8d6376d3f2b09c1d0e939350bf5175e85751522",
+    "bytes": 1057
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/sanitizer.js",
+    "kind": "blob",
+    "chunks": [
+      "f2131ebeee88a075e8376e001a253a153e9ee4a54f0421069f57f022bf527437"
+    ],
+    "sha256": "f2131ebeee88a075e8376e001a253a153e9ee4a54f0421069f57f022bf527437",
+    "bytes": 5196
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/sha256.common.js",
+    "kind": "blob",
+    "chunks": [
+      "a97dc5e71360511087aff72b069251af05ac973750c2f1741f1f240a6dd8e373"
+    ],
+    "sha256": "a97dc5e71360511087aff72b069251af05ac973750c2f1741f1f240a6dd8e373",
+    "bytes": 2030
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/sha256.js",
+    "kind": "blob",
+    "chunks": [
+      "b46386eb924a804751351deaf33ea92dd2eddb09d86982a0c28cf7895c7c16b7"
+    ],
+    "sha256": "b46386eb924a804751351deaf33ea92dd2eddb09d86982a0c28cf7895c7c16b7",
+    "bytes": 278
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/typeGuards.js",
+    "kind": "blob",
+    "chunks": [
+      "3592b844b53727aa49abde82d9e99353597473dbfc825f8dd3e52b9c34753d8f"
+    ],
+    "sha256": "3592b844b53727aa49abde82d9e99353597473dbfc825f8dd3e52b9c34753d8f",
+    "bytes": 952
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/userAgent.js",
+    "kind": "blob",
+    "chunks": [
+      "4a576ed3638bbe56a0d2953db6588871033e4f6833de081a37f38eee28206d2a"
+    ],
+    "sha256": "4a576ed3638bbe56a0d2953db6588871033e4f6833de081a37f38eee28206d2a",
+    "bytes": 1074
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/userAgentPlatform.js",
+    "kind": "blob",
+    "chunks": [
+      "b9a01e3e294a4b1f2bdb9e2b319bf87714d4752abd449541ef9760ccb3db23b6"
+    ],
+    "sha256": "b9a01e3e294a4b1f2bdb9e2b319bf87714d4752abd449541ef9760ccb3db23b6",
+    "bytes": 691
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/uuidUtils.common.js",
+    "kind": "blob",
+    "chunks": [
+      "1fc7a09ec589bf144ae20181cbdfe9eaf5fd596ec606bcf3554523cdaea5dd84"
+    ],
+    "sha256": "1fc7a09ec589bf144ae20181cbdfe9eaf5fd596ec606bcf3554523cdaea5dd84",
+    "bytes": 1290
+  },
+  {
+    "path": "resources/app/node_modules/@typespec/ts-http-runtime/dist/react-native/util/uuidUtils.js",
+    "kind": "blob",
+    "chunks": [
+      "0de6dee3e3c250fb657436b4007fa1e50c4b15527c7a95b383034bcd06bbd2a5"
+    ],
+    "sha256": "0de6dee3e3c250fb657436b4007fa1e50c4b15527c7a95b383034bcd06bbd2a5",
+    "bytes": 297
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/LICENSE.txt",
+    "kind": "blob",
+    "chunks": [
+      "2fade85119c086eff03b6cc04d1b0975152c4920cb27122ca3f27473b3fdcefa"
+    ],
+    "sha256": "2fade85119c086eff03b6cc04d1b0975152c4920cb27122ca3f27473b3fdcefa",
+    "bytes": 1114
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/NOTICE.txt",
+    "kind": "blob",
+    "chunks": [
+      "191466bbe90c2b90089338e869f7ac6ee05be59827ad0b18543c4d760fa87a35"
+    ],
+    "sha256": "191466bbe90c2b90089338e869f7ac6ee05be59827ad0b18543c4d760fa87a35",
+    "bytes": 18655
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/nuget.config",
+    "kind": "blob",
+    "chunks": [
+      "c17d8527746ae7722691efa2b6a8300d69c0b057981f9fb89ee383aa8f7dcd42"
+    ],
+    "sha256": "c17d8527746ae7722691efa2b6a8300d69c0b057981f9fb89ee383aa8f7dcd42",
+    "bytes": 415
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/owners.txt",
+    "kind": "blob",
+    "chunks": [
+      "046ba4464f178be9f5f9b76cf026db71f3c17b4efc808ab326cfa9ef14dd8983"
+    ],
+    "sha256": "046ba4464f178be9f5f9b76cf026db71f3c17b4efc808ab326cfa9ef14dd8983",
+    "bytes": 511
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/package.json",
+    "kind": "blob",
+    "chunks": [
+      "031958ead47834a8069d5da665f729d0965e87e1f91eca7044fd75b617dfafc3"
+    ],
+    "sha256": "031958ead47834a8069d5da665f729d0965e87e1f91eca7044fd75b617dfafc3",
+    "bytes": 1135
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/azure-pipelines/azure-pipeline.yml",
+    "kind": "blob",
+    "chunks": [
+      "baaca6db94ce823df74ab54a76096e437aa8444fa8f4ab260a3123938d04fa8b"
+    ],
+    "sha256": "baaca6db94ce823df74ab54a76096e437aa8444fa8f4ab260a3123938d04fa8b",
+    "bytes": 3152
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/azure-pipelines/release.yml",
+    "kind": "blob",
+    "chunks": [
+      "6dca66c7516ca2ac19e4ad33fb308bf2db1425154d1f9e0fd34df6535a2c5dca"
+    ],
+    "sha256": "6dca66c7516ca2ac19e4ad33fb308bf2db1425154d1f9e0fd34df6535a2c5dca",
+    "bytes": 2244
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/build/Release/windows.node",
+    "kind": "blob",
+    "chunks": [
+      "0322c9f1a25f66105564126cc1d6e65cedc658b6a51585c52581e4a67e823cca"
+    ],
+    "sha256": "0322c9f1a25f66105564126cc1d6e65cedc658b6a51585c52581e4a67e823cca",
+    "bytes": 130856
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/dist/devdeviceid.js",
+    "kind": "blob",
+    "chunks": [
+      "bec27489a912a740d3947c886b0cbb64e341e95f08b93671cb941b9d6d369906"
+    ],
+    "sha256": "bec27489a912a740d3947c886b0cbb64e341e95f08b93671cb941b9d6d369906",
+    "bytes": 2146
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/dist/index.js",
+    "kind": "blob",
+    "chunks": [
+      "a2f057ccb64ea304ad5a8ec48c104a94798be5a858462c31b7d327a6a6d734a3"
+    ],
+    "sha256": "a2f057ccb64ea304ad5a8ec48c104a94798be5a858462c31b7d327a6a6d734a3",
+    "bytes": 1490
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/dist/storage.js",
+    "kind": "blob",
+    "chunks": [
+      "9cf1c3d609985b85206f6b35a6df16aa7019e17e481fb752454851242126b572"
+    ],
+    "sha256": "9cf1c3d609985b85206f6b35a6df16aa7019e17e481fb752454851242126b572",
+    "bytes": 4255
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/detect-libc/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    ],
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "bytes": 11357
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/detect-libc/package.json",
+    "kind": "blob",
+    "chunks": [
+      "bb418f4fa450f8a418f8fc46c33727edef55aefd54c43ec6a9421a65ca8d9827"
+    ],
+    "sha256": "bb418f4fa450f8a418f8fc46c33727edef55aefd54c43ec6a9421a65ca8d9827",
+    "bytes": 787
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/detect-libc/bin/detect-libc.js",
+    "kind": "blob",
+    "chunks": [
+      "99a4f0b6ebe4b213e904a3563973da0b98caba8b7f2877fbbe5084aeadeeb307"
+    ],
+    "sha256": "99a4f0b6ebe4b213e904a3563973da0b98caba8b7f2877fbbe5084aeadeeb307",
+    "bytes": 371
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/detect-libc/lib/detect-libc.js",
+    "kind": "blob",
+    "chunks": [
+      "f3d658268111d4ddbc38b1c4cc67bd49ff0418cd7b0110e0ba42b530cdf80dd6"
+    ],
+    "sha256": "f3d658268111d4ddbc38b1c4cc67bd49ff0418cd7b0110e0ba42b530cdf80dd6",
+    "bytes": 2182
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "c6a7de1428955aa5a692f4d3a3d3ede658d959616944713337cda296736442e1"
+    ],
+    "sha256": "c6a7de1428955aa5a692f4d3a3d3ede658d959616944713337cda296736442e1",
+    "bytes": 1084
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/package.json",
+    "kind": "blob",
+    "chunks": [
+      "fd7dfef6e2daffae9be0b089478aabb01fa4facc08bbb6ea24c333e22ac67ffe"
+    ],
+    "sha256": "fd7dfef6e2daffae9be0b089478aabb01fa4facc08bbb6ea24c333e22ac67ffe",
+    "bytes": 1565
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/esm.mjs",
+    "kind": "blob",
+    "chunks": [
+      "b36459bfe3f6fc629e6fa5fa37cf4654dfff6bf475455cf3851c43ef3ae6e598"
+    ],
+    "sha256": "b36459bfe3f6fc629e6fa5fa37cf4654dfff6bf475455cf3851c43ef3ae6e598",
+    "bytes": 2643
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/index.js",
+    "kind": "blob",
+    "chunks": [
+      "4967e903b3dc290f2b401b81bfcad8b2d94fd68c1bf4563df63ac082af0e1dae"
+    ],
+    "sha256": "4967e903b3dc290f2b401b81bfcad8b2d94fd68c1bf4563df63ac082af0e1dae",
+    "bytes": 358
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/copy/copy-sync.js",
+    "kind": "blob",
+    "chunks": [
+      "c842776451f6a4562d0f5867335090e509dbf4fd1dcf8adc13306a64278510c1"
+    ],
+    "sha256": "c842776451f6a4562d0f5867335090e509dbf4fd1dcf8adc13306a64278510c1",
+    "bytes": 5659
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/copy/copy.js",
+    "kind": "blob",
+    "chunks": [
+      "39b3aafebce52106e8e6ec35d401edd6043cf5758045072f317eb0337bcdae73"
+    ],
+    "sha256": "39b3aafebce52106e8e6ec35d401edd6043cf5758045072f317eb0337bcdae73",
+    "bytes": 5769
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/copy/index.js",
+    "kind": "blob",
+    "chunks": [
+      "d935e170aa9a282a5fcf796cf2d21306cbeb8822c92c8e7ef73182b9e32b3f82"
+    ],
+    "sha256": "d935e170aa9a282a5fcf796cf2d21306cbeb8822c92c8e7ef73182b9e32b3f82",
+    "bytes": 146
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/empty/index.js",
+    "kind": "blob",
+    "chunks": [
+      "1096edcb5ec0ed015b36914beff0826f6cd5d7ce2645ee9dee60c0b272e57856"
+    ],
+    "sha256": "1096edcb5ec0ed015b36914beff0826f6cd5d7ce2645ee9dee60c0b272e57856",
+    "bytes": 747
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/ensure/file.js",
+    "kind": "blob",
+    "chunks": [
+      "f97c89606abb7c256eefd7acf35fc37a60a002768696125905df3944ac792d07"
+    ],
+    "sha256": "f97c89606abb7c256eefd7acf35fc37a60a002768696125905df3944ac792d07",
+    "bytes": 1459
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/ensure/index.js",
+    "kind": "blob",
+    "chunks": [
+      "77ccb9b4d1eab607ce7ba8d3d5bed59b0cb9cc4748d02aa896a2413b71dbfe60"
+    ],
+    "sha256": "77ccb9b4d1eab607ce7ba8d3d5bed59b0cb9cc4748d02aa896a2413b71dbfe60",
+    "bytes": 542
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/ensure/link.js",
+    "kind": "blob",
+    "chunks": [
+      "5da74de6915fee9da90b8c53628f7fad95547d140a6506ee84fe7aa586345549"
+    ],
+    "sha256": "5da74de6915fee9da90b8c53628f7fad95547d140a6506ee84fe7aa586345549",
+    "bytes": 1366
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/ensure/symlink-paths.js",
+    "kind": "blob",
+    "chunks": [
+      "25cdbbe6724088ddd28fe8ac10dfab9f18a93cf6fdb14e7be41fdc29e13767d5"
+    ],
+    "sha256": "25cdbbe6724088ddd28fe8ac10dfab9f18a93cf6fdb14e7be41fdc29e13767d5",
+    "bytes": 3103
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/ensure/symlink-type.js",
+    "kind": "blob",
+    "chunks": [
+      "ef80c7221f923205bd4472d166d79d4f75f683dd1f32d342f2fef5ee64fb2796"
+    ],
+    "sha256": "ef80c7221f923205bd4472d166d79d4f75f683dd1f32d342f2fef5ee64fb2796",
+    "bytes": 596
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/ensure/symlink.js",
+    "kind": "blob",
+    "chunks": [
+      "1e41eab4a4a111d3e9a77db76e66aedbb0a68d681d66e98ca4a1a65cdd5e93cd"
+    ],
+    "sha256": "1e41eab4a4a111d3e9a77db76e66aedbb0a68d681d66e98ca4a1a65cdd5e93cd",
+    "bytes": 1724
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/fs/index.js",
+    "kind": "blob",
+    "chunks": [
+      "62ceb1a4526cf820140c4d7fbf86ca0a330108a1d7929daa3db69e565fd58367"
+    ],
+    "sha256": "62ceb1a4526cf820140c4d7fbf86ca0a330108a1d7929daa3db69e565fd58367",
+    "bytes": 3835
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/json/index.js",
+    "kind": "blob",
+    "chunks": [
+      "c5ac6a8005308e5bb36619fed225c987872300d356fa95d0d56878029ebbdc45"
+    ],
+    "sha256": "c5ac6a8005308e5bb36619fed225c987872300d356fa95d0d56878029ebbdc45",
+    "bytes": 508
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/json/jsonfile.js",
+    "kind": "blob",
+    "chunks": [
+      "a986ad3c13166f3bf8f30b18140bfc8ea1754760ab3802aa7c8c3780d54f07ba"
+    ],
+    "sha256": "a986ad3c13166f3bf8f30b18140bfc8ea1754760ab3802aa7c8c3780d54f07ba",
+    "bytes": 238
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/json/output-json-sync.js",
+    "kind": "blob",
+    "chunks": [
+      "a68fde22ad1a194755de03e90861805248f883342e05bd685258e76a90e7a6ab"
+    ],
+    "sha256": "a68fde22ad1a194755de03e90861805248f883342e05bd685258e76a90e7a6ab",
+    "bytes": 276
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/json/output-json.js",
+    "kind": "blob",
+    "chunks": [
+      "b738aaf8ff9aae265b0512cb2554e1f8ce8605d21dc6230189a9be6980079fc8"
+    ],
+    "sha256": "b738aaf8ff9aae265b0512cb2554e1f8ce8605d21dc6230189a9be6980079fc8",
+    "bytes": 277
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/mkdirs/index.js",
+    "kind": "blob",
+    "chunks": [
+      "adcd576e2e3868b94adb1bad6d1e3cf2312ffdfa71e49a57fe6247e116e75ecf"
+    ],
+    "sha256": "adcd576e2e3868b94adb1bad6d1e3cf2312ffdfa71e49a57fe6247e116e75ecf",
+    "bytes": 328
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/mkdirs/make-dir.js",
+    "kind": "blob",
+    "chunks": [
+      "23c7ce8a3d6b39d1c7cf5d16ba6447c1690a6fdaa8c5f41e6b76526b7afe96f3"
+    ],
+    "sha256": "23c7ce8a3d6b39d1c7cf5d16ba6447c1690a6fdaa8c5f41e6b76526b7afe96f3",
+    "bytes": 545
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/mkdirs/utils.js",
+    "kind": "blob",
+    "chunks": [
+      "5372a36f4b2c5023788c23dbc6639155cb016a1b111e8fc1d6bf97cbaf11b1f8"
+    ],
+    "sha256": "5372a36f4b2c5023788c23dbc6639155cb016a1b111e8fc1d6bf97cbaf11b1f8",
+    "bytes": 1655
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/move/index.js",
+    "kind": "blob",
+    "chunks": [
+      "ee7ac772c9ed6ca64adf993498c1199fb72bc9a05b49b7b4b8185ac71dacf930"
+    ],
+    "sha256": "ee7ac772c9ed6ca64adf993498c1199fb72bc9a05b49b7b4b8185ac71dacf930",
+    "bytes": 146
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/move/move-sync.js",
+    "kind": "blob",
+    "chunks": [
+      "639191af40bebf2a1dc76ee0c5317282d352461ece1d165537bc7096b80818c5"
+    ],
+    "sha256": "639191af40bebf2a1dc76ee0c5317282d352461ece1d165537bc7096b80818c5",
+    "bytes": 1515
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/move/move.js",
+    "kind": "blob",
+    "chunks": [
+      "81fca78408ac2a838f6c7f75c871b5b5b9649b7260addf0c21464eb9d8b32a9b"
+    ],
+    "sha256": "81fca78408ac2a838f6c7f75c871b5b5b9649b7260addf0c21464eb9d8b32a9b",
+    "bytes": 1523
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/output-file/index.js",
+    "kind": "blob",
+    "chunks": [
+      "5226ff89a2c66941f0aa322d81c68e199b5d554a99fe71cbd7a740663e541722"
+    ],
+    "sha256": "5226ff89a2c66941f0aa322d81c68e199b5d554a99fe71cbd7a740663e541722",
+    "bytes": 657
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/path-exists/index.js",
+    "kind": "blob",
+    "chunks": [
+      "5ce096c95daec0259817248921b39a9e0df4d342db171138ccb62440cc7a0cbe"
+    ],
+    "sha256": "5ce096c95daec0259817248921b39a9e0df4d342db171138ccb62440cc7a0cbe",
+    "bytes": 263
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/remove/index.js",
+    "kind": "blob",
+    "chunks": [
+      "0ac7807ffba679e0d8fee03d3879da7f3d99bc16e8db6c6494c8eaf9ec5608b6"
+    ],
+    "sha256": "0ac7807ffba679e0d8fee03d3879da7f3d99bc16e8db6c6494c8eaf9ec5608b6",
+    "bytes": 331
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/util/stat.js",
+    "kind": "blob",
+    "chunks": [
+      "e2815c3882934722b417dc717bd3c56e0ec46fc6f4bfbc0c1aa7e2f4f7c18dc8"
+    ],
+    "sha256": "e2815c3882934722b417dc717bd3c56e0ec46fc6f4bfbc0c1aa7e2f4f7c18dc8",
+    "bytes": 5134
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/fs-extra/lib/util/utimes.js",
+    "kind": "blob",
+    "chunks": [
+      "0a9ffc68208394202e5ef3d37a687968b224df07facdbc0b31c1e0679e005979"
+    ],
+    "sha256": "0a9ffc68208394202e5ef3d37a687968b224df07facdbc0b31c1e0679e005979",
+    "bytes": 687
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/graceful-fs/LICENSE",
+    "kind": "blob",
+    "chunks": [
+      "f65c5d9f22a317b2a10803bd1868461ce6499c2ed7217bc80c0cc772a748789c"
+    ],
+    "sha256": "f65c5d9f22a317b2a10803bd1868461ce6499c2ed7217bc80c0cc772a748789c",
+    "bytes": 791
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/graceful-fs/clone.js",
+    "kind": "blob",
+    "chunks": [
+      "7258eca52e65d69845759503f9fdd66c252f40e5eafb76db5d481172e31ac9ed"
+    ],
+    "sha256": "7258eca52e65d69845759503f9fdd66c252f40e5eafb76db5d481172e31ac9ed",
+    "bytes": 496
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/graceful-fs/graceful-fs.js",
+    "kind": "blob",
+    "chunks": [
+      "7da35669b6b6b0e4aafee31674c033f2cebb0c8f9ae010f709dcc185d3f17786"
+    ],
+    "sha256": "7da35669b6b6b0e4aafee31674c033f2cebb0c8f9ae010f709dcc185d3f17786",
+    "bytes": 12680
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/graceful-fs/legacy-streams.js",
+    "kind": "blob",
+    "chunks": [
+      "60a6a7ecf7c3e55a3ffaae13433b6cff388b7205bba6daf393c863f77a949e36"
+    ],
+    "sha256": "60a6a7ecf7c3e55a3ffaae13433b6cff388b7205bba6daf393c863f77a949e36",
+    "bytes": 2655
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/graceful-fs/package.json",
+    "kind": "blob",
+    "chunks": [
+      "5747d4ba6b17165c6ecac30ab3a331715f41c7ad546e1f1574dab1bdcb116181"
+    ],
+    "sha256": "5747d4ba6b17165c6ecac30ab3a331715f41c7ad546e1f1574dab1bdcb116181",
+    "bytes": 1031
+  },
+  {
+    "path": "resources/app/node_modules/@vscode/deviceid/node_modules/graceful-fs/polyfills.js",
+    "kind": "blob",
+    "chunks": [
+      "66ea1687ed5edf39d67296d26edccc8da695d9a869303a78d0e580cd770aca27"
+    ],
+    "sha256": "66ea1687ed5edf39d67296d26edccc8da695d9a869303a78d0e580cd770aca27",
+    "bytes": 10141
+  }
+]

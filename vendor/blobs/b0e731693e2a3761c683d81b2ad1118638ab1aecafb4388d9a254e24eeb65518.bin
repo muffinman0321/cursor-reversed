@@ -1,0 +1,11 @@
+Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
+
+const feedback = require('@sentry-internal/feedback');
+
+/** Add a widget to capture user feedback to your application. */
+const feedbackSyncIntegration = feedback.buildFeedbackIntegration({
+  getModalIntegration: () => feedback.feedbackModalIntegration,
+  getScreenshotIntegration: () => feedback.feedbackScreenshotIntegration,
+});
+
+exports.feedbackSyncIntegration = feedbackSyncIntegration;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@sentry/browser/build/npm/cjs/dev/feedbackSync.js.map

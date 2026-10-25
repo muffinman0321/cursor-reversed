@@ -1,0 +1,13 @@
+{
+  "target": "resources/app/extensions/ms-vscode.js-debug/src/vendor/acorn.js",
+  "entry": "src/extensions/acorn-539af48c/index.js",
+  "syntax": "javascript",
+  "baselineSha256": "9da1168d201e89cff7f49d4c125d2fbd7e94687c9b3a9b9a9a47dc140d24adef",
+  "unitCount": 12,
+  "maxUnitBytes": 36420,
+  "brandingReplacements": 0,
+  "sourceIndexPages": [
+    "src/extensions/acorn-539af48c/index/0000.json"
+  ],
+  "structure": "ordered shared-scope source assembly; not independent runtime ES modules"
+}

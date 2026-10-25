@@ -1,0 +1,1 @@
+"../local-exec/dist/services/extensibility/cursor-rules-service.js"

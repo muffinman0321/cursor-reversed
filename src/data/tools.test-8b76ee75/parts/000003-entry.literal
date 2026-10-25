@@ -1,0 +1,960 @@
+		await expectInvalidArguments(
+			callTool("computer_drag", { button: "left" }),
+			"Invalid arguments for computer_drag: from: Required unless path is given"
+		);
+		expect(sidecar.drag).not.toHaveBeenCalled();
+	});
+
+	// Each point is an aim in the space the call names, and the refusal says
+	// which point to correct.
+	it("refuses a path point outside its coordinate space by index", async () => {
+		const tools = await loadAsWin32();
+		const sidecar = mockSidecar();
+		const { callTool } = windowsToolset(tools, sidecar);
+
+		await expectInvalidArguments(
+			callTool("computer_drag", {
+				path: [
+					{ x: 1, y: 2 },
+					{ x: 3, y: 4 },
+					{ x: 5, y: WIN32_CANVAS.height },
+				],
+			}),
+			`Invalid arguments for computer_drag: path.2.y: y is ${WIN32_CANVAS.height}, but without zoom_id coordinates are pixels of the 1456×840 screenshot canvas`
+		);
+		await expectInvalidArguments(
+			callTool("computer_drag", {
+				path: [
+					{ x: COMPUTER_USE_ZOOM_MAX_EDGE_PX, y: 2 },
+					{ x: 3, y: 4 },
+				],
+				zoom_id: "zoom-3f9a-1",
+			}),
+			`Invalid arguments for computer_drag: path.0.x: x is ${COMPUTER_USE_ZOOM_MAX_EDGE_PX}, but with zoom_id`
+		);
+		await expectInvalidArguments(
+			callTool("computer_drag", { path: [{ x: 1, y: 2 }, { x: 3 }] }),
+			"Invalid arguments for computer_drag: path.1.y:"
+		);
+		expect(sidecar.drag).not.toHaveBeenCalled();
+	});
+
+	// A sidecar refusal — a point that left the starting window — reaches the
+	// model with its code and next step, like any other refusal.
+	it("returns the sidecar's confinement refusal as a structured result", async () => {
+		const tools = await loadAsWin32();
+		// The reloaded Windows module classifies refusals with its own copy of
+		// the error class, so the sidecar it is given has to throw that one.
+		const { ComputerUseRefusalError: WindowsRefusalError } = await import("../backends/types");
+		const sidecar = mockSidecar();
+		sidecar.drag.mockRejectedValue(
+			new WindowsRefusalError({
+				code: "invalid_arguments",
+				message:
+					"path[2] = (1300, 500) is outside the window the drag starts in (canvas x 28..255, y 85..227). A path of more than two points is confined to the window under its first point, so nothing was pressed; keep every point inside that window, or split the gesture into separate drags.",
+				escalation: {
+					recommended: "retry",
+					reason: "Nothing was actuated. Correct the argument the message names and call again.",
+				},
+			})
+		);
+		const { callTool } = windowsToolset(tools, sidecar);
+
+		const result = await callTool("computer_drag", { path: polyline(3) });
+		expect(result.isError).toBe(true);
+		expect(result.structuredContent).toMatchObject({
+			code: "invalid_arguments",
+			escalation: { recommended: "retry" },
+		});
+		const text = result.content[0];
+		expect(text.type === "text" ? text.text : "").toContain("path[2] = (1300, 500) is outside the window");
+	});
+});
+
+// A taskbar click that launches an app shows only the icon highlight in the
+// frame the action returns; the hint tells the model to wait rather than open
+// the app a second way. Windows only, judged on the sidecar's structured
+// content — the change it measured (`change.fraction`) and, when it
+// classifies clicks, the surface (`click.target`) — never on the result
+// text, which is the sidecar's to reword.
+describe("taskbar launch hint", () => {
+	async function loadAsWin32(): Promise<typeof ToolsModule> {
+		const realPlatform = process.platform;
+		Object.defineProperty(process, "platform", { value: "win32" });
+		vi.resetModules();
+		try {
+			return await import("./tools");
+		} finally {
+			Object.defineProperty(process, "platform", { value: realPlatform });
+		}
+	}
+
+	// One clause per fact, as the sidecar writes it; the numbers ride in the
+	// structured content.
+	const MESSAGE = "Clicked (754, 799) with left button (count 1). Screen changed 1.4%.";
+	const SMALL = { change: { changedPixels: 17492, totalPixels: 1223040, fraction: 0.0143 } };
+	const LARGE = { change: { changedPixels: 545000, totalPixels: 1223040, fraction: 0.4456 } };
+	const NONE = { change: { changedPixels: 0, totalPixels: 1223040, fraction: 0 } };
+
+	async function clickResult(
+		tools: typeof ToolsModule,
+		args: Record<string, unknown>,
+		structuredContent?: Record<string, unknown>
+	): Promise<string> {
+		const sidecar = mockSidecar();
+		sidecar.click.mockResolvedValue({
+			message: MESSAGE,
+			screenshot: { data: "after-bytes", mimeType: "image/png" },
+			isError: false,
+			...(structuredContent === undefined
+				? {}
+				: { structuredContent: structuredContent as never }),
+		});
+		const toolsetInstance = new tools.ComputerUseMcpToolset(sidecar);
+		const result = await toolsetInstance.callTool(createContext(), "computer_click", args);
+		const text = result.content[0];
+		return text.type === "text" ? text.text : "";
+	}
+
+	const HINT = "If this click was meant to open or switch to an app";
+
+	it("appends the hint to a small-change click in the taskbar band on Windows", async () => {
+		const tools = await loadAsWin32();
+		const text = await clickResult(tools, { x: 754, y: 799 }, SMALL);
+		expect(text.startsWith(MESSAGE)).toBe(true);
+		expect(text).toContain(HINT);
+		expect(text).toContain("computer_wait (1000–3000 ms)");
+		// The old wording diagnosed a taskbar click; the band also holds a
+		// page's bottom edge, so the hint is now a condition the model checks.
+		expect(text).not.toContain("a click on the taskbar");
+		// No visible change at all is the same situation.
+		expect(await clickResult(tools, { x: 754, y: 799 }, NONE)).toContain(HINT);
+	});
+
+	it("stays quiet when the click was elsewhere, when much changed, or when aiming in a zoom image", async () => {
+		const tools = await loadAsWin32();
+		expect(await clickResult(tools, { x: 538, y: 374 }, SMALL)).toBe(MESSAGE);
+		expect(await clickResult(tools, { x: 754, y: 799 }, LARGE)).toBe(MESSAGE);
+		expect(await clickResult(tools, { x: 754, y: 799, zoom_id: "zoom-3f9a-1" }, SMALL)).toBe(
+			MESSAGE
+		);
+	});
+
+	// A sidecar that does not measure the change (before the settle work)
+	// gives the hint nothing to judge; it stays out rather than guessing from
+	// the text, whatever the text says.
+	it("is a no-op for a sidecar that sends no change measure", async () => {
+		const tools = await loadAsWin32();
+		expect(await clickResult(tools, { x: 754, y: 799 })).toBe(MESSAGE);
+		expect(await clickResult(tools, { x: 754, y: 799 }, { click: { target: "taskbar" } })).toBe(
+			MESSAGE
+		);
+		expect(await clickResult(tools, { x: 754, y: 799 }, { change: { fraction: "1.43%" } })).toBe(
+			MESSAGE
+		);
+	});
+
+	// A sidecar that classifies the click's surface (`structuredContent.click.
+	// target`) replaces the band: the taskbar, Start and the desktop launch
+	// wherever the click was aimed, including through a zoom image, and a
+	// window does not, however low on the canvas it sits.
+	it("keys on the sidecar's click.target when it sends one", async () => {
+		const tools = await loadAsWin32();
+		for (const target of ["taskbar", "start", "desktop"]) {
+			expect(
+				await clickResult(tools, { x: 538, y: 374 }, { ...SMALL, click: { target } }),
+				target
+			).toContain(HINT);
+			expect(
+				await clickResult(
+					tools,
+					{ x: 40, y: 900, zoom_id: "zoom-3f9a-1" },
+					{ ...NONE, click: { target } }
+				),
+				`${target} through a zoom`
+			).toContain(HINT);
+		}
+		expect(
+			await clickResult(tools, { x: 754, y: 799 }, { ...SMALL, click: { target: "window" } })
+		).toBe(MESSAGE);
+		// Much changed: the app is visibly there, whatever the surface.
+		expect(
+			await clickResult(tools, { x: 754, y: 799 }, { ...LARGE, click: { target: "taskbar" } })
+		).toBe(MESSAGE);
+		// A target this build does not know falls back to the band.
+		expect(
+			await clickResult(tools, { x: 754, y: 799 }, { ...SMALL, click: { target: "tray" } })
+		).toContain(HINT);
+		expect(
+			await clickResult(tools, { x: 538, y: 374 }, { ...SMALL, click: { target: "tray" } })
+		).toBe(MESSAGE);
+	});
+
+	it("reads change.fraction and click.target defensively", () => {
+		const result = (structuredContent: unknown): SidecarToolResult =>
+			({ message: "", isError: false, structuredContent }) as never;
+		expect(changeFraction(result(SMALL))).toBeCloseTo(0.0143);
+		expect(changeFraction(result(NONE))).toBe(0);
+		expect(changeFraction(result({ change: { fraction: 1 } }))).toBe(1);
+		expect(changeFraction(result({ change: { fraction: 1.43 } }))).toBeUndefined();
+		expect(changeFraction(result({ change: { fraction: -0.1 } }))).toBeUndefined();
+		expect(changeFraction(result({ change: { fraction: Number.NaN } }))).toBeUndefined();
+		expect(changeFraction(result({ change: { fraction: "0.0143" } }))).toBeUndefined();
+		expect(changeFraction(result({ change: null }))).toBeUndefined();
+		expect(changeFraction(result({}))).toBeUndefined();
+		expect(changeFraction(result(undefined))).toBeUndefined();
+		expect(clickTarget(result({ click: { target: "taskbar" } }))).toBe("taskbar");
+		expect(clickTarget(result({ click: { target: "window" } }))).toBe("window");
+		expect(clickTarget(result({ click: { target: 7 } }))).toBeUndefined();
+		expect(clickTarget(result({ click: "taskbar" }))).toBeUndefined();
+		expect(clickTarget(result({ click: null }))).toBeUndefined();
+		expect(clickTarget(result({}))).toBeUndefined();
+		expect(clickTarget(result(undefined))).toBeUndefined();
+	});
+
+	it("is not applied off Windows", async () => {
+		const sidecar = mockSidecar();
+		sidecar.click.mockResolvedValue({
+			message: MESSAGE,
+			screenshot: { data: "after-bytes", mimeType: "image/png" },
+			isError: false,
+			structuredContent: SMALL as never,
+		});
+		const { callTool } = toolset(sidecar);
+		const result = await callTool("computer_click", { x: 754, y: 790 });
+		const text = result.content[0];
+		expect(text.type === "text" ? text.text : "").toBe(MESSAGE);
+	});
+});
+
+// The lease tools are the model's to call only where the lease gates input
+// (macOS, exercised by everything above). On Windows the sidecar shows the
+// on-screen presence on the first input and hides it once the client goes
+// quiet, so a Windows model is not offered two tools that each cost a turn
+// and do nothing it needs. A live session (Cursor 3.21.0-pre.38) paid about
+// 13 s of 208 s for them.
+describe("remote-control lease tools on Windows", () => {
+	const LEASE_TOOL_NAMES = ["computer_start_control", "computer_release_control"];
+
+	async function loadAsWin32(): Promise<typeof ToolsModule> {
+		const realPlatform = process.platform;
+		Object.defineProperty(process, "platform", { value: "win32" });
+		vi.resetModules();
+		try {
+			return await import("./tools");
+		} finally {
+			Object.defineProperty(process, "platform", { value: realPlatform });
+		}
+	}
+
+	it("advertises neither lease tool, and its instructions never ask for one", async () => {
+		const windows = await loadAsWin32();
+		const names = windows.COMPUTER_USE_MCP_TOOLS.map(tool => tool.name);
+		for (const name of LEASE_TOOL_NAMES) {
+			expect(names).not.toContain(name);
+		}
+		// The rest of the Windows session is intact.
+		expect(names).toEqual(
+			expect.arrayContaining([
+				"computer_screenshot",
+				"computer_zoom",
+				"computer_click",
+				"computer_type",
+				"computer_key",
+				"computer_scroll",
+				"computer_wait",
+			])
+		);
+		// Neither the compiled Windows body nor the local text (with its
+		// refusal-contract guidance) may send the model to a tool it lacks.
+		for (const text of [
+			windows.COMPUTER_USE_FALLBACK_INSTRUCTIONS,
+			windows.COMPUTER_USE_LOCAL_INSTRUCTIONS,
+		]) {
+			expect(text).not.toMatch(/computer_(start|release)_control/);
+		}
+	});
+
+	// The lease is the client's: the toolset takes control on the turn's
+	// first input action (not for the screenshot) and releases it when the
+	// turn ends, so the model never has to. The session opens with the
+	// screenshot: Windows advertises no permission probe either.
+	it("runs screenshot and actions with the toolset taking the lease on the first input", async () => {
+		const windows = await loadAsWin32();
+		const sidecar = mockSidecar();
+		const instance = new windows.ComputerUseMcpToolset(sidecar);
+		const ctx = createContext();
+
+		const screenshot = await instance.callTool(ctx, "computer_screenshot", {});
+		expect(sidecar.startControl).not.toHaveBeenCalled();
+		const click = await instance.callTool(ctx, "computer_click", { x: 10, y: 20 });
+		expect(sidecar.startControl).toHaveBeenCalledOnce();
+		const typed = await instance.callTool(ctx, "computer_type", { text: "hello" });
+		const key = await instance.callTool(ctx, "computer_key", { key: "Return" });
+
+		for (const result of [screenshot, click, typed, key]) {
+			expect(result.isError).not.toBe(true);
+		}
+		expect(sidecar.checkPermissions).not.toHaveBeenCalled();
+		expect(sidecar.screenshot).toHaveBeenCalledOnce();
+		expect(sidecar.click).toHaveBeenCalledWith(
+			ctx,
+			expect.objectContaining({ coordinate: { x: 10, y: 20 }, button: "left", count: 1 })
+		);
+		expect(sidecar.typeText).toHaveBeenCalledWith(ctx, "hello");
+		expect(sidecar.pressKey).toHaveBeenCalledWith(ctx, "Return");
+		// One start for the turn, and no release: that is the turn end's.
+		expect(sidecar.startControl).toHaveBeenCalledOnce();
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+	});
+
+	// A model that remembers the tools from another platform gets the routed
+	// refusal, not a thrown error, and the sidecar is never asked to lease.
+	it("refuses a lease call structurally as an unknown tool", async () => {
+		const windows = await loadAsWin32();
+		const sidecar = mockSidecar();
+		const instance = new windows.ComputerUseMcpToolset(sidecar);
+		const ctx = createContext();
+
+		for (const name of LEASE_TOOL_NAMES) {
+			const result = await instance.callTool(ctx, name, {});
+			expect(result.isError).toBe(true);
+			expect(result.structuredContent).toMatchObject({
+				code: "unknown_tool",
+				escalation: { recommended: "use_different_tool" },
+			});
+		}
+		expect(sidecar.startControl).not.toHaveBeenCalled();
+		expect(sidecar.releaseControl).not.toHaveBeenCalled();
+	});
+
+	// The macOS toolset above is loaded once for the whole file; this pins the
+	// split itself, so a gate that drifts to "nowhere" fails here and not only
+	// in the descriptor snapshot.
+	it("keeps both lease tools on macOS", () => {
+		const names = COMPUTER_USE_MCP_TOOLS.map(tool => tool.name);
+		for (const name of LEASE_TOOL_NAMES) {
+			expect(names).toContain(name);
+		}
+	});
+});
+
+// The schemas drop keys they do not declare. After a context summary took the
+// schemas out of the model's context in the audited session, computer_scroll
+// {"ticks": 6} ran as the default scroll with nothing said, five times over
+// (84 s, once the wrong way). On Windows an argument the tool does not
+// advertise is refused with the advertised ones named; macOS keeps dropping
+// them, by design (its remote mode accepts arguments its descriptors do not
+// show) and its tests below prove valid calls are untouched either way.
+describe("unknown arguments", () => {
+	async function loadAsWin32(): Promise<typeof ToolsModule> {
+		const realPlatform = process.platform;
+		Object.defineProperty(process, "platform", { value: "win32" });
+		vi.resetModules();
+		try {
+			return await import("./tools");
+		} finally {
+			Object.defineProperty(process, "platform", { value: realPlatform });
+		}
+	}
+
+	it("refuses an argument the Windows tool does not advertise, naming the ones it does", async () => {
+		const windows = await loadAsWin32();
+		const sidecar = mockSidecar();
+		const instance = new windows.ComputerUseMcpToolset(sidecar);
+		const ctx = createContext();
+
+		const result = await instance.callTool(ctx, "computer_scroll", { x: 5, y: 6, ticks: 6 });
+
+		expect(result.isError).toBe(true);
+		expect(result.structuredContent).toMatchObject({
+			code: "invalid_arguments",
+			escalation: { recommended: "retry" },
+		});
+		const message =
+			result.structuredContent?.code === "invalid_arguments" ? result.structuredContent.message : "";
+		expect(message).toBe(
+			'Invalid arguments for computer_scroll: unknown argument "ticks"; the arguments of computer_scroll are "x", "y", "direction", "amount", "zoom_id".'
+		);
+		// Nothing ran: the audited session scrolled the default amount instead.
+		expect(sidecar.scroll).not.toHaveBeenCalled();
+	});
+
+	it("names every unknown argument, and says when a tool takes none", async () => {
+		const windows = await loadAsWin32();
+		const sidecar = mockSidecar();
+		const instance = new windows.ComputerUseMcpToolset(sidecar);
+		const ctx = createContext();
+
+		const several = await instance.callTool(ctx, "computer_click", {
+			x: 1,
+			y: 2,
+			ticks: 3,
+			speed: "fast",
+		});
+		const severalMessage =
+			several.structuredContent?.code === "invalid_arguments" ? several.structuredContent.message : "";
+		expect(severalMessage).toContain('unknown arguments "ticks", "speed"');
+		expect(severalMessage).toContain('the arguments of computer_click are "x", "y", "button", "count", "zoom_id".');
+
+		const none = await instance.callTool(ctx, "computer_screenshot", { region: "all" });
+		const noneMessage =
+			none.structuredContent?.code === "invalid_arguments" ? none.structuredContent.message : "";
+		expect(noneMessage).toBe(
+			'Invalid arguments for computer_screenshot: unknown argument "region"; computer_screenshot takes no arguments.'
+		);
+		expect(sidecar.click).not.toHaveBeenCalled();
+		expect(sidecar.screenshot).not.toHaveBeenCalled();
+	});
+
+	it("checks the advertised names, so every Windows tool's valid list is exactly its schema's properties", async () => {
+		const windows = await loadAsWin32();
+		const sidecar = mockSidecar();
+		const instance = new windows.ComputerUseMcpToolset(sidecar);
+		for (const tool of windows.COMPUTER_USE_MCP_TOOLS) {
+			const advertised = Object.keys(JSON.parse(tool.parameters).properties ?? {});
+			const result = await instance.callTool(createContext(), tool.name, { nonsense: 1 });
+			const message =
+				result.structuredContent?.code === "invalid_arguments" ? result.structuredContent.message : "";
+			expect(message, tool.name).toContain(
+				advertised.length === 0
+					? `${tool.name} takes no arguments.`
+					: `the arguments of ${tool.name} are ${advertised.map(key => `"${key}"`).join(", ")}.`
+			);
+		}
+	});
+
+	it("leaves valid Windows calls exactly as they were", async () => {
+		const windows = await loadAsWin32();
+		const sidecar = mockSidecar();
+		const instance = new windows.ComputerUseMcpToolset(sidecar);
+		const ctx = createContext();
+
+		const result = await instance.callTool(ctx, "computer_scroll", {
+			x: 5,
+			y: 6,
+			direction: "up",
+			amount: 4,
+		});
+		expect(result.isError).not.toBe(true);
+		expect(sidecar.scroll).toHaveBeenCalledWith(ctx, {
+			coordinate: { x: 5, y: 6 },
+			direction: "up",
+			amount: 4,
+		});
+	});
+
+	it("keeps dropping unknown arguments on macOS, where the descriptors and the schemas differ by design", async () => {
+		// This module is the macOS toolset. The same call that Windows refuses
+		// runs as it always did, with the stray key dropped.
+		const sidecar = mockSidecar();
+		const { ctx, callTool } = toolset(sidecar);
+		const result = await callTool("computer_scroll", { x: 5, y: 6, ticks: 6 });
+		expect(result.isError).not.toBe(true);
+		expect(sidecar.scroll).toHaveBeenCalledWith(ctx, {
+			coordinate: { x: 5, y: 6 },
+			direction: "down",
+			amount: 3,
+		});
+		// An argument the macOS descriptor does not show but the schema
+		// accepts is still accepted: zoom_id is dropped, not refused.
+		sidecar.click.mockClear();
+		const zoomed = await callTool("computer_click", { x: 1, y: 2, zoom_id: "zoom-3f9a-1" });
+		expect(zoomed.isError).not.toBe(true);
+		expect(sidecar.click).toHaveBeenCalledWith(ctx, {
+			coordinate: { x: 1, y: 2 },
+			button: "left",
+			count: 1,
+		});
+	});
+});
+
+// The Windows scroll default from the 2026-09-13 session audit: after a
+// context summary dropped the schemas the model scrolled 3–6 ticks at a time,
+// so an omitted amount now reads a page on Windows. What matters is that the
+// number the descriptor promises is the number the sidecar receives, on each
+// platform; the wording itself is the fixture's to pin.
+describe("the scroll default", () => {
+	async function loadAsWin32(): Promise<typeof ToolsModule> {
+		const realPlatform = process.platform;
+		Object.defineProperty(process, "platform", { value: "win32" });
+		vi.resetModules();
+		try {
+			return await import("./tools");
+		} finally {
+			Object.defineProperty(process, "platform", { value: realPlatform });
+		}
+	}
+
+	/** The default the descriptor states for an omitted `amount`. */
+	function statedDefault(tools: readonly { name: string; parameters: string }[]): number {
+		const scroll = tools.find(tool => tool.name === "computer_scroll");
+		const description: string = JSON.parse(scroll?.parameters ?? "{}").properties.amount.description;
+		const stated = /Defaults to (\d+)\./.exec(description);
+		expect(stated, description).not.toBeNull();
+		return Number(stated?.[1]);
+	}
+
+	/** The amount the sidecar receives when the model omits it. */
+	async function dispatchedDefault(
+		toolset: { callTool: (ctx: Context, name: string, args: Record<string, unknown>) => Promise<unknown> },
+		sidecar: MockSidecar
+	): Promise<number> {
+		await toolset.callTool(createContext(), "computer_scroll", { x: 5, y: 6 });
+		const [, call] = sidecar.scroll.mock.calls[0] ?? [];
+		return (call as { amount: number }).amount;
+	}
+
+	it("is a page on Windows, three on macOS, and the descriptor states the one that runs", async () => {
+		const windows = await loadAsWin32();
+		const windowsSidecar = mockSidecar();
+		const onWindows = await dispatchedDefault(
+			new windows.ComputerUseMcpToolset(windowsSidecar),
+			windowsSidecar
+		);
+		expect(onWindows).toBe(10);
+		expect(statedDefault(windows.COMPUTER_USE_MCP_TOOLS)).toBe(onWindows);
+
+		const macSidecar = mockSidecar();
+		const onMac = await dispatchedDefault(new ComputerUseMcpToolset(macSidecar), macSidecar);
+		expect(onMac).toBe(3);
+		expect(statedDefault(COMPUTER_USE_MCP_TOOLS)).toBe(onMac);
+	});
+});
+
+// The Windows sidecar needs no permission and always answered granted, so
+// the probe bought the model nothing there but the sidecar's cold launch,
+// which the first screenshot hosts just as well; a live session paid three
+// model turns plus the tool hooks for it.
+describe("the permission probe on Windows", () => {
+	const PROBE = "computer_check_permissions";
+
+	async function loadAsWin32(): Promise<typeof ToolsModule> {
+		const realPlatform = process.platform;
+		Object.defineProperty(process, "platform", { value: "win32" });
+		vi.resetModules();
+		try {
+			return await import("./tools");
+		} finally {
+			Object.defineProperty(process, "platform", { value: realPlatform });
+		}
+	}
+
+	// Checked as a relationship between the advertised tools and the text,
+	// never against the text's wording: the instructions may name only
+	// tools the platform advertises, so a bullet that outlives its tool —
+	// or a tool dropped without its bullet — fails here whatever the prose.
+	it("is not advertised, and the Windows instructions name no tool Windows lacks", async () => {
+		const windows = await loadAsWin32();
+		const advertised = new Set(windows.COMPUTER_USE_MCP_TOOLS.map(tool => tool.name));
+		expect(advertised.has(PROBE)).toBe(false);
+		const named = new Set<string>();
+		for (const text of [
+			windows.COMPUTER_USE_FALLBACK_INSTRUCTIONS,
+			windows.COMPUTER_USE_LOCAL_INSTRUCTIONS,
+		]) {
+			for (const [name] of text.matchAll(/\bcomputer_[a-z_]+/g)) {
+				named.add(name);
+			}
+		}
+		expect(named.has(PROBE)).toBe(false);
+		// The text still guides the model to tools it has.
+		expect(named.size).toBeGreaterThan(0);
+		for (const name of named) {
+			expect(advertised.has(name), `${name} is named but not advertised`).toBe(true);
+		}
+	});
+
+	it("refuses a probe call structurally as an unknown tool, without asking the sidecar", async () => {
+		const windows = await loadAsWin32();
+		const sidecar = mockSidecar();
+		const instance = new windows.ComputerUseMcpToolset(sidecar);
+
+		const result = await instance.callTool(createContext(), PROBE, {});
+
+		expect(result.isError).toBe(true);
+		expect(result.structuredContent).toMatchObject({
+			code: "unknown_tool",
+			escalation: { recommended: "use_different_tool" },
+		});
+		expect(sidecar.checkPermissions).not.toHaveBeenCalled();
+	});
+
+	// The cold launch moved from the probe to the screenshot, and so did its
+	// failure: the model reads the same refusal — code, text, escalation —
+	// from computer_screenshot on Windows that computer_check_permissions
+	// gives it on macOS when the sidecar cannot be started.
+	it("surfaces a launch failure on the first screenshot exactly as the probe did", async () => {
+		const refusal = {
+			code: "sidecar_unavailable",
+			message:
+				"The Cursor Computer Use sidecar was not found. Reinstall Cursor or run from a signed build.",
+			escalation: {
+				recommended: "ask_user",
+				reason: "The sidecar has to be present before any computer-use tool can run.",
+			},
+		} as const;
+		const windows = await loadAsWin32();
+		// The reloaded Windows module classifies refusals with its own copy of
+		// the error class, so the sidecar it is given has to throw that one.
+		const { ComputerUseRefusalError: WindowsRefusalError } = await import(
+			"../backends/types"
+		);
+		const windowsSidecar = mockSidecar();
+		windowsSidecar.screenshot.mockRejectedValue(new WindowsRefusalError(refusal));
+		const macSidecar = mockSidecar();
+		macSidecar.checkPermissions.mockRejectedValue(new ComputerUseRefusalError(refusal));
+
+		const fromScreenshot = await new windows.ComputerUseMcpToolset(windowsSidecar).callTool(
+			createContext(),
+			"computer_screenshot",
+			{}
+		);
+		const fromProbe = await new ComputerUseMcpToolset(macSidecar).callTool(
+			createContext(),
+			PROBE,
+			{}
+		);
+
+		expect(fromScreenshot.isError).toBe(true);
+		expect(fromScreenshot.structuredContent).toEqual(refusal);
+		expect(fromScreenshot).toEqual(fromProbe);
+	});
+
+	// The macOS toolset above is loaded once for the whole file; this pins the
+	// split itself.
+	it("stays advertised on macOS", () => {
+		expect(COMPUTER_USE_MCP_TOOLS.map(tool => tool.name)).toContain(PROBE);
+	});
+});
+
+// The batch exists only where the Windows sidecar does, and its descriptor is
+// listed only when the caller says so — the extension's answer from the
+// `windows_computer_use_batch` Statsig gate at the moment of listing — so it
+// ships dark: the default listing is byte for byte what it was.
+describe("the batch on Windows", () => {
+	type WindowsTools = typeof ToolsModule;
+
+	async function loadAsWin32(): Promise<WindowsTools> {
+		const realPlatform = process.platform;
+		Object.defineProperty(process, "platform", { value: "win32" });
+		vi.resetModules();
+		try {
+			return await import("./tools");
+		} finally {
+			Object.defineProperty(process, "platform", { value: realPlatform });
+		}
+	}
+
+	const BATCH_RESULT: SidecarToolResult = {
+		message:
+			"Ran all 3 steps.\n1. click [changed 0.4%]: Clicked.\n2. click [changed 1.2%]: Clicked.\n3. drag [changed 2.0%]: Dragged.",
+		screenshot: { data: "end-frame-bytes", mimeType: "image/png" },
+		isError: false,
+		structuredContent: {
+			tool: "computer_use_batch",
+			status: "ok",
+			message: "Ran all 3 steps.",
+			batch: {
+				planned: 3,
+				ran: 3,
+				steps: [],
+				stop: null,
+				endFrame: "last_step",
+			},
+		},
+	};
+
+	type BatchSidecar = MockSidecar & {
+		batch: Mock<NonNullable<ComputerUseBackend["batch"]>>;
+	};
+
+	function batchSidecar(): BatchSidecar {
+		return {
+			...mockSidecar(),
+			batch: vi
+				.fn<NonNullable<ComputerUseBackend["batch"]>>()
+				.mockResolvedValue(BATCH_RESULT),
+		};
+	}
+
+	/**
+	 * A Windows toolset handed the batch gate — on unless the test says
+	 * otherwise — as the extension hands it the read the listing makes.
+	 */
+	function windowsToolset(
+		tools: WindowsTools,
+		sidecar: ComputerUseBackend,
+		batch: () => Promise<boolean> = () => Promise.resolve(true)
+	): {
+		ctx: Context;
+		callTool: (
+			name: string,
+			args: Record<string, unknown>
+		) => ReturnType<ComputerUseMcpToolset["callTool"]>;
+	} {
+		const ctx = createContext();
+		const instance = new tools.ComputerUseMcpToolset(sidecar, { batch });
+		return { ctx, callTool: (name, args) => instance.callTool(ctx, name, args) };
+	}
+
+	async function expectInvalidArguments(
+		call: ReturnType<ComputerUseMcpToolset["callTool"]>,
+		issue: string
+	): Promise<string> {
+		const result = await call;
+		expect(result.isError).toBe(true);
+		expect(result.structuredContent).toMatchObject({
+			code: "invalid_arguments",
+			escalation: { recommended: "retry" },
+		});
+		const message = (result.structuredContent as { message: string }).message;
+		expect(message).toContain(issue);
+		return message;
+	}
+
+	const click = (x: number, y: number) => ({ tool: "computer_click", args: { x, y } });
+	const key = (value: string) => ({ tool: "computer_key", args: { key: value } });
+
+	it("is listed only when asked for, and then last, with the step tools and caps in its schema", async () => {
+		const tools = await loadAsWin32();
+		expect(tools.COMPUTER_USE_MCP_TOOLS.map(tool => tool.name)).not.toContain("computer_batch");
+		expect(tools.computerUseMcpTools({ batch: false }).map(tool => tool.name)).not.toContain(
+			"computer_batch"
+		);
+		const listed = tools.computerUseMcpTools({ batch: true });
+		expect(listed.map(tool => tool.name)).toEqual([
+			...tools.COMPUTER_USE_MCP_TOOLS.map(tool => tool.name),
+			"computer_batch",
+		]);
+		const batch = listed.find(tool => tool.name === "computer_batch");
+		const schema: {
+			properties: Record<string, { items?: { properties: Record<string, unknown>; required?: string[] } } & Record<string, unknown>>;
+			required?: string[];
+		} = JSON.parse(batch?.parameters ?? "{}");
+		expect(schema.required).toEqual(["steps"]);
+		expect(schema.properties.steps).toMatchObject({ type: "array", minItems: 1, maxItems: 8 });
+		// The caps and every optional flag the schema declares are named in
+		// the description — the model's one source for what they mean.
+		const optionalFlags = [
+			...Object.keys(schema.properties).filter(key => !(schema.required ?? []).includes(key)),
+			...Object.keys(schema.properties.steps.items?.properties ?? {}).filter(
+				key => !(schema.properties.steps.items?.required ?? []).includes(key)
+			),
+		];
+		expect(optionalFlags).toEqual(["allow_destructive", "expect_change"]);
+		for (const flag of optionalFlags) {
+			expect(batch?.description, flag).toContain(flag);
+		}
+		for (const cap of [COMPUTER_USE_BATCH_MAX_STEPS, COMPUTER_USE_BATCH_MAX_KEYBOARD_STEPS]) {
+			expect(batch?.description).toMatch(new RegExp(`\\b${cap}\\b`));
+		}
+		expect(schema.properties.steps.items?.properties.tool).toEqual({
+			type: "string",
+			enum: [
+				"computer_click",
+				"computer_drag",
+				"computer_key",
+				"computer_type",
+				"computer_scroll",
+				"computer_move",
+			],
+		});
+		expect(schema.properties.steps.items?.required).toEqual(["tool", "args"]);
+		expect(Object.keys(schema.properties)).toEqual(["steps", "allow_destructive"]);
+	});
+
+	// The macOS module is the one loaded at the top of this file: no batch,
+	// asked for or not, and no word of one anywhere in the surface.
+	it("does not exist on macOS, even when asked for", () => {
+		for (const descriptors of [
+			COMPUTER_USE_MCP_TOOLS,
+			computerUseMcpTools({ batch: true }),
+			computerUseMcpTools({ companionDefault: false, batch: true }),
+		]) {
+			expect(descriptors.map(tool => tool.name)).not.toContain("computer_batch");
+			for (const tool of descriptors) {
+				expect(tool.description.toLowerCase(), tool.name).not.toContain("batch");
+				expect(tool.parameters.toLowerCase(), tool.name).not.toContain("batch");
+			}
+		}
+		expect(COMPUTER_USE_LOCAL_INSTRUCTIONS.toLowerCase()).not.toContain("batch");
+	});
+
+	// The descriptor rides in the same GetDynamicTools payload as the rest of
+	// the Windows listing, which the runtime answers inline only under
+	// 12 000 bytes (see the listing test above). Listed, the batch costs
+	// what is pinned here (2 133 bytes when written); the default listing is
+	// the fixture's and pays nothing. Turning the gate on therefore needs
+	// that much head room in the listing — today it does not have it, and a
+	// listing over the limit is spilled to a file the model reads back (one
+	// extra round trip, once per listing) — so the number is the enablement
+	// precondition, kept from growing here.
+	const BATCH_DESCRIPTOR_BUDGET_BYTES = 2_200;
+
+	it("costs the listing a bounded number of bytes when listed, and nothing when not", async () => {
+		const tools = await loadAsWin32();
+		const sanitize = (text: string): string =>
+			text
+				.replace(/[\u0000-\u001F\u007F]/g, " ")
+				.replace(/\s+/g, " ")
+				.trim();
+		const payloadBytes = (descriptors: readonly { name: string; description: string; parameters: string }[]): number =>
+			Buffer.byteLength(
+				JSON.stringify(
+					{
+						namespace: tools.COMPUTER_USE_MCP_SERVER_ID,
+						namespaceStatus: "connected",
+						namespaceDescription: sanitize(
+							tools.composeComputerUseInstructions({
+								local: tools.COMPUTER_USE_LOCAL_INSTRUCTIONS,
+								body: tools.COMPUTER_USE_FALLBACK_INSTRUCTIONS,
+							})
+						),
+						tools: [...descriptors]
+							.map(tool => ({
+								tool: tool.name,
+								description: sanitize(tool.description),
+								inputSchema: JSON.parse(tool.parameters) as unknown,
+							}))
+							.sort((a, b) => a.tool.localeCompare(b.tool)),
+					},
+					null,
+					2
+				),
+				"utf8"
+			);
+		const dark = payloadBytes(tools.computerUseMcpTools({ batch: false }));
+		const listed = payloadBytes(tools.computerUseMcpTools({ batch: true }));
+		expect(dark).toBe(payloadBytes(tools.COMPUTER_USE_MCP_TOOLS));
+		expect(
+			listed - dark,
+			`the batch descriptor costs ${listed - dark} bytes; listed, the Windows listing is ${listed} bytes`
+		).toBeLessThanOrEqual(BATCH_DESCRIPTOR_BUDGET_BYTES);
+	});
+
+	it("runs each step as the lone tool would have sent it, and returns the sidecar's report with the end frame", async () => {
+		const tools = await loadAsWin32();
+		const sidecar = batchSidecar();
+		const { ctx, callTool } = windowsToolset(tools, sidecar);
+
+		const result = await callTool("computer_batch", {
+			steps: [
+				{ tool: "computer_click", args: { x: 100, y: 200 }, expect_change: true },
+				{ tool: "computer_click", args: { x: 300, y: 400, button: "right", count: 2, zoom_id: "zoom-3f9a-1" } },
+				{ tool: "computer_drag", args: { from: { x: 1, y: 2 }, to: { x: 3, y: 4 } } },
+				{ tool: "computer_type", args: { text: "hello" } },
+				{ tool: "computer_key", args: { key: "ctrl+s" } },
+				{ tool: "computer_scroll", args: { x: 5, y: 6 } },
+			],
+		});
+
+		expect(sidecar.batch).toHaveBeenCalledTimes(1);
+		expect(sidecar.batch).toHaveBeenCalledWith(ctx, {
+			allowDestructive: false,
+			steps: [
+				{
+					name: "computer_use_click",
+					arguments: { x: 100, y: 200, button: "left", count: 1 },
+					expectChange: true,
+				},
+				{
+					name: "computer_use_click",
+					arguments: { x: 300, y: 400, button: "right", count: 2, zoom_id: "zoom-3f9a-1" },
+					expectChange: false,
+				},
+				{
+					name: "computer_use_drag",
+					arguments: { button: "left", path: [{ x: 1, y: 2 }, { x: 3, y: 4 }] },
+					expectChange: false,
+				},
+				{ name: "computer_use_typing", arguments: { value: "hello" }, expectChange: false },
+				{ name: "computer_use_press_key", arguments: { key: "ctrl+s" }, expectChange: false },
+				{
+					name: "computer_use_scroll",
+					arguments: { x: 5, y: 6, direction: "down", amount: 10 },
+					expectChange: false,
+				},
+			],
+		});
+		// The lone tools were not called: the sidecar ran the steps.
+		expect(sidecar.click).not.toHaveBeenCalled();
+		expect(sidecar.drag).not.toHaveBeenCalled();
+		expect(sidecar.typeText).not.toHaveBeenCalled();
+		expect(sidecar.pressKey).not.toHaveBeenCalled();
+		expect(sidecar.scroll).not.toHaveBeenCalled();
+		// The batch is an input action: it takes the turn's lease like a click.
+		expect(sidecar.startControl).toHaveBeenCalledTimes(1);
+		expect(result.isError).toBeUndefined();
+		expect(result.content).toEqual([
+			{ type: "text", text: BATCH_RESULT.message },
+			{ type: "image", data: "webp:end-frame-bytes", mimeType: "image/webp" },
+		]);
+		expect(encodeModelScreenshotMock).toHaveBeenCalledWith(BATCH_RESULT.screenshot);
+
+		await callTool("computer_batch", {
+			steps: [{ tool: "computer_move", args: { x: 7, y: 8, zoom_id: "zoom-3f9a-2" } }, key("Delete")],
+			allow_destructive: true,
+		});
+		expect(sidecar.batch).toHaveBeenLastCalledWith(ctx, {
+			allowDestructive: true,
+			steps: [
+				{ name: "computer_use_mouse_move", arguments: { x: 7, y: 8, zoom_id: "zoom-3f9a-2" }, expectChange: false },
+				{ name: "computer_use_press_key", arguments: { key: "Delete" }, expectChange: false },
+			],
+		});
+
+		// A drag step takes the path form the lone tool takes on Windows.
+		const house = [
+			{ x: 400, y: 500 },
+			{ x: 400, y: 300 },
+			{ x: 500, y: 200 },
+		];
+		await callTool("computer_batch", { steps: [{ tool: "computer_drag", args: { path: house, button: "right" } }] });
+		expect(sidecar.batch).toHaveBeenLastCalledWith(ctx, {
+			allowDestructive: false,
+			steps: [{ name: "computer_use_drag", arguments: { button: "right", path: house }, expectChange: false }],
+		});
+		await expectInvalidArguments(
+			callTool("computer_batch", {
+				steps: [{ tool: "computer_drag", args: { path: house, from: { x: 1, y: 1 }, to: { x: 2, y: 2 } } }],
+			}),
+			"steps[0] (computer_drag): path: Pass either from and to, or path"
+		);
+	});
+
+	it("refuses a batch over the cap for its mix before anything runs", async () => {
+		const tools = await loadAsWin32();
+		const sidecar = batchSidecar();
+		const { callTool } = windowsToolset(tools, sidecar);
+		const clicks = (count: number) => Array.from({ length: count }, (_, index) => click(index, index));
+		const keys = (count: number) => Array.from({ length: count }, () => key("Return"));
+
+		await expectInvalidArguments(
+			callTool("computer_batch", { steps: clicks(7) }),
+			"steps: 7 steps; a batch may have at most 6 when any step is computer_click, computer_drag, computer_scroll or computer_move (8 when every step is computer_key or computer_type)"
+		);
+		await expectInvalidArguments(callTool("computer_batch", { steps: keys(9) }), "steps:");
+		// One pointer step among seven keys brings the pointer cap back.
+		await expectInvalidArguments(
+			callTool("computer_batch", { steps: [...keys(7), click(1, 1)] }),
+			"steps: 8 steps; a batch may have at most 6"
+		);
+		await expectInvalidArguments(callTool("computer_batch", { steps: [] }), "steps:");
+		await expectInvalidArguments(callTool("computer_batch", {}), "steps:");
+		expect(sidecar.batch).not.toHaveBeenCalled();
+
+		// The caps themselves run.
+		await callTool("computer_batch", { steps: clicks(6) });
+		await callTool("computer_batch", { steps: keys(8) });
+		expect(sidecar.batch).toHaveBeenCalledTimes(2);
+	});
+
+	it("refuses a step that names a non-step tool, an unknown argument, or a malformed argument, by index", async () => {
+		const tools = await loadAsWin32();
+		const sidecar = batchSidecar();
+		const { callTool } = windowsToolset(tools, sidecar);
+
+		await expectInvalidArguments(
+			callTool("computer_batch", {
+				steps: [click(1, 1), { tool: "computer_zoom", args: { x1: 0, y1: 0, x2: 10, y2: 10 } }],

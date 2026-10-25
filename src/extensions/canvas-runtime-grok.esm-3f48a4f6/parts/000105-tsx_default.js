@@ -1,0 +1,1 @@
+tsx_default = [lang13]

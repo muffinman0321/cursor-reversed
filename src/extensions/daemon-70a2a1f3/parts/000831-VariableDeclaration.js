@@ -1,0 +1,1 @@
+var /* @cursor-reversed:include "000832-init_index_min.js" */;

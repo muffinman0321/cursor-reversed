@@ -1,0 +1,29 @@
+"use strict";
+/*
+ * Copyright The OpenTelemetry Authors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.globalErrorHandler = exports.setGlobalErrorHandler = void 0;
+const logging_error_handler_1 = require("./logging-error-handler");
+/** The global error handler delegate */
+let delegateHandler = (0, logging_error_handler_1.loggingErrorHandler)();
+/**
+ * Set the global error handler
+ * @param {ErrorHandler} handler
+ */
+function setGlobalErrorHandler(handler) {
+    delegateHandler = handler;
+}
+exports.setGlobalErrorHandler = setGlobalErrorHandler;
+/**
+ * Return the global error handler
+ * @param {Exception} ex
+ */
+function globalErrorHandler(ex) {
+    try {
+        delegateHandler(ex);
+    }
+    catch { } // eslint-disable-line no-empty
+}
+exports.globalErrorHandler = globalErrorHandler;//# sourceMappingURL=http://go/sourcemap/sourcemaps/f0df777c412b670d09e3eaf214967d779e67c080/node_modules/@opentelemetry/instrumentation-pg/node_modules/@opentelemetry/core/build/src/common/global-error-handler.js.map
