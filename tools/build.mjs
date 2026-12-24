@@ -15,7 +15,12 @@ if (fs.existsSync(inside(dist, 'Cursor.exe'))) {
 	fs.renameSync(inside(dist, 'Cursor.exe.build-check'), inside(dist, 'Cursor.exe'));
 }
 fs.rmSync(inside(root, '.local/build.json'), { force: true });
-fs.rmSync(dist, { recursive: true, force: true });
+fs.rmSync(dist, {
+    recursive: true,
+    force: true,
+    maxRetries: 10,
+    retryDelay: 500
+});
 fs.mkdirSync(dist, { recursive: true });
 const branding = readJson(inside(root, 'config/branding.json'));
 const rows = payload(), seen = new Set();
