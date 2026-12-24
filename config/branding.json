@@ -19,11 +19,76 @@
     "iconTheme": null,
     "fontFamily": null,
     "fontSize": null,
-    "fontLigatures": null,
+    "fontLigatures": true,
     "zoomLevel": null,
-    "windowTitle": null,
-    "titleBarStyle": null,
+    "windowTitle": "${rootName} — MuffinmanAI",
+    "titleBarStyle": "custom",
     "sideBarLocation": null,
-    "colorCustomizations": null
-  }
+    "colorCustomizations": {
+        "editor.background": "#0B1426",
+        "editor.foreground": "#F5F0E1",
+        "editorCursor.foreground": "#D4AF37",
+        "editor.selectionBackground": "#80002080",
+        "editor.lineHighlightBackground": "#152238",
+        "editorLineNumber.foreground": "#75849C",
+        "editorLineNumber.activeForeground": "#D4AF37",
+
+        "sideBar.background": "#4A0D24",
+        "sideBar.foreground": "#F5F0E1",
+        "sideBar.border": "#D4AF37",
+        "sideBarTitle.foreground": "#D4AF37",
+        "sideBarSectionHeader.background": "#800020",
+
+        "activityBar.background": "#060D1A",
+        "activityBar.foreground": "#D4AF37",
+        "activityBar.activeBorder": "#D4AF37",
+        "activityBarBadge.background": "#800020",
+        "activityBarBadge.foreground": "#F0D78C",
+
+        "titleBar.activeBackground": "#060D1A",
+        "titleBar.activeForeground": "#D4AF37",
+        "titleBar.border": "#D4AF37",
+
+        "statusBar.background": "#800020",
+        "statusBar.foreground": "#F0D78C",
+        "statusBar.border": "#D4AF37",
+
+        "terminal.background": "#060D1A",
+        "terminal.foreground": "#F0D78C",
+        "terminalCursor.foreground": "#D4AF37",
+
+        "panel.background": "#0B1426",
+        "panel.border": "#D4AF37",
+        "panelTitle.activeForeground": "#D4AF37",
+        "panelTitle.activeBorder": "#D4AF37",
+
+        "editorGroupHeader.tabsBackground": "#060D1A",
+        "tab.activeBackground": "#4A0D24",
+        "tab.activeForeground": "#F0D78C",
+        "tab.activeBorderTop": "#D4AF37",
+        "tab.inactiveBackground": "#0B1426",
+        "tab.inactiveForeground": "#A8B2C1",
+
+        "button.background": "#800020",
+        "button.foreground": "#F0D78C",
+        "button.hoverBackground": "#A52A45",
+
+        "input.background": "#0B1426",
+        "input.foreground": "#F5F0E1",
+        "input.border": "#D4AF37",
+
+        "dropdown.background": "#0B1426",
+        "dropdown.foreground": "#F0D78C",
+        "dropdown.border": "#D4AF37",
+
+        "list.activeSelectionBackground": "#800020",
+        "list.activeSelectionForeground": "#F0D78C",
+        "list.hoverBackground": "#4A0D24",
+
+        "focusBorder": "#D4AF37",
+        "selection.background": "#800020",
+        "progressBar.background": "#D4AF37",
+        "scrollbarSlider.background": "#D4AF3733",
+        "scrollbarSlider.hoverBackground": "#D4AF3766"
+    }
 }
